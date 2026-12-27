@@ -1,0 +1,11 @@
+{
+  "master_report": "c:\\Users\\vk7mm\\Grind\\startup-research\\final-reports\\v7_phase7_validation_master_report.md",
+  "playbooks": [
+    "c:\\Users\\vk7mm\\Grind\\startup-research\\experiments\\v7_validation_kits\\V7-TEST-404-01_phase7_playbook.md",
+    "c:\\Users\\vk7mm\\Grind\\startup-research\\experiments\\v7_validation_kits\\V7-TEST-404-02_phase7_playbook.md",
+    "c:\\Users\\vk7mm\\Grind\\startup-research\\experiments\\v7_validation_kits\\V7-TEST-404-03_phase7_playbook.md",
+    "c:\\Users\\vk7mm\\Grind\\startup-research\\experiments\\v7_validation_kits\\V7-TEST-V7-CAND-403-13_phase7_playbook.md",
+    "c:\\Users\\vk7mm\\Grind\\startup-research\\experiments\\v7_validation_kits\\V7-TEST-V7-CAND-404-12_phase7_playbook.md"
+  ],
+  "shortlisted": 5
+}

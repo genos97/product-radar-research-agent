@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=zerodha+OR+groww+kyc+india&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 27,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 11,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 25,
+      "total": 26
+    },
+    "total": 27
+  },
+  "query": "zerodha OR groww kyc india",
+  "serverTimeMS": 38
+}

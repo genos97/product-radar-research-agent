@@ -1,0 +1,250 @@
+{
+  "topic": "ClickUp",
+  "count": 27,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "ClickUp we pay someone",
+      "date": "2026-10-16",
+      "engagement": 91,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50121562",
+      "snippet": "I am a LegalTech Attorney leading a developer team from Costa Rica. While trying to load credits onto my Anthropic API account (claude.com), I experienced a critical internationalization (i18n) and UX failure that has placed an unfair financial burden on me due to a severe oversight in their payment"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ClickUp",
+      "date": "2021-03-02",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66441607/clickup-get-tasks-by-status-in-list",
+      "snippet": "Clickup get tasks by status in list"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ClickUp",
+      "date": "2017-07-03",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/44888692/right-clickup-and-right-clickdown-event-in-vuejs",
+      "snippet": "Right clickup and right clickdown event in VueJS"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ClickUp",
+      "date": "2021-01-19",
+      "engagement": 4,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/65793172/using-my-personal-clickup-token-to-make-a-clickup-api-call-from-google-apps-scri",
+      "snippet": "Using my personal clickup token to make a clickup api call from Google Apps Script"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ClickUp",
+      "date": "2022-04-08",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/71792610/grabbing-an-image-from-a-url-then-passing-it-to-an-api-as-a-file-in-multipart-f",
+      "snippet": "Grabbing an image from a URL, then passing it to an API as a file in multipart form data"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp alternative to",
+      "date": "2026-12-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51055863",
+      "snippet": "Before we get into a \"no true scotsman\" on \"humility\", something else to consider is that the much more sane and practical writing has gone ignored by HN because it doesn't drive clicks. More than just not driving clicks, it's already been written well over a decade ago because nothing has changed ."
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp switched from",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050403",
+      "snippet": "I think by Doctorow's original definition you\u2019re right that it qualifies, but I\u2019d like to offer up a refinement that separates \u201ccapitalism gone wild\u201d from a genuinely shitterized product. More ads is really more like the digital equivalent of shrinkflation, or even regular inflation. The price went "
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51046530",
+      "snippet": "Because people's observations can't be identifiably ridiculed on tiktok. Privacy isn't an all or nothing thing. It's one thing for someone to see you do something weird, another with it being shared around the world for the rest of your life. Privacy and public photography laws haven't sufficiently "
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050651",
+      "snippet": "> something like Tailscale's Tailnet Lock Just beware Tailscale Tailnet Lock is a horrible mess... 1. You cannot sign new nodes from mobile devices (e.g. iOS ... well, there is a way on iOS, but its completely nuts). And as we know, locking down iOS is easier than a full desktop machine. So that's a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp would pay for",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51034713",
+      "snippet": "A couple of years ago I was looking around in the Vultr UI and saw a link to their hosted LLM inference. I was curious and clicked to check it out. Once the page loaded it said I'd signed up for their inference product and had been charged $10. I emailed their support saying I would like to be refun"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp would pay for",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51034449",
+      "snippet": "For those who don't know or remember-- Available as early as a year ago??? LI gave users the ability to organize a Public View of your profile, that would be viewable when your profile URL was accessed via a websearch or direct-click of the link from eg emails. The public view could be custom-restri"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp too expensive",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51029985",
+      "snippet": "For background, rules for telehealth prescribing of controlled substances were loosened during the COVID-19 pandemic. It was rushed through, like many things during that time, without much thought because it was believed to be a temporary measure. The relaxed rules allowed prescribers who had never "
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp switched from",
+      "date": "2026-12-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50956802",
+      "snippet": "Warning: this started as a short list of complaints about Contabo after trying them for the first time, but it turned into a rant. Hopefully it\u2019s useful to them and anyone else considering their service: Setting up a new VPS on Contabo is a terrible (and insecure) User Experience. Firstly, they don\u2019"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp price increase",
+      "date": "2026-12-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50952189",
+      "snippet": "OP specifically called out price increases above and beyond inflation. Scroll down and click on \u201cyour bill.\u201d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp price increase",
+      "date": "2026-12-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50951905",
+      "snippet": "Did you see how the site also shows how much the price increases go up faster than inflation? Disney+ doubling in price since 2020 isn\u2019t normal \u201cinflation.\u201d (Scroll down and click on \u201cyour bill.\u201d) I also want to know, what has gotten better? Where are all the supposed subscriptions that have gotten "
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp we pay someone",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50900964",
+      "snippet": "I touched on this before, but I think there will be a fundamental shift in how we use computer and software in the years to come. But I think it will be an almost return to form. I think applications, as we know them, will eventually die off. Applications where you click things, type things, look at"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp switched from",
+      "date": "2026-12-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50817518",
+      "snippet": "I didn\u2019t like the old grid because grids are harder to navigate and traverse than lists. It was also really annoying how third party programs would just add custom preference panes and all kinds of weird stuff would happen to those, like if you uninstalled the application. The buttons on the grid di"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp switched from",
+      "date": "2026-12-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50792352",
+      "snippet": "Yeah, you kind of have to work with stuff for a couple of months until it clicks. I switched from Altium to KiCad and the first couple of weeks I was also just cursing that eveything was in the wrong place and none of the shortcuts worked."
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp alternative to",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50751369",
+      "snippet": "I am currently making the floorplan of my home for a better home assistant dashboard. I used sweethome3d to design the plan of my house. I used blender to add the lights and to generate the renders for each light when on&#x2F;off and gimp to add buttons that I can click once the floor plan is import"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp alternative to",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50749733",
+      "snippet": "On the contrary, I didn't want to promote my product here. I only wanted to drop it here for the author, but since you asked: Tarvis is a private managed cloud for running apps and agents. It has a catalog of over 700 open-source apps that you can install and run with a single click, with installati"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp still doing this in Excel",
+      "date": "2026-10-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50221061",
+      "snippet": "I've tried ThinkRail now. I am a paying user of IntelliJ IDEA Ultimate, but lately I've been using mostly Claude Code Desktop App. This is a cool product. Clearly, they made the agent chat pane the primary feature, while things like the Project Files and the editor itself is secondary (you are not e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp we pay someone",
+      "date": "2026-10-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50102707",
+      "snippet": "Hi HN, we've been working on building deCDN for the last 6 months, and we're excited to share our progress! Inspired by BitTorrent and IPFS, we wanted to build a decentralised CDN. Every piece hash-checked, but with someone always there to serve it, so it can actually act as a reliable CDN. So, we s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp we pay someone",
+      "date": "2026-09-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49774284",
+      "snippet": "If anything that shows that AI doesn't replace skilled people. It accelerates the production of these assets, still requires skill and knowledge to produce good results. Up until recently, you'd pay someone else to create these. The organizer of an event or concert doesn't have the artistic talent t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp price increase",
+      "date": "2026-08-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49130527",
+      "snippet": "> mental overhead of navigating torrent websites, finding the correct file you want, downloading it with your torrent client behind the VPN they set up, and getting files to a point where they can watch it on TV to zero. When you think that stuff is fun you don\u2019t count it Heh, that\u2019s what you think "
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp still doing this in Excel",
+      "date": "2026-05-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48216212",
+      "snippet": "First, did Google really declare a war? The title makes it feel click-baitey because of this exaggerated hyperbole. I like what Google is doing, huge fan. I can't fathom why no one else is. When I search, I'm trying to find things. With what Google is doing, the AI overview gets me answers very fast"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp still doing this in Excel",
+      "date": "2026-04-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47817017",
+      "snippet": "Respectfully, this type of \"high availability\" strawman is a dated take. This is a general response to it. I have run hosting on bare metal for millions of users a day. Tens of thousdands of concurrent connections. It can scale way up by doing the same thing you do in a cloud, provision more resourc"
+    },
+    {
+      "source": "hacker_news",
+      "query": "ClickUp still doing this in Excel",
+      "date": "2026-04-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47813858",
+      "snippet": "It's more depressing if you work in a big organization where decisions come down from on-high instead of letting teams decide what's best. (Especially if one of those decisions is so-called Agile practices which were about empowering teams against on-high global decisions from management, but that's"
+    }
+  ]
+}

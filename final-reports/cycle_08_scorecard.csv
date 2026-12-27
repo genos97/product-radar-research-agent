@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C8-CAND-05,Post-Sage Inventory Forecasting & Stocky Sunset Replacement,INVESTIGATE FURTHER (Pre-Code Validation Required),81.9,High,8.5,7.0,8.5,8.0,8.0,8.5,8.5,7.5,9.0,9.5,$98.4k-$196.8k,Shopify App Store (0% <$1M + 2.9% proc.)
+C8-CAND-03,3PL/WMS Order Guardrail & Sync Firewall (ShipHero Wedge),REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$36.8k-$73.6k,Shopify App Store (0% <$1M)
+C8-CAND-06,Zero-Backorder-Tax & BOM/Bundle Forecasting (Fabrikatör Wedge),REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$58.0k-$115.1k,Shopify App Store (0% <$1M)
+C8-CAND-10,QBO/Synder/A2X Payout & Tax-Code Ledger Sync,REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,$122.1k-$244.3k,Shopify App Store (0% <$1M)

@@ -1,0 +1,194 @@
+{
+  "query": "yoast",
+  "count": 17,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "Yoast SEO \u2013 Advanced SEO with real-time guidance and built-in AI (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/yoast-seo-ignores-avif-images/",
+      "date": "Fri, 11 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Yoast SEO - Advanced SEO with real-time guidance and built-in AI] Yoast SEO Ignores AVIF Images (1 star): Replies: 1 Rating: 1 star If you want to speed up your site and use AVIF image optimization, the speed of your site and posts \u2013 as well as their Google performance (PageSpeed Insights) \u2013 increa"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "Yoast SEO \u2013 Advanced SEO with real-time guidance and built-in AI (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/still-slow-and-full-of-errors/",
+      "date": "Wed, 02 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Yoast SEO - Advanced SEO with real-time guidance and built-in AI] Still slow and full of errors (3 stars): Replies: 0 Rating: 3 stars Try it again after 2 year. still so slow. If i install the plugin is see a drop in speed \ud83d\ude41"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "Yoast Duplicate Post (3,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/lost-pages-6/",
+      "date": "Tue, 29 Sep 2026",
+      "installs_or_engagement": "3,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Yoast Duplicate Post] Lost pages (1 star): Replies: 0 Rating: 1 star Duplicating a post does not duplicate it. My original post was lost."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "Yoast Duplicate Post (3,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/decent-but-basic/",
+      "date": "Thu, 07 May 2026",
+      "installs_or_engagement": "3,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Yoast Duplicate Post] Decent but basic (3 stars): Replies: 1 Rating: 3 stars Look, it clones pages fine. But tbh no advanced bulk options? It\u2019s super annoying if u have a big site. Works well enough cz it\u2019s free, but honestly expected more from Yoast. 3/5."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/doesnt-work-as-expected-12/",
+      "date": "Fri, 07 Aug 2026",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] Doesn\u2019t work as expected (1 star): Replies: 0 Rating: 1 star The post list in admin area contains counters for internal links (outgoing to other posts, incoming to the current post). The plugin doesn\u2019t count links from ACF fields. So, it\u2019s unclear what purpose it"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/should-be-integrated-into-yoast/",
+      "date": "Thu, 09 Jan 2025",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] Should be integrated into Yoast (3 stars): Replies: 0 Rating: 3 stars Nice little plugin for better integration with ACF. But this should really be integrated into the main Yoast SEO plugin! Has this every been discussed?"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/the-plugin-does-not-work-67/",
+      "date": "Fri, 14 Apr 2023",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] the plugin does not work (1 star): Replies: 0 Rating: 1 star I installed the plugin does not work with Yoast. The new fields I added in the acf extension do not appear in Yoast."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/ability-to-add-custom-fields-no-longer-working/",
+      "date": "Thu, 01 Sep 2022",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] Ability to add custom fields no longer working (1 star): Replies: 0 Rating: 1 star The docs for this plugin say there is a box in the search appearance tab where you can add \u2018Custom fields to include in page analysis\u2019 but that box is no longer included in the plu"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/was-perfect-wp-update-broke-it-with-no-bug-fix/",
+      "date": "Wed, 02 Sep 2020",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] Was perfect, WP update broke it with no bug fix (2 stars): Replies: 2 Rating: 2 stars Since a while now (WP 5.5 update), this plugin doesn\u2019t work anymore. Word count stays on 0 for all pages and post types. This topic was modified 6 years, 3 months ago by webtail"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "ACF Content Analysis for Yoast SEO (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/readability-not-activated/",
+      "date": "Fri, 05 Jun 2020",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[ACF Content Analysis for Yoast SEO] Readability not activated (3 stars): Replies: 0 Rating: 3 stars The \u201cText box\u201d field is not analyzed. The \u201cReadability\u201d part is not activated. Is there a problem with this plugin? @yoast This topic was modified 6 years, 6 months ago by Ludovic Dind . This topic w"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/it-breaks-the-import/",
+      "date": "Wed, 11 Dec 2024",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] It breaks the import (2 stars): Replies: 0 Rating: 2 stars Version 1.1.8 I found this error in my server\u2019s log: AH01071: Got error 'PHP message: PHP Warning: unserialize(): Error at offset 0 of 3704 bytes in /var/www/vhosts/l***.co.uk/httpdocs/wp-c"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/worked-well-until-it-didnt-use-wp-import-export-lite-instead/",
+      "date": "Wed, 25 Sep 2024",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] Worked well until it didn\u2019t \u2013 use WP Import Export Lite instead (2 stars): Replies: 0 Rating: 2 stars This plugin used to work great until it stopped. I\u2019m not sure exactly when it stopped, but today when I tried to import wpseo_focuskw, wpseo_title"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/breaks-wp-all-import-process/",
+      "date": "Sat, 24 Jun 2023",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] Breaks WP All Import process (1 star): Replies: 0 Rating: 1 star It seems to actually break the import process. I had to get server logs to give me this info from my host. Don\u2019t use it until repaired."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/no-longer-works-166/",
+      "date": "Wed, 19 Apr 2023",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] No longer works (1 star): Replies: 0 Rating: 1 star No longer works, tested with 6.2 and followed their video guide (and common sense), wasted 30 minutes. Use \u201c WP Import Export Lite \u201d instead, that worked first time. Did contact their support dire"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/not-seeming-to-work-right/",
+      "date": "Tue, 15 Feb 2022",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] Not seeming to work right (1 star): Replies: 0 Rating: 1 star I am looking for a solution here and found this plugin, but even though it\u2019s reading the excel file, it\u2019s not replacing already made SEO with new data in the xl file. Going to keep messi"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/plugin-doesnt-updae-seo-title-and-description/",
+      "date": "Fri, 15 Jan 2021",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] Plugin doesn\u2019t updae seo title and description (1 star): Replies: 0 Rating: 1 star Plugin doesn\u2019t updae seo title and description"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "yoast",
+      "target_product": "WP All Import \u2013 Import SEO Settings for Yoast SEO (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/just-perfect-329/",
+      "date": "Wed, 05 Sep 2018",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WP All Import \u2013 Import SEO Settings for Yoast SEO] CLI does not work (3 stars): Replies: 0 Rating: 3 stars Besides that great plugin. This topic was modified 3 years, 5 months ago by alusion . This topic was modified 3 years, 5 months ago by alusion . This topic was modified 3 years, 5 months ago b"
+    }
+  ]
+}

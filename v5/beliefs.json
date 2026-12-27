@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "beliefs": {
+    "V5-CAND-201-01-B1": {
+      "belief_id": "V5-CAND-201-01-B1",
+      "cand_id": "V5-CAND-201-01",
+      "statement": "WooCommerce & Shopify store owners repeatedly lose time/money on stripe woo order reconcile",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v5_run_201-WPG1-003",
+        "EV-v5_run_201-WPI1-002",
+        "EV-v5_run_201-WPI1-005",
+        "EV-v5_run_201-WPI2-001",
+        "EV-v5_run_201-SE1-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:03:57.407950+00:00",
+      "history": []
+    },
+    "V5-CAND-201-01-B2": {
+      "belief_id": "V5-CAND-201-01-B2",
+      "cand_id": "V5-CAND-201-01",
+      "statement": "WooCommerce & Shopify store owners already pay or lose money over stripe woo order reconcile",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-v5_run_201-WPI1-002",
+        "EV-v5_run_201-WPI1-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:03:57.407950+00:00",
+      "history": []
+    },
+    "V5-CAND-201-01-B3": {
+      "belief_id": "V5-CAND-201-01-B3",
+      "cand_id": "V5-CAND-201-01",
+      "statement": "WooCommerce & Shopify store owners can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:03:57.407950+00:00",
+      "history": []
+    },
+    "V5-CAND-201-02-B1": {
+      "belief_id": "V5-CAND-201-02-B1",
+      "cand_id": "V5-CAND-201-02",
+      "statement": "WordPress agencies & site owners repeatedly lose time/money on wp plugin outage guard",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v5_run_201-HN2-001",
+        "EV-v5_run_201-HN2-002",
+        "EV-v5_run_201-HN2-003",
+        "EV-v5_run_201-WPG2-001",
+        "EV-v5_run_201-WPG2-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:04:09.772328+00:00",
+      "history": []
+    },
+    "V5-CAND-201-02-B2": {
+      "belief_id": "V5-CAND-201-02-B2",
+      "cand_id": "V5-CAND-201-02",
+      "statement": "WordPress agencies & site owners already pay or lose money over wp plugin outage guard",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:04:09.772328+00:00",
+      "history": []
+    },
+    "V5-CAND-201-02-B3": {
+      "belief_id": "V5-CAND-201-02-B3",
+      "cand_id": "V5-CAND-201-02",
+      "statement": "WordPress agencies & site owners can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:04:09.772328+00:00",
+      "history": []
+    },
+    "V5-CAND-202-08-B1": {
+      "belief_id": "V5-CAND-202-08-B1",
+      "cand_id": "V5-CAND-202-08",
+      "statement": "Indian consumers & small merchants repeatedly lose time/money on india upi refund autopay",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v5_run_201-WPG1-005",
+        "EV-v5_run_201-SE2-002",
+        "EV-v5_run_201-SE2-003",
+        "EV-v5_run_201-SE2-004",
+        "EV-v5_run_202-WPI1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:05:27.956600+00:00",
+      "history": []
+    },
+    "V5-CAND-202-08-B2": {
+      "belief_id": "V5-CAND-202-08-B2",
+      "cand_id": "V5-CAND-202-08",
+      "statement": "Indian consumers & small merchants already pay or lose money over india upi refund autopay",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:05:27.956600+00:00",
+      "history": []
+    },
+    "V5-CAND-202-08-B3": {
+      "belief_id": "V5-CAND-202-08-B3",
+      "cand_id": "V5-CAND-202-08",
+      "statement": "Indian consumers & small merchants can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T14:05:27.956600+00:00",
+      "history": []
+    }
+  }
+}

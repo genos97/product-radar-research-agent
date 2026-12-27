@@ -1,0 +1,163 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "cra",
+            "open",
+            "source"
+          ],
+          "value": "<em>CRA</em> Stewardship Guidelines for Red Hat Supported <em>Open</em> <em>Source</em>"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "eu"
+          ],
+          "value": "https://access.redhat.com/security/<em>eu</em>-cyber-resilience-act-stewardship-guidelines"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Tomte",
+        "story_50169976"
+      ],
+      "created_at": "2026-10-20T17:44:57Z",
+      "created_at_i": 1792518297,
+      "num_comments": 0,
+      "objectID": "50169976",
+      "points": 1,
+      "story_id": 50169976,
+      "title": "CRA Stewardship Guidelines for Red Hat Supported Open Source",
+      "updated_at": "2026-10-20T17:49:18Z",
+      "url": "https://access.redhat.com/security/eu-cyber-resilience-act-stewardship-guidelines"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "eu",
+            "cra",
+            "open",
+            "source"
+          ],
+          "value": "By Jacob Mammoliti, Solutions Architect, RapidFort\nThe <em>EU</em> Cyber Resilience Act (<em>CRA</em>) is a regulation (<em>EU</em> 2024/2847) that defines mandatory cybersecurity requirements for all products with digital elements sold in <em>EU</em> markets. Reporting obligations began on Sept. 11, with full enforcement commencing on Dec. 11, 2027. The <em>CRA</em> sets new requirements for teams working with containers and Kubernetes that impact how cloud native applications are built, distributed, and maintained throughout their lifecycle.\nCloud Native Environments and <em>CRA</em> Scope\nRegardless of where a distributing organization is located, the <em>CRA</em> covers all container images, Kubernetes operators, and Helm charts with commercial support that are available to <em>EU</em> customers. The regulation specifies its scope as “products with digital elements” available in <em>EU</em> markets, and that also includes a lot of the cloud native stack.\n<em>CRA</em> scope covers container images distributed publicly, commercial Kubernetes operators, <em>open</em> <em>source</em> with commercial backing, and Helm charts with commercial support. <em>Open</em>-<em>source</em> projects may also be impacted, including those with commercial backing or support contracts. In addition, the regulation requires a compliance chain throughout the cloud native supply chain.\n<em>CRA</em> Requirements for Container Teams\nThe <em>CRA</em> introduces requirements that directly impact how teams build and operate container infrastructure. These categories include:\nVulnerability Management – SBOM data, continuous monitoring, and 24-hour ENISA reporting for exploited vulnerabilities. \nSecurity by Design and Default – Hardened base images, minimal attack surfaces, and secure defaults as regulatory requirements.\nLong-Term Security (5+ Years) – Ongoing security updates, rebuild pipelines, and backward-compatible patching for product lifetime.\nThis Act specifies that base images must be hardened with unnecessary components eliminated and secure configurations applied before products are made available on the market. The regulation orders what many in the cloud native community have long wanted – now minimal attack surfaces and secure defaults are regulatory requirements rather than recommendations.\nAs a result of the <em>CRA</em>, organizations must maintain Software Bill of Materials (SBOM) data, continuously monitor for vulnerabilities, and remediate within defined timeframes. Under the Act’s Article 14, actively exploited vulnerabilities must result in an early warning to The European Union Agency for Cybersecurity (maintaining the acronym from the agency’s previous name European Network and Information Security Agency – ENISA) within 24 hours of discovery, followed by a full notification within 72 hours. This mandates that organizations’ detection and incident response processes need to operate at scale across clusters.\nNow products require security updates for a minimum of five years from the date of being available on the market, or throughout the expected product lifetime if that period is shorter, as stated in Article 13 of the <em>CRA</em>. For container teams, this requires tracking container versions deployed in customer environments, ensuring backward compatibility, and maintaining rebuild pipelines for older images – all while addressing security issues discovered years after release."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "eu"
+          ],
+          "value": "Addressing <em>EU</em> Cyber Resilience Act"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_spaldingcontent",
+        "story_50157847",
+        "ask_hn"
+      ],
+      "children": [
+        50334077,
+        50158292
+      ],
+      "created_at": "2026-10-19T20:48:00Z",
+      "created_at_i": 1792442880,
+      "num_comments": 1,
+      "objectID": "50157847",
+      "points": 1,
+      "story_id": 50157847,
+      "story_text": "By Jacob Mammoliti, Solutions Architect, RapidFort\nThe EU Cyber Resilience Act (CRA) is a regulation (EU 2024&#x2F;2847) that defines mandatory cybersecurity requirements for all products with digital elements sold in EU markets. Reporting obligations began on Sept. 11, with full enforcement commencing on Dec. 11, 2027. The CRA sets new requirements for teams working with containers and Kubernetes that impact how cloud native applications are built, distributed, and maintained throughout their lifecycle.\nCloud Native Environments and CRA Scope\nRegardless of where a distributing organization is located, the CRA covers all container images, Kubernetes operators, and Helm charts with commercial support that are available to EU customers. The regulation specifies its scope as “products with digital elements” available in EU markets, and that also includes a lot of the cloud native stack.\nCRA scope covers container images distributed publicly, commercial Kubernetes operators, open source with commercial backing, and Helm charts with commercial support. Open-source projects may also be impacted, including those with commercial backing or support contracts. In addition, the regulation requires a compliance chain throughout the cloud native supply chain.\nCRA Requirements for Container Teams\nThe CRA introduces requirements that directly impact how teams build and operate container infrastructure. These categories include:\nVulnerability Management – SBOM data, continuous monitoring, and 24-hour ENISA reporting for exploited vulnerabilities. \nSecurity by Design and Default – Hardened base images, minimal attack surfaces, and secure defaults as regulatory requirements.\nLong-Term Security (5+ Years) – Ongoing security updates, rebuild pipelines, and backward-compatible patching for product lifetime.\nThis Act specifies that base images must be hardened with unnecessary components eliminated and secure configurations applied before products are made available on the market. The regulation orders what many in the cloud native community have long wanted – now minimal attack surfaces and secure defaults are regulatory requirements rather than recommendations.\nAs a result of the CRA, organizations must maintain Software Bill of Materials (SBOM) data, continuously monitor for vulnerabilities, and remediate within defined timeframes. Under the Act’s Article 14, actively exploited vulnerabilities must result in an early warning to The European Union Agency for Cybersecurity (maintaining the acronym from the agency’s previous name European Network and Information Security Agency – ENISA) within 24 hours of discovery, followed by a full notification within 72 hours. This mandates that organizations’ detection and incident response processes need to operate at scale across clusters.\nNow products require security updates for a minimum of five years from the date of being available on the market, or throughout the expected product lifetime if that period is shorter, as stated in Article 13 of the CRA. For container teams, this requires tracking container versions deployed in customer environments, ensuring backward compatibility, and maintaining rebuild pipelines for older images – all while addressing security issues discovered years after release.",
+      "title": "Addressing EU Cyber Resilience Act",
+      "updated_at": "2026-11-02T07:34:43Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "eu",
+            "cra",
+            "open",
+            "source"
+          ],
+          "value": "I run a one-person GmbH in Germany. I am thinking about selling firmware for an off-the-shelf handheld - offline, no WiFi, no network stack compiled in at all, updates by reflashing over USB. I don't sell hardware, just software.<p>Turns out that the <em>EU</em> Cyber Resilience Act applies to me. The <em>EU</em> starts to handle software products similar to hardware products and the <em>CRA</em> regulates that (and from a customer's standpoint - rightfully so!).<p>Reporting duties start this September; everything else in December 2027. So I spent some time reading the <em>sources</em> rather than the commentary: the Regulation itself [1], and the Commission's guidance of 27 July 2026 [2] (C(2026) 5252, around 80 pages with 67 worked examples, explicitly aimed at SMEs).<p>This is what I found out so far, and this is where I'd like to be corrected:<p>1. Selling software now works like selling hardware. Same regime - technical file, declaration of conformity, CE marking on a piece of software. I'd assumed CE was a hardware thing; with the <em>CRA</em> not anymore.<p>2. I can't escape it by giving the software away. The exemption is for <em>open</em> <em>source</em> supplied outside commercial activity - free isn't the same as non-commercial. Firmware I publish to support a product I sell is plainly commercial, whatever I charge for it.<p>3. There's no size threshold. A one-person company carries the same obligations as a large one. Article 33 is titled &quot;Support measures for microenterprises and small and medium-sized enterprises&quot; and every provision in it is help, not exemption.<p>4. But the actual work is small. My product isn't in Annex III, so it's self-assessment: no notified body, no fee, nothing filed, nobody approves anything. The work seems to be a handful of documents I write once. You basically stick the CE label on by yourself.<p>5. But there is Art. 13(9). Every security update you ship has to stay available for 10 years after you issue it, or the rest of the support period, whichever is longer. That's a serious amount of time into the 2040s for a product launched in 2027, maybe sold only once.<p>6. Reporting obligations don't end when support does. The guidance is explicit (para 210): vulnerability handling stops with the support period, reporting continues afterwards.<p>I'll stop here, but there's a couple more implications.<p>Ah, and before you ask: it doesn't matter where you live, it matters that you sell to the <em>EU</em>.<p>In a nutshell: I didn't find any 'indie' <em>sources</em> dealing with these matters, so my main question is - is anyone else preparing for this scenario? If so, how do you handle it? Especially interested in anyone who has actually been through this at a small scale, or anyone from a market surveillance authority.<p>[1] https://eur-lex.europa.<em>eu</em>/eli/reg/2024/2847/oj<p>[2] https://digital-strategy.ec.europa.<em>eu</em>/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "eu"
+          ],
+          "value": "Ask HN: Is anyone else preparing for the <em>EU</em> Cyber Resilience Act?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_dirkk0",
+        "story_49520688",
+        "ask_hn"
+      ],
+      "children": [
+        49521923,
+        49649750,
+        49649720,
+        49544978,
+        49533563,
+        49589651
+      ],
+      "created_at": "2026-09-01T11:49:43Z",
+      "created_at_i": 1788263383,
+      "num_comments": 6,
+      "objectID": "49520688",
+      "points": 7,
+      "story_id": 49520688,
+      "story_text": "I run a one-person GmbH in Germany. I am thinking about selling firmware for an off-the-shelf handheld - offline, no WiFi, no network stack compiled in at all, updates by reflashing over USB. I don&#x27;t sell hardware, just software.<p>Turns out that the EU Cyber Resilience Act applies to me. The EU starts to handle software products similar to hardware products and the CRA regulates that (and from a customer&#x27;s standpoint - rightfully so!).<p>Reporting duties start this September; everything else in December 2027. So I spent some time reading the sources rather than the commentary: the Regulation itself [1], and the Commission&#x27;s guidance of 27 July 2026 [2] (C(2026) 5252, around 80 pages with 67 worked examples, explicitly aimed at SMEs).<p>This is what I found out so far, and this is where I&#x27;d like to be corrected:<p>1. Selling software now works like selling hardware. Same regime - technical file, declaration of conformity, CE marking on a piece of software. I&#x27;d assumed CE was a hardware thing; with the CRA not anymore.<p>2. I can&#x27;t escape it by giving the software away. The exemption is for open source supplied outside commercial activity - free isn&#x27;t the same as non-commercial. Firmware I publish to support a product I sell is plainly commercial, whatever I charge for it.<p>3. There&#x27;s no size threshold. A one-person company carries the same obligations as a large one. Article 33 is titled &quot;Support measures for microenterprises and small and medium-sized enterprises&quot; and every provision in it is help, not exemption.<p>4. But the actual work is small. My product isn&#x27;t in Annex III, so it&#x27;s self-assessment: no notified body, no fee, nothing filed, nobody approves anything. The work seems to be a handful of documents I write once. You basically stick the CE label on by yourself.<p>5. But there is Art. 13(9). Every security update you ship has to stay available for 10 years after you issue it, or the rest of the support period, whichever is longer. That&#x27;s a serious amount of time into the 2040s for a product launched in 2027, maybe sold only once.<p>6. Reporting obligations don&#x27;t end when support does. The guidance is explicit (para 210): vulnerability handling stops with the support period, reporting continues afterwards.<p>I&#x27;ll stop here, but there&#x27;s a couple more implications.<p>Ah, and before you ask: it doesn&#x27;t matter where you live, it matters that you sell to the EU.<p>In a nutshell: I didn&#x27;t find any &#x27;indie&#x27; sources dealing with these matters, so my main question is - is anyone else preparing for this scenario? If so, how do you handle it? Especially interested in anyone who has actually been through this at a small scale, or anyone from a market surveillance authority.<p>[1] https:&#x2F;&#x2F;eur-lex.europa.eu&#x2F;eli&#x2F;reg&#x2F;2024&#x2F;2847&#x2F;oj<p>[2] https:&#x2F;&#x2F;digital-strategy.ec.europa.eu&#x2F;en&#x2F;library&#x2F;commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation",
+      "title": "Ask HN: Is anyone else preparing for the EU Cyber Resilience Act?",
+      "updated_at": "2026-09-15T05:18:08Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 14,
+  "nbPages": 5,
+  "page": 0,
+  "params": "query=EU+CRA+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 35,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 14
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 12,
+      "scanning": 20,
+      "total": 33
+    },
+    "total": 35
+  },
+  "query": "EU CRA open source",
+  "serverTimeMS": 36
+}

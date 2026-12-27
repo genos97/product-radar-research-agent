@@ -1,0 +1,25 @@
+{
+  "topic": "accessibility overlay",
+  "count": 2,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "accessibility overlay alternative to",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49176807",
+      "snippet": "I have some recent experience with this, as I used a couple Windows computers as daily drivers for a few years after my Intel MacBook broke, before switching back to Mac (via Apple Silicon) a couple years ago. I still use my Windows desktop for gaming and cross platform testing, since I can't use Li"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessibility overlay switched from",
+      "date": "2025-12-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46245327",
+      "snippet": "This was an incredibly informative presentation and one I found myself nodding along to quite a lot as a person with a decade+ old folder collecting every desktop environment concept I could get my hands on. The iPad nowadays not having one, proper, sane default for window management is a nightmare "
+    }
+  ]
+}

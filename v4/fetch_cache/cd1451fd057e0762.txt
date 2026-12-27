@@ -1,0 +1,157 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "open",
+            "source"
+          ],
+          "value": "I was a heavy Pocket user. It shut down. So did Perch, and Artifact, all within a couple of years. They had one thing in common: simple, single-purpose apps for people who wanted to read, and that kind of app doesn't survive on its own.<p>So I built my own over a weekend, mostly so I'd stop losing the essays I meant to come back to. Clean reader, audio for walks, search, public collections. It's free. It's rough in places and things will break, but I'll keep fixing them.<p>The <em>browser</em> <em>extension</em> is <em>open</em> <em>source</em>: <a href=\"https://github.com/mahmoudalwadia/readit-extension\" rel=\"nofollow\">https://github.com/mahmoudalwadia/readit-<em>extension</em></a><p>The app is the small part though. I wrote about why I read essays here: <a href=\"https://mahmoudalwadia.com/writing/essays\" rel=\"nofollow\">https://mahmoudalwadia.com/writing/essays</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Readit, a read-it-later app I built because the others keep dying"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wereadit.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mahmoudalwadia",
+        "story_48745735"
+      ],
+      "comment_text": "I was a heavy Pocket user. It shut down. So did Perch, and Artifact, all within a couple of years. They had one thing in common: simple, single-purpose apps for people who wanted to read, and that kind of app doesn&#x27;t survive on its own.<p>So I built my own over a weekend, mostly so I&#x27;d stop losing the essays I meant to come back to. Clean reader, audio for walks, search, public collections. It&#x27;s free. It&#x27;s rough in places and things will break, but I&#x27;ll keep fixing them.<p>The browser extension is open source: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;mahmoudalwadia&#x2F;readit-extension\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mahmoudalwadia&#x2F;readit-extension</a><p>The app is the small part though. I wrote about why I read essays here: <a href=\"https:&#x2F;&#x2F;mahmoudalwadia.com&#x2F;writing&#x2F;essays\" rel=\"nofollow\">https:&#x2F;&#x2F;mahmoudalwadia.com&#x2F;writing&#x2F;essays</a>",
+      "created_at": "2026-07-01T12:41:08Z",
+      "created_at_i": 1782909668,
+      "objectID": "48745753",
+      "parent_id": 48745735,
+      "story_id": 48745735,
+      "story_title": "Show HN: Readit, a read-it-later app I built because the others keep dying",
+      "story_url": "https://wereadit.com",
+      "updated_at": "2026-07-02T06:03:49Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "open",
+            "source"
+          ],
+          "value": "&gt; then you make a <em>browser</em> <em>extension</em> to spot that pattern and indicate it to the users &quot;in some way&quot;<p>If that's an <em>Open</em> standard, and if that <em>browser</em> <em>extension</em> is <em>Open</em> <em>Source</em>, then anyone who wants to avoid that can mess with the final image until the <em>Open</em> <em>Source</em> free standard that everyone is using no longer detects the image.<p>The only way this is viable is with DRM or a closed service; if it's a standard everyone follows, then circumventing it is trivial. The only way it would work is if it's shrouded in secrecy and attackers can't freely use red-team against the tool. These kinds of watermarks work when there's a very limited pool of people checking for the watermarks, they don't tell people who the watermarks are generated, and they don't tell people how to check for the watermarks.<p>But that's not really useful for the current situation -- we don't want to further entrench these companies and we don't want it to be costly to check if an image is AI-generated.<p>I don't think it's viable to do this without significantly curtailing user agency or designing a system that is fully opaque and inaccessible to most people."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "A.I. Companies Agree to Safeguards After Pressure from the White House"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.nytimes.com/2023/07/21/us/politics/ai-regulation-biden.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_danShumway",
+        "story_36813194"
+      ],
+      "children": [
+        36816890
+      ],
+      "comment_text": "&gt; then you make a browser extension to spot that pattern and indicate it to the users &quot;in some way&quot;<p>If that&#x27;s an Open standard, and if that browser extension is Open Source, then anyone who wants to avoid that can mess with the final image until the Open Source free standard that everyone is using no longer detects the image.<p>The only way this is viable is with DRM or a closed service; if it&#x27;s a standard everyone follows, then circumventing it is trivial. The only way it would work is if it&#x27;s shrouded in secrecy and attackers can&#x27;t freely use red-team against the tool. These kinds of watermarks work when there&#x27;s a very limited pool of people checking for the watermarks, they don&#x27;t tell people who the watermarks are generated, and they don&#x27;t tell people how to check for the watermarks.<p>But that&#x27;s not really useful for the current situation -- we don&#x27;t want to further entrench these companies and we don&#x27;t want it to be costly to check if an image is AI-generated.<p>I don&#x27;t think it&#x27;s viable to do this without significantly curtailing user agency or designing a system that is fully opaque and inaccessible to most people.",
+      "created_at": "2023-07-21T15:57:42Z",
+      "created_at_i": 1689955062,
+      "objectID": "36815381",
+      "parent_id": 36813865,
+      "story_id": 36813194,
+      "story_title": "A.I. Companies Agree to Safeguards After Pressure from the White House",
+      "story_url": "https://www.nytimes.com/2023/07/21/us/politics/ai-regulation-biden.html",
+      "updated_at": "2024-09-20T14:34:35Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "open",
+            "source"
+          ],
+          "value": "Thanks. It is fast. It gives you bookmarks with notes, highlights, collections, publishing, and sharing. The <em>browser</em> <em>extensions</em> are <em>open</em> <em>source</em>. I’ve described additional features here: <a href=\"https://histre.com/features/\" rel=\"nofollow\">https://histre.com/features/</a><p>It goes way beyond being a passive store of links. For example, if you save a bunch of AirBnB links, it automatically creates a comparison table for you: <a href=\"https://histre.com/public/collections/35s2o5wz/mexico-city-airbnbs/\" rel=\"nofollow\">https://histre.com/public/collections/35s2o5wz/mexico-city-a...</a><p>re Hacker News integration: <a href=\"https://histre.com/features/share-hackernews-upvotes/\" rel=\"nofollow\">https://histre.com/features/share-hackernews-upvotes/</a> I publish my upvoted stories here: <a href=\"https://histre.com/collections/o34gelgt/kirubakarans-hacker-news-upvotes/\" rel=\"nofollow\">https://histre.com/collections/o34gelgt/kirubakarans-hacker-...</a><p>Disclaimer: I work on Histre."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Is there a spiritual successor to del.icio.us?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_kirubakaran",
+        "story_32506168"
+      ],
+      "children": [
+        32513296
+      ],
+      "comment_text": "Thanks. It is fast. It gives you bookmarks with notes, highlights, collections, publishing, and sharing. The browser extensions are open source. I’ve described additional features here: <a href=\"https:&#x2F;&#x2F;histre.com&#x2F;features&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;histre.com&#x2F;features&#x2F;</a><p>It goes way beyond being a passive store of links. For example, if you save a bunch of AirBnB links, it automatically creates a comparison table for you: <a href=\"https:&#x2F;&#x2F;histre.com&#x2F;public&#x2F;collections&#x2F;35s2o5wz&#x2F;mexico-city-airbnbs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;histre.com&#x2F;public&#x2F;collections&#x2F;35s2o5wz&#x2F;mexico-city-a...</a><p>re Hacker News integration: <a href=\"https:&#x2F;&#x2F;histre.com&#x2F;features&#x2F;share-hackernews-upvotes&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;histre.com&#x2F;features&#x2F;share-hackernews-upvotes&#x2F;</a> I publish my upvoted stories here: <a href=\"https:&#x2F;&#x2F;histre.com&#x2F;collections&#x2F;o34gelgt&#x2F;kirubakarans-hacker-news-upvotes&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;histre.com&#x2F;collections&#x2F;o34gelgt&#x2F;kirubakarans-hacker-...</a><p>Disclaimer: I work on Histre.",
+      "created_at": "2022-08-18T12:17:58Z",
+      "created_at_i": 1660825078,
+      "objectID": "32508546",
+      "parent_id": 32507539,
+      "story_id": 32506168,
+      "story_title": "Ask HN: Is there a spiritual successor to del.icio.us?",
+      "updated_at": "2024-09-20T11:47:30Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1466,
+  "nbPages": 334,
+  "page": 0,
+  "params": "query=Browser+Extension+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 50,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 58,
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 16,
+      "scanning": 30,
+      "total": 47
+    },
+    "total": 50
+  },
+  "query": "Browser Extension open source",
+  "serverTimeMS": 109
+}

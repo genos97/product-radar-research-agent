@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+Standard+Visual+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 110,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 40,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 108,
+      "total": 109
+    },
+    "total": 110
+  },
+  "query": "Jira Standard Visual pricing OR manual",
+  "serverTimeMS": 150
+}

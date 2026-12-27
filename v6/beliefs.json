@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "beliefs": {
+    "V6-CAND-304-03-B1": {
+      "belief_id": "V6-CAND-304-03-B1",
+      "cand_id": "V6-CAND-304-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps repeatedly lose time/money on shopify billing tier shock",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v6_run_301-SHOP1-001",
+        "EV-v6_run_301-SHOP2-001",
+        "EV-v6_run_301-SHOP2-002",
+        "EV-v6_run_301-SHOP2-003",
+        "EV-v6_run_301-DEV1-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:45.175533+00:00",
+      "history": []
+    },
+    "V6-CAND-304-03-B2": {
+      "belief_id": "V6-CAND-304-03-B2",
+      "cand_id": "V6-CAND-304-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps already pay or lose money over shopify billing tier shock",
+      "p": 0.85,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v6_run_301-SHOP2-003",
+        "EV-v6_run_302-SHOP2-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:45.175533+00:00",
+      "history": []
+    },
+    "V6-CAND-304-03-B3": {
+      "belief_id": "V6-CAND-304-03-B3",
+      "cand_id": "V6-CAND-304-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:45.175533+00:00",
+      "history": []
+    },
+    "V6-CAND-304-06-B1": {
+      "belief_id": "V6-CAND-304-06-B1",
+      "cand_id": "V6-CAND-304-06",
+      "statement": "Indian tenants, landlords & RWAs repeatedly lose time/money on india rental society billing",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v6_run_302-GPIN2-002",
+        "EV-v6_run_302-GPIN2-004",
+        "EV-v6_run_302-GPIN2-006",
+        "EV-v6_run_303-GPIN2-003",
+        "EV-v6_run_303-GPIN2-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:52.611827+00:00",
+      "history": []
+    },
+    "V6-CAND-304-06-B2": {
+      "belief_id": "V6-CAND-304-06-B2",
+      "cand_id": "V6-CAND-304-06",
+      "statement": "Indian tenants, landlords & RWAs already pay or lose money over india rental society billing",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v6_run_303-GPIN2-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:52.611827+00:00",
+      "history": []
+    },
+    "V6-CAND-304-06-B3": {
+      "belief_id": "V6-CAND-304-06-B3",
+      "cand_id": "V6-CAND-304-06",
+      "statement": "Indian tenants, landlords & RWAs can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:52.611827+00:00",
+      "history": []
+    },
+    "V6-CAND-304-08-B1": {
+      "belief_id": "V6-CAND-304-08-B1",
+      "cand_id": "V6-CAND-304-08",
+      "statement": "Indian travelers & urban quick-commerce buyers repeatedly lose time/money on india travel qcomm fee loss",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v6_run_301-GPIN1-001",
+        "EV-v6_run_301-GPIN1-004",
+        "EV-v6_run_301-GPIN1-006",
+        "EV-v6_run_301-GPIN2-002",
+        "EV-v6_run_301-GPIN2-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:03:13.588836+00:00",
+      "history": []
+    },
+    "V6-CAND-304-08-B2": {
+      "belief_id": "V6-CAND-304-08-B2",
+      "cand_id": "V6-CAND-304-08",
+      "statement": "Indian travelers & urban quick-commerce buyers already pay or lose money over india travel qcomm fee loss",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v6_run_301-GPIN1-001",
+        "EV-v6_run_301-GPIN1-006",
+        "EV-v6_run_301-IOS1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:03:13.588836+00:00",
+      "history": []
+    },
+    "V6-CAND-304-08-B3": {
+      "belief_id": "V6-CAND-304-08-B3",
+      "cand_id": "V6-CAND-304-08",
+      "statement": "Indian travelers & urban quick-commerce buyers can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:03:13.588836+00:00",
+      "history": []
+    },
+    "V6-CAND-304-09-B1": {
+      "belief_id": "V6-CAND-304-09-B1",
+      "cand_id": "V6-CAND-304-09",
+      "statement": "Indian consumers & small merchants repeatedly lose time/money on india upi autopay leak guard",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v6_run_301-GPIN1-005",
+        "EV-v6_run_301-GPIN4-005",
+        "EV-v6_run_302-GPIN1-005",
+        "EV-v6_run_302-GPIN3-001",
+        "EV-v6_run_302-GPIN3-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:32.299288+00:00",
+      "history": []
+    },
+    "V6-CAND-304-09-B2": {
+      "belief_id": "V6-CAND-304-09-B2",
+      "cand_id": "V6-CAND-304-09",
+      "statement": "Indian consumers & small merchants already pay or lose money over india upi autopay leak guard",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:32.299288+00:00",
+      "history": []
+    },
+    "V6-CAND-304-09-B3": {
+      "belief_id": "V6-CAND-304-09-B3",
+      "cand_id": "V6-CAND-304-09",
+      "statement": "Indian consumers & small merchants can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:04:32.299288+00:00",
+      "history": []
+    }
+  }
+}

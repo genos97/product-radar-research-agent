@@ -1,0 +1,260 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "<em>HN</em> users in <em>general</em> are not going to support a militant attack motivated by concerns that are not backed by hard evidence. <em>Free</em> and <em>open</em> <em>source</em> software is the gold standard, but the fact that election machines used proprietary software is not nearly enough to justify the attack."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Brazil Live Updates: Bolsonaro Supporters Storm Capital Buildings"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.nytimes.com/live/2023/01/08/world/brazil-congress-protests-bolsonaro"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_commoner",
+        "story_34304164"
+      ],
+      "children": [
+        34305237
+      ],
+      "comment_text": "HN users in general are not going to support a militant attack motivated by concerns that are not backed by hard evidence. Free and open source software is the gold standard, but the fact that election machines used proprietary software is not nearly enough to justify the attack.",
+      "created_at": "2023-01-09T00:34:27Z",
+      "created_at_i": 1673224467,
+      "objectID": "34305156",
+      "parent_id": 34304435,
+      "story_id": 34304164,
+      "story_title": "Brazil Live Updates: Bolsonaro Supporters Storm Capital Buildings",
+      "story_url": "https://www.nytimes.com/live/2023/01/08/world/brazil-congress-protests-bolsonaro",
+      "updated_at": "2024-09-20T12:58:24Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "If it were a startup talking about how they're better for specific types of problems (e.g. \"if you're an EC2 fan but need to host in Russia, contact me...\"), I think that's totally ok.  Big company vs. startup, <em>general</em> vs. niche, non <em>hn</em> company vs. <em>hn</em> company (where \"<em>hn</em> company\" is \"people on hacker news regularly, or YC companies), traditional vs. <em>open</em> <em>source</em>/<em>free</em>, etc. are all points in favor of making it ok.<p>I'm not sure in this case (I know lots of people at Splunk, Adammark/sensage, and other SIEM companies, and IMO they're all useful in some cases, and too expensive for a lot of cases)."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Splunk (big data) IPO Raises $229.5 million ($1.6 billion valuation)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.businessweek.com/news/2012-04-18/splunk-raises-229-dot-5-million-in-ipo-on-demand-for-data-analysis"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_rdl",
+        "story_3863208"
+      ],
+      "comment_text": "If it were a startup talking about how they're better for specific types of problems (e.g. \"if you're an EC2 fan but need to host in Russia, contact me...\"), I think that's totally ok.  Big company vs. startup, general vs. niche, non hn company vs. hn company (where \"hn company\" is \"people on hacker news regularly, or YC companies), traditional vs. open source/free, etc. are all points in favor of making it ok.<p>I'm not sure in this case (I know lots of people at Splunk, Adammark/sensage, and other SIEM companies, and IMO they're all useful in some cases, and too expensive for a lot of cases).",
+      "created_at": "2012-04-21T18:18:12Z",
+      "created_at_i": 1335032292,
+      "objectID": "3872475",
+      "parent_id": 3865917,
+      "story_id": 3863208,
+      "story_title": "Splunk (big data) IPO Raises $229.5 million ($1.6 billion valuation)",
+      "story_url": "http://www.businessweek.com/news/2012-04-18/splunk-raises-229-dot-5-million-in-ipo-on-demand-for-data-analysis",
+      "updated_at": "2024-09-19T18:30:25Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Allow me to inject some perspective.<p>1) For all the talk of Microsoft and Apple &quot;abusing patents&quot;, it was actually <i>Google</i> that had to pay 14 million in damages for actually doing just that. Let's just not forget that before deciding who should be &quot;alienating the tech community&quot;. However, Google's PR really is very good, and unfortunately, most people here accept it without critical thought because it confirms their biases.<p>2) This is business, and business is war. Giving away Android for <em>free</em> was a direct attack on Microsoft's and Apple's business model. They are simply responding in kind. Most people here root for Google simply because they give away tons of really cool stuff for <em>free</em>, and/or because they seem to be &quot;more aligned&quot; with <em>free</em>/<em>open</em> <em>source</em>, which appears to be the dominant religion 'round these parts. However, people elsewhere would see this as perfectly natural.<p>3) Google is very weak on the patent front, and they know it. So while they hustle to buy up patents from all sorts of sources, they simultaneously try to spin the patent system as &quot;broken&quot; and their own moves as &quot;defensive&quot; in an attempt to reduce their disadvantage in the long term. It may seem counter-intuitive: why simultaneously buy patents and work to weaken their value? Because buying patents is just a short term defensive move. In the long term, Google would be perfectly happy to not have a patent system at all because all their competitive advantage is locked away in their data centers. This is a luxury Apple and Microsoft do not have. They put out products that anyone anywhere can copy, so they would prefer having a patent system.<p>4) As mentioned below, Google had an option of joining the consortium, but decided to go it alone. Drummond's blog post says it would not have helped Android, but that is very shallow reasoning. They could have always joined in and negotiated the rights to indemnify Android vendors in exchange for contributing a lot more towards the winning bid. Maybe the consortium would not have agreed to it -- we'll never know, because Google peremptorily declined to join in. But I have no idea why they though they could outbid a consortium of multiple giants in the space.<p>5) As mentioned in TFA, there is some truth to the argument that Rockstar is actually independent of Microsoft and Apple. I know of patent trolls that have funding from e.g. hedge funds, but operate entirely independently. Heck, IV is a perfectly good example. They have funding from Google themselves, and yet they turned around and sued Motorola!<p>Now, allow me to address your theory: You posit that this may invoke the ire of the &quot;tech community&quot; and this would be a disadvantage to Apple and Microsoft. Some questionable assumptions:<p>1) The tech community in <em>general</em> has a similar world view as the <em>HN</em> (or is it SV?) bubble. Trust me on this, <em>HN</em> is an enormous echo chamber. If you ask software engineers outside this bubble -- which is, you know, most of the world -- about patents, you'll get three responses:<p>a) &quot;What's a patent?&quot; (No, really.)<p>b) &quot;I don't mind patents.&quot;<p>c) &quot;Having a patent as an achievement!&quot;<p>2) The tech community, even if it does by some remote chance share your world view, <i>won't care</i>. This is business as usual, and has historically always been so.<p>Now you may move the goal posts and say that by &quot;tech community&quot; you mean &quot;the good ones&quot;, the &quot;hackers&quot;. Again, I'm not so sure. Consider the NSA revelations: All the comments on <em>HN</em> are rife with outrage. Yet would you believe, even for a minute, that the NSA does not have the best of the best?<p>Edit: I really do not wish to come across as supporting one company over another, and hope to maintain a neutral tone. I think all the companies involved are perfectly good companies to work for, and perfectly justified in what they're doing. I'm just trying to present a perspective that is somewhat lacking in most comments so far."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Patent war goes nuclear: Microsoft, Apple-owned “Rockstar” sues Google"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://arstechnica.com/tech-policy/2013/10/patent-war-goes-nuclear-microsoft-apple-owned-rockstar-sues-google/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_throwawaykf",
+        "story_6651704"
+      ],
+      "children": [
+        6654633,
+        6654669,
+        6658114
+      ],
+      "comment_text": "Allow me to inject some perspective.<p>1) For all the talk of Microsoft and Apple &quot;abusing patents&quot;, it was actually <i>Google</i> that had to pay 14 million in damages for actually doing just that. Let&#x27;s just not forget that before deciding who should be &quot;alienating the tech community&quot;. However, Google&#x27;s PR really is very good, and unfortunately, most people here accept it without critical thought because it confirms their biases.<p>2) This is business, and business is war. Giving away Android for free was a direct attack on Microsoft&#x27;s and Apple&#x27;s business model. They are simply responding in kind. Most people here root for Google simply because they give away tons of really cool stuff for free, and&#x2F;or because they seem to be &quot;more aligned&quot; with free&#x2F;open source, which appears to be the dominant religion &#x27;round these parts. However, people elsewhere would see this as perfectly natural.<p>3) Google is very weak on the patent front, and they know it. So while they hustle to buy up patents from all sorts of sources, they simultaneously try to spin the patent system as &quot;broken&quot; and their own moves as &quot;defensive&quot; in an attempt to reduce their disadvantage in the long term. It may seem counter-intuitive: why simultaneously buy patents and work to weaken their value? Because buying patents is just a short term defensive move. In the long term, Google would be perfectly happy to not have a patent system at all because all their competitive advantage is locked away in their data centers. This is a luxury Apple and Microsoft do not have. They put out products that anyone anywhere can copy, so they would prefer having a patent system.<p>4) As mentioned below, Google had an option of joining the consortium, but decided to go it alone. Drummond&#x27;s blog post says it would not have helped Android, but that is very shallow reasoning. They could have always joined in and negotiated the rights to indemnify Android vendors in exchange for contributing a lot more towards the winning bid. Maybe the consortium would not have agreed to it -- we&#x27;ll never know, because Google peremptorily declined to join in. But I have no idea why they though they could outbid a consortium of multiple giants in the space.<p>5) As mentioned in TFA, there is some truth to the argument that Rockstar is actually independent of Microsoft and Apple. I know of patent trolls that have funding from e.g. hedge funds, but operate entirely independently. Heck, IV is a perfectly good example. They have funding from Google themselves, and yet they turned around and sued Motorola!<p>Now, allow me to address your theory: You posit that this may invoke the ire of the &quot;tech community&quot; and this would be a disadvantage to Apple and Microsoft. Some questionable assumptions:<p>1) The tech community in general has a similar world view as the HN (or is it SV?) bubble. Trust me on this, HN is an enormous echo chamber. If you ask software engineers outside this bubble -- which is, you know, most of the world -- about patents, you&#x27;ll get three responses:<p>a) &quot;What&#x27;s a patent?&quot; (No, really.)<p>b) &quot;I don&#x27;t mind patents.&quot;<p>c) &quot;Having a patent as an achievement!&quot;<p>2) The tech community, even if it does by some remote chance share your world view, <i>won&#x27;t care</i>. This is business as usual, and has historically always been so.<p>Now you may move the goal posts and say that by &quot;tech community&quot; you mean &quot;the good ones&quot;, the &quot;hackers&quot;. Again, I&#x27;m not so sure. Consider the NSA revelations: All the comments on HN are rife with outrage. Yet would you believe, even for a minute, that the NSA does not have the best of the best?<p>Edit: I really do not wish to come across as supporting one company over another, and hope to maintain a neutral tone. I think all the companies involved are perfectly good companies to work for, and perfectly justified in what they&#x27;re doing. I&#x27;m just trying to present a perspective that is somewhat lacking in most comments so far.",
+      "created_at": "2013-11-01T15:03:45Z",
+      "created_at_i": 1383318225,
+      "objectID": "6654219",
+      "parent_id": 6651704,
+      "points": null,
+      "story_id": 6651704,
+      "story_title": "Patent war goes nuclear: Microsoft, Apple-owned “Rockstar” sues Google",
+      "story_url": "http://arstechnica.com/tech-policy/2013/10/patent-war-goes-nuclear-microsoft-apple-owned-rockstar-sues-google/",
+      "updated_at": "2023-09-06T22:34:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "OK, to be honest I've been looking for someone to actually debate this with.<p>First of all, \"proxy for efficiency\" is my own terminology and seems quite sensible to me. We talk about productivity in terms of GDP per capita. Implicit in that is the assumption that money is its own value, which it isn't - money is at best a marker of value. But we reward people with the marker, not the value.<p>Second, your point of money being more efficient than other goods as a unit of value doesn't go anywhere. It does not get at the point Eisenstein presents, which is that the concept of trade exists because of ownership of scarce resources. If nobody owns anything, trade is nonsense.<p>Third, the Eisenstein thesis doesn't mention interest. Negative interest is mentioned in the form of demurrage in one of his closing chapters, as another way to define money. But his overall thesis is non-economic: that we have set ourselves up, in a variety of ways, to battle against nature and against each other. \"Separation of self\" is the term he uses, along with a variety of colorful New-Agey terms. I'm focused on the economic points in part because I hold a B.A. in economics myself, and there are some solid points made about economic systems outside our mainstream viewpoint - particularly with respect to prehistoric gift economies.<p>Your claim that the current wave of technology - by which you presumably mean online communications - was driven by monetizing efficiencies....that one seems a bit faulty. The Internet started as a military/academic project, not as an attempt to build a consumer market. As well, most <em>open</em> <em>source</em> software isn't built with a monetization in mind, but rather is a way for others to reduce their costs. In <em>general</em> the market doesn't build the technology, the market commercializes the technology after it becomes self-evident. The reason we have zillions of web startups is that the web still has so many new concepts to explore that everyone can be a do-gooder and monetize at the same time. The fact that a lot of people <i>aren't</i> monetizing the things they do online(for example, <em>HN</em> being <em>free</em> and user-driven) is the interesting part. That's a huge reversal of so much of history.<p>Your statement of technology not giving power to individuals seems incredibly wrong. The Industrial Revolution was organization-driven, but our current revolution, whatever you might call it, is acting to take apart organizations. Blogs vs. newspapers. Social media vs. mass media. Central office vs. virtual office."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "hn"
+          ],
+          "value": "Ask <em>HN</em>: do entrepreneurs serve as pawns for economic development?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": ""
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_3-",
+        "story_646453"
+      ],
+      "children": [
+        656762
+      ],
+      "comment_text": "OK, to be honest I've been looking for someone to actually debate this with.<p>First of all, \"proxy for efficiency\" is my own terminology and seems quite sensible to me. We talk about productivity in terms of GDP per capita. Implicit in that is the assumption that money is its own value, which it isn't - money is at best a marker of value. But we reward people with the marker, not the value.<p>Second, your point of money being more efficient than other goods as a unit of value doesn't go anywhere. It does not get at the point Eisenstein presents, which is that the concept of trade exists because of ownership of scarce resources. If nobody owns anything, trade is nonsense.<p>Third, the Eisenstein thesis doesn't mention interest. Negative interest is mentioned in the form of demurrage in one of his closing chapters, as another way to define money. But his overall thesis is non-economic: that we have set ourselves up, in a variety of ways, to battle against nature and against each other. \"Separation of self\" is the term he uses, along with a variety of colorful New-Agey terms. I'm focused on the economic points in part because I hold a B.A. in economics myself, and there are some solid points made about economic systems outside our mainstream viewpoint - particularly with respect to prehistoric gift economies.<p>Your claim that the current wave of technology - by which you presumably mean online communications - was driven by monetizing efficiencies....that one seems a bit faulty. The Internet started as a military/academic project, not as an attempt to build a consumer market. As well, most open source software isn't built with a monetization in mind, but rather is a way for others to reduce their costs. In general the market doesn't build the technology, the market commercializes the technology after it becomes self-evident. The reason we have zillions of web startups is that the web still has so many new concepts to explore that everyone can be a do-gooder and monetize at the same time. The fact that a lot of people <i>aren't</i> monetizing the things they do online(for example, HN being free and user-driven) is the interesting part. That's a huge reversal of so much of history.<p>Your statement of technology not giving power to individuals seems incredibly wrong. The Industrial Revolution was organization-driven, but our current revolution, whatever you might call it, is acting to take apart organizations. Blogs vs. newspapers. Social media vs. mass media. Central office vs. virtual office.",
+      "created_at": "2009-06-08T01:47:22Z",
+      "created_at_i": 1244425642,
+      "objectID": "646659",
+      "parent_id": 646609,
+      "story_id": 646453,
+      "story_title": "Ask HN: do entrepreneurs serve as pawns for economic development?",
+      "story_url": "",
+      "updated_at": "2024-09-19T16:39:57Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "&gt; Thing is, it's use cases like this that are hindering adoption of Linux on the desktop, and I feel sad that these points of friction still exist; they shouldn't.<p>I am a happy Arch user at home. There is no non-<em>free</em> software installed on my personal machine. Even for my operations research work, when I do it using my machine, I prefer using <em>free</em> software (e.g., GLPK for optimization and Aivika for simulation) over the proprietary alternatives, because <em>free</em> software developers do not pull crap like &quot;The professional edition can only run models with up to 2000 variables. If you need more, buy the enterprise edition.&quot;<p>Sadly, at work I do not get to pick what tools I use. Customers do not want to give up Excel and the proprietary software designed to interact / exchange data with it.<p>In any case, my original comment (&quot;OpenOffice/LibreOffice suck for what I do with Office&quot;) was not meant to be a characterization of <em>free</em> software in <em>general</em>.<p>&gt; &lt;stallman-clone&gt;We need, in part, widespread adoption of <em>free</em>, <em>open</em> <em>source</em> software to help maintain privacy, personal security, and freedom. (...)<p>Five years ago or so, I might have dismissed you as a lunatic; but, these days, I find myself increasingly agreeing with this point of view. I have seen OS X evolve from a somewhat restrictive but overall very convenient OS (Leopard and Snow Leopard) to an OS openly designed to limited what users can or cannot do (Lion, I have not used Mountain Lion). Windows has undergone a similar path (beginning with the Windows Genuine Advantage thing).<p>It is quite a feat that proprietary software has become so restrictive that I, someone who still does not place software freedom too high in his priority list, actively seek to use <em>free</em> software over its proprietary counterparts.<p>&gt; (...) Also, the era of the cloud as we know it has to end!&lt;/stallman-clone&gt;<p>Word!<p>&gt; I see you're new too! Welcome to <em>HN</em>! :-)<p>Thanks! :-)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "German government warns Windows 8 is a security risk"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.zeit.de/digital/datenschutz/2013-08/trusted-computing-microsoft-windows-8-nsa"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_catnaroek",
+        "story_6248010"
+      ],
+      "children": [
+        6253129
+      ],
+      "comment_text": "&gt; Thing is, it&#x27;s use cases like this that are hindering adoption of Linux on the desktop, and I feel sad that these points of friction still exist; they shouldn&#x27;t.<p>I am a happy Arch user at home. There is no non-free software installed on my personal machine. Even for my operations research work, when I do it using my machine, I prefer using free software (e.g., GLPK for optimization and Aivika for simulation) over the proprietary alternatives, because free software developers do not pull crap like &quot;The professional edition can only run models with up to 2000 variables. If you need more, buy the enterprise edition.&quot;<p>Sadly, at work I do not get to pick what tools I use. Customers do not want to give up Excel and the proprietary software designed to interact &#x2F; exchange data with it.<p>In any case, my original comment (&quot;OpenOffice&#x2F;LibreOffice suck for what I do with Office&quot;) was not meant to be a characterization of free software in general.<p>&gt; &lt;stallman-clone&gt;We need, in part, widespread adoption of free, open source software to help maintain privacy, personal security, and freedom. (...)<p>Five years ago or so, I might have dismissed you as a lunatic; but, these days, I find myself increasingly agreeing with this point of view. I have seen OS X evolve from a somewhat restrictive but overall very convenient OS (Leopard and Snow Leopard) to an OS openly designed to limited what users can or cannot do (Lion, I have not used Mountain Lion). Windows has undergone a similar path (beginning with the Windows Genuine Advantage thing).<p>It is quite a feat that proprietary software has become so restrictive that I, someone who still does not place software freedom too high in his priority list, actively seek to use free software over its proprietary counterparts.<p>&gt; (...) Also, the era of the cloud as we know it has to end!&lt;&#x2F;stallman-clone&gt;<p>Word!<p>&gt; I see you&#x27;re new too! Welcome to HN! :-)<p>Thanks! :-)",
+      "created_at": "2013-08-21T20:28:13Z",
+      "created_at_i": 1377116893,
+      "objectID": "6253109",
+      "parent_id": 6252692,
+      "story_id": 6248010,
+      "story_title": "German government warns Windows 8 is a security risk",
+      "story_url": "http://www.zeit.de/digital/datenschutz/2013-08/trusted-computing-microsoft-windows-8-nsa",
+      "updated_at": "2024-09-19T19:52:49Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 132,
+  "nbPages": 27,
+  "page": 0,
+  "params": "query=General+Hn+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 46,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 4
+      },
+      "total": 4
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 30,
+      "total": 41
+    },
+    "total": 46
+  },
+  "query": "General Hn free open source",
+  "serverTimeMS": 47
+}

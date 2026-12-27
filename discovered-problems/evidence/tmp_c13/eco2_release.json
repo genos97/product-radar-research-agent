@@ -1,0 +1,141 @@
+{
+  "query": "release",
+  "count": 12,
+  "errors": [
+    "source_diversity_warning: only 3 distinct platforms (atlassian_marketplace_paid,mozilla_amo_reviews,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "release",
+      "target_product": "Swanly: Portfolio Roadmaps Structure Gantt, Release Timeline",
+      "url": "https://marketplace.atlassian.com/apps/1219470/swanly-jexo-release-management?tab=reviews",
+      "date": "2025-08-19",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Certificate for the app is untrusted, hence is being blocked by company filtering. Surely, you could procure a trusted certificate to avoid this issue? net::ERR_CERT_AUTHORITY_INVALID"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "release",
+      "target_product": "Automated Release Notes",
+      "url": "https://marketplace.atlassian.com/apps/1223703/release-notes?tab=reviews",
+      "date": "2025-08-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Good app, but it seems elevated privileges were required. Questions to the vendor went unanswered, so we cancelled and removed."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "release",
+      "target_product": "The Events Calendar (600,000+ installs)",
+      "url": "https://wordpress.org/support/topic/block-editor-support-is-laughable/",
+      "date": "2026-11-04",
+      "installs_or_engagement": "600,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[The Events Calendar] Block Editor support is laughable (1 star): Replies: 1 Rating: 1 star I tried turning on \u201c Activate Block Editor for Events \u201d and have to say that you should be ashamed of yourselves for shipping something that look so unbelievably bad. Something that makes no sense to a user. "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "release",
+      "target_product": "All-in-One WP Migration and Backup (4,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/very-sneaky/",
+      "date": "2026-12-17",
+      "installs_or_engagement": "4,000,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[All-in-One WP Migration and Backup] Very sneaky (1 star): Replies: 1 Rating: 1 star This plugin prays that the new hosting has an upload limit of 250 MB, because if your site is bigger than that, you can forget about using this plugin for free, because you have to pay to avoid the upload limit. Eve"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "release",
+      "target_product": "All-in-One WP Migration and Backup (4,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/too-much-for-unlimited/",
+      "date": "2026-12-04",
+      "installs_or_engagement": "4,000,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[All-in-One WP Migration and Backup] Too Much for Unlimited.. (1 star): Replies: 0 Rating: 1 star If you need to backup a site larger than 512MB, you will not be able to upload (restore) unless you purchase their additional plug-in for unlimited file size subscription price $69/yr or so. There are f"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "release",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/complete-waste-of-time-does-not-work-2/",
+      "date": "2026-12-03",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Complete waste of time. Does not work! (1 star): Replies: 1 Rating: 1 star I\u2019ve been in an endless loop for the past few days trying to connect my website to meta. I\u2019ll go through all of their steps, only to arrive at the beginning. At first, I thought it was due to something "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "release",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/issues-with-multiple-data-sources-and-invalid-video-field-format/",
+      "date": "2026-10-16",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Issues with multiple data sources and invalid video field format (1 star): Replies: 1 Rating: 1 star I am using the Meta for WooCommerce plugin and encountered several technical issues that affect my catalog health: Source Conflict : The plugin creates multiple data sources (F"
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "release",
+      "target_product": "uBlock Origin (11,569,186 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/",
+      "date": "2026-12-16",
+      "installs_or_engagement": "11,569,186 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "If you want something done right , do it yourself , knowledge is power and dependecy is a curse of the past Not recommended , the extension did not deliver and a lack of flexibility prevents it from performing to its capacity , been using it from it's early days , a real shame 1/5"
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "release",
+      "target_product": "uBlock Origin (11,569,186 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/",
+      "date": "2026-12-14",
+      "installs_or_engagement": "11,569,186 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "Funktioniert seit einem Monat nicht mehr richtig. Werbung aus GMX oder FAZ kommt durch."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "release",
+      "target_product": "uBlock Origin (11,569,186 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/",
+      "date": "2026-12-13",
+      "installs_or_engagement": "11,569,186 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "Fire\u30d5\u30a9\u30c3\u30af\u30b9\u304c\u6025\u306b\u91cd\u304f\u306a\u308a\u30a2\u30c9\u30aa\u30f3\u3092\u3072\u3068\u3064\u3065\u3064\u78ba\u8a8d\u3057\u305f\u3068\u3053\u308d\u3001\u3053\u308c\u304c\u60aa\u3055\u3092\u3057\u3066\u3044\u305f\u3002"
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "release",
+      "target_product": "uBlock Origin (11,569,186 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/",
+      "date": "2026-11-20",
+      "installs_or_engagement": "11,569,186 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "I am not able to find anywhere in the docs a description of the syntax to setup my own filters. How idi.... is this? I guess somewhere it is burried but it should be THE FIRST thing when you open the docs chapter about edting the custom fitlers, or a link to where to find that."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "release",
+      "target_product": "uBlock Origin (11,569,186 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/reviews/",
+      "date": "2026-11-07",
+      "installs_or_engagement": "11,569,186 daily users",
+      "rating": "2\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "Worked for a time, but now i'm getting more ads on Facebook than ever."
+    }
+  ]
+}

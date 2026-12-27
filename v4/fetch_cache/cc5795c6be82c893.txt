@@ -1,0 +1,271 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "One of the most annoying parts of working with CI isn’t failures. It’s uncertain failures.<p>A test fails. You rerun it. It passes. You rerun again. It fails.<p>Now you're stuck in a loop:\n1. rerun <em>workflow</em>\n2. <em>open</em> GitHub Actions\n3. wait\n4. check result\n5. repeat<p>Not because you enjoy it, but because you're trying to answer a simple question: “Is this test actually broken, or just flaky?”<p>This loop quietly destroys focus. You keep context-switching while waiting for runs to finish, and it adds up.<p>I built a small tool to deal with this: SubCat.<p>It’s a macOS app that lets you monitor your Pull Requests or paste a GitHub Actions run URL and then forget about it. When the run finishes, you get a native notification (success/failure) and a click takes you straight to the result.<p>But the main reason I built it is repeat mode.<p>You can tell SubCat to rerun the same <em>workflow</em> N times and come back with a report in Markdown format.<p>It’s not trying to be a full observability platform like BuildPulse or Trunk.\nThere’s no setup, no <em>workflow</em> changes, no <em>SaaS</em>.<p>It’s just a lightweight, local tool for when a flaky test shows up and you need an answer now.<p>SubCat is:\n- <em>open</em> <em>source</em>\n- <em>free</em>\n- macOS-only (for now).<p>Repo: <a href=\"https://github.com/semisse/subcat\" rel=\"nofollow\">https://github.com/semisse/subcat</a><p>Curious if others deal with flaky tests in a similar way, or if you’ve found better approaches."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "SubCat: Stop babysitting your Pull Requests"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://subcat.todaywedream.com/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_semisse",
+        "story_47665377"
+      ],
+      "comment_text": "One of the most annoying parts of working with CI isn’t failures. It’s uncertain failures.<p>A test fails. You rerun it. It passes. You rerun again. It fails.<p>Now you&#x27;re stuck in a loop:\n1. rerun workflow\n2. open GitHub Actions\n3. wait\n4. check result\n5. repeat<p>Not because you enjoy it, but because you&#x27;re trying to answer a simple question: “Is this test actually broken, or just flaky?”<p>This loop quietly destroys focus. You keep context-switching while waiting for runs to finish, and it adds up.<p>I built a small tool to deal with this: SubCat.<p>It’s a macOS app that lets you monitor your Pull Requests or paste a GitHub Actions run URL and then forget about it. When the run finishes, you get a native notification (success&#x2F;failure) and a click takes you straight to the result.<p>But the main reason I built it is repeat mode.<p>You can tell SubCat to rerun the same workflow N times and come back with a report in Markdown format.<p>It’s not trying to be a full observability platform like BuildPulse or Trunk.\nThere’s no setup, no workflow changes, no SaaS.<p>It’s just a lightweight, local tool for when a flaky test shows up and you need an answer now.<p>SubCat is:\n- open source\n- free\n- macOS-only (for now).<p>Repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;semisse&#x2F;subcat\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;semisse&#x2F;subcat</a><p>Curious if others deal with flaky tests in a similar way, or if you’ve found better approaches.",
+      "created_at": "2026-04-06T19:07:14Z",
+      "created_at_i": 1775502434,
+      "objectID": "47665378",
+      "parent_id": 47665377,
+      "story_id": 47665377,
+      "story_title": "SubCat: Stop babysitting your Pull Requests",
+      "story_url": "https://subcat.todaywedream.com/",
+      "updated_at": "2026-04-06T19:11:39Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I got tired of expensive <em>SaaS</em> tools that want my sensitive documents in their cloud. I built ArkhamMirror to do forensic document analysis 100% locally, <em>free</em> and <em>open</em> <em>source</em>.<p>What makes this different:<p>Air-gapped: Zero cloud dependencies. Uses local LLMs via LM Studio (Qwen, etc.)<p>ACH Methodology: Implements the CIA's &quot;Analysis of Competing Hypotheses&quot; technique which forces you to look for evidence that disproves your theories instead of confirming them<p>Corpus Integration: Import evidence directly from your documents with <em>source</em> links<p>Sensitivity Analysis: Shows which evidence is critical, so if it's wrong, would your conclusion change?<p>The ACH feature just dropped with an 8-step guided <em>workflow</em>, AI assistance at every stage, and PDF/Markdown/JSON export with AI disclosure flags. It's better than what any given 3-lettered agency uses.<p>Tech stack: Python/Reflex (React frontend), PostgreSQL, Qdrant (vectors), Redis (job queue), PaddleOCR, Spacy NER, BGE-M3 embeddings.<p>All MIT licensed. Happy to answer questions about the methodology or implementation! Intelligence for anyone.<p>Links:\nRepo\n<a href=\"https://github.com/mantisfury/ArkhamMirror\" rel=\"nofollow\">https://github.com/mantisfury/ArkhamMirror</a><p>ACH guide with screenshots at\n<a href=\"https://github.com/mantisfury/ArkhamMirror/blob/reflex-dev/docs/ACH_GUIDE.md\" rel=\"nofollow\">https://github.com/mantisfury/ArkhamMirror/blob/reflex-dev/d...</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "ArkhamMirror: Airgapped investigation platform with CIA-style hypothesis testing"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/mantisfury/ArkhamMirror"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ArkhamMirror",
+        "story_46286666"
+      ],
+      "children": [
+        46287699,
+        46289393,
+        46292947,
+        46305453
+      ],
+      "comment_text": "I got tired of expensive SaaS tools that want my sensitive documents in their cloud. I built ArkhamMirror to do forensic document analysis 100% locally, free and open source.<p>What makes this different:<p>Air-gapped: Zero cloud dependencies. Uses local LLMs via LM Studio (Qwen, etc.)<p>ACH Methodology: Implements the CIA&#x27;s &quot;Analysis of Competing Hypotheses&quot; technique which forces you to look for evidence that disproves your theories instead of confirming them<p>Corpus Integration: Import evidence directly from your documents with source links<p>Sensitivity Analysis: Shows which evidence is critical, so if it&#x27;s wrong, would your conclusion change?<p>The ACH feature just dropped with an 8-step guided workflow, AI assistance at every stage, and PDF&#x2F;Markdown&#x2F;JSON export with AI disclosure flags. It&#x27;s better than what any given 3-lettered agency uses.<p>Tech stack: Python&#x2F;Reflex (React frontend), PostgreSQL, Qdrant (vectors), Redis (job queue), PaddleOCR, Spacy NER, BGE-M3 embeddings.<p>All MIT licensed. Happy to answer questions about the methodology or implementation! Intelligence for anyone.<p>Links:\nRepo\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;mantisfury&#x2F;ArkhamMirror\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mantisfury&#x2F;ArkhamMirror</a><p>ACH guide with screenshots at\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;mantisfury&#x2F;ArkhamMirror&#x2F;blob&#x2F;reflex-dev&#x2F;docs&#x2F;ACH_GUIDE.md\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mantisfury&#x2F;ArkhamMirror&#x2F;blob&#x2F;reflex-dev&#x2F;d...</a>",
+      "created_at": "2025-12-16T09:51:31Z",
+      "created_at_i": 1765878691,
+      "objectID": "46286667",
+      "parent_id": 46286666,
+      "story_id": 46286666,
+      "story_title": "ArkhamMirror: Airgapped investigation platform with CIA-style hypothesis testing",
+      "story_url": "https://github.com/mantisfury/ArkhamMirror",
+      "updated_at": "2026-03-05T23:13:17Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "TFA said:<p>&gt; To be clear, I’m talking about <em>open</em>-<em>source</em> projects that compete with popular paid solutions.<p>[ ... ]<p>&gt; Excluding non-profit projects that are sponsored by donations or parent organizations, a typical <em>open</em>-<em>source</em> business needs profit to be the ultimate north star.<p>So, I think you've somewhat misinterpreted the space the author thinks they are referring to.<p>Ardour is a small project in terms of man-power - 2 full time paid developers, other individuals paid for media and other work, various commercial collaborations along the way, certainly dreaming of being able to use more paid development hours. We absolutely compete with at least a dozen popular paid solutions, with at least 3 on Linux alone.<p>The main reasons I think this article feels so unrelatable to me is (a) it's strange focus on profit (b) it's web/<em>SaaS</em> centric nature (c) it's B2B centric nature. It just doesn't have much to say about the &quot;space&quot; of writing native/desktop applications for individuals involved in creation <em>workflows</em>, <em>free</em> of VC influence."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "<em>Open</em> <em>Source</em> does not win by being cheaper"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "https://github.com/getlago/lago/wiki/<em>Open</em>-<em>Source</em>-does-not-win-by-being-cheaper"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_PaulDavisThe1st",
+        "story_37682684"
+      ],
+      "children": [
+        37690043
+      ],
+      "comment_text": "TFA said:<p>&gt; To be clear, I’m talking about open-source projects that compete with popular paid solutions.<p>[ ... ]<p>&gt; Excluding non-profit projects that are sponsored by donations or parent organizations, a typical open-source business needs profit to be the ultimate north star.<p>So, I think you&#x27;ve somewhat misinterpreted the space the author thinks they are referring to.<p>Ardour is a small project in terms of man-power - 2 full time paid developers, other individuals paid for media and other work, various commercial collaborations along the way, certainly dreaming of being able to use more paid development hours. We absolutely compete with at least a dozen popular paid solutions, with at least 3 on Linux alone.<p>The main reasons I think this article feels so unrelatable to me is (a) it&#x27;s strange focus on profit (b) it&#x27;s web&#x2F;SaaS centric nature (c) it&#x27;s B2B centric nature. It just doesn&#x27;t have much to say about the &quot;space&quot; of writing native&#x2F;desktop applications for individuals involved in creation workflows, free of VC influence.",
+      "created_at": "2023-09-28T05:46:29Z",
+      "created_at_i": 1695879989,
+      "objectID": "37685708",
+      "parent_id": 37684713,
+      "story_id": 37682684,
+      "story_title": "Open Source does not win by being cheaper",
+      "story_url": "https://github.com/getlago/lago/wiki/Open-Source-does-not-win-by-being-cheaper",
+      "updated_at": "2024-09-20T15:17:04Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN - At my last <em>SaaS</em> company, I tried all the subscription analytics platforms out there, but they each lacked some things I wanted:\n1. Drill down to customer level detail for metrics<p>2. Ability to inspect the data pipeline and calculations from raw data to final metric<p>3. Direct SQL access to the modeled data<p>I've been hacking on Pulse for a few months and it's now ready for beta. Pulse is:<p>1. Transparent - Easily drill down and see how metrics are calculated at the customer level<p>2. <em>Free</em> &amp; <em>Open</em> <em>source</em> - It's easy to self host, but there's also a <em>free</em> hosted version here: <a href=\"https://pulse.trypaper.io/\" rel=\"nofollow\">https://pulse.trypaper.io/</a>.<p>3. Extensible - Have some weird edge case you need to exclude? You can update your data model with a little SQL and you always have direct SQL access to your data.<p>4. Push first - Metrics can be pushed to Slack, Sheets, and email so you don't need to check yet another dashboard. The integrations work out of the box, no janky Zapier <em>workflows</em> are needed.<p>Links:<p>Pulse - <a href=\"https://pulse.trypaper.io/\" rel=\"nofollow\">https://pulse.trypaper.io/</a><p>Github - <a href=\"https://github.com/mike-paper/pulse\" rel=\"nofollow\">https://github.com/mike-paper/pulse</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: Pulse – An <em>open</em>-<em>source</em> Baremetrics / ProfitWell alternative"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/mike-paper/pulse"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mritchie712",
+        "story_28313313"
+      ],
+      "children": [
+        28314037
+      ],
+      "comment_text": "Hey HN - At my last SaaS company, I tried all the subscription analytics platforms out there, but they each lacked some things I wanted:\n1. Drill down to customer level detail for metrics<p>2. Ability to inspect the data pipeline and calculations from raw data to final metric<p>3. Direct SQL access to the modeled data<p>I&#x27;ve been hacking on Pulse for a few months and it&#x27;s now ready for beta. Pulse is:<p>1. Transparent - Easily drill down and see how metrics are calculated at the customer level<p>2. Free &amp; Open source - It&#x27;s easy to self host, but there&#x27;s also a free hosted version here: <a href=\"https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;</a>.<p>3. Extensible - Have some weird edge case you need to exclude? You can update your data model with a little SQL and you always have direct SQL access to your data.<p>4. Push first - Metrics can be pushed to Slack, Sheets, and email so you don&#x27;t need to check yet another dashboard. The integrations work out of the box, no janky Zapier workflows are needed.<p>Links:<p>Pulse - <a href=\"https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;</a><p>Github - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;mike-paper&#x2F;pulse\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mike-paper&#x2F;pulse</a>",
+      "created_at": "2021-08-26T11:17:02Z",
+      "created_at_i": 1629976622,
+      "objectID": "28313327",
+      "parent_id": 28313313,
+      "story_id": 28313313,
+      "story_title": "Show HN: Pulse – An open-source Baremetrics / ProfitWell alternative",
+      "story_url": "https://github.com/mike-paper/pulse",
+      "updated_at": "2024-09-20T09:13:43Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN - At my last <em>SaaS</em> company, I tried all the subscription analytics platforms out there, but they each lacked some things I wanted:<p>1. Drill down to customer level detail for metrics (e.g. &quot;double click&quot; on total MRR and see the MRR for each customer)<p>2. Ability to inspect the data pipeline and calculations from raw data to final metric<p>3. Direct SQL access to the modeled data<p>I've been hacking on Pulse for a few months and it's now ready for beta. Pulse is:<p>1. Transparent - Easily drill down and see how metrics are calculated at the customer level<p>2. <em>Free</em> &amp; <em>Open</em> <em>source</em> - It's easy to self host, but there's also a <em>free</em> hosted version here: <a href=\"https://pulse.trypaper.io/\" rel=\"nofollow\">https://pulse.trypaper.io/</a>.<p>3. Extensible - Have some weird edge case you need to exclude? You can update your data model with a little SQL and you always have direct SQL access to your data. We're using dbt for the modeling layer and pull requests are welcomed!<p>4. Push first - Metrics can be pushed to Slack, Sheets, and email so you don't need to check yet another dashboard. The integrations work out of the box, so no janky Zapier <em>workflows</em> are needed.<p>Why is this <em>free</em>? Good question. The app relatively cheap to run and I'm using Pulse as an acquisition channel for Paper. Also, making the app FOSS gives it a better chance of becoming the standard for <em>SaaS</em> metrics<p>Links:<p>Pulse - <a href=\"https://pulse.trypaper.io/\" rel=\"nofollow\">https://pulse.trypaper.io/</a><p>Github - <a href=\"https://github.com/mike-paper/pulse\" rel=\"nofollow\">https://github.com/mike-paper/pulse</a><p>Paper - <a href=\"https://www.trypaper.io/\" rel=\"nofollow\">https://www.trypaper.io/</a><p>[1] - Paper is a capital marketplace for <em>SaaS</em> companies. It's like LendingTree for <em>SaaS</em> funding. You can apply to dozens of capital providers in one click. Easily compare offers and select the best option for your company."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "saas",
+            "open",
+            "source"
+          ],
+          "value": "Show HN: <em>Open</em>-<em>source</em> <em>SaaS</em> analytics (Baremetrics / ProfitWell alternative)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/mike-paper/pulse"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mritchie712",
+        "story_28287914"
+      ],
+      "children": [
+        28288073
+      ],
+      "comment_text": "Hey HN - At my last SaaS company, I tried all the subscription analytics platforms out there, but they each lacked some things I wanted:<p>1. Drill down to customer level detail for metrics (e.g. &quot;double click&quot; on total MRR and see the MRR for each customer)<p>2. Ability to inspect the data pipeline and calculations from raw data to final metric<p>3. Direct SQL access to the modeled data<p>I&#x27;ve been hacking on Pulse for a few months and it&#x27;s now ready for beta. Pulse is:<p>1. Transparent - Easily drill down and see how metrics are calculated at the customer level<p>2. Free &amp; Open source - It&#x27;s easy to self host, but there&#x27;s also a free hosted version here: <a href=\"https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;</a>.<p>3. Extensible - Have some weird edge case you need to exclude? You can update your data model with a little SQL and you always have direct SQL access to your data. We&#x27;re using dbt for the modeling layer and pull requests are welcomed!<p>4. Push first - Metrics can be pushed to Slack, Sheets, and email so you don&#x27;t need to check yet another dashboard. The integrations work out of the box, so no janky Zapier workflows are needed.<p>Why is this free? Good question. The app relatively cheap to run and I&#x27;m using Pulse as an acquisition channel for Paper. Also, making the app FOSS gives it a better chance of becoming the standard for SaaS metrics<p>Links:<p>Pulse - <a href=\"https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pulse.trypaper.io&#x2F;</a><p>Github - <a href=\"https:&#x2F;&#x2F;github.com&#x2F;mike-paper&#x2F;pulse\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mike-paper&#x2F;pulse</a><p>Paper - <a href=\"https:&#x2F;&#x2F;www.trypaper.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.trypaper.io&#x2F;</a><p>[1] - Paper is a capital marketplace for SaaS companies. It&#x27;s like LendingTree for SaaS funding. You can apply to dozens of capital providers in one click. Easily compare offers and select the best option for your company.",
+      "created_at": "2021-08-24T12:30:07Z",
+      "created_at_i": 1629808207,
+      "objectID": "28287919",
+      "parent_id": 28287914,
+      "story_id": 28287914,
+      "story_title": "Show HN: Open-source SaaS analytics (Baremetrics / ProfitWell alternative)",
+      "story_url": "https://github.com/mike-paper/pulse",
+      "updated_at": "2024-09-20T09:19:50Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 52,
+  "nbPages": 11,
+  "page": 0,
+  "params": "query=Saas+Workflow+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 55,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 4
+      },
+      "total": 4
+    },
+    "fetch": {
+      "query": 18,
+      "scanning": 31,
+      "total": 50
+    },
+    "total": 55
+  },
+  "query": "Saas Workflow free open source",
+  "serverTimeMS": 56
+}

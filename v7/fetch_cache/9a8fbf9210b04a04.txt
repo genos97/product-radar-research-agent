@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T23:13:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14959708725"
+        },
+        "title": {
+          "label": "Top class"
+        },
+        "content": {
+          "label": "Top class service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T20:54:33-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14959399923"
+        },
+        "title": {
+          "label": "Services"
+        },
+        "content": {
+          "label": "I find it best platform for credit card’s , bill payment",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T18:45:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14959073812"
+        },
+        "title": {
+          "label": "Performance"
+        },
+        "content": {
+          "label": "Very Smooth",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T18:41:16-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14959063940"
+        },
+        "title": {
+          "label": "Nice and easy pay"
+        },
+        "content": {
+          "label": "Beautiful",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T10:25:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14957717012"
+        },
+        "title": {
+          "label": "Block from more then 3 years"
+        },
+        "content": {
+          "label": "My Paytm account has been blocked for the past 3 years due to alleged unusual activity. Despite repeated emails, tweets, and attempts to contact customer support, I have received no response, no account statement, and no proper resolution.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T09:07:46-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14957473267"
+        },
+        "title": {
+          "label": "not a le to login"
+        },
+        "content": {
+          "label": "in the name of security the app blocks my login with no solution",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T08:35:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14957370169"
+        },
+        "title": {
+          "label": "Review"
+        },
+        "content": {
+          "label": "Fast & efficient",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T23:33:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955888915"
+        },
+        "title": {
+          "label": "Data Selling"
+        },
+        "content": {
+          "label": "This app appears to be selling customers data to third parties, I had purchased car insurance from this company and my details of car number, expiry date , my phone number, name and what not are with other companies and I am being flooded with spam messages from unknown companies for insurance renewals. So be careful with this company.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T21:57:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955689066"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T19:36:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955378803"
+        },
+        "title": {
+          "label": "Nice Experience With us"
+        },
+        "content": {
+          "label": "Very Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T19:04:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955306142"
+        },
+        "title": {
+          "label": "Recharge"
+        },
+        "content": {
+          "label": "Excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T18:30:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955227289"
+        },
+        "title": {
+          "label": "Arshad"
+        },
+        "content": {
+          "label": "Quadri",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T18:20:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14955204931"
+        },
+        "title": {
+          "label": "ramki iyer"
+        },
+        "content": {
+          "label": "partm experience exceptional",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T11:41:36-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14954212267"
+        },
+        "title": {
+          "label": "Goood"
+        },
+        "content": {
+          "label": "Tooo gooooddd",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T08:28:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14953610580"
+        },
+        "title": {
+          "label": "Hh"
+        },
+        "content": {
+          "label": "Solid",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T07:05:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14953323693"
+        },
+        "title": {
+          "label": "Best upi in the world"
+        },
+        "content": {
+          "label": "Okk",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T02:00:19-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14952395428"
+        },
+        "title": {
+          "label": "Very good"
+        },
+        "content": {
+          "label": "Awesome payment",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T01:35:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14952335295"
+        },
+        "title": {
+          "label": "It’s very easy"
+        },
+        "content": {
+          "label": "It’s easy to book",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T01:06:16-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14952265999"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Very nice",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T21:13:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14951747714"
+        },
+        "title": {
+          "label": "good 👍"
+        },
+        "content": {
+          "label": "Nice",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T19:23:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14951486203"
+        },
+        "title": {
+          "label": "Best"
+        },
+        "content": {
+          "label": "Services",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T07:52:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14949497230"
+        },
+        "title": {
+          "label": "GOOD"
+        },
+        "content": {
+          "label": "VERY GOOD APP.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T07:05:42-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14949331491"
+        },
+        "title": {
+          "label": "Excellent 😇🤗"
+        },
+        "content": {
+          "label": "Wonderful 🤗😇⚡️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T06:19:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14949166981"
+        },
+        "title": {
+          "label": "Bus booking facility is behaving like fraudulent"
+        },
+        "content": {
+          "label": "While booking us on paytm fair was low and while doing payment immediately popup the increased fare which looks not normal, I tried multiple times to do the booking every time before and after booking fare is way too high",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T01:32:06-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14948312899"
+        },
+        "title": {
+          "label": "Customisations"
+        },
+        "content": {
+          "label": "Wish i could adjust the font size and reduce the clutter of offers and features that get in the way of the actual work that needs to be done",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T01:09:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14948258907"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "And superb appppppp",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T23:20:23-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14948009122"
+        },
+        "title": {
+          "label": "Good and useful"
+        },
+        "content": {
+          "label": "Very easy to used",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T23:13:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14947993774"
+        },
+        "title": {
+          "label": "Gas bill"
+        },
+        "content": {
+          "label": "Good service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T21:33:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14947773917"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T20:57:52-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14947693051"
+        },
+        "title": {
+          "label": "Easy to use"
+        },
+        "content": {
+          "label": "Have multiple features in one platform and very easy to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T18:51:26-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14947383223"
+        },
+        "title": {
+          "label": "Froud"
+        },
+        "content": {
+          "label": "Don’t download this aap offer kai naam par pagal bana rehe hai pehle offer daite hai ki 3 bill pay kro 1000 gold coin lai jao fr 3 bill pay kerte hi kehte hai offer expire ho giya wah 15 minutes mai offer expire ho giya",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T13:29:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14946522903"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Excellent updates daily",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T11:18:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.4"
+        },
+        "id": {
+          "label": "14946132734"
+        },
+        "title": {
+          "label": "Recharge"
+        },
+        "content": {
+          "label": "Ok",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T09:20:21-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14945747272"
+        },
+        "title": {
+          "label": "Not open"
+        },
+        "content": {
+          "label": "Not open",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T07:10:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14945290555"
+        },
+        "title": {
+          "label": "Good payment APP"
+        },
+        "content": {
+          "label": "Keep it up",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T04:44:49-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14944785995"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Best",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T23:09:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14943931430"
+        },
+        "title": {
+          "label": "Nice"
+        },
+        "content": {
+          "label": "Good app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T22:13:21-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14943807438"
+        },
+        "title": {
+          "label": "google ads coming"
+        },
+        "content": {
+          "label": "why payments apps showing google ads like general ads ? is felt unsafe and unprofessional",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T21:30:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14943712626"
+        },
+        "title": {
+          "label": "ravi"
+        },
+        "content": {
+          "label": "ravi",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T20:18:22-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14943545314"
+        },
+        "title": {
+          "label": "Mobile Recharge scam"
+        },
+        "content": {
+          "label": "Never recharge from Paytm, these crooks only show expensive plans. They don't show TRAI mandated cheaper plans. Directly go to your telecom provider and recharge. Thieves.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T18:12:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14943218396"
+        },
+        "title": {
+          "label": "Simple"
+        },
+        "content": {
+          "label": "It’s my personal assistant of bill reminder",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T16:12:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14942890907"
+        },
+        "title": {
+          "label": "EXCELLENT"
+        },
+        "content": {
+          "label": "Very easy to operate and fast fund transfer",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T05:22:05-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940787323"
+        },
+        "title": {
+          "label": "Well done"
+        },
+        "content": {
+          "label": "Very nice",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T05:10:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940747968"
+        },
+        "title": {
+          "label": "Fooling customers at level best"
+        },
+        "content": {
+          "label": "The app offers 50/-, 150/- etc as assured cashback and after the transaction only gives 1/- in cashback. No way to raise complaint about it or talk to any customer care executive. So that’s fooling customers with no consequence, typical experience expected from made in India app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T03:07:09-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940368021"
+        },
+        "title": {
+          "label": "Efficient"
+        },
+        "content": {
+          "label": "Working smoothly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T02:57:01-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940340257"
+        },
+        "title": {
+          "label": "Awesome"
+        },
+        "content": {
+          "label": "Awesome service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T02:52:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940326866"
+        },
+        "title": {
+          "label": "Excellent Service"
+        },
+        "content": {
+          "label": "Never had Any problem excellent app using over decade now",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T01:58:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14940187605"
+        },
+        "title": {
+          "label": "Best overall"
+        },
+        "content": {
+          "label": "Best overall",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T22:37:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14939720914"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Chinnasamy",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T21:18:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.88.2"
+        },
+        "id": {
+          "label": "14939546327"
+        },
+        "title": {
+          "label": "Super"
+        },
+        "content": {
+          "label": "M",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=473941634&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:26:30-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=473941634/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=473941634/sortby=mostrecent/xml?urlDesc=/customerreviews/id=473941634/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=10/id=473941634/sortby=mostrecent/xml?urlDesc=/customerreviews/id=473941634/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=473941634/sortby=mostrecent/xml?urlDesc=/customerreviews/id=473941634/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=473941634/sortby=mostrecent/xml?urlDesc=/customerreviews/id=473941634/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=473941634/sortBy=mostRecent/json"
+    }
+  }
+}

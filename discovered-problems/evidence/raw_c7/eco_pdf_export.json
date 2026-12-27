@@ -1,0 +1,106 @@
+{
+  "query": "pdf export",
+  "count": 9,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Better PDF Exporter for Jira",
+      "url": "https://marketplace.atlassian.com/apps/5167/com.midori.jira.plugin.pdfview?tab=reviews",
+      "date": "2025-09-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It fails to generate a proper PDF from my Jira issue in the cloud. It generates a file with an ugly Java stacktrace... me as a developer I guess that is not a proper way to handle errors... Oops! Something went wrong while rendering your PDF. Tip: there may be a syntax error in the template or in th"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Xporter - Export issues from Jira to PDF, Word, Excel",
+      "url": "https://marketplace.atlassian.com/apps/891368/com.xpandit.plugins.jiraxporter?tab=reviews",
+      "date": "2026-01-28",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We used it for a long time and it's probably one of the most versatile tools for exporting but now we need to switch. Since dec 1st you cannot run an export, if you filter for more than 350 Issues. Bad communication makes it impossible to recommend this app anymore since we didn't receive even an ET"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Xporter - Export issues from Jira to PDF, Word, Excel",
+      "url": "https://marketplace.atlassian.com/apps/891368/com.xpandit.plugins.jiraxporter?tab=reviews",
+      "date": "2025-11-11",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Verbose, obtuse and just plain doesn't work! The Xporter button in the top right of a Test set does NOTHING and provides zero feedback when clicked. Can't wait to be rid of X-Ray for good"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Xporter - Export issues from Jira to PDF, Word, Excel",
+      "url": "https://marketplace.atlassian.com/apps/891368/com.xpandit.plugins.jiraxporter?tab=reviews",
+      "date": "2025-09-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "In the past few months, the app has not worked for several days, causing considerable inconvenience to both internal users and customers. The scheduler is limited to 10\u2014just 10!!!\u2014schedules. In addition, there is no editor for the instructions, which makes it difficult to understand what is not work"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Xporter - Export issues from Jira to PDF, Word, Excel",
+      "url": "https://marketplace.atlassian.com/apps/891368/com.xpandit.plugins.jiraxporter?tab=reviews",
+      "date": "2025-09-03",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Actually a good add-on, but important functions are missing for corporate use when exporting to Word: * The format templates in tables do not work with the function that the table header should be displayed on every page * There are no section-related page headers It can not be exported to PowerPoin"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "pdf export",
+      "target_product": "Content Exporter for Confluence (PDF, Word, HTML)",
+      "url": "https://marketplace.atlassian.com/apps/4909/com.metainf.confluence.plugin.pagetreeexporter.pagetree-word-exporter-plugin?tab=reviews",
+      "date": "2026-02-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It takes months to get a solution if you report an issue."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "pdf export",
+      "target_product": "Full Page Screenshot - Screen Capture by FireShot (174,261 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/fireshot/reviews/",
+      "date": "2026-09-16",
+      "installs_or_engagement": "174,261 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_paid_tier_complaint",
+      "verbatim_quote": "Always auto updating for nothing except to force you to try the pro version (with a badge in the icon), even if the update parameter is off. Need the paid version for text selection in the saved pdf. Was good, now abusing is position."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "pdf export",
+      "target_product": "Full Page Screenshot - Screen Capture by FireShot (174,261 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/fireshot/reviews/",
+      "date": "2025-12-11",
+      "installs_or_engagement": "174,261 daily users",
+      "rating": "2\u2605",
+      "spend_signal": "browser_ext_paid_tier_complaint",
+      "verbatim_quote": "Obnoxious Advertising Even On Paid \"Pro\" Version 12-11-25 - I've been using this extension for nearly a year now and overall I'm satisfied with its performance. I have three major problems that prevent me from giving it 5 stars: 1) The dev insists on printing \"Captured by Fireshot\" and \"Get Fireshot"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "pdf export",
+      "target_product": "Acrobat Reader: PDF Converter (500,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+      "date": "2026-12-25",
+      "installs_or_engagement": "500,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Have to pay for any feature you would use"
+    }
+  ]
+}

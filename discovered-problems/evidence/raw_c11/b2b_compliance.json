@@ -1,0 +1,42 @@
+{
+  "query": "compliance",
+  "count": 3,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "compliance",
+      "target_product": "CookieYes \u2013 Cookie Banner, Cookie Consent & Cookie Notice for GDPR/CCPA (1,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/once-a-great-plugin-how-to-lose-customer-trust/",
+      "date": "2026-11-19",
+      "installs_or_engagement": "1,000,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[CookieYes \u2013 Cookie Banner, Cookie Consent & Cookie Notice for GDPR/CCPA] Once a great plugin \u2013 how to lose customer trust (1 star): Replies: 1 Rating: 1 star Once a great plugin \u2013 how to lose customer trust I have used CookieYes for several years across my WordPress websites. Unfortunately, the Fre"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "compliance",
+      "target_product": "Cookie Compliance for WordPress \u2013 Cookie Consent, GDPR & CCPA (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/essential-google-consent-mode-v2-hidden-behind-a-paywall/",
+      "date": "2026-07-08",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Cookie Compliance for WordPress \u2013 Cookie Consent, GDPR & CCPA] Essential Google Consent Mode v2 hidden behind a paywall (1 star): Replies: 1 Rating: 1 star The plugin does a decent job at its core function of blocking cookies before consent is given. However, its business model is incredibly frustr"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "compliance",
+      "target_product": "Equalize Digital Accessibility Checker \u2013 WCAG, ADA, EAA and Section 508 compliance (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/thumbs-down-to-the-bait-and-switch-approach/",
+      "date": "2026-06-19",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Equalize Digital Accessibility Checker - WCAG, ADA, EAA and Section 508 compliance] Thumbs Down to the Bait-and-switch approach (1 star): Replies: 1 Rating: 1 star I did not choose to install this plugin on my WordPress site\u2014it appeared one day without my consent. While it was functional, it provid"
+    }
+  ]
+}

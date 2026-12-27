@@ -1,0 +1,113 @@
+{
+  "items": [
+    {
+      "tags": [
+        "javascript",
+        "github",
+        "cors",
+        "github-api"
+      ],
+      "owner": {
+        "account_id": 7659818,
+        "reputation": 398,
+        "user_type": "registered",
+        "profile_image": "https://i.sstatic.net/HBjhJ.png?s=256",
+        "display_name": "Plagiatus",
+        "link": ""
+      },
+      "is_answered": false,
+      "view_count": 404,
+      "answer_count": 0,
+      "score": 1,
+      "last_activity_date": 1736420091,
+      "creation_date": 1718717866,
+      "question_id": 78637805,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/78637805/download-entire-github-repository-as-zip-through-fetch-in-browser-memory-to-furt",
+      "title": "Download entire github repository as zip through fetch in browser memory to further edit before downloading to user"
+    },
+    {
+      "tags": [
+        "c#",
+        "uwp",
+        "observablecollection"
+      ],
+      "owner": {
+        "account_id": 19125904,
+        "reputation": 91,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/a660c587862af3829780d0a4d6334b42?s=256&d=identicon&r=PG&f=y&so-version=2",
+        "display_name": "oddikaro",
+        "link": ""
+      },
+      "is_answered": false,
+      "view_count": 440,
+      "answer_count": 0,
+      "score": 0,
+      "last_activity_date": 1619729228,
+      "creation_date": 1618934659,
+      "last_edit_date": 1619729228,
+      "question_id": 67182455,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/67182455/uwp-app-crashes-when-populating-an-observablecollectionmyclass-in-onnavigatedt",
+      "title": "UWP App Crashes when populating an ObservableCollection&lt;MyClass&gt; in OnNavigatedTo()"
+    },
+    {
+      "tags": [
+        "prestashop"
+      ],
+      "owner": {
+        "account_id": 20485772,
+        "reputation": 1,
+        "user_type": "registered",
+        "profile_image": "https://i.sstatic.net/lNOhJ.jpg?s=256",
+        "display_name": "life777eternal",
+        "link": ""
+      },
+      "is_answered": false,
+      "view_count": 77,
+      "answer_count": 1,
+      "score": -1,
+      "last_activity_date": 1759318343,
+      "creation_date": 1747334294,
+      "last_edit_date": 1759318343,
+      "question_id": 79624015,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/79624015/how-to-add-install-the-statcounter-com-tracking-code-to-prestashop-8-2-1",
+      "title": "How to Add/Install the Statcounter.com Tracking Code to PrestaShop 8.2.1"
+    },
+    {
+      "tags": [
+        "ios",
+        "swift",
+        "core-animation",
+        "uibezierpath",
+        "cgpath"
+      ],
+      "owner": {
+        "account_id": 301337,
+        "reputation": 13199,
+        "user_type": "registered",
+        "accept_rate": 84,
+        "profile_image": "https://i.sstatic.net/1L4iV.png?s=256",
+        "display_name": "Tommie C.",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 5360,
+      "accepted_answer_id": 29418818,
+      "answer_count": 3,
+      "score": 38,
+      "last_activity_date": 1539663689,
+      "creation_date": 1427795748,
+      "last_edit_date": 1428343504,
+      "question_id": 29365732,
+      "content_license": "CC BY-SA 3.0",
+      "link": "https://stackoverflow.com/questions/29365732/how-to-animate-a-human-written-stroke-using-swift-ios",
+      "title": "How to animate a human written stroke using Swift/iOS?"
+    }
+  ],
+  "has_more": false,
+  "quota_max": 300,
+  "quota_remaining": 160
+}

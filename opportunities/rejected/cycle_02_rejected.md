@@ -1,0 +1,22 @@
+# Cycle 2 Early Rejections (`startup-research/opportunities/rejected/cycle_02_rejected.md`)
+
+Screened against the **5 Mandatory Hard Gates (A–E)** in `rejection-criteria.md` (v2) **before** specialist evaluation.
+
+| Candidate | Failed Gate(s) | Primary Evidence URL(s) | Exact Kill Reason |
+|---|---|---|---|
+| **C2-CAND-01:** Privacy-First Local Browser Data Scraper | **Gate B**, **Gate D** | `https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah/reviews`, `https://webscraper.io`, `https://github.com/Lygobate/Open-scraper-chrome-extention` | `[Verified Fact]` Free local scrapers (`WebScraper.io`, OSS Instant Data Scraper clones) already run locally for $0. Privacy backlash on a free 4.8★ extension lacks proven WTP. |
+| **C2-CAND-02:** Zero-Bloat Async Screen Recorder | **Gate B** | `https://chromewebstore.google.com/detail/screencastify-screen-vide/mmeijimgabbpbgpdklnllpncmdofkcpn/reviews`, `https://cap.so`, `https://screenity.io`, `https://obsproject.com` | `[Verified Fact]` `Cap.so` (OSS Loom clone: free 4K local + 25 cloud links/mo), `Screenity` (free OSS no-login extension), and `OBS` solve >=80% for $0. |
+| **C2-CAND-04:** Transparent-Pricing Video Captioner | **Gate B** | `https://itunes.apple.com/us/review?id=1500855883&type=Purple%20Software`, `https://concatapp.com`, `https://www.microsoft.com/en-us/microsoft-365/clipchamp` | `[Verified Fact]` `Microsoft Clipchamp` (free 1080p watermark-free AI captions + `.srt`), `Instagram Edits`, and `Whisper + Subtitle Edit` solve >=80% for $0. |
+| **C2-CAND-05:** Flat-Price Form & Logic Builder | **Gate B** | `https://tally.so`, `https://news.ycombinator.com/item?id=47854549` | `[Verified Fact]` `Tally.so` free tier already includes unlimited forms, unlimited responses, conditional logic, calculations, file uploads, and 0%-fee Stripe payments. |
+| **C2-CAND-06:** Flat-Price Newsletter Builder | **Gate B**, **Gate E** | `https://news.ycombinator.com/item?id=50574381`, `https://listmonk.app`, `https://substack.com`, `https://www.beehiiv.com` | `[Verified Fact]` `Substack` ($0), `Beehiiv` (free <=2,500 subs), and `Listmonk` cover >=80% for $0; multi-tenant IP/deliverability/abuse ops exceed <=4-week indie v1. |
+| **C2-CAND-10:** WordPress Broken Link Auto-Fixer | **Gate B**, **Gate D** | `https://wordpress.org/plugins/broken-link-checker/`, `https://wordpress.org/plugins/broken-link-checker-seo/` | `[Verified Fact]` `WPMU DEV Broken Link Checker` is 100% free with cloud scanning; AIOSEO sits at `3.8★` with a 250-link/mo free tier. |
+| **C2-CAND-11:** Solo Invoice Maker | **Gate B** | `https://www.zoho.com/invoice/`, `https://www.waveapps.com`, `https://invoiceninja.com` | `[Verified Fact]` `Zoho Invoice` is 100% forever-free (unlimited invoices, portal, multi-currency) and `Wave Starter` gives unlimited free invoicing. |
+| **C2-CAND-12:** 1-Sentence Webhook & Cron Glue | **Gate B** | `https://n8n.io`, `https://www.activepieces.com`, `https://www.make.com`, `https://news.ycombinator.com/item?id=47296631` | `[Verified Fact]` `n8n` and `Activepieces` already shipped native natural-language AI workflow builders with free OSS self-hosting. |
+
+## Phase 3 Fatal Flaw Critic Rejections (`P0` Blockers)
+
+| Candidate | Failed Rule | Primary Evidence URL(s) | Exact Kill Reason |
+|---|---|---|---|
+| **C2-CAND-09:** Shopify 2027 Deprecation & Conflict Auditor | **Critic P0 (Impossible API + Churn Cliff)** | `https://shopify.dev` | `[Verified Fact]` `scriptTags` GraphQL only returns the requesting app's own tags; Admin API exposes no field for other apps' offline token expiry. Mar 1 / Apr 1, 2027 hard cutoffs create an instant Q2 2027 churn cliff. |
+| **C2-CAND-08:** Zero-Per-Seat Proposal + E-Sign + Deposit | **Critic P0 (Red Ocean / False Wedge)** | `https://www.docuseal.com`, `https://www.dubsado.com`, `https://www.honeybook.com`, `https://betterproposals.io` | `[Verified Fact]` Dubsado ($28–$44/mo), HoneyBook ($29–$109/mo), Better Proposals ($13–$21/mo), and DocuSeal ($0 OSS / $20/mo) already eliminate per-seat taxes in a saturated SEO red ocean. |
+| **C2-CAND-03:** Lightweight WooCommerce GA4 Tracker | **Critic P0 (Incumbent Parity + `K ≈ 0`)** | `https://wordpress.org/plugins/woocommerce-google-analytics-integration/`, `https://sweetcode.com` | `[Verified Fact]` SweetCode's Pixel Manager for WooCommerce (Free + Pro ACR) already owns gateway-redirect recovery + deduplication alongside GTM4WP (700k+ installs). |

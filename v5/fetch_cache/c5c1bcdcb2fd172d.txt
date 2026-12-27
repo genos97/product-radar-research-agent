@@ -1,0 +1,2193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [LiteSpeed Cache] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/litespeed-cache/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/litespeed-cache/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:29:55 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-cache-object-cache-implementation/</guid>
+					<title>[LiteSpeed Cache] LiteSpeed Cache object cache implementation</title>
+					<link>https://wordpress.org/support/topic/litespeed-cache-object-cache-implementation/</link>
+					<pubDate>Sat, 26 Dec 2026 18:55:56 +0000</pubDate>
+					<dc:creator>amwhite1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I&#8217;ve been conducting an extensive performance investigation on a large WooCommerce installation and identified what appears to be a significant optimization opportunity in LiteSpeed Cache&#8217;s object cache implementation.</p>
+
+
+
+<p class="wp-block-paragraph">Environment</p>
+
+
+
+<ul>
+<li>LiteSpeed Cache: 7.9.4</li>
+
+
+
+<li>WooCommerce: 11.3.2</li>
+
+
+
+<li>PHP: 8.3.38</li>
+
+
+
+<li>Object cache backend: Memcached</li>
+
+
+
+<li>Profiling tools: WP-CLI Profile and custom PHP instrumentation</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Current implementation</p>
+
+
+
+<p class="wp-block-paragraph">In <code>src/object-cache-wp.cls.php</code>, the <code>get_multiple()</code> method retrieves each cache object individually:</p>
+
+
+
+<pre class="wp-block-code"><code>public function get_multiple( $keys, $group = 'default', $force = false ) {
+    $values = &#91;];
+
+    foreach ( $keys as $key ) {
+        $values&#91; $key ] = $this-&gt;get( $key, $group, $force );
+    }
+
+    return $values;
+}</code></pre>
+
+
+
+<p class="wp-block-paragraph">I also downloaded and inspected version 7.9.5 and confirmed that this implementation remains unchanged.</p>
+
+
+
+<p class="wp-block-paragraph">Although the method supports WordPress&#8217;s multiple-object retrieval API, it does not take advantage of the underlying cache backend&#8217;s native batch retrieval capabilities.Observed performance impact</p>
+
+
+
+<p class="wp-block-paragraph">During profiling of a WooCommerce product category archive containing numerous taxonomy-based filters, I recorded the following:MetricResultTaxonomy queries51Taxonomy terms retrieved23,255Persistent cache hits23,408Runtime cache hits23,605Cache misses0SQL queries0Taxonomy retrieval time1,905.87 ms</p>
+
+
+
+<p class="wp-block-paragraph">Despite a 100% cache hit rate and no database queries during taxonomy retrieval, this operation consumed approximately 1.9 seconds.</p>
+
+
+
+<p class="wp-block-paragraph">I then isolated a single taxonomy containing 7,913 terms and performed the same <code>get_terms()</code> call twice within one PHP process.MetricFirst callSecond callExecution time580.63 ms41.79 msPersistent cache hits7,9180Runtime cache hits7,91815,836SQL queries00</p>
+
+
+
+<p class="wp-block-paragraph">This suggests that individual persistent cache retrieval operations account for a substantial proportion of the execution time.Native Memcached batch retrieval test</p>
+
+
+
+<p class="wp-block-paragraph">To further investigate, I accessed the existing Memcached connection and benchmarked retrieval of 500 existing taxonomy cache keys using individual <code>get()</code> calls versus a single <code>getMulti()</code> call.Retrieval methodExecution timeCache hitsSequential get()24.75 ms500Native getMulti()1.53 ms500</p>
+
+
+
+<p class="wp-block-paragraph">Native batch retrieval was approximately <strong>16.2 times faster</strong>, representing a <strong>93.8% reduction in raw backend retrieval time</strong> in this test.</p>
+
+
+
+<p class="wp-block-paragraph">I recognize that this isolated benchmark does not include all the processing required by LiteSpeed&#8217;s WordPress object cache implementation and therefore does not directly predict end-to-end performance improvements.Feature request</p>
+
+
+
+<p class="wp-block-paragraph">Would the development team consider implementing native batch retrieval within <code>get_multiple()</code>, using:</p>
+
+
+
+<ul>
+<li><code>Memcached::getMulti()</code> for Memcached</li>
+
+
+
+<li><code>Redis::mGet()</code> for Redis</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Ideally, this would preserve existing runtime caching, cache-group restrictions, serialization, forced retrieval behavior, cache-miss handling, and backend error handling while batching eligible persistent cache requests.</p>
+
+
+
+<p class="wp-block-paragraph">This could significantly improve performance for large WooCommerce catalogs and other WordPress installations that frequently retrieve substantial numbers of cached objects.</p>
+
+
+
+<p class="wp-block-paragraph">Is there a technical reason why native batch retrieval has not been implemented, or is this something that could be considered for a future release?</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m happy to provide additional profiling results or assist with testing an implementation.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/admin-user-being-served-cache/</guid>
+					<title>[LiteSpeed Cache] Admin user being served cache</title>
+					<link>https://wordpress.org/support/topic/admin-user-being-served-cache/</link>
+					<pubDate>Fri, 25 Dec 2026 21:12:29 +0000</pubDate>
+					<dc:creator>Terence Eden</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 8						</p>
+						<p class="wp-block-paragraph">Since a few weeks ago, when I am logged in as an Administrator, I only see the cached version of my blog&#8217;s posts. There&#8217;s no admin toolbar and all the LiteSpeed Cache optimisations have been applied. If I add <code>?cache=no</code> to the end of the URl, I get the uncached version with the admin toolbar.</p>
+
+
+
+<p class="wp-block-paragraph">Is there any way I can revert to the previous behaviour which <strong>always</strong> showed a logged in user an *uncached* page?<br /><br />Current settings:<br />Cache Logged-in Users: off<br />Do Not Cache Roles: Administrator<br />Cache WP-Admin: off<br />Role Excludes: Administrator<br />Admin IPs: My IP Address</p>
+
+
+
+<p class="wp-block-paragraph">v7.9.5</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/js-defer-datatext-javascriptbase64-urls-showing-up-as-404s/</guid>
+					<title>[LiteSpeed Cache] JS Defer: data:text/javascript;base64 URLs showing up as 404s</title>
+					<link>https://wordpress.org/support/topic/js-defer-datatext-javascriptbase64-urls-showing-up-as-404s/</link>
+					<pubDate>Thu, 24 Dec 2026 13:50:13 +0000</pubDate>
+					<dc:creator>johnwallace90</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">My 404 log shows requests where a base64 data URI is treated as a relative URL, for example:</p>
+
+
+
+<pre class="wp-block-code"><code>/no-heat-checklist/data:text/javascript;base64,ZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmNsYXNzTGlzdC5yZW1vdmUoJ25vLWpzJyk=</code></pre>
+
+
+
+<p class="wp-block-paragraph">That decodes to:</p>
+
+
+
+<pre class="wp-block-code"><code>document.documentElement.classList.remove('no-js')</code></pre>
+
+
+
+<p class="wp-block-paragraph">There are 15 of these URLs across 5 blog posts (3 inline scripts each), logged Dec 20-23. The scripts seem to come from the Kadence theme.</p>
+
+
+
+<p class="wp-block-paragraph">Load JS Deferred is set to &#8220;Deferred&#8221;, and JS Minify is on.</p>
+
+
+
+<ol>
+<li>Does LiteSpeed Cache create these data: URIs when it defers inline JS?</li>
+
+
+
+<li>Are the 404s just crawlers misreading them, and safe to ignore?</li>
+
+
+
+<li>If not, what is the best way to exclude these inline scripts from defer?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">WordPress 7.2, PHP 8.3.38, LiteSpeed Cache 7.9.5, Kadence 1.6.0.2, LiteSpeed server</p>
+
+
+
+<p class="wp-block-paragraph">LiteSpeed report number: XXLKPOSD</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-htaccess-rewritten-per-translatepress-language-causing-notices/</guid>
+					<title>[LiteSpeed Cache] litespeed/.htaccess rewritten per TranslatePress language, causing notices</title>
+					<link>https://wordpress.org/support/topic/litespeed-htaccess-rewritten-per-translatepress-language-causing-notices/</link>
+					<pubDate>Wed, 23 Dec 2026 02:30:54 +0000</pubDate>
+					<dc:creator>davey48164</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">Since a recent update, the dashboard shows the same LiteSpeed Cache notice several times, each in a different language (Korean, Dutch, Thai, Hindi, Chinese, Finnish, Japanese):</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">LiteSpeed Cache could not create /home/[user]/public_html/wp-content/litespeed/.htaccess. Sensitive files (config backups, debug logs) in this folder may be publicly accessible.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">The file does exist, the folder is 0755, and the protection works: <code>/wp-content/litespeed/</code> and <code>/wp-content/litespeed/debug/</code> both return 403.</p>
+
+
+
+<p class="wp-block-paragraph">The problem seems to be the lazy-gen rule. The file is regenerated with a TranslatePress language prefix, and the prefix changes between requests. A few minutes apart, the same line read:</p>
+
+
+
+<pre class="wp-block-code"><code>RewriteRule ^(avatar|localres)/.+ /ja/index.php &#91;L]</code></pre>
+
+
+
+<p class="wp-block-paragraph">and then:</p>
+
+
+
+<pre class="wp-block-code"><code>RewriteRule ^(avatar|localres)/.+ /de/index.php &#91;L]</code></pre>
+
+
+
+<p class="wp-block-paragraph">It looks like the plugin builds this path from the URL of the language being viewed (TranslatePress filters it per language) rather than the site root. As a result, the file keeps being rewritten, and the notices appear to come from those rewrites clashing. Dismissing them doesn&#8217;t stop them coming back.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment:</strong></p>
+
+
+
+<ul>
+<li>LiteSpeed Cache: 7.9.5</li>
+
+
+
+<li>TranslatePress: 3.4.4, 8 languages enabled</li>
+
+
+
+<li>WordPress: 7.2</li>
+
+
+
+<li>Cloudflare + QUIC.cloud</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Could the rule use the site root (unfiltered) for the <code>index.php</code> path instead?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/image-optimization-stuck-images-requested-but-never-pulled/</guid>
+					<title>[LiteSpeed Cache] Image Optimization Stuck – Images Requested but Never Pulled</title>
+					<link>https://wordpress.org/support/topic/image-optimization-stuck-images-requested-but-never-pulled/</link>
+					<pubDate>Tue, 22 Dec 2026 17:27:49 +0000</pubDate>
+					<dc:creator>lliven26</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello LiteSpeed Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing a persistent issue with LiteSpeed Cache Image Optimization on my website, midwayenterprise.com, hosted by Hostinger.</p>
+
+
+
+<p class="wp-block-paragraph">Image optimization requests are being successfully submitted to and accepted by the QUIC.cloud server. However, the optimized images are not being retrieved by my website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current symptoms:</strong></p>
+
+
+
+<ul>
+<li>Image optimization progress remains at approximately 1–2%.</li>
+
+
+
+<li>The current request limit remains at one image group.</li>
+
+
+
+<li>QUIC.cloud accepts the image optimization request.</li>
+
+
+
+<li>The Pull Images button remains greyed out.</li>
+
+
+
+<li>Images Pulled, Last Pulled and Total Reduction remain blank.</li>
+
+
+
+<li>Unfinished image optimization data remains after submitting requests.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting already performed:</strong></p>
+
+
+
+<ul>
+<li>Verified the website&#8217;s server IP address through Hostinger and entered it into LiteSpeed Cache General Settings.</li>
+
+
+
+<li>Used the Clean Up Unfinished Data function and resubmitted an optimization request.</li>
+
+
+
+<li>Reviewed the Image Optimization settings.</li>
+
+
+
+<li>Confirmed that WebP is selected as the next-generation image format.</li>
+
+
+
+<li>Updated LiteSpeed Cache from version 7.9.4 to version 7.9.5.</li>
+
+
+
+<li>Refreshed the optimization summary after allowing time for processing.</li>
+
+
+
+<li>Confirmed that original image backups are being retained in the plugin settings.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The problem persists after these troubleshooting attempts.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website environment:</strong></p>
+
+
+
+<ul>
+<li>Hosting provider: Hostinger</li>
+
+
+
+<li>Web server: LiteSpeed Enterprise</li>
+
+
+
+<li>LiteSpeed Cache version: 7.9.5</li>
+
+
+
+<li>Platform: WordPress with WooCommerce, Elementor and Astra</li>
+
+
+
+<li>Hostinger CDN: Inactive</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Latest LiteSpeed diagnostic report number: ZVVGJZDD</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could you please review the diagnostic report and determine whether the problem is related to QUIC.cloud communication, image processing, callback notifications, WordPress cron jobs or another server configuration issue?</p>
+
+
+
+<p class="wp-block-paragraph">I would appreciate your assistance in resolving this problem without compromising the existing website configuration or original images.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards,<br />Leon Evans<br />Midway Enterprise<br />The Bahamas</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-run-crawler-with-wp-cli-and-inside-cron/</guid>
+					<title>[LiteSpeed Cache] How to run crawler with wp cli, and inside cron ?</title>
+					<link>https://wordpress.org/support/topic/how-to-run-crawler-with-wp-cli-and-inside-cron/</link>
+					<pubDate>Tue, 22 Dec 2026 14:57:56 +0000</pubDate>
+					<dc:creator>joy0114</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p>Hi,</p>
+<p>I&#8217;m desperately trying to run the 8 crawlers on my site using a cron job.<br />
+And I can&#8217;t seem to get it to work&#8230;</p>
+<p>First of all, I&#8217;d like to get it to work outside of a cron job, simply by running a WP CLI command, but even that isn&#8217;t working.</p>
+<p><code>wp litespeed-crawler list --path=/home/********/public_html</code><br />
+gives me the list of the 8 crawlers</p>
+<p>But, <code>wp litespeed-crawler run --path=/home/********/public_html</code><br />
+just tell me:<br />
+<code>Success: Start crawling. Current crawler #1 [position] 0 [total] 482</code></p>
+<p>But the crawler isn&#8217;t running.<br />
+There&#8217;s no CPU load, and the pages remain marked as “miss”</p>
+<p>Running this command a second time, 30 seconds later, doesn&#8217;t work any better.</p>
+<p>This is achieved by setting the “Crawler Cron” option to “ON.” I&#8217;m referring to the first setting on the crawler&#8217;s “Settings” page.</p>
+<p>I believe I understand that this must be set to “OFF” if you want to run the crawlers using the cron job (in cPanel).</p>
+<p>But I&#8217;d like it to work without the cron job for now !</p>
+<p>I thought I could get some inspiration from the last post in this thread, but it didn&#8217;t work out&#8230;<br />
+<a href="https://wordpress.org/support/topic/setup-crawler-cron-to-run-only-at-a-specific-time/" rel="ugc">https://wordpress.org/support/topic/setup-crawler-cron-to-run-only-at-a-specific-time/</a></p>
+<p>Do you have any ideas ?</p>
+<p>A follow-up question, if I may:</p>
+<p>Is there a WP CLI command to purge CSS/JS files ? Something similar to <code>litespeed-purge all</code>, but for CSS/JS files generated by LSCWP?</p>
+<p>Thanks in advance.<br />
+Best regards</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-critical-async-css-delay-recaptcha-mobile-lcp-12-3s-desktop-1-4s/</guid>
+					<title>[LiteSpeed Cache] Elementor critical/async CSS, delay reCAPTCHA &#8211; mobile LCP 12.3s, desktop 1.4s</title>
+					<link>https://wordpress.org/support/topic/elementor-critical-async-css-delay-recaptcha-mobile-lcp-12-3s-desktop-1-4s/</link>
+					<pubDate>Mon, 21 Dec 2026 08:19:35 +0000</pubDate>
+					<dc:creator>zoryiancole</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello, I maintain this WordPress site built with Elementor, using LiteSpeed Cache: <a href="https://meyerschimneysweep.com/" rel="nofollow ugc">https://meyerschimneysweep.com/</a> I searched the forum for existing critical CSS/async CSS with Elementor and delaying reCAPTCHA topics and did not find a recent identical thread; this site&#8217;s specifics are below. PageSpeed Insights (Lighthouse 13.8.0) results: Mobile: Performance 63, FCP 2.6s, LCP 12.3s, TBT 40ms, CLS 0. Desktop: Performance 91, FCP 0.5s, LCP 1.4s, TBT 90ms, CLS 0.001. Main diagnostics on mobile: 1. Render-blocking requests: ~1,440ms estimated savings, 261.7 KiB blocking, mostly LiteSpeed combined CSS files plus jquery.min.js. 2. Unused JavaScript ~696 KiB, largest item Google reCAPTCHA (recaptcha__en.js 358.8 KiB) loaded multiple times on the homepage, plus gtag and a reviews widget loader. 3. Unused CSS ~111 KiB, total payload ~7,010 KiB, font-display ~200ms. CLS and TBT are fine, so this looks like resource loading delaying LCP on mobile. Questions: 1. For Elementor sites, what is the recommended LiteSpeed setup for CCSS generation + Load CSS Asynchronously, and which Elementor CSS/JS files should normally be excluded to avoid broken above-the-fold styling? 2. What is the correct way to delay reCAPTCHA until form interaction &#8211; LiteSpeed JS Delay / exclusions, or should this be handled in the form plugin? And what usually causes recaptcha__en.js to load multiple times on one page? 3. Is there a recommended order: CCSS first, then JS delay, then image optimization, retesting after each step? Full report: <a href="https://pagespeed.web.dev/analysis/https-meyerschimneysweep-com/vpco3rxao5uhwyus0u206f?form_factor=mobile" rel="nofollow ugc">https://pagespeed.web.dev/analysis/https-meyerschimneysweep-com/vpco3rxao5uhwyus0u206f?form_factor=mobile</a> Thank you for any guidance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-cache-conflict-with-multi-currency-plugin/</guid>
+					<title>[LiteSpeed Cache] Litespeed cache conflict with multi currency plugin?</title>
+					<link>https://wordpress.org/support/topic/litespeed-cache-conflict-with-multi-currency-plugin/</link>
+					<pubDate>Sat, 19 Dec 2026 11:21:21 +0000</pubDate>
+					<dc:creator>hansnielsen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 8						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I am using a multi currency plugin <a href="https://wordpress.org/plugins/woo-multi-currency/" rel="ugc">https://wordpress.org/plugins/woo-multi-currency/</a> on my Woocommerce store.</p>
+
+
+
+<p class="wp-block-paragraph">It has been working fine together with LiteSpeed cache plugin for years, but recently there are problems.</p>
+
+
+
+<p class="wp-block-paragraph">Currencies are given the exchange rate 1:1 rather than the exchange rate I have added in the plugin.</p>
+
+
+
+<p class="wp-block-paragraph">The currency selector I have added to the top of the shop page freezes and can not be used.</p>
+
+
+
+<p class="wp-block-paragraph">When I clear LiteSpeed cache, the issues go away, but 1-2 days later (when the cache has built up again?), the issues are back.</p>
+
+
+
+<p class="wp-block-paragraph">The multi currency plugin is using Woocommerce session and Ajax override to avoid that the prices/exchange rates are being cached.</p>
+
+
+
+<p class="wp-block-paragraph">Since this has worked as expected until recently, I was wondering if you have made any changes to the LiteSpeed plugin that migt explain the issues?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+
+<p class="wp-block-paragraph">Best regards.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/public-and-private-nonces/</guid>
+					<title>[LiteSpeed Cache] &#8220;public&#8221; and &#8220;private&#8221; nonces</title>
+					<link>https://wordpress.org/support/topic/public-and-private-nonces/</link>
+					<pubDate>Wed, 16 Dec 2026 22:44:49 +0000</pubDate>
+					<dc:creator>joy0114</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p>Hi,</p>
+<p>To get maximum benefit from ESI, I&#8217;m trying to understand the difference between &#8220;private&#8221; and &#8220;public&#8221; nonces (i.e., those without the &#8220;private&#8221; attribute after the nonce name).</p>
+<p>I’ve noticed that a newsletter sign-up form (Hustle plugin) stops working 12 hours after a cache is generated: this results in 403 errors when calling admin-ajax.php</p>
+<p>So I think I need to exclude the nonces created by this plugin from the cache.</p>
+<p>That’s why I’d like to understand the difference between these two types of nonces. Perhaps with some examples of use cases&#8230;</p>
+<p>Thank you for your help.<br />
+Best regards</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/image-optimization-stuck-at-1-quic-cloud-anonymous-connection/</guid>
+					<title>[LiteSpeed Cache] Image Optimization Stuck at 1% – QUIC.cloud Anonymous Connection</title>
+					<link>https://wordpress.org/support/topic/image-optimization-stuck-at-1-quic-cloud-anonymous-connection/</link>
+					<pubDate>Fri, 11 Dec 2026 09:11:10 +0000</pubDate>
+					<dc:creator>jinjingxie</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello LiteSpeed Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing an issue with image optimization on my website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website:</strong> <a href="https://xiebamboo.com/" rel="ugc">https://xiebamboo.com/</a><br /><strong>LiteSpeed Cache Version:</strong> 7.9.5<br /><strong>WordPress Version:</strong> 7.1.5<br /><strong>QUIC.cloud Connection:</strong> Anonymous (Stay Anonymous)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>LiteSpeed Report Number: JEJNXNSH</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Issue:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Image optimization has been stuck at 1% for several days.</p>
+
+
+
+<p class="wp-block-paragraph">The current status shows:</p>
+
+
+
+<ul>
+<li>Images waiting for request: 1 group (3 images)</li>
+
+
+
+<li>Images requested: 1 group (1 image)</li>
+
+
+
+<li>Images pulled: None</li>
+
+
+
+<li>Last pulled: None</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The QUIC.cloud usage information shows that one image optimization request was received and one optimization unit was used. However, no optimized image has been returned to WordPress.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting already performed:</strong></p>
+
+
+
+<ol start="1">
+<li>Confirmed that WebP replacement works correctly on the frontend.</li>
+
+
+
+<li>Confirmed that the server IP is configured in LiteSpeed Cache.</li>
+
+
+
+<li>Checked the Debug Log, but found no relevant image optimization result or callback records.</li>
+
+
+
+<li>Changed Debug Level to Advanced and checked again, without finding new image optimization records.</li>
+
+
+
+<li>Submitted the LiteSpeed environment report.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Could you please check the report and help identify why image optimization is not progressing?</p>
+
+
+
+<p class="wp-block-paragraph">I would prefer to continue using the free QUIC.cloud image optimization service without purchasing a subscription or enabling the CDN.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your help.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/title-quic-cloud-image-optimization-not-enough-parameters-error/</guid>
+					<title>[LiteSpeed Cache] Title: QUIC.cloud Image Optimization – Not enough parameters error</title>
+					<link>https://wordpress.org/support/topic/title-quic-cloud-image-optimization-not-enough-parameters-error/</link>
+					<pubDate>Thu, 10 Dec 2026 07:41:11 +0000</pubDate>
+					<dc:creator>trifaceinternational</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph"><strong>Title: QUIC.cloud Image Optimization – Not enough parameters error</strong><br /><br />Hello,<br /><br />We are experiencing an issue with LiteSpeed Cache image optimization on our website.<br /><br />Website: <em>[ redundant link deleted ]</em><br />LiteSpeed Cache version: 7.9<br />Report number: VTXQVHGE<br /><br />Image optimization is stuck at 2%, and every new optimization request returns the following error:<br /><br />Failed to communicate with QUIC.cloud server: Not enough parameters.<br /><br />Server: <code>https://node117.quic.cloud</code><br />Service: img_optm<br /><br />QUIC.cloud integration is enabled, and both Page Optimization and Image Optimization services are enabled.<br /><br />We have already attempted to redetect the cloud nodes, but the same error persists.<br /><br />Please investigate the diagnostic report and advise how to resolve this issue without resetting existing optimization data or affecting our current cache configuration.<br /><br />Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/mobile-requests-return-no-cache-while-desktop-is-cacheable-on-nexcess/</guid>
+					<title>[LiteSpeed Cache] Mobile requests return no-cache while desktop is cacheable on Nexcess</title>
+					<link>https://wordpress.org/support/topic/mobile-requests-return-no-cache-while-desktop-is-cacheable-on-nexcess/</link>
+					<pubDate>Wed, 09 Dec 2026 20:03:19 +0000</pubDate>
+					<dc:creator>stoneline</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi LiteSpeed Support, we are troubleshooting mobile page caching on Nexcess Managed WordPress. Cache Mobile is enabled and the default mobile User-Agent list is unchanged.</p>
+
+
+
+<p class="wp-block-paragraph">Nexcess reproduced the issue with two consecutive cookie-free GET requests to the homepage using an iPhone Safari User-Agent containing Mobile. Both responses returned X-LiteSpeed-Cache-Control: no-cache and Cache-Control: no-cache, no-store, must-revalidate, max-age=0. Desktop requests to the same URL returned X-LiteSpeed-Cache-Control: public,max-age=604800. We observed the same difference on Contact Us and Natural Stone Pavers. Nexcess reported that X-Cache-NxAccel: BYPASS is expected for homepage HTML on this plan. We do not have a confirmed LiteSpeed cache HIT header for either device.</p>
+
+
+
+<p class="wp-block-paragraph">What is the recommended way to trace why the mobile requests are marked no-cache? How can we verify whether the ismobile rule is applied and whether this hosting setup supports separate mobile HTML cache variants? Please let us know which plugin report or debug log would help. Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/esi-nonce-pattern-woocommerce_-also-matches-other-plugins-nonces/</guid>
+					<title>[LiteSpeed Cache] ESI nonce pattern woocommerce_* also matches other plugins&#8217; nonces</title>
+					<link>https://wordpress.org/support/topic/esi-nonce-pattern-woocommerce_-also-matches-other-plugins-nonces/</link>
+					<pubDate>Wed, 09 Dec 2026 12:59:28 +0000</pubDate>
+					<dc:creator>ventio</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi, since 7.9.2 the built-in list data/esi.nonces.txt contains <code>woocommerce-* private</code> and <code>woocommerce_* private</code>.</p>
+
+
+
+<p class="wp-block-paragraph">In ESI::is_nonce_action() wildcard patterns are checked with <code>preg_match('#' . $k . '#iU', $action)</code> without anchors, so <code>woocommerce_.*</code> matches anywhere in the action name, not only at the beginning.</p>
+
+
+
+<p class="wp-block-paragraph">Result: nonces of other plugins that merely contain &#8220;woocommerce_&#8221; are turned into ESI blocks. Cost Calculator Builder prints <code>window.ccb_nonces</code> in wp_head on every page, and one of its 12 actions is <code>ccb_woocommerce_payment</code>. So every page gets an ESI nonce block for it (for guests once the guest vary cookie is set), although this nonce is not related to WooCommerce and the plugin never asked for ESI. Since that ESI block has the same URL on every page, any problem with this single block affects all guest pages at once.</p>
+
+
+
+<p class="wp-block-paragraph">Expected: the WooCommerce patterns should only match WooCommerce&#8217;s own actions, i.e. names starting with &#8220;woocommerce_&#8221; or &#8220;woocommerce-&#8220;.</p>
+
+
+
+<p class="wp-block-paragraph">Suggested fix: anchor the start of wildcard patterns, e.g. <code>preg_match('#^' . $k . '#iU', $action)</code> (or let Utility::wildcard2regex() return an anchored regex). It would also help to have a way to exclude a single action from the built-in list. Today the only option is removing the whole pattern via the litespeed_esi_nonces filter.</p>
+
+
+
+<p class="wp-block-paragraph">Our workaround: for guests we print that one CCB nonce with wp_create_nonce_litespeed_esi(), so it stays a normal inline value.</p>
+
+
+
+<p class="wp-block-paragraph">Environment: LiteSpeed Cache 7.9.4, WordPress 7.1.5, WooCommerce 11.3.1, Cost Calculator Builder 4.0.21 / PRO 4.0.7, ESI on, Guest Mode on.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/permanently-exclude-specific-images-from-authentic-image-optimization/</guid>
+					<title>[LiteSpeed Cache] Permanently Exclude Specific Images From Authentic Image Optimization</title>
+					<link>https://wordpress.org/support/topic/permanently-exclude-specific-images-from-authentic-image-optimization/</link>
+					<pubDate>Sun, 06 Dec 2026 09:14:11 +0000</pubDate>
+					<dc:creator>amsonsstudios</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">How can I permanently exclude specific Branding images from automatic image compression and WebP conversion in LiteSpeed Cache v7.9.4 while automatically optimizing all other existing and future images </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/security-hardening-disable-htaccess-dashboard-viewer/</guid>
+					<title>[LiteSpeed Cache] Security Hardening – Disable .htaccess Dashboard Viewer</title>
+					<link>https://wordpress.org/support/topic/security-hardening-disable-htaccess-dashboard-viewer/</link>
+					<pubDate>Fri, 04 Dec 2026 20:56:47 +0000</pubDate>
+					<dc:creator>pineapplepalm</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi LSC team,</p>
+
+
+
+<p class="wp-block-paragraph">We are looking to remove unnecessary exposure of server configuration files within the WordPress administration dashboard. Is there an existing wp-config.php constant or PHP filter that completely disables the &#8220;View .htaccess&#8221; tab within LiteSpeed Cache → Toolbox, including preventing its contents from being rendered in the underlying HTML?</p>
+
+
+
+<p class="wp-block-paragraph">We specifically want to retain LiteSpeed Cache&#8217;s ability to read, write and automatically manage its .htaccess rules. We only want to disable dashboard visibility of the file.</p>
+
+
+
+<p class="wp-block-paragraph">If this is not currently supported, could you consider introducing a configuration-level constant, such as:</p>
+
+
+
+<p class="wp-block-paragraph"><code>define( 'LITESPEED_DISABLE_HTACCESS_VIEWER', true );</code></p>
+
+
+
+<p class="wp-block-paragraph">This would be useful for security-conscious installations seeking to reduce server configuration exposure in the event of administrator account compromise.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-cache-7-9-4-wp_cache_incr-discards-expiration-with-redis-object-ca/</guid>
+					<title>[LiteSpeed Cache] LiteSpeed Cache 7.9.4 – wp_cache_incr() discards expiration with Redis object ca</title>
+					<link>https://wordpress.org/support/topic/litespeed-cache-7-9-4-wp_cache_incr-discards-expiration-with-redis-object-ca/</link>
+					<pubDate>Thu, 03 Dec 2026 19:25:50 +0000</pubDate>
+					<dc:creator>brad100</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 9						</p>
+						<p class="wp-block-paragraph"><strong>Bug Report: Redis Object Cache Counter Expiration Not Preserved</strong></p>
+
+
+
+<p class="wp-block-paragraph">We have identified an apparent defect in LiteSpeed Cache 7.9.4 involving the expiration of object cache counters when using Redis.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment</strong></p>
+
+
+
+<ul>
+<li>LiteSpeed Cache: 7.9.4</li>
+
+
+
+<li>Object Cache Method: Redis</li>
+
+
+
+<li>Redis Host: 127.0.0.1</li>
+
+
+
+<li>Redis Port: 6379</li>
+
+
+
+<li>Persistent Connection: Enabled</li>
+
+
+
+<li>Affected third-party plugin: User IP and Location 5.0.0</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Original Problem</strong></p>
+
+
+
+<p class="wp-block-paragraph">After enabling Redis object caching on our production website, geolocation initially worked correctly but subsequently stopped working. Disabling LiteSpeed object caching immediately restored geolocation functionality.</p>
+
+
+
+<p class="wp-block-paragraph">We investigated the issue on our staging website using a separate Redis database and reproduced the apparent underlying defect independently of the affected third-party plugin.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Steps to Reproduce</strong></p>
+
+
+
+<ol start="1">
+<li>Enable Redis object caching in LiteSpeed Cache.</li>
+
+
+
+<li>Confirm that WordPress reports an active external object cache.</li>
+
+
+
+<li>Run the following WP-CLI command:</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><code>wp eval 'wp_cache_set("aca_expiration_test", 0, "user_ip_location", 60); var_dump(wp_cache_incr("aca_expiration_test", 1, "user_ip_location"));'</code></p>
+
+
+
+<p class="wp-block-paragraph">Result: <code>int(1)</code></p>
+
+
+
+<ol start="4">
+<li>Wait more than 70 seconds.</li>
+
+
+
+<li>Run the following command:</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><code>wp eval 'var_dump(wp_cache_get("aca_expiration_test", "user_ip_location"));'</code></p>
+
+
+
+<p class="wp-block-paragraph">Expected result: <code>bool(false)</code></p>
+
+
+
+<p class="wp-block-paragraph">Actual result: <code>int(1)</code></p>
+
+
+
+<p class="wp-block-paragraph">The counter remains available beyond its specified expiration.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Source Code Analysis</strong></p>
+
+
+
+<p class="wp-block-paragraph">We inspected the following file:</p>
+
+
+
+<p class="wp-block-paragraph"><code>wp-content/plugins/litespeed-cache/src/object-cache-wp.cls.php</code></p>
+
+
+
+<p class="wp-block-paragraph">The <code>incr_desr()</code> function retrieves the cached value, increments or decrements it, and writes it back using:</p>
+
+
+
+<p class="wp-block-paragraph"><code>$this-&gt;set( $key, $cache_val, $group );</code></p>
+
+
+
+<p class="wp-block-paragraph">However, the <code>set()</code> function defined at line 391 has an expiration parameter that defaults to zero:</p>
+
+
+
+<p class="wp-block-paragraph"><code>public function set( $key, $data, $group = 'default', $expire = 0 )</code></p>
+
+
+
+<p class="wp-block-paragraph">The original expiration appears to be discarded when the counter is rewritten.</p>
+
+
+
+<p class="wp-block-paragraph">Additionally, the increment operation appears to use separate read and write operations rather than an atomic backend increment.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Impact</strong></p>
+
+
+
+<p class="wp-block-paragraph">The User IP and Location plugin uses an object cache counter to enforce a maximum of 35 external geolocation API requests within a 60-second window.</p>
+
+
+
+<p class="wp-block-paragraph">If the counter does not expire, it can continue accumulating requests until the rate limit is exceeded, preventing subsequent geolocation lookups.</p>
+
+
+
+<p class="wp-block-paragraph">This appears consistent with the behavior we experienced on our production website, although we did not capture the production counter at the time of failure.</p>
+
+
+
+<p class="wp-block-paragraph">Other WordPress plugins relying on expiring object cache counters may also be affected.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Requested Resolution</strong></p>
+
+
+
+<p class="wp-block-paragraph">Please investigate whether the <code>wp_cache_incr()</code> and <code>wp_cache_decr()</code> implementations preserve the original expiration of existing Redis cache entries and whether these operations can be made atomic.</p>
+
+
+
+<p class="wp-block-paragraph">We have temporarily disabled persistent object caching on our production website but have retained it on staging for further testing.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+
+
+
+<p class="wp-block-paragraph">Last Report Number: <strong>ERTJSEJZ</strong></p>
+
+
+
+<p class="wp-block-paragraph">Last Report Date: <strong>12/03/2026 19:24:28</strong></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/css-combine-enabled-but-css-files-still-load-separately-render-blocking/</guid>
+					<title>[LiteSpeed Cache] CSS Combine enabled but CSS files still load separately (render-blocking)</title>
+					<link>https://wordpress.org/support/topic/css-combine-enabled-but-css-files-still-load-separately-render-blocking/</link>
+					<pubDate>Thu, 03 Dec 2026 07:55:42 +0000</pubDate>
+					<dc:creator>maddk</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 8						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">On <a href="https://hireboattenerife.com/" rel="nofollow ugc">https://hireboattenerife.com/</a> CSS Combine does not seem to take effect. PageSpeed Insights (mobile) still shows around 30 separate render-blocking CSS files (Elementor widget CSS, Font Awesome, theme style.css, WooCommerce CSS, etc.), with estimated savings of 2,370 ms. The LCP element is the hero container, and almost all LCP time is &#8220;Element render delay&#8221; (~1,160 ms).</p>
+
+
+
+<p class="wp-block-paragraph">Current settings:</p>
+
+
+
+<ul>
+<li>CSS Minify: ON</li>
+
+
+
+<li>CSS Combine: ON</li>
+
+
+
+<li>CSS Combine External and Inline: ON</li>
+
+
+
+<li>Load CSS Asynchronously: ON</li>
+
+
+
+<li>CCSS Per URL: ON</li>
+
+
+
+<li>Generate UCSS: ON, UCSS Inline: OFF</li>
+
+
+
+<li>HTML Minify: ON</li>
+
+
+
+<li>Guest Mode: ON</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The page footer shows:</p>
+
+
+
+<p class="wp-block-paragraph">The cache works (X-LiteSpeed-Cache: hit) and QUIC.cloud is linked (credits sync OK, CCSS requests are being processed after Force cron). However, in the browser and in PageSpeed the original CSS files are still loaded one by one instead of /wp-content/litespeed/css/ combined files. I have done Purge All several times.</p>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>LiteSpeed Cache 7.9.4</li>
+
+
+
+<li>Server: nginx reverse proxy in front of LiteSpeed (shared hosting)</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Report number: VVOLTUEW</p>
+
+
+
+<p class="wp-block-paragraph">Could you please advise why the combined CSS is not being served, and whether the nginx proxy, Guest Mode, or the currency vary could be preventing it?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Screenshots:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://ibb.co/TDLBNRNL" rel="nofollow ugc">https://ibb.co/TDLBNRNL</a><br /><a href="https://ibb.co/HTT7BqVx" rel="nofollow ugc">https://ibb.co/HTT7BqVx</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/activate-quic-cloud-services-connection-failed/</guid>
+					<title>[LiteSpeed Cache] Activate QUIC.cloud services &#8211; Connection failed</title>
+					<link>https://wordpress.org/support/topic/activate-quic-cloud-services-connection-failed/</link>
+					<pubDate>Tue, 01 Dec 2026 07:44:48 +0000</pubDate>
+					<dc:creator>maddk</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 12						</p>
+						<p class="wp-block-paragraph">I’m trying to activate QUIC.cloud services, but it says &#8220;Connection failed.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://ibb.co/ymVC9cRk" rel="ugc">https://ibb.co/ymVC9cRk</a><br /><a href="https://ibb.co/v6m6Ng72" rel="ugc">https://ibb.co/v6m6Ng72</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/error-invalid-link-from-wp/</guid>
+					<title>[LiteSpeed Cache] Error: Invalid link from WP</title>
+					<link>https://wordpress.org/support/topic/error-invalid-link-from-wp/</link>
+					<pubDate>Thu, 26 Nov 2026 15:55:23 +0000</pubDate>
+					<dc:creator>Saxman</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>hi,</p>
+<p>link &#8220;Go to QUIC.cloud dashboard&#8221; leads to</p>
+<blockquote><p>Invalid link from WP. Cannot find site <a href="https://www.mywebsite.com/wp" rel="nofollow ugc">https://www.mywebsite.com/wp</a>. Please disconnect from QUIC.cloud and try again: LiteSpeed Cache plugin &gt; General &gt; Online Services &gt; Disconnect from QUIC.cloud.
+</p></blockquote>
+<p>in General tab all seems to be fine</p>
+<blockquote><p>QUIC.cloud Integration Enabled</p>
+<p>Your site is connected and ready to use QUIC.cloud Online Services. Go to QUIC.cloud dashboard</p>
+<p>    Page Optimization<br />
+    Image Optimization<br />
+    CDN &#8211; Disabled`</p></blockquote>
+<p>Should I disconnect from QUIC.cloud and reconnect again ?</p>
+
+
+<ul id="bbp-topic-revision-log-19083053" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19083053-item-19083054" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19083053-item-19083057" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/7-9-x-buffer-finalize-adds-0-45s-per-html_replace-call-on-large-pages/</guid>
+					<title>[LiteSpeed Cache] 7.9.x: buffer finalize adds ~0.45s per html_replace call on large pages</title>
+					<link>https://wordpress.org/support/topic/7-9-x-buffer-finalize-adds-0-45s-per-html_replace-call-on-large-pages/</link>
+					<pubDate>Wed, 25 Nov 2026 22:02:53 +0000</pubDate>
+					<dc:creator>tjldesigns</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 7						</p>
+						<p>Environment: LiteSpeed Cache 7.9.3 on LiteSpeed Enterprise (shared hosting, CloudLinux), PHP 8.2.36 (LSAPI), pcre.jit = 0, pcre.backtrack_limit = 1000000. WooCommerce site, Guest Mode on. Page HTML is 450-730KB.</p>
+<p>Problem: on every uncached page build, the litespeed_buffer_finalize stage takes about 1.4 seconds for a logged-in admin and about 3.3 seconds for a guest, on top of the page build itself (about 1 second).</p>
+<p>What we measured, timing each litespeed_buffer_finalize callback:<br />
+&#8211; GUI::finalize: about 450ms<br />
+&#8211; Optimize::finalize: about 900ms, as two blocks of about 450ms<br />
+&#8211; Media::finalize and Localization::finalize: 0ms<br />
+&#8211; The debug log for a guest request shows the same ~450ms unit about seven times.</p>
+<p>The time is all CPU and scales linearly with pcre.backtrack_limit: about 59ms / 125ms at 100,000, 450ms / 900ms at 1,000,000 and 4.7s / 9.5s at 10,000,000. preg_last_error() reports no error after either callback, and the output is the same size in each case.</p>
+<p>Cause as far as we can see: in 7.8.1, GUI::_enqueue_guest_docref_js used preg_replace(&#8216;/&lt;head&gt;/&#8217;, &#8230;). In 7.9.3 it calls Utility::html_replace, which walks the whole document through Utility::html_tokens, so each html_replace / insert_before_last_tag call re-tokenises the full page. The 7.9.2 changelog entry &#8220;Protected HTML boundaries during resource rewriting, insertion and minification&#8221; looks like where this came in.</p>
+<p>Comparison on the same site, same pages and settings:<br />
+&#8211; 7.9.3: 1,350-1,450ms in litespeed_buffer_finalize<br />
+&#8211; Build installed from Toolbox &gt; Beta Test &gt; 7.8.1 (it reports itself as 7.9-a1): 5-13ms<br />
+&#8211; Back on 7.9.3: 1,360-1,630ms</p>
+<p>Turning individual optimisation settings off (JS defer, WebP replacement, CSS/HTML minify) made no difference to the time.</p>
+<p>Questions:<br />
+1. Is this a known issue in 7.9.x?<br />
+2. Could the tokeniser run once per request, or stop early when a limited replacement has been made?<br />
+3. Is pcre.jit = 1 effectively required for this routine to perform well? Our host has it off and we have asked them about it.<br />
+4. Is there a constant or filter to fall back to the previous behaviour for the Guest Mode script insertions?</p>
+<p>We have not rolled back because of the security hardening in 7.9.1 and 7.9.2. Happy to provide a report number or debug log.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/inconsistent-crawler-behaviour-after-purge-all-multiple-manual-runs-required/</guid>
+					<title>[LiteSpeed Cache] Inconsistent crawler behaviour after Purge All &#8211; multiple manual runs required</title>
+					<link>https://wordpress.org/support/topic/inconsistent-crawler-behaviour-after-purge-all-multiple-manual-runs-required/</link>
+					<pubDate>Wed, 25 Nov 2026 12:03:19 +0000</pubDate>
+					<dc:creator>cloudres</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Hello, I&#8217;d like to clarify how the LiteSpeed Cache Crawler (v7.9.4) is supposed to behave after a Purge All.</p>
+<p>After updating some WordPress plugins, I purged the entire cache and manually started the crawler, as I wanted to repopulate the cache immediately rather than wait for the next scheduled execution.</p>
+<p>However, the first manual run stopped almost immediately with stopped_reset as the termination reason.</p>
+<p>I then started the crawler manually again. This time, I could see the crawling process progressing correctly. However, after completing the scan, all URLs were marked as pending again (grey).</p>
+<p>Ultimately, I had to manually start the crawler four times before all URLs were correctly reported as already cached (green), with end as the termination reason.</p>
+<p>Please note that I did not manually reset the crawler position or change any settings throughout this process. I simply refreshed the page to monitor its progress and manually restarted the crawler when necessary.</p>
+<p>The Server Load Limit is set to 48, while the actual server load observed was significantly lower, so the configured threshold does not appear to have been a limiting factor.</p>
+<p>Is this expected behaviour? Why does the crawler require multiple manual runs after a Purge All instead of completing the entire process in a single execution?</p>
+<p>I would also like to understand whether this behaviour affects scheduled executions, as this could potentially delay the repopulation of the cache during normal website operation.</p>
+<p>Thank you for your help!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-generated-css-js-urls-and-excessive-googlebot-crawling-crawl-budget/</guid>
+					<title>[LiteSpeed Cache] LiteSpeed-Generated CSS/JS URLs and Excessive Googlebot Crawling – Crawl Budget</title>
+					<link>https://wordpress.org/support/topic/litespeed-generated-css-js-urls-and-excessive-googlebot-crawling-crawl-budget/</link>
+					<pubDate>Wed, 25 Nov 2026 08:51:39 +0000</pubDate>
+					<dc:creator>losvincent</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi LiteSpeed Team,</p>
+
+
+
+<p class="wp-block-paragraph">I have noticed a large number of Googlebot crawl requests targeting CSS and JavaScript files generated by LiteSpeed Cache in the Google Search Console Crawl Stats report.</p>
+
+
+
+<p class="wp-block-paragraph">The URLs typically look like this:</p>
+
+
+
+<p class="wp-block-paragraph"><code>/wp-content/litespeed/css/[hash].css?ver=xxxxx</code></p>
+
+
+
+<p class="wp-block-paragraph"><code>/wp-content/litespeed/js/[hash].js?ver=xxxxx</code></p>
+
+
+
+<p class="wp-block-paragraph">Many CSS files have different hashed filenames and version parameters, and multiple resources are crawled within the same minute, all returning HTTP 200 responses.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" alt="" src="https://i0.wp.com/i.postimg.cc/R0QXhyMq/2026-11-25-16-49-50.png?ssl=1"/></figure>
+
+
+
+<p class="wp-block-paragraph">My website has been live for over a month, but currently only the homepage appears in Google&#8217;s site: search results. I have checked the indexing directives, canonical URLs, HTTP response codes, and both cached and uncached page responses on representative internal pages, and found no obvious issues.</p>
+
+
+
+<p class="wp-block-paragraph">I understand that Googlebot needs to fetch CSS and JavaScript resources for page rendering. However, I am concerned about the potential impact of unnecessary resource crawling on the site&#8217;s crawl budget.</p>
+
+
+
+<p class="wp-block-paragraph">I would appreciate clarification on the following:</p>
+
+
+
+<ol start="1">
+<li>Is this crawling behavior normal for resources generated by LiteSpeed Cache?</li>
+
+
+
+<li>Under what circumstances does LiteSpeed regenerate CSS/JS filenames and their <code>?ver=</code> parameters?</li>
+
+
+
+<li>Can cache purges cause resource URLs to change even when the actual CSS/JS content remains unchanged?</li>
+
+
+
+<li>Is there a recommended way to keep generated resource URLs stable when their content has not changed?</li>
+
+
+
+<li>Are there any recommended settings or planned improvements to minimize unnecessary Googlebot crawling of these resources?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">My goal is to reduce unnecessary crawl requests while retaining LiteSpeed Cache&#8217;s existing performance optimization features, rather than disabling CSS/JS optimization or blocking resources through robots.txt.</p>
+
+
+
+<p class="wp-block-paragraph">I have attached a screenshot from Google Search Console for reference.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+
+
+<ul id="bbp-topic-revision-log-19081599" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19081599-item-19081605" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19081599-item-19081606" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/litespeed-duplicate-url-key-on-long-category-pagination/</guid>
+					<title>[LiteSpeed Cache] LiteSpeed duplicate URL key on long category pagination</title>
+					<link>https://wordpress.org/support/topic/litespeed-duplicate-url-key-on-long-category-pagination/</link>
+					<pubDate>Wed, 25 Nov 2026 07:56:41 +0000</pubDate>
+					<dc:creator>oblivyoung</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello LiteSpeed Support,</p>
+
+
+
+<p class="wp-block-paragraph">Could you help investigate this database error from our WordPress error log?</p>
+
+
+
+<p class="wp-block-paragraph">[24-Nov-2026 10:51:01 UTC] WordPress database error: Duplicate entry for key &#8216;url&#8217; while inserting the category /page/2/ URL into wp_litespeed_url. The stack trace ends at LiteSpeed\Data-&gt;save_url.</p>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>LiteSpeed Cache: 7.9.4</li>
+
+
+
+<li>WordPress: 7.1.3 (last verified)</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I checked the public category URL: the base URL is 233 characters, and its /page/2/ URL is 240 characters. They share the same first 191 characters. In the LiteSpeed Cache 7.9.4 package, src/data_structure/url.sql defines url as varchar(500) with UNIQUE KEY url (url(191)). Data::save_url() selects by the full URL, then inserts when it finds no exact match.</p>
+
+
+
+<p class="wp-block-paragraph">Could the prefix-only unique index cause this collision? Please confirm the exact cause and provide the supported fix or migration. Should any existing URL-mapping rows be migrated or cleaned?</p>
+
+
+
+<p class="wp-block-paragraph">A separate log entry at 24-Nov-2026 10:50:39 UTC reports:<br />Cron unschedule event error for hook litespeed_task_health; code could_not_set; “The cron event list could not be saved.”</p>
+
+
+
+<p class="wp-block-paragraph">Please advise whether that cron message is related or should be investigated separately.</p>
+
+
+
+<p class="wp-block-paragraph">We have not manually changed the database, index, or LiteSpeed settings.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/regression-since-7-9-x-pages-cached-with-the-wrong-device-variant-when-the-them/</guid>
+					<title>[LiteSpeed Cache] Regression since 7.9.x: pages cached with the wrong device variant when the them</title>
+					<link>https://wordpress.org/support/topic/regression-since-7-9-x-pages-cached-with-the-wrong-device-variant-when-the-them/</link>
+					<pubDate>Sun, 22 Nov 2026 23:52:33 +0000</pubDate>
+					<dc:creator>youssef2016</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">My site runs WordPress with the LiteSpeed Cache plugin on a LiteSpeed web server. My theme branches part of its output server-side using WordPress&#8217;s standard wp_is_mobile() function (for example, the hero image: a poster image on mobile, a cover image on desktop).</p>
+
+
+
+<p class="wp-block-paragraph">Plugin settings:</p>
+
+
+
+<ul>
+<li>Separate Mobile Cache: ON</li>
+
+
+
+<li>Guest Mode: ON</li>
+
+
+
+<li>All CSS/JS optimization: OFF (including Generate UCSS)</li>
+
+
+
+<li>Mobile Rules: the plugin defaults (Mobile, Android, Silk/, Kindle, BlackBerry, Opera Mini, Opera Mobi) — identical to the token list used by wp_is_mobile()</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Problem: after updating the plugin from 7.7 to 7.9.3, mobile visitors are served the desktop variant of cached pages (e.g. the desktop hero image is delivered to mobile devices). With the exact same settings, version 7.7 served the correct variant to each device.</p>
+
+
+
+<p class="wp-block-paragraph">Things I have already tried:</p>
+
+
+
+<ol>
+<li>Turning Guest Mode OFF on its own did not fix the problem.</li>
+
+
+
+<li>As a test, I temporarily restored the 7.7 implementation of Control::is_mobile() (returning wp_is_mobile()). The wrong-variant serving stopped immediately, but page caching broke: a separate cached copy accumulated per visitor and disk usage grew rapidly. I reverted the patch — I am not asking for support for modified code, I am reporting it because it localizes the change: the behavior difference is triggered by the new mobile-classification / cache-vary logic introduced after 7.7.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">From comparing 7.7 and 7.9.3, the relevant changes seem to be that Control::is_mobile() no longer delegates to wp_is_mobile() when Separate Mobile Cache or Guest Mode is enabled, the new hard no-cache referee in finalize(), and the vary-cookie changes. I also note your 7.9.3 changelog mentions a fix for mobile cache vary detection, which suggests this area is known to be fragile.</p>
+
+
+
+<p class="wp-block-paragraph">My questions:</p>
+
+
+
+<ol>
+<li>Is this a known issue in 7.9.x?</li>
+
+
+
+<li>Is there a supported way to make the plugin&#8217;s mobile classification always match wp_is_mobile(), so a theme that branches on wp_is_mobile() is guaranteed to be cached and served per device correctly?</li>
+
+
+
+<li>Is a fix planned, or is there a recommended configuration for themes that branch on wp_is_mobile()?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Versions: WordPress [fill in], PHP [fill in], LiteSpeed Web Server [fill in], LiteSpeed Cache 7.9.3 (regression confirmed against 7.7 with identical settings).</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/admin-bar-is-cached-with-esi-enabled-even-though-cache-admin-bar-is-off/</guid>
+					<title>[LiteSpeed Cache] Admin bar is cached with ESI enabled even though &#8220;Cache Admin Bar&#8221; is OFF</title>
+					<link>https://wordpress.org/support/topic/admin-bar-is-cached-with-esi-enabled-even-though-cache-admin-bar-is-off/</link>
+					<pubDate>Thu, 19 Nov 2026 08:07:47 +0000</pubDate>
+					<dc:creator>rikovalkonen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 8						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">With ESI enabled, the admin bar appears to be served from cache even though<br />&#8220;Cache Admin Bar&#8221; is set to OFF. The &#8220;Edit Page&#8221; link in the admin bar points<br />to the wrong page.</p>
+
+
+
+<p class="wp-block-paragraph">Environment</p>
+
+
+
+<ul>
+<li>LiteSpeed Cache version: 7.9.3</li>
+
+
+
+<li>WordPress version: 7.1.5</li>
+
+
+
+<li>Theme: Our custom theme</li>
+
+
+
+<li>Report number: <strong>AKYWCRTE</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Settings</p>
+
+
+
+<ul>
+<li>LiteSpeed Cache &gt; ESI &gt; Enable ESI: ON</li>
+
+
+
+<li>LiteSpeed Cache &gt; ESI &gt; Cache Admin Bar: OFF</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Steps to reproduce</p>
+
+
+
+<ol>
+<li>Set Enable ESI = ON and Cache Admin Bar = OFF.</li>
+
+
+
+<li>Log in as an administrator.</li>
+
+
+
+<li>Open a page that is saved as a draft and click Preview.</li>
+
+
+
+<li>On the preview, click &#8220;Edit Page&#8221; in the admin bar.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Expected result<br />&#8220;Edit Page&#8221; opens the editor for the draft page being previewed.</p>
+
+
+
+<p class="wp-block-paragraph">Actual result<br />&#8220;Edit Page&#8221; opens the editor for the front page instead. The admin bar on the<br />preview looks like the one generated for the front page, so the admin bar ESI<br />block seems to be cached and reused across pages despite Cache Admin Bar being<br />OFF.</p>
+
+
+
+<p class="wp-block-paragraph">Additional notes</p>
+
+
+
+<ul>
+<li>[Does the problem go away when Enable ESI is set to OFF? yes]</li>
+
+
+
+<li>[Does Purge All fix it temporarily? no]</li>
+</ul>
+
+
+<ul id="bbp-topic-revision-log-19077009" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19077009-item-19077014" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19077009-item-19077015" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/image-optimization-requests-accepted-but-images-never-pulled/</guid>
+					<title>[LiteSpeed Cache] Image Optimization Requests Accepted but Images Never Pulled</title>
+					<link>https://wordpress.org/support/topic/image-optimization-requests-accepted-but-images-never-pulled/</link>
+					<pubDate>Wed, 18 Nov 2026 21:54:25 +0000</pubDate>
+					<dc:creator>kfharfield1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph"><strong>Subject: Image Optimization Requests Accepted but Images Never Pulled</strong></p>
+
+
+
+<p class="wp-block-paragraph">Hello LiteSpeed Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m experiencing an ongoing image optimization problem with my WordPress website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website:</strong> <a href="https://energeticrenewalnow.com" rel="ugc">https://energeticrenewalnow.com</a><br /><strong>Hosting:</strong> Namecheap shared hosting, LiteSpeed server<br /><strong>LiteSpeed Cache version:</strong> 7.9.3<br /><strong>Service:</strong> QUIC.cloud connected for image optimization, without CDN enabled.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The problem:</strong></p>
+
+
+
+<p class="wp-block-paragraph">QUIC.cloud accepts and processes image optimization requests, but WordPress never retrieves the optimized images.</p>
+
+
+
+<p class="wp-block-paragraph">The Image Optimization Summary consistently shows:</p>
+
+
+
+<ul>
+<li>Images notified to pull: 1 group (1 image)</li>
+
+
+
+<li>Images Pulled: –</li>
+
+
+
+<li>Last Pulled: –</li>
+
+
+
+<li>Total Reduction: 168.83K (at our last check)</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting already completed:</strong></p>
+
+
+
+<ol start="1">
+<li>Created a full WordPress backup.</li>
+
+
+
+<li>Updated LiteSpeed Cache to version 7.9.3.</li>
+
+
+
+<li>Installed WP Crontrol and confirmed that <code>litespeed_task_imgoptm_pull</code> is scheduled every 15 minutes.</li>
+
+
+
+<li>Manually ran that scheduled event without resolving the problem.</li>
+
+
+
+<li>Enabled and examined LiteSpeed debug logging, but found no conclusive explanation.</li>
+
+
+
+<li>Contacted Namecheap technical support.</li>
+
+
+
+<li>Used Clean Up Unfinished Data as recommended by Namecheap.</li>
+
+
+
+<li>Submitted a fresh optimization request, which QUIC.cloud accepted, but the image was still not pulled.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The website itself is functioning normally.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please help determine why the image retrieval process is failing? In particular, could this involve WP-Cron, communication between QUIC.cloud and WordPress, or server permissions?</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;d appreciate guidance on identifying the underlying cause without disabling my theme or making disruptive changes to my live website.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/image-optimization-based-on-the-attribute/</guid>
+					<title>[LiteSpeed Cache] Image optimization based on the attribute</title>
+					<link>https://wordpress.org/support/topic/image-optimization-based-on-the-attribute/</link>
+					<pubDate>Wed, 18 Nov 2026 15:06:25 +0000</pubDate>
+					<dc:creator>joy0114</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Hi,</p>
+<p>On a WooCommerce product page, I noticed that my site was loading JPEG files—in addition to the optimized files (WebP or AVIF)—when I tried to view the product image “in full size.”<br />
+In my case, Photoswipe is handling this.</p>
+<p>A WooCommerce developer told me that this is because the images referenced by the “data-large_image” attribute are JPEGs.<br />
+Indeed, the source code confirms this.</p>
+<p>Here is his explanation:<br />
+<a href="https://wordpress.org/support/topic/webp-or-avif-file-for-product-images/#post-19075897" rel="ugc">Woocommerce forum post</a></p>
+<p>Do you plan to extend the scope of optimized images to include this attribute (data-large_image) ?</p>
+<p>Thank you very much in advance.</p>
+<p>Best regards</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/do-i-need-to-exclude-the-login-page-from-cache-when-using-a-2fa-plugin/</guid>
+					<title>[LiteSpeed Cache] Do I need to exclude the login page from cache when using a 2FA plugin?</title>
+					<link>https://wordpress.org/support/topic/do-i-need-to-exclude-the-login-page-from-cache-when-using-a-2fa-plugin/</link>
+					<pubDate>Wed, 18 Nov 2026 06:17:14 +0000</pubDate>
+					<dc:creator>juanwp22</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hi LiteSpeed team,</p>
+
+
+
+<p class="wp-block-paragraph">I am planning to install a Two-Factor Authentication (2FA) plugin on my WordPress site. I haven&#8217;t decided yet between the official &#8220;Two Factor&#8221; plugin or &#8220;WP 2FA&#8221; (by Melapress).</p>
+
+
+
+<p class="wp-block-paragraph">I also use &#8220;WPS Hide Login&#8221; to change my default login URL, along with &#8220;WPS Limit Login&#8221; and &#8220;MalCare&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph">To avoid any login loops or &#8220;invalid code&#8221; issues caused by caching:</p>
+
+
+
+<ol>
+<li>Do I need to explicitly exclude my custom login URL from LiteSpeed Cache?</li>
+
+
+
+<li>Are there any other specific exclusions (such as cookies, query strings, or Object Cache settings) recommended for 2FA plugins?</li>
+
+
+
+<li>If exclusions are needed, could you please tell me the exact path and settings in the LiteSpeed Cache dashboard where I should add them?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Thank you in advance for your help!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/image-optimization-requests-accepted-but-images-not-pulled/</guid>
+					<title>[LiteSpeed Cache] Image Optimization Requests Accepted but Images Not Pulled</title>
+					<link>https://wordpress.org/support/topic/image-optimization-requests-accepted-but-images-not-pulled/</link>
+					<pubDate>Thu, 12 Nov 2026 20:51:04 +0000</pubDate>
+					<dc:creator>majidemam</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Hello LiteSpeed Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing an issue with image optimization on my WordPress website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website:</strong> <a href="https://techzory.com/" rel="ugc">https://techzory.com/</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Hosting Provider:</strong> Hostinger</p>
+
+
+
+<p class="wp-block-paragraph"><strong>LiteSpeed Cache Version:</strong> 7.9.2</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment Report Number:</strong> WRNKTRZF</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Problem Description</strong></p>
+
+
+
+<p class="wp-block-paragraph">QUIC.cloud integration is enabled, and the Image Optimization service appears to be connected successfully.</p>
+
+
+
+<p class="wp-block-paragraph">When I submit an image optimization request, LiteSpeed displays the following confirmation:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Pushed 1 image to Cloud server, accepted 1 image.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">However, no optimized images are subsequently reported as retrieved.</p>
+
+
+
+<p class="wp-block-paragraph">The Image Optimization Summary continues to show:</p>
+
+
+
+<ul>
+<li>Images Pulled: No results</li>
+
+
+
+<li>Last Pulled: No results</li>
+
+
+
+<li>Total Reduction: No results</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">After several minutes, the Images Requested entry disappears without any visible optimization result.</p>
+
+
+
+<p class="wp-block-paragraph">Additionally, the WordPress Media Library displays dashes (—) for both Orig and WebP optimization information on the images checked.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current Configuration</strong></p>
+
+
+
+<ul>
+<li>QUIC.cloud Integration: Enabled</li>
+
+
+
+<li>Image Optimization: Enabled</li>
+
+
+
+<li>Auto Request Cron: ON</li>
+
+
+
+<li>Optimize Original Images: ON</li>
+
+
+
+<li>Remove Original Backups: OFF</li>
+
+
+
+<li>Next-Gen Image Format: WebP</li>
+
+
+
+<li>WebP/AVIF Extra srcset: ON</li>
+
+
+
+<li>Server IP: Empty</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting Already Performed</strong></p>
+
+
+
+<ol start="1">
+<li>Verified that QUIC.cloud integration is enabled.</li>
+
+
+
+<li>Confirmed the image optimization settings.</li>
+
+
+
+<li>Removed an old unfinished optimization request.</li>
+
+
+
+<li>Submitted a new test optimization request.</li>
+
+
+
+<li>Confirmed that QUIC.cloud accepted the image request.</li>
+
+
+
+<li>Checked the Image Optimization Summary for retrieved results.</li>
+
+
+
+<li>Checked the WordPress Media Library for image optimization status.</li>
+
+
+
+<li>Generated a LiteSpeed environment report.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Request for Assistance</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could you please investigate why image optimization requests are accepted but no optimized images are retrieved?</p>
+
+
+
+<p class="wp-block-paragraph">In particular, could you check whether the issue is related to:</p>
+
+
+
+<ul>
+<li>QUIC.cloud image processing</li>
+
+
+
+<li>Server connectivity or image accessibility</li>
+
+
+
+<li>Callback notifications</li>
+
+
+
+<li>WordPress cron tasks</li>
+
+
+
+<li>Image retrieval or synchronization</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Please advise on the safest way to resolve the issue without losing the original images or their backups.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/mardown-version-served-from-cache-as-regular-version/</guid>
+					<title>[LiteSpeed Cache] Mardown version served from cache as regular version.</title>
+					<link>https://wordpress.org/support/topic/mardown-version-served-from-cache-as-regular-version/</link>
+					<pubDate>Thu, 12 Nov 2026 09:53:37 +0000</pubDate>
+					<dc:creator>Rolf Allard van Hagen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 11						</p>
+						<p class="wp-block-paragraph">Hi, we use SEOPress to allow IAs fetch posts in markdown format. This can be done by appending a get parameter <code>?format=md</code> but also by sending the request header <code>Accept: text/markdown</code></p>
+
+
+
+<p class="wp-block-paragraph">The URL with get parameter will be stored in cache separate from the regular post response, but when an IA has fetched a post with the <code>Accept: text/markdown</code> header, that response gets cached and then served to regular browser visitors as well.</p>
+
+
+
+<p class="wp-block-paragraph">How can this be prevented?</p>
+
+
+
+<p class="wp-block-paragraph">Can I exclude responses to a request with this header from being cached? Or better: can they be separated from regular requests?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

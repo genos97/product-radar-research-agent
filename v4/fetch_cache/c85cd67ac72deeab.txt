@@ -1,0 +1,164 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "open",
+            "source"
+          ],
+          "value": "Bad as they could be back in the day, what would enterprise-wide Y2K remediation projects have looked like with Agile, <em>Jira</em>, Cloud, <em>DevOps</em>, <em>Open</em>-<em>Source</em> packages/dependencies, and today's compliance/risk/audit requirements?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "My fake job in Y2K preparedness"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.nplusonemag.com/issue-48/essays/the-contingency-contingent/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_theodpHN",
+        "story_41409891"
+      ],
+      "comment_text": "Bad as they could be back in the day, what would enterprise-wide Y2K remediation projects have looked like with Agile, Jira, Cloud, DevOps, Open-Source packages&#x2F;dependencies, and today&#x27;s compliance&#x2F;risk&#x2F;audit requirements?",
+      "created_at": "2024-09-01T16:36:08Z",
+      "created_at_i": 1725208568,
+      "objectID": "41418226",
+      "parent_id": 41409891,
+      "story_id": 41409891,
+      "story_title": "My fake job in Y2K preparedness",
+      "story_url": "https://www.nplusonemag.com/issue-48/essays/the-contingency-contingent/",
+      "updated_at": "2024-09-20T17:42:27Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "open",
+            "source"
+          ],
+          "value": "How has no one <em>open</em>-<em>source</em>d a competing product by now? It feels like the universe where Git was never invented and everyone stayed subscribed to Perforce.<p>Are executives just scared of getting fired for moving off of Azure <em>DevOps</em> and <em>Jira</em>? They’re both garbage pieces of software and everyone who uses them knows it."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Atlassian products have been down for 4 days"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://status.atlassian.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jimbob45",
+        "story_30973808"
+      ],
+      "children": [
+        30974052,
+        30974079,
+        30974117,
+        30974217
+      ],
+      "comment_text": "How has no one open-sourced a competing product by now? It feels like the universe where Git was never invented and everyone stayed subscribed to Perforce.<p>Are executives just scared of getting fired for moving off of Azure DevOps and Jira? They’re both garbage pieces of software and everyone who uses them knows it.",
+      "created_at": "2022-04-10T02:33:42Z",
+      "created_at_i": 1649558022,
+      "objectID": "30973989",
+      "parent_id": 30973934,
+      "story_id": 30973808,
+      "story_title": "Atlassian products have been down for 4 days",
+      "story_url": "https://status.atlassian.com",
+      "updated_at": "2024-09-20T10:55:16Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "open",
+            "source"
+          ],
+          "value": "Hands down a solution equivalent to <em>Jira</em>.\nI see so many <em>devops</em> hacking on top of <em>Jira</em>, it would be so much helpful if there was an <em>open</em> <em>source</em>, totally customizable, solution to manage tickets (as complete as <em>Jira</em>)."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Ask HN: Which <em>open</em> <em>source</em> versions of SaaS products would you like to see?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_leathersoft",
+        "story_30299223"
+      ],
+      "children": [
+        30302870
+      ],
+      "comment_text": "Hands down a solution equivalent to Jira.\nI see so many devops hacking on top of Jira, it would be so much helpful if there was an open source, totally customizable, solution to manage tickets (as complete as Jira).",
+      "created_at": "2022-02-11T09:38:43Z",
+      "created_at_i": 1644572323,
+      "objectID": "30299302",
+      "parent_id": 30299223,
+      "story_id": 30299223,
+      "story_title": "Ask HN: Which open source versions of SaaS products would you like to see?",
+      "updated_at": "2024-09-20T10:31:38Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 57,
+  "nbPages": 19,
+  "page": 0,
+  "params": "query=Jira+Devops+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 56,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 39,
+      "roundTrip": 17
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 8,
+          "total": 8
+        },
+        "total": 21
+      },
+      "total": 21
+    },
+    "fetch": {
+      "query": 17,
+      "scanning": 16,
+      "total": 34
+    },
+    "total": 56
+  },
+  "query": "Jira Devops open source",
+  "serverTimeMS": 96
+}

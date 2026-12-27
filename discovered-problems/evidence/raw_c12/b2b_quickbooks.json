@@ -1,0 +1,8 @@
+{
+  "query": "quickbooks",
+  "count": 0,
+  "errors": [
+    "source_diversity_warning: only 0 distinct platforms (); target >=4"
+  ],
+  "results": []
+}

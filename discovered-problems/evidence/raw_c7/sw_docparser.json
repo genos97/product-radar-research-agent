@@ -1,0 +1,43 @@
+{
+  "topic": "Docparser",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Docparser",
+      "date": "2011-01-06",
+      "engagement": 18,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/4619206/parse-xml-in-haskell",
+      "snippet": "Parse XML in Haskell"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Docparser",
+      "date": "2017-02-28",
+      "engagement": 10,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/42502879/connection-reset-by-peer-pymongo",
+      "snippet": "Connection reset by Peer pymongo"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Docparser",
+      "date": "2017-08-24",
+      "engagement": 4,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/45864136/codeception-allure-module-error-doctrine-common-annotations-annotationexceptio",
+      "snippet": "Codeception Allure Module error: [Doctrine\\Common\\Annotations\\AnnotationException] The annotation \"@env\" ... was never imported"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Docparser",
+      "date": "2012-12-23",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/14011054/uncaught-exception-reflectionexception-with-message-cannot-set-readonly-prope",
+      "snippet": "Uncaught exception &#39;ReflectionException&#39; with message &#39;Cannot set readonly property ezcReflectionClass::$class&#39;"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "run_102",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [],
+  "decisions": [
+    {
+      "cand_id": "CAND-101-04",
+      "state": "PARKED",
+      "reason": "Missing: confirmed_money:0<3",
+      "elo": 1500.0,
+      "missing": [
+        "confirmed_money:0<3"
+      ]
+    }
+  ]
+}

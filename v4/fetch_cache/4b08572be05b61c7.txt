@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+QA-Seat-Only+Test+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 35,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 27
+    },
+    "fetch": {
+      "query": 34,
+      "total": 34
+    },
+    "total": 35
+  },
+  "query": "Jira QA-Seat-Only Test pricing OR manual",
+  "serverTimeMS": 36
+}

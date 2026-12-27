@@ -1,0 +1,296 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "First things first: On the landing page, click on the &quot;demo&quot; link below the Hero section to try it without jumping any hoops<p>**<p>I'm a long-time Basecamp user and satisfied with its overall functionality. Of course, there are many things that can be improved but that is not the point of this post.<p>*Background*<p>Basecamp lets users create &quot;Projects&quot;. These projects are isolated workspaces that contain: members, todos, chat, files, message board, and calendar, etc. My issue was with the scattered calendars. Because I (and every other Basecamp user) creates a dedicated project for different scope of work, even if it is for the same client. For example, at any given time, I may have 4 projects for client-X and 3 projects for client-Y.<p>*My pain point*<p>I have experienced that most clients (especially the decision-makers) do not use Basecamp as often as we--the agency folks use it.  They just use it when some reviews <em>or</em> <em>com</em>ments are required <em>or</em> some file access.<p>The clients organize their days in their Google (<em>or</em> Apple <em>or</em> Outlook) Calendar. This creates kind of gaps in their Google Calendar. And we end up following up and feeding the client about upcoming meetings <em>or</em> assignments.<p>*Solution that exists but not helpful*<p>Basecamp already provides an iCal URL emitting from each project's calendar. But it has three issues:\n1. If I want to share a unified view of Project-A, B, C with Client-X, I have to share three separate iCal URLs with them.\n2. The output of the iCal URL is not clean <em>or</em> filterable. \n3. If I share my iCal URL with wrong person, there is no way to regenerated <em>or</em> invalidate it.<p>*My solution*<p>The solution is exactly countering what Basecamp is unable to do at the moment:<p>1. The user can add multiple Basecamp iCal URLs to a feed group and get a single feed URL in Feedhammer<p>2. The feed is cleaned for clarity and meeting links etc.<p>3. All feed URLs generated in Feedhammer can be invalidated anytime. For example: project over? Invalidate it. Outside collaborator left? Invalidate it.<p>4. Filtering: users can filter out meetings, todos, cards events from the iCal data. So the client <em>or</em> the person on receiving end gets only what they need to see<p>Those are main highlights, everything else is add-on.<p>*Architectural choices*<p>- No Basecamp OAuth: I wanted to keep things simple. I didn't want to build something with <em>com</em>plicated read-write API tokens. Just treating the existing iCal URLs felt like the right way to go about<p>- Sinatra: This is the first time I used Sinatra. It was quite interesting and though many things didn't <em>com</em>e as handy as Rails, it was pleasure to work with<p>- No caching: The back-of-envelop math tells me that I don't need caching at this scale. So, each polling request from a calendar goes through Feedhammer and hits Basecamp servers (of course, I have implemented safe rate-limits to protect my server against blacklisting)<p>- <em>Payment</em> Integration: Being in India, Stripe is still invite-only. I found <em>Razorpay</em> documentation full of contradictions and anti-agentic. Landed on Dodo Payments as MoR (Merchant of Record) and <em>payment</em> provider. Excellent choice so far.<p>- Simple VPS hosting with Cloudflare in the front<p>*Feedback and Questions*<p>Give the demo a try and share your feedback <em>or</em> questions. Happy to answer."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: I scratched my own itch by solving a niche Basecamp problem"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "crm"
+          ],
+          "value": "https://feedhammer.<em>com</em>"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_bhagyeshsp",
+        "story_48818239",
+        "show_hn"
+      ],
+      "children": [
+        48818260,
+        48826812
+      ],
+      "created_at": "2026-07-07T14:17:51Z",
+      "created_at_i": 1783433871,
+      "num_comments": 1,
+      "objectID": "48818239",
+      "points": 2,
+      "story_id": 48818239,
+      "story_text": "First things first: On the landing page, click on the &quot;demo&quot; link below the Hero section to try it without jumping any hoops<p>**<p>I&#x27;m a long-time Basecamp user and satisfied with its overall functionality. Of course, there are many things that can be improved but that is not the point of this post.<p>*Background*<p>Basecamp lets users create &quot;Projects&quot;. These projects are isolated workspaces that contain: members, todos, chat, files, message board, and calendar, etc. My issue was with the scattered calendars. Because I (and every other Basecamp user) creates a dedicated project for different scope of work, even if it is for the same client. For example, at any given time, I may have 4 projects for client-X and 3 projects for client-Y.<p>*My pain point*<p>I have experienced that most clients (especially the decision-makers) do not use Basecamp as often as we--the agency folks use it.  They just use it when some reviews or comments are required or some file access.<p>The clients organize their days in their Google (or Apple or Outlook) Calendar. This creates kind of gaps in their Google Calendar. And we end up following up and feeding the client about upcoming meetings or assignments.<p>*Solution that exists but not helpful*<p>Basecamp already provides an iCal URL emitting from each project&#x27;s calendar. But it has three issues:\n1. If I want to share a unified view of Project-A, B, C with Client-X, I have to share three separate iCal URLs with them.\n2. The output of the iCal URL is not clean or filterable. \n3. If I share my iCal URL with wrong person, there is no way to regenerated or invalidate it.<p>*My solution*<p>The solution is exactly countering what Basecamp is unable to do at the moment:<p>1. The user can add multiple Basecamp iCal URLs to a feed group and get a single feed URL in Feedhammer<p>2. The feed is cleaned for clarity and meeting links etc.<p>3. All feed URLs generated in Feedhammer can be invalidated anytime. For example: project over? Invalidate it. Outside collaborator left? Invalidate it.<p>4. Filtering: users can filter out meetings, todos, cards events from the iCal data. So the client or the person on receiving end gets only what they need to see<p>Those are main highlights, everything else is add-on.<p>*Architectural choices*<p>- No Basecamp OAuth: I wanted to keep things simple. I didn&#x27;t want to build something with complicated read-write API tokens. Just treating the existing iCal URLs felt like the right way to go about<p>- Sinatra: This is the first time I used Sinatra. It was quite interesting and though many things didn&#x27;t come as handy as Rails, it was pleasure to work with<p>- No caching: The back-of-envelop math tells me that I don&#x27;t need caching at this scale. So, each polling request from a calendar goes through Feedhammer and hits Basecamp servers (of course, I have implemented safe rate-limits to protect my server against blacklisting)<p>- Payment Integration: Being in India, Stripe is still invite-only. I found Razorpay documentation full of contradictions and anti-agentic. Landed on Dodo Payments as MoR (Merchant of Record) and payment provider. Excellent choice so far.<p>- Simple VPS hosting with Cloudflare in the front<p>*Feedback and Questions*<p>Give the demo a try and share your feedback or questions. Happy to answer.",
+      "title": "Show HN: I scratched my own itch by solving a niche Basecamp problem",
+      "updated_at": "2026-07-08T02:34:55Z",
+      "url": "https://feedhammer.com"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "Hi HN, I built Morning Report because every morning I was losing the first \n30 minutes just checking Sentry, Linear, Gmail, and PostHog separately before \ndoing any real work.<p>It connects to the tools you already use and compiles a single daily \nbriefing, organized into five sections: what broke overnight, what you \ncommitted to, what's performing, what needs you, and what happened in the \nworld. Delivered by email and archived on a dashboard.<p>The part I spent the most time on: instead of a generic AI summary, you set \nyour own &quot;editorial voice&quot; in plain English for how you want your data \nfiltered and prioritized. Something like &quot;only show Sentry errors affecting \n3+ users&quot; <em>or</em> &quot;always lead with revenue.&quot; It actually follows it every \nmorning.<p>Stack: Next.js, Supabase, Inngest for the scheduled collection jobs, Claude \nfor synthesis.<p>28 integrations across mail, dev tools, <em>payments</em>, analytics, <em>CRM</em>, and \ncalendar (Gmail, GitHub, GitLab, Bitbucket, Linear, Jira, Notion, Trello, \nStripe, <em>Razorpay</em>, PostHog, Mixpanel, Sentry, Datadog, HubSpot, and more — a \nfew marked &quot;soon&quot; as I roll them out).<p>Free tier connects 2 tools. Pro is $5/month for everything.<p>Would love feedback, especially on what other integrations would be useful \nand whether the &quot;editorial voice&quot; idea lands <em>or</em> feels like overkill."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Morning Report – daily briefing compiled from Sentry, Linear, Gmail,etc"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://my-morning-report.vercel.app"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_bchhabra2490",
+        "story_48736812",
+        "show_hn"
+      ],
+      "created_at": "2026-06-30T18:10:57Z",
+      "created_at_i": 1782843057,
+      "num_comments": 0,
+      "objectID": "48736812",
+      "points": 3,
+      "story_id": 48736812,
+      "story_text": "Hi HN, I built Morning Report because every morning I was losing the first \n30 minutes just checking Sentry, Linear, Gmail, and PostHog separately before \ndoing any real work.<p>It connects to the tools you already use and compiles a single daily \nbriefing, organized into five sections: what broke overnight, what you \ncommitted to, what&#x27;s performing, what needs you, and what happened in the \nworld. Delivered by email and archived on a dashboard.<p>The part I spent the most time on: instead of a generic AI summary, you set \nyour own &quot;editorial voice&quot; in plain English for how you want your data \nfiltered and prioritized. Something like &quot;only show Sentry errors affecting \n3+ users&quot; or &quot;always lead with revenue.&quot; It actually follows it every \nmorning.<p>Stack: Next.js, Supabase, Inngest for the scheduled collection jobs, Claude \nfor synthesis.<p>28 integrations across mail, dev tools, payments, analytics, CRM, and \ncalendar (Gmail, GitHub, GitLab, Bitbucket, Linear, Jira, Notion, Trello, \nStripe, Razorpay, PostHog, Mixpanel, Sentry, Datadog, HubSpot, and more — a \nfew marked &quot;soon&quot; as I roll them out).<p>Free tier connects 2 tools. Pro is $5&#x2F;month for everything.<p>Would love feedback, especially on what other integrations would be useful \nand whether the &quot;editorial voice&quot; idea lands or feels like overkill.",
+      "title": "Show HN: Morning Report – daily briefing compiled from Sentry, Linear, Gmail,etc",
+      "updated_at": "2026-07-03T00:49:51Z",
+      "url": "https://my-morning-report.vercel.app"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "Hey HN, big update on 3DIMLI (<a href=\"https://3dimli.com\" rel=\"nofollow\">https://3dimli.<em>com</em></a>) – the no-code storefront builder for digital creators.<p>A lot of people think 3DIMLI is just for 3D models because of the name, but it's evolved way beyond that. You can now sell virtually any digital product type: audio, video, courses, podcasts, templates, code, software (with license key verification), links to resources, and more. We're also working on adding games as a product type soon.<p>Every creator gets their own fully branded digital store. Sign up, connect your <em>payment</em> gateway, and start uploading – it's that simple.<p>Here's what makes 3DIMLI different:<p>• Direct payments – connect your own Stripe, PayPal, <em>or</em> <em>Razorpay</em> account. Payments go straight to you. We never touch your money. Zero <em>com</em>mission, no hidden costs.<p>• Full control – your brand, your store, your customers, your revenue.<p>• Rich analytics dashboards – detailed insights into your sales, traffic, and customers.<p>• Quality first – every product is manually reviewed before going live to maintain quality standards on the platform.<p>• Bulk upload – upload multiple products at once.<p>• Available everywhere – Desktop app (Windows, Linux, macOS), Android app, and PWA support.<p>3DIMLI is a SaaS platform currently in Beta v3.1.0, and it's <em>com</em>pletely free to use at present.<p>If you sell digital products of any kind – 3D models, audio packs, video courses, design templates, code snippets, software, ebooks, <em>or</em> even curated resource links – give it a try and let us know what you think.<p>Would love to hear your feedback. What product types would you want to sell? What features are missing? Happy to answer anything."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "crm"
+          ],
+          "value": "Show HN: 3DIMLI – Sell Any Digital Product, Zero <em>Com</em>mission"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_arpit077",
+        "story_47360891",
+        "show_hn"
+      ],
+      "children": [
+        47361820
+      ],
+      "created_at": "2026-03-13T05:06:31Z",
+      "created_at_i": 1773378391,
+      "num_comments": 1,
+      "objectID": "47360891",
+      "points": 1,
+      "story_id": 47360891,
+      "story_text": "Hey HN, big update on 3DIMLI (<a href=\"https:&#x2F;&#x2F;3dimli.com\" rel=\"nofollow\">https:&#x2F;&#x2F;3dimli.com</a>) – the no-code storefront builder for digital creators.<p>A lot of people think 3DIMLI is just for 3D models because of the name, but it&#x27;s evolved way beyond that. You can now sell virtually any digital product type: audio, video, courses, podcasts, templates, code, software (with license key verification), links to resources, and more. We&#x27;re also working on adding games as a product type soon.<p>Every creator gets their own fully branded digital store. Sign up, connect your payment gateway, and start uploading – it&#x27;s that simple.<p>Here&#x27;s what makes 3DIMLI different:<p>• Direct payments – connect your own Stripe, PayPal, or Razorpay account. Payments go straight to you. We never touch your money. Zero commission, no hidden costs.<p>• Full control – your brand, your store, your customers, your revenue.<p>• Rich analytics dashboards – detailed insights into your sales, traffic, and customers.<p>• Quality first – every product is manually reviewed before going live to maintain quality standards on the platform.<p>• Bulk upload – upload multiple products at once.<p>• Available everywhere – Desktop app (Windows, Linux, macOS), Android app, and PWA support.<p>3DIMLI is a SaaS platform currently in Beta v3.1.0, and it&#x27;s completely free to use at present.<p>If you sell digital products of any kind – 3D models, audio packs, video courses, design templates, code snippets, software, ebooks, or even curated resource links – give it a try and let us know what you think.<p>Would love to hear your feedback. What product types would you want to sell? What features are missing? Happy to answer anything.",
+      "title": "Show HN: 3DIMLI – Sell Any Digital Product, Zero Commission",
+      "updated_at": "2026-03-13T08:16:23Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "Hi everyone,<p>I built Whisker because setting up a simple online store shouldn't require WordPress, <em>Com</em>poser, <em>or</em> $39/month SaaS fees. It's a self hosted e-<em>com</em>merce cart in pure PHP + MySQL with no external dependencies.<p>Upload to any shared hosting, run the 6-step web installer, start selling. That's it.<p>What it does: product catalog with variants (Size × Color with individual SKU/price/stock per <em>com</em>bo), 4 <em>payment</em> gateways (<em>Razorpay</em>, Stripe, CCAvenue, crypto), multi-currency, admin dashboard, order management, invoices, customer accounts, SEO engine with JSON-LD product schema, CSV bulk import, support tickets, coupon system.\nSecurity: PDO prepared statements, bcrypt, CSRF, session fingerprinting, webhook signature verification, login rate limiting, upload MIME+extension validation.<p>~130 files, 25 tables, runs on PHP 8.0+ and MySQL 5.7+.<p>Demo: https://whisker.lohit.me<p>GitHub: https://github.<em>com</em>/WhiskerEnt/Whisker-Cart<p>I'd appreciate any feedback on the architecture <em>or</em> security. Happy to discuss technical decisions."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "crm"
+          ],
+          "value": "Whisker – Self hosted e-<em>com</em>merce cart, pure PHP, zero dependencies"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_eLohith",
+        "story_47289325",
+        "ask_hn"
+      ],
+      "children": [
+        47290311,
+        47294777,
+        47298593
+      ],
+      "created_at": "2026-03-07T16:56:22Z",
+      "created_at_i": 1772902582,
+      "num_comments": 3,
+      "objectID": "47289325",
+      "points": 7,
+      "story_id": 47289325,
+      "story_text": "Hi everyone,<p>I built Whisker because setting up a simple online store shouldn&#x27;t require WordPress, Composer, or $39&#x2F;month SaaS fees. It&#x27;s a self hosted e-commerce cart in pure PHP + MySQL with no external dependencies.<p>Upload to any shared hosting, run the 6-step web installer, start selling. That&#x27;s it.<p>What it does: product catalog with variants (Size × Color with individual SKU&#x2F;price&#x2F;stock per combo), 4 payment gateways (Razorpay, Stripe, CCAvenue, crypto), multi-currency, admin dashboard, order management, invoices, customer accounts, SEO engine with JSON-LD product schema, CSV bulk import, support tickets, coupon system.\nSecurity: PDO prepared statements, bcrypt, CSRF, session fingerprinting, webhook signature verification, login rate limiting, upload MIME+extension validation.<p>~130 files, 25 tables, runs on PHP 8.0+ and MySQL 5.7+.<p>Demo: https:&#x2F;&#x2F;whisker.lohit.me<p>GitHub: https:&#x2F;&#x2F;github.com&#x2F;WhiskerEnt&#x2F;Whisker-Cart<p>I&#x27;d appreciate any feedback on the architecture or security. Happy to discuss technical decisions.",
+      "title": "Whisker – Self hosted e-commerce cart, pure PHP, zero dependencies",
+      "updated_at": "2026-03-19T08:42:18Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "Hey HN!<p>I'm exploring an idea for a developer-focused SaaS:\nA unified UAT environment for <em>payment</em> gateways — essentially a sandbox simulator that lets developers integrate payments without creating multiple sandbox accounts <em>or</em> dealing with inconsistent/mock behaviors across gateways.<p>The Problem<p>If you’ve ever integrated payments, you know:<p>Stripe has excellent test tooling<p><em>Razorpay</em> is decent<p>Paytm/PayU/etc vary a lot<p>Many banks don’t have predictable UAT behavior<p>Webhooks arrive differently, some delayed, some flaky<p>Testing disputes/refunds/settlements is nearly impossible<p>For dev teams building <em>com</em>plex flows, they end up writing internal mocks, maintaining them, and still missing edge cases.<p>The Idea (SaaS)<p>A unified <em>Payment</em> Sandbox Simulator that:<p>Mock APIs for multiple gateways<p>Stripe<p><em>Razorpay</em><p>Paytm<p>PayU<p>Cashfree<p>Worldline<p>Visa/Mastercard tokenization mock<p>UPI PSP simulators<p>Simulate real-world scenarios<p>Captures<p>Refunds<p>Partial refunds<p>Chargebacks<p>Disputes<p>Settlement delays<p>Failed payouts<p>KYC verification<p>Randomized webhook delays/skips<p>Network downtime simulation<p>3-D Secure / OTP mock pages<p>UPI timeouts / pending states<p>Hosted dashboards<p>View mock transactions<p>Trigger lifecycle events (manually <em>or</em> timed)<p>Trigger webhooks again<p>Create custom gateway profiles<p>Define “rules” to simulate: failure %, latency, webhook disorder, retries<p>For engineering teams<p>Private UAT environment in one URL<p>No more creating 10 sandbox accounts<p>CI-friendly “headless <em>payment</em>” flows<p>Add Mock PG in local → swap to real PG in staging<p>Automatic contract testing<p>Pricing thought<p>Free Tier → 100 test transactions/mo\n$29/mo → small teams\n$99/mo → startups\n$499/mo → enterprise / white-label<p>Ask to HN<p>Would you use this?\nWhat’s missing?\nWould payments teams trust a 3rd-party simulator?\nWhich gateways <em>or</em> scenarios matter most?<p>Happy to answer questions"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "razorpay",
+            "payment"
+          ],
+          "value": "Show HN: Unified <em>Payment</em> Sandbox – A UAT Env for Stripe/<em>Razorpay</em> Integrations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_g-sudarshan",
+        "story_45930570",
+        "show_hn"
+      ],
+      "created_at": "2025-11-14T19:02:40Z",
+      "created_at_i": 1763146960,
+      "num_comments": 0,
+      "objectID": "45930570",
+      "points": 2,
+      "story_id": 45930570,
+      "story_text": "Hey HN!<p>I&#x27;m exploring an idea for a developer-focused SaaS:\nA unified UAT environment for payment gateways — essentially a sandbox simulator that lets developers integrate payments without creating multiple sandbox accounts or dealing with inconsistent&#x2F;mock behaviors across gateways.<p>The Problem<p>If you’ve ever integrated payments, you know:<p>Stripe has excellent test tooling<p>Razorpay is decent<p>Paytm&#x2F;PayU&#x2F;etc vary a lot<p>Many banks don’t have predictable UAT behavior<p>Webhooks arrive differently, some delayed, some flaky<p>Testing disputes&#x2F;refunds&#x2F;settlements is nearly impossible<p>For dev teams building complex flows, they end up writing internal mocks, maintaining them, and still missing edge cases.<p>The Idea (SaaS)<p>A unified Payment Sandbox Simulator that:<p>Mock APIs for multiple gateways<p>Stripe<p>Razorpay<p>Paytm<p>PayU<p>Cashfree<p>Worldline<p>Visa&#x2F;Mastercard tokenization mock<p>UPI PSP simulators<p>Simulate real-world scenarios<p>Captures<p>Refunds<p>Partial refunds<p>Chargebacks<p>Disputes<p>Settlement delays<p>Failed payouts<p>KYC verification<p>Randomized webhook delays&#x2F;skips<p>Network downtime simulation<p>3-D Secure &#x2F; OTP mock pages<p>UPI timeouts &#x2F; pending states<p>Hosted dashboards<p>View mock transactions<p>Trigger lifecycle events (manually or timed)<p>Trigger webhooks again<p>Create custom gateway profiles<p>Define “rules” to simulate: failure %, latency, webhook disorder, retries<p>For engineering teams<p>Private UAT environment in one URL<p>No more creating 10 sandbox accounts<p>CI-friendly “headless payment” flows<p>Add Mock PG in local → swap to real PG in staging<p>Automatic contract testing<p>Pricing thought<p>Free Tier → 100 test transactions&#x2F;mo\n$29&#x2F;mo → small teams\n$99&#x2F;mo → startups\n$499&#x2F;mo → enterprise &#x2F; white-label<p>Ask to HN<p>Would you use this?\nWhat’s missing?\nWould payments teams trust a 3rd-party simulator?\nWhich gateways or scenarios matter most?<p>Happy to answer questions",
+      "title": "Show HN: Unified Payment Sandbox – A UAT Env for Stripe/Razorpay Integrations",
+      "updated_at": "2026-03-05T22:59:31Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "razorpay",
+            "or",
+            "payment",
+            "or",
+            "crm"
+          ],
+          "value": "Nag here, along with Sujoy and Subin.<p>We have a background in product and engineering for Asia population-scale customer data infrastructure and applications - across Affle (3 Bn+ connected devices for consumer intelligence-based marketing), Truecaller (~400 Mn. MAU) and <em>Razorpay</em> (India's largest <em>payments</em> platform).<p>We built Multiwoven as an open source reverse ETL tool for data activation. After our recent repo launch, Multiwoven started being used by data teams to eliminate the complexity and tediousness of building and maintaining data pipelines to third-party biz/marketing/sales tools.<p>From our early users and discovery conversations, we quickly started seeing users who have a data warehouse use us like a CDP on top of their warehouse. Many of them were customers and prospects of Salesforce (<em>CRM</em> and/<em>or</em> marketing cloud).<p>The simple solution that worked for them -<p>1. Easily works with all their tools (not just Salesforce's ecosystem). We are adding roughly two new Connectors every week, and it's also easy to build <em>or</em> customize for someone's own needs (without going through long and expensive professional services)<p>2. Not being compelled to invest upwards of half a million dollars a year on Salesforce CDP. The Salesforce CDP Starter Pack is at $110K, and doesn't include Segmentation, Audiences and Ad integrations (imagine a CDP without these!)<p>3. Being able to easily self-host the software (that essentially has access to all their warehouse data) and not worry about jumping through Compliance/InfoSec's hoops.<p>Gartner recently naming Salesforce CDP a leader in their first Magic Quadrant for CDPs is certainly surprising. We're not sure that users feel the same way. We recently released a connector to Salesforce <em>CRM</em>, and Salesforce Marketing Cloud is on the way. We are continuing to furiously build and working to meet users' needs.<p>As a young project, we'd love your feedback.\nhttps://github.com/Multiwoven/multiwoven"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Why an open source Salesforce CDP alternative is needed"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_nagstler",
+        "story_39674305",
+        "ask_hn"
+      ],
+      "created_at": "2024-03-11T23:17:42Z",
+      "created_at_i": 1710199062,
+      "num_comments": 0,
+      "objectID": "39674305",
+      "points": 2,
+      "story_id": 39674305,
+      "story_text": "Nag here, along with Sujoy and Subin.<p>We have a background in product and engineering for Asia population-scale customer data infrastructure and applications - across Affle (3 Bn+ connected devices for consumer intelligence-based marketing), Truecaller (~400 Mn. MAU) and Razorpay (India&#x27;s largest payments platform).<p>We built Multiwoven as an open source reverse ETL tool for data activation. After our recent repo launch, Multiwoven started being used by data teams to eliminate the complexity and tediousness of building and maintaining data pipelines to third-party biz&#x2F;marketing&#x2F;sales tools.<p>From our early users and discovery conversations, we quickly started seeing users who have a data warehouse use us like a CDP on top of their warehouse. Many of them were customers and prospects of Salesforce (CRM and&#x2F;or marketing cloud).<p>The simple solution that worked for them -<p>1. Easily works with all their tools (not just Salesforce&#x27;s ecosystem). We are adding roughly two new Connectors every week, and it&#x27;s also easy to build or customize for someone&#x27;s own needs (without going through long and expensive professional services)<p>2. Not being compelled to invest upwards of half a million dollars a year on Salesforce CDP. The Salesforce CDP Starter Pack is at $110K, and doesn&#x27;t include Segmentation, Audiences and Ad integrations (imagine a CDP without these!)<p>3. Being able to easily self-host the software (that essentially has access to all their warehouse data) and not worry about jumping through Compliance&#x2F;InfoSec&#x27;s hoops.<p>Gartner recently naming Salesforce CDP a leader in their first Magic Quadrant for CDPs is certainly surprising. We&#x27;re not sure that users feel the same way. We recently released a connector to Salesforce CRM, and Salesforce Marketing Cloud is on the way. We are continuing to furiously build and working to meet users&#x27; needs.<p>As a young project, we&#x27;d love your feedback.\nhttps:&#x2F;&#x2F;github.com&#x2F;Multiwoven&#x2F;multiwoven",
+      "title": "Why an open source Salesforce CDP alternative is needed",
+      "updated_at": "2024-09-20T16:40:15Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 6,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=razorpay+OR+payment+OR+crm&tags=story&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 26,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 24
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 16,
+      "scanning": 7,
+      "total": 24
+    },
+    "total": 26
+  },
+  "query": "razorpay OR payment OR crm",
+  "serverTimeMS": 28
+}

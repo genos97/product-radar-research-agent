@@ -1,0 +1,20 @@
+{
+  "query": "wholesale",
+  "count": 1,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wholesale",
+      "target_product": "Back In Stock Notifier for WooCommerce | WooCommerce Waitlist Pro (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/when-the-product-is-restocked-an-automatic-in-stock-mail-notifi/",
+      "date": "2026-05-20",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Back In Stock Notifier for WooCommerce | WooCommerce Waitlist Pro] when the product is restocked, an automatic in-stock mail not work (2 stars): Replies: 0 Rating: 2 stars The plugin notification for product subscriptions works when the product is out of stock. However, when the product is restocke"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "topic": "litmus",
+  "checked_at_utc": "2026-12-25T19:57:53Z",
+  "autocomplete": {
+    "litmus alternative": {
+      "suggestions": [
+        "litmus alternatives",
+        "litmus alternatives free",
+        "alternative litmus paper",
+        "litmus putsmail alternative",
+        "litmus test alternative",
+        "litmus email alternatives",
+        "litmus cookie alternative",
+        "litmus paper alternative nyt"
+      ]
+    },
+    "litmus pricing": {
+      "suggestions": [
+        "litmus pricing",
+        "litmus pricing plans",
+        "litmus pricing reddit",
+        "litmus edge pricing",
+        "litmus email pricing",
+        "litmus enterprise pricing",
+        "litmus.io pricing",
+        "litmus api pricing"
+      ]
+    },
+    "best litmus tool": {
+      "suggestions": []
+    },
+    "how to automate litmus": {
+      "suggestions": []
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 394,
+    "prior_12m_hits": 418,
+    "yoy_ratio": 0.94,
+    "direction": "stable",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://www.litmus.com/pricing",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Make your email marketing more effective with Litmus Skip to main content A new look. A bigger vision. Litmus is now part of Validity Engage. Capabilities Capabilities Email Monitoring Email Design Email Building Email Personalization Email Testing Email Deliverability Email Collaboration and Review AI &amp; Emerging Email Technologies Meet Validity Engage The Litmus capabilities you know and love are now part of our AI-powered platform. Learn more What's new from Validity The latest updates to make your email campaigns even more effective. See what's new Integrations Technology Integrations L"
+    },
+    {
+      "url": "https://www.emailonacid.com/pricing/",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Pricing - Email on Acid - The Ultimate Pre-Deployment Email Checklist Search Sinch Email Mailjet Mailgun Help Documentation Login Pricing Solutions Back to main menu Solutions Enterprise Solutions White Label Preview Blog Sinch Email Back to main menu Mailjet Mailgun Help Documentation Login Talk To A Strategist Free Trial Talk To A Strategist Free Trial The Email previews and QA tools you love, now part of our next-generation email QA suite, Mailgun Inspect. Get the full story. Pricing Your best campaign awaits Currency $ USD \u20ac EUR \u00a3 GBP Get started with Email on Acid Contact us to learn more"
+    }
+  ]
+}

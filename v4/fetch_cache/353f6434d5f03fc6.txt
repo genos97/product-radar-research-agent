@@ -1,0 +1,29 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 3,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+Active-Tracker+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 95,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 82,
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 81,
+      "scanning": 12,
+      "total": 94
+    },
+    "total": 95
+  },
+  "query": "Jira Active-Tracker open source",
+  "serverTimeMS": 177
+}

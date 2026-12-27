@@ -1,0 +1,43 @@
+{
+  "topic": "SBOM",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "SBOM alternative OR expensive",
+      "date": "2026-12-14",
+      "engagement": 7,
+      "scope": "issue",
+      "url": "https://github.com/Framstag/NaviVeylin/issues/1356",
+      "snippet": "The shipped SBOM is never read for known vulnerabilities, so a vulnerable dependency reaches main with every gate green - - **Observed** \u2717: `:app:generateSbomMobileDebug` writes a CycloneDX 1.7 SBOM (`app/build/outputs/sbom/mobileDebug/bom.json`, JVM graph + vcpkg native tree + the libosmscout SHA),"
+    },
+    {
+      "source": "github_issues",
+      "query": "SBOM alternative OR expensive",
+      "date": "2026-12-18",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/it-at-m/python-templates/issues/6",
+      "snippet": "Generate SBOM - **Is your feature request related to a problem? Please describe.** There is no automated overview of project dependencies and versions. **Describe the solution you'd like** Generate a CycloneDX SBOM automatically in the CI/CD pipeline **Describe alternatives you've considered** Manua"
+    },
+    {
+      "source": "github_issues",
+      "query": "SBOM alternative OR expensive",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/Julian52575/Big-3-Governed-Template/issues/56",
+      "snippet": "[Feature] SBOM - ### Pre-submit - [x] I searched open and closed issues and this is not a duplicate ### Problem There are no ways to see the entire supply chain of the project. Dependencies are uncertain and it would be tedious to look for every single one. ### Proposed solution A Software Bill Of M"
+    },
+    {
+      "source": "github_issues",
+      "query": "SBOM alternative OR expensive",
+      "date": "2026-11-13",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/TheMorpheus407/european-alternatives/issues/701",
+      "snippet": "New Alternative: OffSeq Threat Radar - ### Name OffSeq Threat Radar ### Description \ud83c\uddec\ud83c\udde7 Vulnerability intelligence: live CVE, CISA KEV, EPSS, public-exploit and malware data with patch prioritisation, SBOM and lockfile scanning (SARIF for CI), alerts, a REST API and an MCP server for AI agents. ### B"
+    }
+  ]
+}

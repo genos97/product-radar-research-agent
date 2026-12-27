@@ -1,0 +1,38 @@
+[
+  {
+    "cand_id": "V7-CAND-402-02",
+    "new_evs": 57,
+    "matched_new": 8,
+    "on_topic_total": 11,
+    "groups": 4,
+    "sources": 2,
+    "money_count": 2,
+    "commercial_money_count": 2,
+    "cluster_purity": 1.0,
+    "memo_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v7\\memos\\V7-CAND-402-02_r1.md"
+  },
+  {
+    "cand_id": "V7-CAND-402-08",
+    "new_evs": 69,
+    "matched_new": 11,
+    "on_topic_total": 18,
+    "groups": 7,
+    "sources": 3,
+    "money_count": 4,
+    "commercial_money_count": 3,
+    "cluster_purity": 1.0,
+    "memo_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v7\\memos\\V7-CAND-402-08_r1.md"
+  },
+  {
+    "cand_id": "V7-CAND-401-04",
+    "new_evs": 36,
+    "matched_new": 0,
+    "on_topic_total": 15,
+    "groups": 6,
+    "sources": 1,
+    "money_count": 0,
+    "commercial_money_count": 0,
+    "cluster_purity": 1.0,
+    "memo_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v7\\memos\\V7-CAND-401-04_r2.md"
+  }
+]

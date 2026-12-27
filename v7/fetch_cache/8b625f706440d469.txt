@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 4,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=India+Smb+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 25,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 75,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 23,
+      "total": 24
+    },
+    "total": 25
+  },
+  "query": "India Smb open source free",
+  "serverTimeMS": 100
+}

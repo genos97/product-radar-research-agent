@@ -1,0 +1,32 @@
+{
+  "query": "woocommerce bookings renewal price fee",
+  "count": 2,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 2 distinct platforms (atlassian_marketplace_paid,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "woocommerce bookings renewal price fee",
+      "target_product": "Resource Capacity Planning, Advanced Roadmaps, Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/1221297/com.planyway?tab=reviews",
+      "date": "2026-02-03",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Have tried getting a hold of the customer service multiple times with no luck. When raising a bug the response was also extremely disappointing. Would not recommend."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce bookings renewal price fee",
+      "target_product": "FOX \u2013 Currency Switcher Professional for WooCommerce (50,000+ installs)",
+      "url": "https://wordpress.org/support/topic/slow-down-site-speed-enormously/",
+      "date": "2026-01-28",
+      "installs_or_engagement": "50,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[FOX - Currency Switcher Professional for WooCommerce] Slow down site speed enormously (1 star): Replies: 1 Rating: 1 star We had been haunted by a site speed issue for our online shop for many years. Many possible causes have been inspected and dealt with but never really resolved the issue. We saw"
+    }
+  ]
+}

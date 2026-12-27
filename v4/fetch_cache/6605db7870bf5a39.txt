@@ -1,0 +1,123 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "ecommerce",
+            "open",
+            "source"
+          ],
+          "value": "Hi HNers,<p>I've developed a low code CMS and <em>Ecommerce</em> SaaS platform (similar to WordPress) that supports 3rd party apps/plugins/templates. To make it easier for developers/freelancers/agencies to create custom apps/plugins/template, I've decided to make the <em>source</em> of the base CMS system available but one thing I'm really concerned is to choose the appropriate license for the software.<p>I think most <em>open</em> <em>source</em> licenses were created before SaaS era so they do not really fit SaaS business model where direct competition to the platform is not preferred. We can see the recent drama between WordPress and <em>WP</em> Engine as an example, another example is Elastic Search and AWS which has led to AWS forking and promoting OpenSearch instead. Cases like these may discourage the founders/developers from contributing more to the software and divide the community into different groups which is something most founders try to avoid. I've explored SaaS friendly licenses such as MongoDB's Server Side Public License or ElasticSearch's Elastic License 2.0 but both licenses are not considered <em>open</em> <em>source</em> license by the OSI standards, moreover they are still ambiguous and may create more confusion to anyone wanting to use the software.<p>I just want other developers to use the software to create custom plugins/apps or make web/mobile apps for their clients, they may even provide hosting for their clients as part of their development service (this is not considered direct competition if the hosting fee is 30% or less of the total charge) but I do not want someone to just take the code and simply provide mass hosting for it (this is direct competition). What license do you guys think it will work for my case? I would prefer to utilize an existing license that is associated with a well-established software project. I am not inclined to use or create a new license, as this would require developers and companies to assess the license before proceeding with its use."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Ask HN: What license a SaaS company should use when <em>open</em>-<em>source</em> their software?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_ciaovietnam",
+        "story_42764741",
+        "ask_hn"
+      ],
+      "children": [
+        42765112,
+        42764915
+      ],
+      "created_at": "2025-01-20T03:37:51Z",
+      "created_at_i": 1737344271,
+      "num_comments": 4,
+      "objectID": "42764741",
+      "points": 1,
+      "story_id": 42764741,
+      "story_text": "Hi HNers,<p>I&#x27;ve developed a low code CMS and Ecommerce SaaS platform (similar to WordPress) that supports 3rd party apps&#x2F;plugins&#x2F;templates. To make it easier for developers&#x2F;freelancers&#x2F;agencies to create custom apps&#x2F;plugins&#x2F;template, I&#x27;ve decided to make the source of the base CMS system available but one thing I&#x27;m really concerned is to choose the appropriate license for the software.<p>I think most open source licenses were created before SaaS era so they do not really fit SaaS business model where direct competition to the platform is not preferred. We can see the recent drama between WordPress and WP Engine as an example, another example is Elastic Search and AWS which has led to AWS forking and promoting OpenSearch instead. Cases like these may discourage the founders&#x2F;developers from contributing more to the software and divide the community into different groups which is something most founders try to avoid. I&#x27;ve explored SaaS friendly licenses such as MongoDB&#x27;s Server Side Public License or ElasticSearch&#x27;s Elastic License 2.0 but both licenses are not considered open source license by the OSI standards, moreover they are still ambiguous and may create more confusion to anyone wanting to use the software.<p>I just want other developers to use the software to create custom plugins&#x2F;apps or make web&#x2F;mobile apps for their clients, they may even provide hosting for their clients as part of their development service (this is not considered direct competition if the hosting fee is 30% or less of the total charge) but I do not want someone to just take the code and simply provide mass hosting for it (this is direct competition). What license do you guys think it will work for my case? I would prefer to utilize an existing license that is associated with a well-established software project. I am not inclined to use or create a new license, as this would require developers and companies to assess the license before proceeding with its use.",
+      "title": "Ask HN: What license a SaaS company should use when open-source their software?",
+      "updated_at": "2025-01-20T05:16:14Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": ""
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "ecommerce",
+            "open",
+            "source"
+          ],
+          "value": "How GitHub has helped an <em>open</em> <em>source</em> <em>WP</em> <em>eCommerce</em> project"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://jigoshop.com/blog/2011/08/24/in-praise-of-github-and-the-benefits-for-jigoshop/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_badgergravling",
+        "story_2920987"
+      ],
+      "created_at": "2011-08-24T15:11:12Z",
+      "created_at_i": 1314198672,
+      "num_comments": 0,
+      "objectID": "2920987",
+      "points": 1,
+      "story_id": 2920987,
+      "story_text": "",
+      "title": "How GitHub has helped an open source WP eCommerce project",
+      "updated_at": "2024-09-19T17:52:41Z",
+      "url": "http://jigoshop.com/blog/2011/08/24/in-praise-of-github-and-the-benefits-for-jigoshop/"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Wp+Ecommerce+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 52,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 133,
+      "roundTrip": 25
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 41,
+      "scanning": 6,
+      "total": 48
+    },
+    "total": 52
+  },
+  "query": "Wp Ecommerce open source",
+  "serverTimeMS": 186
+}

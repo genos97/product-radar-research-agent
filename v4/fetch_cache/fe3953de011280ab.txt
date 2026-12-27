@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "tags": [
+        "ios",
+        "payment-gateway",
+        "payment",
+        "upi"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 76116820,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1687260903,
+      "creation_date": 1682570619,
+      "body": "I have implemented this code for open payment app like GPay, PhonePe, Paytm. I&#39;m able to make open specific application with pre-filled data like merchant code, amount etc and I&#39;m able to make payment as well. but I&#39;m not getting anything like callback, fallback or webhook kind of things.\n\nEdited\nIn my application there are multiple merchants. When customer click on any merchant and make payment, Payment must be go to merchant directly. Not via razorpay, paytm or any third party provider. I can only use UPI payment. No credit, debit, netbanking needed.",
+      "excerpt": "I&#39;m able to make open specific application with pre-filled data like merchant code, amount etc and I&#39;m able to make <span class=\"highlight\">payment</span> as well. but I&#39;m not getting anything like callback, fallback <span class=\"highlight\">or</span> <span class=\"highlight\">webhook</span> kind &hellip; When customer click on any merchant and make <span class=\"highlight\">payment</span>, <span class=\"highlight\">Payment</span> must be go to merchant directly. Not via <span class=\"highlight\">razorpay</span>, paytm <span class=\"highlight\">or</span> any third party provider. I can only use <span class=\"highlight\">UPI</span> <span class=\"highlight\">payment</span>. &hellip; ",
+      "title": "How to get callback or fallback or webhook after payment success / fail or cancel"
+    }
+  ],
+  "has_more": false,
+  "quota_max": 300,
+  "quota_remaining": 132
+}

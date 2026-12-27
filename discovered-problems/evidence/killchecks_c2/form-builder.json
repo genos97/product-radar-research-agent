@@ -1,0 +1,59 @@
+{
+  "topic": "typeform",
+  "checked_at_utc": "2026-12-25T19:58:04Z",
+  "autocomplete": {
+    "typeform alternative": {
+      "suggestions": [
+        "typeform alternatives",
+        "typeform alternative open source",
+        "typeform alternative free",
+        "typeform alternative reddit",
+        "typeform alternative wordpress",
+        "typeform alternative github",
+        "typeform alternative final form",
+        "typeform alternative self hosted"
+      ]
+    },
+    "typeform pricing": {
+      "suggestions": [
+        "typeform pricing",
+        "typeform pricing plans",
+        "typeform pricing free",
+        "typeform pricing page",
+        "typeform pricing tiers",
+        "typeform pricing free plan",
+        "typeform pricing usd",
+        "typeform pricing uk"
+      ]
+    },
+    "best typeform tool": {
+      "suggestions": []
+    },
+    "how to automate typeform": {
+      "suggestions": []
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 92,
+    "prior_12m_hits": 141,
+    "yoy_ratio": 0.65,
+    "direction": "declining",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://www.typeform.com/pricing/",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Plans &amp; Pricing | Typeform Skip to main content Connect Claude, ChatGPT, or any MCP-ready assistant to your Typeform account. Try it now Typeform Icon Platform Platform Platform overview What is Typeform? Typeform AI Your AI know-pilot Typeform MCP New Use Typeform from your AI tools Growth Flow New Automated workflows for GTM teams Research Flow New AI-moderated research studies Contacts &amp; Automations Automated workflows to grow your business Video engagement Interactive video forms Analytics and reporting Answers you can act on Integrations Connect all your apps Tools Form builder Su"
+    },
+    {
+      "url": "https://tally.so/pricing",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Tally Pricing | Free Form Builder with Unlimited Responses Pricing Log in Sign up Create form Build beautiful forms for free Paywalls getting in the way? Not anymore. Tally gives you unlimited forms and submissions, completely free, as long as you stay within our fair usage guidelines . Unlimited forms Unlimited submissions Collect payments Collect signatures Collect file uploads Custom `Thank You` page Self email notifications Redirect on completion Conditional logic &amp; calculations Prevent duplicate submissions Password protect forms Close forms on limit or date Answer piping 45+ language"
+    }
+  ]
+}

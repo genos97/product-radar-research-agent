@@ -1,0 +1,172 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "open",
+            "source"
+          ],
+          "value": "My point is “<em>open</em> <em>source</em>” doesn’t have any meaning in a legal sense. Even the <em>Open</em> <em>Source</em> Initiative is an “initiative”. It’s a word we use to describe a concept that describes specific licenses.<p>What does have legal meaning is copyrights and specific licenses, like MIT, GPL, etc.<p>For example, I could be a bozo and claim any software is <em>open</em> <em>source</em>. The <em>open</em> <em>source</em> initiative (and <em>general</em> public, <em>HN</em>, etc) might not agree and issue a public statement, but I’m not aware that they have any legal remedies unless they have a trademark on the phrase “<em>open</em> <em>source</em>”."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "hn"
+          ],
+          "value": "Ask <em>HN</em>: OSS license that only allows personal use"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_bradgessler",
+        "story_34511752"
+      ],
+      "children": [
+        34514704
+      ],
+      "comment_text": "My point is “open source” doesn’t have any meaning in a legal sense. Even the Open Source Initiative is an “initiative”. It’s a word we use to describe a concept that describes specific licenses.<p>What does have legal meaning is copyrights and specific licenses, like MIT, GPL, etc.<p>For example, I could be a bozo and claim any software is open source. The open source initiative (and general public, HN, etc) might not agree and issue a public statement, but I’m not aware that they have any legal remedies unless they have a trademark on the phrase “open source”.",
+      "created_at": "2023-01-25T03:59:04Z",
+      "created_at_i": 1674619144,
+      "objectID": "34514239",
+      "parent_id": 34513599,
+      "story_id": 34511752,
+      "story_title": "Ask HN: OSS license that only allows personal use",
+      "updated_at": "2024-09-20T13:09:16Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "open",
+            "source"
+          ],
+          "value": "I have recently tried to check around goodreads alterantives and I came face to face with these ISBNs and ASINs and how these are a hot mess. There's really no truly <em>open</em> metadata <em>source</em> that is &quot;enough&quot;. App developers often depend on proprietary sources and sadly those are the ones which are more complete and go their own way for every <em>source</em>. How did you deal with that?<p>I also finally tried &quot;Thinking, fast and slow&quot; recently and realised it was absolutely not for me. Even the audiobook version didn't cut it. I found it completely dry and trite. I am not trying to offend anymoe (esp. with &quot;trite&quot;), and I am aware how storied and awarded the author is – to me it just came across as &quot;yet another self-help kind of book&quot; sadly. But then a clear lack of fiction for a long time in &quot;top all-times&quot; puts into perspective why that book is up at the top. I think the <em>general</em> <em>hn</em> reading-taste is quite different from mine. Also, it's not about what was book about, because I never reached that, it was rather how it was written.<p>Any plans to add some sort of tag/genre to search feature?"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "hn"
+          ],
+          "value": "Show <em>HN</em>: HackerBooks – HackerTube, but for books mentioned on <em>HN</em>"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://hackerbooks.org"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_justauserid",
+        "story_50326821"
+      ],
+      "children": [
+        50337500,
+        50338049
+      ],
+      "comment_text": "I have recently tried to check around goodreads alterantives and I came face to face with these ISBNs and ASINs and how these are a hot mess. There&#x27;s really no truly open metadata source that is &quot;enough&quot;. App developers often depend on proprietary sources and sadly those are the ones which are more complete and go their own way for every source. How did you deal with that?<p>I also finally tried &quot;Thinking, fast and slow&quot; recently and realised it was absolutely not for me. Even the audiobook version didn&#x27;t cut it. I found it completely dry and trite. I am not trying to offend anymoe (esp. with &quot;trite&quot;), and I am aware how storied and awarded the author is – to me it just came across as &quot;yet another self-help kind of book&quot; sadly. But then a clear lack of fiction for a long time in &quot;top all-times&quot; puts into perspective why that book is up at the top. I think the general hn reading-taste is quite different from mine. Also, it&#x27;s not about what was book about, because I never reached that, it was rather how it was written.<p>Any plans to add some sort of tag&#x2F;genre to search feature?",
+      "created_at": "2026-11-02T06:57:08Z",
+      "created_at_i": 1793602628,
+      "objectID": "50333864",
+      "parent_id": 50326821,
+      "story_id": 50326821,
+      "story_title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+      "story_url": "https://hackerbooks.org",
+      "updated_at": "2026-11-04T21:25:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "hn",
+            "open",
+            "source"
+          ],
+          "value": "So instead of adressing the article and provide the potential base for a intelligent debate, you decided to raise the bar by lamenting?<p>My impression in <em>general</em> is that there is rather a very EU friendly view here on <em>HN</em> in <em>general</em>, but <em>HN</em> is critical of everything.<p>So I also say, lot's of nice words, great that they at least start so late with that now, but more concrete steps would be more welcome.<p>&quot;Making public administrations anchor users and contributors to <em>open</em> <em>source</em>, through procurement guidance, <em>open</em>-<em>source</em> friendly tendering, strengthening the <em>Open</em> <em>Source</em> Programme Office and its networks, reusable public digital assets and by embedding openness and sovereignty in digital investment decisions&quot;<p>Because this for example sounds great. But is it very concrete? It sounds like it, but I don't see how it is."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "The EU <em>Open</em> <em>Source</em> Strategy"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "https://digital-strategy.ec.europa.eu/en/policies/<em>open</em>-<em>source</em>-strategy"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_lukan",
+        "story_48442503"
+      ],
+      "comment_text": "So instead of adressing the article and provide the potential base for a intelligent debate, you decided to raise the bar by lamenting?<p>My impression in general is that there is rather a very EU friendly view here on HN in general, but HN is critical of everything.<p>So I also say, lot&#x27;s of nice words, great that they at least start so late with that now, but more concrete steps would be more welcome.<p>&quot;Making public administrations anchor users and contributors to open source, through procurement guidance, open-source friendly tendering, strengthening the Open Source Programme Office and its networks, reusable public digital assets and by embedding openness and sovereignty in digital investment decisions&quot;<p>Because this for example sounds great. But is it very concrete? It sounds like it, but I don&#x27;t see how it is.",
+      "created_at": "2026-06-08T12:14:33Z",
+      "created_at_i": 1780920873,
+      "objectID": "48444349",
+      "parent_id": 48443682,
+      "story_id": 48442503,
+      "story_title": "The EU Open Source Strategy",
+      "story_url": "https://digital-strategy.ec.europa.eu/en/policies/open-source-strategy",
+      "updated_at": "2026-06-08T20:03:22Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 647,
+  "nbPages": 216,
+  "page": 0,
+  "params": "query=General+Hn+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 127,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 72,
+      "roundTrip": 23
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 33,
+      "scanning": 89,
+      "total": 123
+    },
+    "total": 127
+  },
+  "query": "General Hn open source",
+  "serverTimeMS": 200
+}

@@ -1,0 +1,166 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "open",
+            "source"
+          ],
+          "value": "Is this a genuine question? I dont want to be rude but I dont understand how are you asking this?<p>Just in case it is a genuine question:<p>- This is a tool for designing/creating <em>emails</em> - they say in the title of this post &quot;<em>Open</em> <em>source</em> <em>HTML</em> <em>email</em> designer&quot;<p>- Resend is a tool for sending <em>emails</em>: &quot;Deliver transactional and marketing <em>emails</em> at scale&quot; this is from the hero of resend homepage<p>I dont know any of them, just opened the Resend website and read the hero and read the description of the post you are commenting."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "open",
+            "source"
+          ],
+          "value": "Show HN: Sendune – <em>open</em>-<em>source</em> <em>HTML</em> <em>email</em> designer"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_gls2ro",
+        "story_41007403"
+      ],
+      "children": [
+        41071024
+      ],
+      "comment_text": "Is this a genuine question? I dont want to be rude but I dont understand how are you asking this?<p>Just in case it is a genuine question:<p>- This is a tool for designing&#x2F;creating emails - they say in the title of this post &quot;Open source HTML email designer&quot;<p>- Resend is a tool for sending emails: &quot;Deliver transactional and marketing emails at scale&quot; this is from the hero of resend homepage<p>I dont know any of them, just opened the Resend website and read the hero and read the description of the post you are commenting.",
+      "created_at": "2024-07-20T08:18:13Z",
+      "created_at_i": 1721463493,
+      "objectID": "41014967",
+      "parent_id": 41008007,
+      "story_id": 41007403,
+      "story_title": "Show HN: Sendune – open-source HTML email designer",
+      "updated_at": "2024-09-20T17:24:35Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "open",
+            "source"
+          ],
+          "value": "IMAP client for coders? Let me review: not <em>open</em> <em>source</em>, web based, <em>html</em> <em>emails</em>, no PGP support, IMAP client tied to MUA, no mention of keybindings…<p>Nope. Not for coders. Even less for \"hackers\" as the webpage say.<p>And that's just technicalities, but as others already said, \"I obviously can't afford to give my work away for free\"… well, sigh.<p>I'm not saying everyone should use Mutt or read their <em>email</em> in Emacs, but I'm a little sad that this link got so much upvotes."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "IMAP client for coders"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.hajomail.com/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_p4bl0",
+        "story_5166876"
+      ],
+      "children": [
+        5167852
+      ],
+      "comment_text": "IMAP client for coders? Let me review: not open source, web based, html emails, no PGP support, IMAP client tied to MUA, no mention of keybindings…<p>Nope. Not for coders. Even less for \"hackers\" as the webpage say.<p>And that's just technicalities, but as others already said, \"I obviously can't afford to give my work away for free\"… well, sigh.<p>I'm not saying everyone should use Mutt or read their email in Emacs, but I'm a little sad that this link got so much upvotes.",
+      "created_at": "2013-02-04T22:54:19Z",
+      "created_at_i": 1360018459,
+      "objectID": "5167778",
+      "parent_id": 5166876,
+      "story_id": 5166876,
+      "story_title": "IMAP client for coders",
+      "story_url": "http://www.hajomail.com/",
+      "updated_at": "2024-09-19T19:18:47Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "open",
+            "source"
+          ],
+          "value": "WYSIWYG <em>HTML</em> editors are dead, an incredible sad fact.<p>Dreamweaver never advanced after Adobe bought Macromedia (beside UI color changes and minor upgrades), Microsoft killed FrontPage (trident engine) and the successors Web Expression 4, Adobe killed GoLive, Netscape/Mozilla killed Composer incl. their forks Nvu and KompoZer and BlueGriffon. Only SeaMonkey (the former Mozilla/Netscape Suite) still ships with the outdated editor. Microsoft Word 2010 still ships with Frontend 2003 <em>HTML</em> editor code for its &quot;Web&quot; view that produces broken HTML4 output. Outlook 2010+ now also use Word as <em>HTML</em> editor/viewer (based on Frontpage code). So nowadays, there are only two <em>HTML</em> editors with design view left SeaMonkey and Dreamweaver. Dreamweaver comes with an outdated and discontinued Opera 8 based pre HTML5 design-view (Opera browser engine has been discontinued and is nowadays just a Chrome based browser) and SeaMonkey's Composer and their forks Nvu/KompoZer/BlueGriffon haven't been updated for years and Mozilla Thunderbird basically dead too (its <em>HTML</em> <em>email</em> editor uses the same component).<p>ContentEditable HTML5 API (WYSIWYG editor for HTML5) is broken in all browsers too and no one fixes the bugs!! - see the bugs listed there: <a href=\"http://www.quirksmode.org/dom/execCommand.html\" rel=\"nofollow\">http://www.quirksmode.org/dom/execCommand.<em>html</em></a> , <a href=\"http://caniuse.com/#feat=contenteditable\" rel=\"nofollow\">http://caniuse.com/#feat=contenteditable</a> , <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/contentEditable\" rel=\"nofollow\">https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement...</a><p>As ContentEditable is used in many online <em>email</em> services as <em>HTML</em> <em>email</em> editor like GMail (and used GoogleDocs v1) and online rich text editors there is a tiny little hope at least some browser developers fix ContentEditable bugs.<p>Apple has an WYSIWYG editor on top of Webkit, it is used in their word processor &quot;Pages&quot;. The <em>open</em> <em>source</em> community needs an WYSIWYG editor based on webkit/chromium or at least as bug-fixed ContentEditable."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Gone in a Flash: The Race to Save the Internet's Least Favorite Tool"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://motherboard.vice.com/read/gone-in-a-flash-the-race-to-save-the-internets-least-favorite-tool"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_frik",
+        "story_9359106"
+      ],
+      "children": [
+        9360904
+      ],
+      "comment_text": "WYSIWYG HTML editors are dead, an incredible sad fact.<p>Dreamweaver never advanced after Adobe bought Macromedia (beside UI color changes and minor upgrades), Microsoft killed FrontPage (trident engine) and the successors Web Expression 4, Adobe killed GoLive, Netscape&#x2F;Mozilla killed Composer incl. their forks Nvu and KompoZer and BlueGriffon. Only SeaMonkey (the former Mozilla&#x2F;Netscape Suite) still ships with the outdated editor. Microsoft Word 2010 still ships with Frontend 2003 HTML editor code for its &quot;Web&quot; view that produces broken HTML4 output. Outlook 2010+ now also use Word as HTML editor&#x2F;viewer (based on Frontpage code). So nowadays, there are only two HTML editors with design view left SeaMonkey and Dreamweaver. Dreamweaver comes with an outdated and discontinued Opera 8 based pre HTML5 design-view (Opera browser engine has been discontinued and is nowadays just a Chrome based browser) and SeaMonkey&#x27;s Composer and their forks Nvu&#x2F;KompoZer&#x2F;BlueGriffon haven&#x27;t been updated for years and Mozilla Thunderbird basically dead too (its HTML email editor uses the same component).<p>ContentEditable HTML5 API (WYSIWYG editor for HTML5) is broken in all browsers too and no one fixes the bugs!! - see the bugs listed there: <a href=\"http:&#x2F;&#x2F;www.quirksmode.org&#x2F;dom&#x2F;execCommand.html\" rel=\"nofollow\">http:&#x2F;&#x2F;www.quirksmode.org&#x2F;dom&#x2F;execCommand.html</a> , <a href=\"http:&#x2F;&#x2F;caniuse.com&#x2F;#feat=contenteditable\" rel=\"nofollow\">http:&#x2F;&#x2F;caniuse.com&#x2F;#feat=contenteditable</a> , <a href=\"https:&#x2F;&#x2F;developer.mozilla.org&#x2F;en-US&#x2F;docs&#x2F;Web&#x2F;API&#x2F;HTMLElement&#x2F;contentEditable\" rel=\"nofollow\">https:&#x2F;&#x2F;developer.mozilla.org&#x2F;en-US&#x2F;docs&#x2F;Web&#x2F;API&#x2F;HTMLElement...</a><p>As ContentEditable is used in many online email services as HTML email editor like GMail (and used GoogleDocs v1) and online rich text editors there is a tiny little hope at least some browser developers fix ContentEditable bugs.<p>Apple has an WYSIWYG editor on top of Webkit, it is used in their word processor &quot;Pages&quot;. The open source community needs an WYSIWYG editor based on webkit&#x2F;chromium or at least as bug-fixed ContentEditable.",
+      "created_at": "2015-04-11T20:23:06Z",
+      "created_at_i": 1428783786,
+      "objectID": "9360648",
+      "parent_id": 9360217,
+      "points": null,
+      "story_id": 9359106,
+      "story_title": "Gone in a Flash: The Race to Save the Internet's Least Favorite Tool",
+      "story_url": "http://motherboard.vice.com/read/gone-in-a-flash-the-race-to-save-the-internets-least-favorite-tool",
+      "updated_at": "2023-09-07T02:30:18Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1039,
+  "nbPages": 334,
+  "page": 0,
+  "params": "query=Email+Html+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 46,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 13,
+      "scanning": 28,
+      "total": 42
+    },
+    "total": 46
+  },
+  "query": "Email Html open source",
+  "serverTimeMS": 47
+}

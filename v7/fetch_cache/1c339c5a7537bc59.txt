@@ -1,0 +1,284 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "I bought a Strix Halo and two Radeon Pro V620 32GB GPUs before RAMpocalypse. I don't recommend you buy hardware of any sort right now, it's just too expensive for what you get. You can buy tokens from much better models for much less money. Even the best and most expensive models <em>cost</em> less than what you can host yourself. A $200 Claude <em>or</em> <em>OpenAI</em> subscription buys more tokens <em>per month</em> than you could produce from any hardware you could buy from several years of the subscription, and what you'd run on a DGX Spark <em>or</em> a local GPU would be dumb as hell in comparison. Even DeepSeek is better than what you can run at home on any reasonable hardware (the kind you can power with a 120V 15A home power outlet).<p>I wrote up how I run <em>LLMs</em> a few months ago, when prices were lower than now, and my advice then was also &quot;don't&quot;. <a href=\"https://swelljoe.com/post/how-i-run-local-llms/\" rel=\"nofollow\">https://swelljoe.com/post/how-i-run-local-<em>llms</em>/</a><p>I still probably haven't gotten my money's worth out of the hardware I bought, and maybe never will, and I bought at less than half what the stuff goes for now. I get some enjoyment out of the tinkering with the hardware and I'm using them again now that it's cold out and I don't mind pumping heat into my house. But, at today's prices, I wouldn't buy anything."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "llm"
+          ],
+          "value": "Ask HN: What software and hardware are you sing for self hosted <em>LLM</em> rigs?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_SwellJoe",
+        "story_50695664"
+      ],
+      "children": [
+        50698574,
+        50716952
+      ],
+      "comment_text": "I bought a Strix Halo and two Radeon Pro V620 32GB GPUs before RAMpocalypse. I don&#x27;t recommend you buy hardware of any sort right now, it&#x27;s just too expensive for what you get. You can buy tokens from much better models for much less money. Even the best and most expensive models cost less than what you can host yourself. A $200 Claude or OpenAI subscription buys more tokens per month than you could produce from any hardware you could buy from several years of the subscription, and what you&#x27;d run on a DGX Spark or a local GPU would be dumb as hell in comparison. Even DeepSeek is better than what you can run at home on any reasonable hardware (the kind you can power with a 120V 15A home power outlet).<p>I wrote up how I run LLMs a few months ago, when prices were lower than now, and my advice then was also &quot;don&#x27;t&quot;. <a href=\"https:&#x2F;&#x2F;swelljoe.com&#x2F;post&#x2F;how-i-run-local-llms&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;swelljoe.com&#x2F;post&#x2F;how-i-run-local-llms&#x2F;</a><p>I still probably haven&#x27;t gotten my money&#x27;s worth out of the hardware I bought, and maybe never will, and I bought at less than half what the stuff goes for now. I get some enjoyment out of the tinkering with the hardware and I&#x27;m using them again now that it&#x27;s cold out and I don&#x27;t mind pumping heat into my house. But, at today&#x27;s prices, I wouldn&#x27;t buy anything.",
+      "created_at": "2026-11-30T07:37:26Z",
+      "created_at_i": 1796024246,
+      "objectID": "50696839",
+      "parent_id": 50695664,
+      "story_id": 50695664,
+      "story_title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+      "updated_at": "2026-12-01T16:23:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "Profitable on a per token basis is meaningless. Ed Zitron doesn’t argue that it is impossible to offer profitable inference, he argues that the business as it stands today is deeply unprofitable and only getting worse because it <i>isn’t</i> a high-margin inference business.<p>Play out the most likely pessimist’s scenario: <em>LLMs</em> are useful but frontier models are overkill so businesses just use dirt cheap open weight models on their own hardware and/<em>or</em> they rent hardware instead of paying per token. Then what for <em>OpenAI</em> and Anthropic?<p><em>OpenAI</em>’s business collapses if customers are happy with an <em>LLM</em> that <em>costs</em> $0.10 per million tokens even if it only <em>costs</em> <em>OpenAI</em> $0.05 in inference per million tokens. The insane bonkers claim from Garry Tan that in 2 years we will be using 90,000x as many tokens as today is… well, obviously not true.<p>The fixed <em>costs</em> that <em>OpenAI</em> and Anthropic have created need inference demand far beyond what is plausible.<p>edit: and hand waving away the vast losses of companies like <em>OpenAI</em> because of “training” is ridiculous. Anthropic are spending a billion dollars <em>per month</em> to rent additional capacity from xAI for inference, not training. The models don’t need to get better: if there is a case for <em>LLMs</em> to change business forever, GPT 5.4 is just as capable of achieving it as GPT 5.5."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "AI inference is obviously profitable"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.seangoedecke.com/ai-inference-is-obviously-profitable/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_manwithopinions",
+        "story_48780033"
+      ],
+      "comment_text": "Profitable on a per token basis is meaningless. Ed Zitron doesn’t argue that it is impossible to offer profitable inference, he argues that the business as it stands today is deeply unprofitable and only getting worse because it <i>isn’t</i> a high-margin inference business.<p>Play out the most likely pessimist’s scenario: LLMs are useful but frontier models are overkill so businesses just use dirt cheap open weight models on their own hardware and&#x2F;or they rent hardware instead of paying per token. Then what for OpenAI and Anthropic?<p>OpenAI’s business collapses if customers are happy with an LLM that costs $0.10 per million tokens even if it only costs OpenAI $0.05 in inference per million tokens. The insane bonkers claim from Garry Tan that in 2 years we will be using 90,000x as many tokens as today is… well, obviously not true.<p>The fixed costs that OpenAI and Anthropic have created need inference demand far beyond what is plausible.<p>edit: and hand waving away the vast losses of companies like OpenAI because of “training” is ridiculous. Anthropic are spending a billion dollars per month to rent additional capacity from xAI for inference, not training. The models don’t need to get better: if there is a case for LLMs to change business forever, GPT 5.4 is just as capable of achieving it as GPT 5.5.",
+      "created_at": "2026-07-03T22:15:53Z",
+      "created_at_i": 1783116953,
+      "objectID": "48780649",
+      "parent_id": 48780033,
+      "story_id": 48780033,
+      "story_title": "AI inference is obviously profitable",
+      "story_url": "https://www.seangoedecke.com/ai-inference-is-obviously-profitable/",
+      "updated_at": "2026-07-04T00:50:09Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "Interesting comparison! In inflation adjusted dollars, entirety of the Apollo program <em>cost</em> roughly $325 billion in total (2025 inflation adjusted). That was for 21 launches over 11 years, 11 crewed launches, 6 of which made it to the moon. We can divide that outa couple different ways and get either $17 billion per launch, <em>or</em> $32 billion per year, <em>or</em> if we want to get bigger numbers, $32 billion per crewed launch, <em>or</em> $59 per flight that landed on the moon (Apollo 11,12,14,15,16,17).<p>Let's use either $17 billion per launch <em>or</em> $32 b per year. We could compare each launch to training a whole new model, though <em>OpenAI</em> hasn't released official  numbers of that,\nso any comparison would a bit specious. There are some public guesses so I'll reproduce them here and link to my source, but again, they're guesses. GPT-2 is estimated at costing roughly $100,000 to train. <em>OpenAI</em> did say it <em>cost</em> $257/hour of training, but hasn't said how many hours it took to train, and the assumption is that's just the compute <em>cost</em>, that's not fully loaded (eg researcher salary and office rent and etc not included) [1]. The guess is by Karpathy though, so I'd give it a lot of weight in being directionally accurate.<p>GPT-4 is guessed at costing &quot;more than $100 million&quot; according to sama [2] and each run for a train of something GPT-5 size at $1 billion <em>or</em> more (according to sama)(of which you'd need to make several runs before getting it right, so to speak) [3]. Again though these numbers numbers should include copious amounts of NaCl.<p>That's just for <em>OpenAI</em>, but we can assume the other labs are using roughly as much. It's a bit different than the $400 billion/year that the linked article we're posting on gives, but it's a differently shaped number.<p>If the whole of the Apollo program <em>cost</em> $350 billion (2025 dollars) and we're doing $400 b per <i>year</i>, the comparison is an entire 21 launch Apollo space program in a year, <em>or</em> a single Apollo launch <em>per \nmonth</em>. Which is still insane, mind you.<p>The other stat to look at though, because these are unfathomably large numbers, is the how much Apple invested in China, according to Patrick McGee, author of the book Apple in China. according to his book, Apple invested $275 billion into China over 5 years, <em>or</em> $55 billion/year in workers training and infrastructure building. We're comparing years to months here, but Apple is a singular company in the broader tech industry, and their $275 billion investment arguably paid off. Selling iPhone is a rather more proven area than <em>LLMs</em> though, so there's that.<p>[1] <a href=\"https://x.com/karpathy/status/1811488645175738409?s=46\" rel=\"nofollow\">https://x.com/karpathy/status/1811488645175738409?s=46</a><p>[2] <a href=\"https://en.wikipedia.org/wiki/GPT-4\" rel=\"nofollow\">https://en.wikipedia.org/wiki/GPT-4</a><p>[3] <a href=\"https://fortune.com/2025/02/25/what-happened-gpt-5-openai-orion-pivot-scaling-pre-training-llm-agi-reasoning/\" rel=\"nofollow\">https://fortune.com/2025/02/25/what-happened-gpt-5-<em>openai</em>-<em>or</em>...</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How much revenue is needed to justify the current AI spend?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://pracap.com/an-ai-addendum/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_fragmede",
+        "story_45552565"
+      ],
+      "comment_text": "Interesting comparison! In inflation adjusted dollars, entirety of the Apollo program cost roughly $325 billion in total (2025 inflation adjusted). That was for 21 launches over 11 years, 11 crewed launches, 6 of which made it to the moon. We can divide that outa couple different ways and get either $17 billion per launch, or $32 billion per year, or if we want to get bigger numbers, $32 billion per crewed launch, or $59 per flight that landed on the moon (Apollo 11,12,14,15,16,17).<p>Let&#x27;s use either $17 billion per launch or $32 b per year. We could compare each launch to training a whole new model, though OpenAI hasn&#x27;t released official  numbers of that,\nso any comparison would a bit specious. There are some public guesses so I&#x27;ll reproduce them here and link to my source, but again, they&#x27;re guesses. GPT-2 is estimated at costing roughly $100,000 to train. OpenAI did say it cost $257&#x2F;hour of training, but hasn&#x27;t said how many hours it took to train, and the assumption is that&#x27;s just the compute cost, that&#x27;s not fully loaded (eg researcher salary and office rent and etc not included) [1]. The guess is by Karpathy though, so I&#x27;d give it a lot of weight in being directionally accurate.<p>GPT-4 is guessed at costing &quot;more than $100 million&quot; according to sama [2] and each run for a train of something GPT-5 size at $1 billion or more (according to sama)(of which you&#x27;d need to make several runs before getting it right, so to speak) [3]. Again though these numbers numbers should include copious amounts of NaCl.<p>That&#x27;s just for OpenAI, but we can assume the other labs are using roughly as much. It&#x27;s a bit different than the $400 billion&#x2F;year that the linked article we&#x27;re posting on gives, but it&#x27;s a differently shaped number.<p>If the whole of the Apollo program cost $350 billion (2025 dollars) and we&#x27;re doing $400 b per <i>year</i>, the comparison is an entire 21 launch Apollo space program in a year, or a single Apollo launch per \nmonth. Which is still insane, mind you.<p>The other stat to look at though, because these are unfathomably large numbers, is the how much Apple invested in China, according to Patrick McGee, author of the book Apple in China. according to his book, Apple invested $275 billion into China over 5 years, or $55 billion&#x2F;year in workers training and infrastructure building. We&#x27;re comparing years to months here, but Apple is a singular company in the broader tech industry, and their $275 billion investment arguably paid off. Selling iPhone is a rather more proven area than LLMs though, so there&#x27;s that.<p>[1] <a href=\"https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1811488645175738409?s=46\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;karpathy&#x2F;status&#x2F;1811488645175738409?s=46</a><p>[2] <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;GPT-4\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;GPT-4</a><p>[3] <a href=\"https:&#x2F;&#x2F;fortune.com&#x2F;2025&#x2F;02&#x2F;25&#x2F;what-happened-gpt-5-openai-orion-pivot-scaling-pre-training-llm-agi-reasoning&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fortune.com&#x2F;2025&#x2F;02&#x2F;25&#x2F;what-happened-gpt-5-openai-or...</a>",
+      "created_at": "2025-10-12T00:32:05Z",
+      "created_at_i": 1760229125,
+      "objectID": "45554035",
+      "parent_id": 45553612,
+      "story_id": 45552565,
+      "story_title": "How much revenue is needed to justify the current AI spend?",
+      "story_url": "https://pracap.com/an-ai-addendum/",
+      "updated_at": "2026-03-05T22:50:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "Aren't a lot of the current <em>LLMs</em> and AI technologies heavily subsidized to the point where turning a profit sometime in the next decade <em>or</em> so might actually mean increasing the prices?<p><a href=\"https://techcrunch.com/2024/09/27/openai-might-raise-the-price-of-chatgpt-to-22-by-2025-44-by-2029/\" rel=\"nofollow\">https://techcrunch.com/2024/09/27/<em>openai</em>-might-raise-the-pri...</a><p>&gt; The New York Times, citing internal <em>OpenAI</em> docs, reports that <em>OpenAI</em> is planning to raise the price of individual ChatGPT subscriptions from $20 <em>per month</em> to $22 <em>per month</em> by the end of the year. A steeper increase will come over the next five years; by 2029, <em>OpenAI</em> expects it’ll charge $44 <em>per month</em> for ChatGPT Plus.<p>&gt; The aggressive moves reflect pressure on <em>OpenAI</em> from investors to narrow its losses. While the company’s monthly revenue reached $300 million in August, according to the New York Times, <em>OpenAI</em> expects to lose roughly $5 billion this year. Expenditures like staffing, office rent, and AI training infrastructure are to blame. ChatGPT alone was at one point reportedly <em>cost</em>ing <em>OpenAI</em> $700,000 per day."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Agent.exe, a cross-platform app to let 3.5 Sonnet control your machine"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/corbt/agent.exe"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_KronisLV",
+        "story_41926770"
+      ],
+      "comment_text": "Aren&#x27;t a lot of the current LLMs and AI technologies heavily subsidized to the point where turning a profit sometime in the next decade or so might actually mean increasing the prices?<p><a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2024&#x2F;09&#x2F;27&#x2F;openai-might-raise-the-price-of-chatgpt-to-22-by-2025-44-by-2029&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2024&#x2F;09&#x2F;27&#x2F;openai-might-raise-the-pri...</a><p>&gt; The New York Times, citing internal OpenAI docs, reports that OpenAI is planning to raise the price of individual ChatGPT subscriptions from $20 per month to $22 per month by the end of the year. A steeper increase will come over the next five years; by 2029, OpenAI expects it’ll charge $44 per month for ChatGPT Plus.<p>&gt; The aggressive moves reflect pressure on OpenAI from investors to narrow its losses. While the company’s monthly revenue reached $300 million in August, according to the New York Times, OpenAI expects to lose roughly $5 billion this year. Expenditures like staffing, office rent, and AI training infrastructure are to blame. ChatGPT alone was at one point reportedly costing OpenAI $700,000 per day.",
+      "created_at": "2024-10-24T07:52:16Z",
+      "created_at_i": 1729756336,
+      "objectID": "41933121",
+      "parent_id": 41933018,
+      "story_id": 41926770,
+      "story_title": "Show HN: Agent.exe, a cross-platform app to let 3.5 Sonnet control your machine",
+      "story_url": "https://github.com/corbt/agent.exe",
+      "updated_at": "2024-10-25T08:42:10Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "chat.<em>openai</em>.com has about 2B visitors <em>per month</em> with an average visit duration of 7 minutes (<a href=\"https://www.similarweb.com/website/chat.openai.com/\" rel=\"nofollow noreferrer\">https://www.similarweb.com/website/chat.<em>openai</em>.com/</a>). It is not unreasonable to expect that every visit <em>costs</em> <em>OpenAI</em> about $0.10 dollars; which they pay directly to Microsoft. In effect, this means that Microsoft's revenue is 200 million <em>per month</em> <em>or</em> 2.4B per year if this continues like this. That's already equal to 1% of Microsoft's total revenue of 2022. Note that this is chat.<em>openai</em>.com only but I can imagine that the API also has quite some traffic. Oh and wait, on top of this Microsoft has a 49% ownership of <em>OpenAI</em> and <em>OpenAI</em> is still the best <em>LLM</em> in town, so it's not unreasonable to expect further growth.<p>&gt; [...], but it's not at all clear that their lead is going to stick long enough to turn it into anything<p>People are saying that since January, but here we are in July and GPT-4 is still the best model. While everybody is catching up, they have (1) the processes in place to come up with new ideas and get them working (2) a head-start of many months (note that GPT-4 was basically done in Sep 2022)."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Surging stockmarkets are powered by artificial intelligence"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.economist.com/finance-and-economics/2023/06/07/surging-stockmarkets-are-powered-by-artificial-intelligence"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_huijzer",
+        "story_36286513"
+      ],
+      "children": [
+        36292548,
+        36294239,
+        36295908
+      ],
+      "comment_text": "chat.openai.com has about 2B visitors per month with an average visit duration of 7 minutes (<a href=\"https:&#x2F;&#x2F;www.similarweb.com&#x2F;website&#x2F;chat.openai.com&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;www.similarweb.com&#x2F;website&#x2F;chat.openai.com&#x2F;</a>). It is not unreasonable to expect that every visit costs OpenAI about $0.10 dollars; which they pay directly to Microsoft. In effect, this means that Microsoft&#x27;s revenue is 200 million per month or 2.4B per year if this continues like this. That&#x27;s already equal to 1% of Microsoft&#x27;s total revenue of 2022. Note that this is chat.openai.com only but I can imagine that the API also has quite some traffic. Oh and wait, on top of this Microsoft has a 49% ownership of OpenAI and OpenAI is still the best LLM in town, so it&#x27;s not unreasonable to expect further growth.<p>&gt; [...], but it&#x27;s not at all clear that their lead is going to stick long enough to turn it into anything<p>People are saying that since January, but here we are in July and GPT-4 is still the best model. While everybody is catching up, they have (1) the processes in place to come up with new ideas and get them working (2) a head-start of many months (note that GPT-4 was basically done in Sep 2022).",
+      "created_at": "2023-06-12T11:47:50Z",
+      "created_at_i": 1686570470,
+      "objectID": "36291960",
+      "parent_id": 36288058,
+      "story_id": 36286513,
+      "story_title": "Surging stockmarkets are powered by artificial intelligence",
+      "story_url": "https://www.economist.com/finance-and-economics/2023/06/07/surging-stockmarkets-are-powered-by-artificial-intelligence",
+      "updated_at": "2024-09-20T14:19:26Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "per",
+            "month",
+            "llm",
+            "or",
+            "openai",
+            "cost"
+          ],
+          "value": "Wdym? If you have any <em>LLM</em> features in your app, how much you want to charge your customers? 100 euros <em>per month</em>? 1000? <em>Or</em> could you just offer them in the cheapest 10 euro package and don't care about <em>cost</em> that much?<p>There is no reason to pay API prices for Anthropic and <em>OpenAI</em> if they don't cut them down 100x at least."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "[dead]"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_pimeys",
+        "story_49865452"
+      ],
+      "comment_text": "Wdym? If you have any LLM features in your app, how much you want to charge your customers? 100 euros per month? 1000? Or could you just offer them in the cheapest 10 euro package and don&#x27;t care about cost that much?<p>There is no reason to pay API prices for Anthropic and OpenAI if they don&#x27;t cut them down 100x at least.",
+      "created_at": "2026-09-27T12:06:08Z",
+      "created_at_i": 1790510768,
+      "objectID": "49865965",
+      "parent_id": 49865855,
+      "story_id": 49865452,
+      "story_title": "[dead]",
+      "updated_at": "2026-09-27T14:16:32Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 10,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=%22per+month%22+llm+OR+openai+cost&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 20,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 14
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      },
+      "merge": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 9,
+      "scanning": 8,
+      "total": 18
+    },
+    "total": 21
+  },
+  "query": "\"per month\" llm OR openai cost",
+  "serverTimeMS": 22
+}

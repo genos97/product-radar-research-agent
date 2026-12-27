@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+Project+Ops+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 75,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 23
+    },
+    "fetch": {
+      "query": 75,
+      "total": 75
+    },
+    "total": 75
+  },
+  "query": "Jira Project Ops pricing OR manual",
+  "serverTimeMS": 76
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.0",
+  "seed": 205,
+  "backlog_throttled": false,
+  "new_investigations_allowed": true,
+  "max_new_investigations": 3,
+  "priority_lane_slot": "C_exploration",
+  "unrun_approved_tests": 1,
+  "total_budget_minutes": 179.99,
+  "lane_budgets": {
+    "A_indie_b2b": 72.0,
+    "B_india_consumer_smb": 72.0,
+    "C_exploration": 36.0
+  },
+  "allocations": [
+    {
+      "source_id": "wp_reviews_rss",
+      "lane": "A_indie_b2b",
+      "ecosystem": "wordpress",
+      "minutes": 15.13,
+      "thompson_sample": 0.448438
+    },
+    {
+      "source_id": "wp_support_rss",
+      "lane": "A_indie_b2b",
+      "ecosystem": "wordpress_support",
+      "minutes": 13.38,
+      "thompson_sample": 0.396435
+    },
+    {
+      "source_id": "chrome_web_store",
+      "lane": "A_indie_b2b",
+      "ecosystem": "chrome",
+      "minutes": 10.78,
+      "thompson_sample": 0.319333
+    },
+    {
+      "source_id": "hn_algolia",
+      "lane": "A_indie_b2b",
+      "ecosystem": "hn",
+      "minutes": 10.02,
+      "thompson_sample": 0.29681
+    },
+    {
+      "source_id": "mozilla_amo",
+      "lane": "A_indie_b2b",
+      "ecosystem": "firefox",
+      "minutes": 9.74,
+      "thompson_sample": 0.288582
+    },
+    {
+      "source_id": "github_issues",
+      "lane": "A_indie_b2b",
+      "ecosystem": "github",
+      "minutes": 7.09,
+      "thompson_sample": 0.210186
+    },
+    {
+      "source_id": "stackexchange_api",
+      "lane": "A_indie_b2b",
+      "ecosystem": "stackexchange",
+      "minutes": 5.86,
+      "thompson_sample": 0.173675
+    },
+    {
+      "source_id": "wp_india_support_rss",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "wordpress_india",
+      "minutes": 13.99,
+      "thompson_sample": 0.644094
+    },
+    {
+      "source_id": "hn_india_comments",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "hn_india",
+      "minutes": 13.07,
+      "thompson_sample": 0.601561
+    },
+    {
+      "source_id": "github_india_smb",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "github_india",
+      "minutes": 11.51,
+      "thompson_sample": 0.529764
+    },
+    {
+      "source_id": "youtube_data_api",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "youtube",
+      "minutes": 11.05,
+      "thompson_sample": 0.508682
+    },
+    {
+      "source_id": "stackexchange_india",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "stackexchange_india",
+      "minutes": 10.16,
+      "thompson_sample": 0.467658
+    },
+    {
+      "source_id": "google_play_in",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "android_in",
+      "minutes": 6.61,
+      "thompson_sample": 0.304046
+    },
+    {
+      "source_id": "app_store_in_rss",
+      "lane": "B_india_consumer_smb",
+      "ecosystem": "ios_in",
+      "minutes": 5.6,
+      "thompson_sample": 0.257965
+    },
+    {
+      "source_id": "indie_hackers",
+      "lane": "C_exploration",
+      "ecosystem": "indiehackers",
+      "minutes": 27.61,
+      "thompson_sample": 0.272468
+    },
+    {
+      "source_id": "product_hunt",
+      "lane": "C_exploration",
+      "ecosystem": "producthunt",
+      "minutes": 8.39,
+      "thompson_sample": 0.082807
+    }
+  ]
+}

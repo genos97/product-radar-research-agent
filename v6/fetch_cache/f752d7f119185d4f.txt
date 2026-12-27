@@ -1,0 +1,1017 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Shiprocket] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/shiprocket/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/shiprocket/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:00:26 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/hide-shiprocket-pincode-checking-on-the-product-page/</guid>
+					<title>[Shiprocket] Hide Shiprocket Pincode Checking on the Product Page</title>
+					<link>https://wordpress.org/support/topic/hide-shiprocket-pincode-checking-on-the-product-page/</link>
+					<pubDate>Tue, 26 May 2026 00:22:06 +0000</pubDate>
+					<dc:creator>Siddharth</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello Team</p>
+
+
+
+<p class="wp-block-paragraph">How can I hide &#8216;Enter Pincode&#8217; and &#8216;Check Pincode&#8217; section on the product page? Because this section occupies more space.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/vulnerability-authorization-bypass-through-user-controlled-key/</guid>
+					<title>[Shiprocket] Vulnerability &#8211; Authorization Bypass Through User-Controlled Key</title>
+					<link>https://wordpress.org/support/topic/vulnerability-authorization-bypass-through-user-controlled-key/</link>
+					<pubDate>Sun, 08 Feb 2026 12:39:59 +0000</pubDate>
+					<dc:creator>thorsolutions</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph"><a href="https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/shiprocket/shiprocket-208-authenticated-subscriber-insecure-direct-object-reference" rel="nofollow ugc">https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/shiprocket/shiprocket-208-authenticated-subscriber-insecure-direct-object-reference</a></p>
+
+
+
+<p class="wp-block-paragraph">Considering how horrible Shiprocket support in general is, can we even expect a patch anytime soon?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/unable-to-sync-the-channel-to-woocommerce/</guid>
+					<title>[Shiprocket] Unable to Sync the channel to woocommerce</title>
+					<link>https://wordpress.org/support/topic/unable-to-sync-the-channel-to-woocommerce/</link>
+					<pubDate>Fri, 23 Jan 2026 13:52:41 +0000</pubDate>
+					<dc:creator>roghithsam</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">We are unable to sync the channel with <strong>WooCommerce version 10.4.3</strong>.<br />During the sync process, it consistently shows the error message <strong>“Credentials invalid.”</strong></p>
+
+
+
+<p class="wp-block-paragraph">We have already verified that the credentials are correct, but the issue still persists.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Steps performed:</strong></p>
+
+
+
+<ol start="1">
+<li>Added a new WooCommerce channel.</li>
+
+
+
+<li>Entered the Store URL.</li>
+
+
+
+<li>Approved the requested permissions.</li>
+
+
+
+<li>After approval, the system redirected back to the <strong>Shiprocket Orders page</strong> instead of the <strong>Channel page</strong>.</li>
+
+
+
+<li>The <strong>Consumer Key</strong> and <strong>Consumer Secret</strong> were not displayed on the Channel page as mentioned in the documentation.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Because of this, the channel fails to sync and continues to show the credentials error.<br /><br />Kindly assist us in resolving this issue.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/sub-order-number-changes-in-multi-vendor-setup/</guid>
+					<title>[Shiprocket] Sub Order Number Changes in Multi-Vendor Setup</title>
+					<link>https://wordpress.org/support/topic/sub-order-number-changes-in-multi-vendor-setup/</link>
+					<pubDate>Fri, 13 Dec 2024 09:24:32 +0000</pubDate>
+					<dc:creator>Fathima Nisha</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Previous Issue <a href="https://wordpress.org/support/topic/order-number-changes-in-multi-vendor-setup/#new-topic-0" rel="ugc">https://wordpress.org/support/topic/order-number-changes-in-multi-vendor-setup/#new-topic-0 </a>.</p>
+
+
+
+<p class="wp-block-paragraph">A new issue emerged on December 11th. We&#8217;re experiencing a problem where updating sub-orders automatically changes the sub-order numbers, while the main order numbers remain unaffected. Previously, both main and sub-order numbers would change; now, only sub-order numbers are impacted.</p>
+
+
+
+<p class="wp-block-paragraph">Explaining briefly:</p>
+
+
+
+<p class="wp-block-paragraph">1. Some multiple-vendor orders have consecutive order numbers for sub-orders, following the main order number. </p>
+
+
+
+<p class="wp-block-paragraph">2. Other sub-orders have random, unique numbers that don&#8217;t follow the main order number, but are consecutive within their own subset.</p>
+
+
+
+<p class="wp-block-paragraph"> 3. But In ShipRocket, sub-orders consistently follow the main order number with consecutive numbering for all orders.  </p>
+
+
+
+<p class="wp-block-paragraph">4. We&#8217;re unsure whether this issue originates from our e-commerce platform, Dokan, or Shiprocket, as we&#8217;re using the Shiprocket plugin for tracking integration.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pincode-checker-is-not-appearing-on-elementor-single-product-template/</guid>
+					<title>[Shiprocket] Pincode Checker is not appearing on Elementor Single Product Template</title>
+					<link>https://wordpress.org/support/topic/pincode-checker-is-not-appearing-on-elementor-single-product-template/</link>
+					<pubDate>Wed, 04 Sep 2024 12:50:46 +0000</pubDate>
+					<dc:creator>Somnath Jadhav</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are not able to see the Pincode Checker is on Elementor Single Product Template. We can see it on default woocommerce single page template. Let me know if there is any shortcode or any other solution to achieve it.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fetching-wrong-shipment-charges/</guid>
+					<title>[Shiprocket] Fetching wrong shipment charges</title>
+					<link>https://wordpress.org/support/topic/fetching-wrong-shipment-charges/</link>
+					<pubDate>Tue, 25 Jun 2024 05:48:30 +0000</pubDate>
+					<dc:creator>bharti18</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I</p>
+
+
+
+<p class="wp-block-paragraph">m using this plugin in wordpress site, From Woocommerce When the quality increase it is working correctly. But while it is coming to shiprocket (auto fetched) if Quality is high, according to that box dimensions are also getting changed. I want to give all box dimensions are common. Why? How should I fix this in shiprocket dashboard?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/change-position-of-pincode-checker-2/</guid>
+					<title>[Shiprocket] Change Position of pincode checker</title>
+					<link>https://wordpress.org/support/topic/change-position-of-pincode-checker-2/</link>
+					<pubDate>Fri, 08 Mar 2024 12:14:20 +0000</pubDate>
+					<dc:creator>jsuthar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">&#8220;I have an issue with changing the position of the pincode checker. I went through the <a href="https://wordpress.org/support/topic/change-position-of-pincode-checker/" rel="ugc">support link</a> provided, and found that the plugin author mentions that the plugin does not allow changing the position.</p>
+
+
+
+<p class="wp-block-paragraph">But don&#8217;t worry, I&#8217;ve figured it out.</p>
+
+
+
+<p class="wp-block-paragraph">Here is the solution: the hook &#8216;shiprocket_show_check_pincode&#8217; is used for the pincode checker. The default priority of the pincode checker is 20, so you can use it like this:</p>
+
+
+
+<pre class="wp-block-code"><code>remove_action('woocommerce_single_product_summary','shiprocket_show_check_pincode',20);   
+add_action('woocommerce_single_product_summary','shiprocket_show_check_pincode',30);</code></pre>
+
+
+
+<p class="wp-block-paragraph">Thanks 🙂</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-sync-is-not-working/</guid>
+					<title>[Shiprocket] Order Sync Is Not Working</title>
+					<link>https://wordpress.org/support/topic/order-sync-is-not-working/</link>
+					<pubDate>Mon, 26 Feb 2024 12:26:25 +0000</pubDate>
+					<dc:creator>jsuthar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">i follow all the step from the documentation as well as your official youtube video. but when i order something from woocommerce store it will not synce on shiprocket dashboard even i tried to sync manually it is also not working.<br /><br />please help ASAP.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/why-this-plugin-not-working/</guid>
+					<title>[Shiprocket] Why this plugin not working</title>
+					<link>https://wordpress.org/support/topic/why-this-plugin-not-working/</link>
+					<pubDate>Thu, 22 Feb 2024 05:24:40 +0000</pubDate>
+					<dc:creator>wordpress07</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<figure class="wp-block-image"><img src="https://wordpress.org/3e62d0d8-60b2-48c3-8843-c9d60eb060e2" alt="" /></figure>
+
+
+
+<p class="wp-block-paragraph">its not fetching api keys.I want to use it to add real time shipping rates on cart and checkout page.  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/support-hpos-remove-dependency-on-legacy-rest-api/</guid>
+					<title>[Shiprocket] Support HPOS &#038; Remove Dependency On Legacy REST API</title>
+					<link>https://wordpress.org/support/topic/support-hpos-remove-dependency-on-legacy-rest-api/</link>
+					<pubDate>Fri, 03 Nov 2023 17:21:32 +0000</pubDate>
+					<dc:creator>Hronak Nahar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I&#8217;ve tried reaching out to Shiprocket Support multiple times but it seems that nobody is bothered to forward this internally to their development team. So, I&#8217;m trying to get support for this here even though nobody from their team has bothered to respond to the previously submitted support topics.</p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce has enabled HPOS for new installations. A lot of old websites are slowly migrating to HPOS to gain performance for their online stores. Shiprocket&#8217;s plugin is a blocker for such stores.</p>
+
+
+
+<p class="wp-block-paragraph">They&#8217;ve has neither bothered to post information about its plan to support HPOS nor their support team bothers to understand how important it is for stores with a lot of orders.</p>
+
+
+
+<p class="wp-block-paragraph">Even if Shiprocket enables support for HPOS in the plugin, the order notes updates are performed over deprecated Legacy REST API, which does not support HPOS. Those needs to be updated from Shiprocket&#8217;s backend.</p>
+
+
+
+<p class="wp-block-paragraph">I have no idea if they&#8217;re even bothered about the stores not being able to use HPOS just because of their carelessly developed plugin.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-shipping-worked-for/</guid>
+					<title>[Shiprocket] Free shipping worked for</title>
+					<link>https://wordpress.org/support/topic/free-shipping-worked-for/</link>
+					<pubDate>Wed, 11 Oct 2023 06:05:20 +0000</pubDate>
+					<dc:creator>guccimechie</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">In WooCommerce (.com), when using a coupon that grants free shipping, the free shipping method does not become available. (in either Cart or Checkou mode)</p>
+
+
+
+<p class="wp-block-paragraph">If I disable ShipRocket, it works just fine.</p>
+
+
+
+<p class="wp-block-paragraph">I see a 5 month old thread about free shipping, but not in association with coupons.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-status-not-getting-updated-correctly/</guid>
+					<title>[Shiprocket] Order Status Not Getting Updated Correctly</title>
+					<link>https://wordpress.org/support/topic/order-status-not-getting-updated-correctly/</link>
+					<pubDate>Tue, 19 Sep 2023 16:53:32 +0000</pubDate>
+					<dc:creator>Abdulla</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">My issue is similar to this <a href="https://wordpress.org/support/topic/order-status-shows-cancelled-after-successful-payment-2/" rel="ugc">issue</a>,<br /><br />I couldn&#8217;t find any solution in the above thread, if anyone has found the solution then please do help me! The Shiprocket support is not reliable and not helpful. Already raised the ticket twice.<br /><br />Issue description:<br />1) When the user places an order, the stock level for the ordered item decreases, then the order status is set to &#8220;pending payment&#8221;, and the status remains pending until the user pays for the order.<br />2) Once the user completes the payment, the order status is set to &#8220;Processing&#8221;. When the order status is set to &#8220;Processing&#8221;, that is when Shiprocket pulls the order into shiprocket orders dashboard.<br />3) When our team member ships the order from shiprocket, that is when the stock level for the ordered item increases in Woocommerce, and the order status is set from &#8220;Processing&#8221; to &#8220;Pending Payment&#8221;. The order status is going backward whenever our team member is shipping any order. <br />4) Then the status changes from &#8220;Pending payment&#8221; to &#8220;Cancelled&#8221;.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/please-updated-the-plugin-to-support-wordpress-6-3-x/</guid>
+					<title>[Shiprocket] Please Update the plugin to support WordPress 6.3.x</title>
+					<link>https://wordpress.org/support/topic/please-updated-the-plugin-to-support-wordpress-6-3-x/</link>
+					<pubDate>Tue, 19 Sep 2023 11:43:33 +0000</pubDate>
+					<dc:creator>shilpam31</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Please Update the plugin to support WordPress 6.3.x</p>
+
+
+<ul id="bbp-topic-revision-log-17062412" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17062412-item-17062415" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/do-this-plugin-support-wordpress-version-6-3/</guid>
+					<title>[Shiprocket] Do this plugin support wordpress version 6.3</title>
+					<link>https://wordpress.org/support/topic/do-this-plugin-support-wordpress-version-6-3/</link>
+					<pubDate>Fri, 01 Sep 2023 04:59:08 +0000</pubDate>
+					<dc:creator>Vimal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">shiprocket wordpress plugin does it support wordpress latest version 6.3</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/track-page-not-working/</guid>
+					<title>[Shiprocket] Track page not working</title>
+					<link>https://wordpress.org/support/topic/track-page-not-working/</link>
+					<pubDate>Wed, 23 Aug 2023 18:05:35 +0000</pubDate>
+					<dc:creator>bharti18</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello, </p>
+
+
+
+<p class="wp-block-paragraph">I have connected woocommerce to Shiprocket. I created the track order page in Shiprocket. On the track order page, people couldn&#8217;t track their woocommerce order I&#8217;d. How to fix this!?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/constant-wp_debug_display-already-defined-in/</guid>
+					<title>[Shiprocket] Constant WP_DEBUG_DISPLAY already defined in</title>
+					<link>https://wordpress.org/support/topic/constant-wp_debug_display-already-defined-in/</link>
+					<pubDate>Sun, 30 Jul 2023 09:49:07 +0000</pubDate>
+					<dc:creator>abhi6</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi Team,   </p>
+
+
+
+<p class="wp-block-paragraph">I am getting this error when I am activate your plugin. </p>
+
+
+
+<p class="wp-block-paragraph"><strong>Warning</strong>: Constant WP_DEBUG_DISPLAY already defined in <strong>/home3/middlw7t/shopatshagun.com/wp-content/plugins/shiprocket/class-shiprocket-woocommerce-shipping.php</strong> on line <strong>21</strong><br /><br />Here is the code of line no 21 define(&#8216;WP_DEBUG_DISPLAY&#8217;, false);</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/unsupported-operand-types-int-string/</guid>
+					<title>[Shiprocket] Unsupported operand types: int * string</title>
+					<link>https://wordpress.org/support/topic/unsupported-operand-types-int-string/</link>
+					<pubDate>Thu, 27 Jul 2023 15:38:14 +0000</pubDate>
+					<dc:creator>vyasashutosh</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I am using latest version of WooCommerce and Shiprocket plugin.</p>
+
+
+
+<p class="wp-block-paragraph">All integrations went smoothly. As soon as it is integrated and when I add product to cart, I get the following fatal error.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Uncaught TypeError: Unsupported operand types: int * string</strong></p>
+
+
+
+<p class="wp-block-paragraph">A complete trace of error is as below:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Warning</strong>: Constant WP_DEBUG_DISPLAY already defined in&nbsp;<strong>/var/www/cott10/wp-content/plugins/shiprocket/class-shiprocket-woocommerce-shipping.php</strong>&nbsp;on line&nbsp;<strong>19</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Fatal error</strong>: Uncaught TypeError: Unsupported operand types: int * string in /var/www/cott10/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php:312 Stack trace: #0 /var/www/cott10/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php(225): Shiprocket_Woocommerce_Shipping_Method::get_formatted_data() #1 /var/www/cott10/wp-content/plugins/woocommerce/includes/abstracts/abstract-wc-shipping-method.php(257): Shiprocket_Woocommerce_Shipping_Method-&gt;calculate_shipping() #2 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(348): WC_Shipping_Method-&gt;get_rates_for_package() #3 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(260): WC_Shipping-&gt;calculate_shipping_for_package() #4 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1428): WC_Shipping-&gt;calculate_shipping() #5 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(346): WC_Cart-&gt;calculate_shipping() #6 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(857): WC_Cart_Totals-&gt;get_shipping_from_cart() #7 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(151): WC_Cart_Totals-&gt;calculate_shipping_totals() #8 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(141): WC_Cart_Totals-&gt;calculate() #9 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1406): WC_Cart_Totals-&gt;__construct() #10 /var/www/cott10/wp-includes/class-wp-hook.php(306): WC_Cart-&gt;calculate_totals() #11 /var/www/cott10/wp-includes/class-wp-hook.php(332): WP_Hook-&gt;apply_filters() #12 /var/www/cott10/wp-includes/plugin.php(517): WP_Hook-&gt;do_action() #13 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1284): do_action() #14 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-form-handler.php(918): WC_Cart-&gt;add_to_cart() #15 /var/www/cott10/wp-content/plugins/woocommerce/includes/class-wc-form-handler.php(790): WC_Form_Handler::add_to_cart_handler_variable() #16 /var/www/cott10/wp-includes/class-wp-hook.php(308): WC_Form_Handler::add_to_cart_action() #17 /var/www/cott10/wp-includes/class-wp-hook.php(332): WP_Hook-&gt;apply_filters() #18 /var/www/cott10/wp-includes/plugin.php(517): WP_Hook-&gt;do_action() #19 /var/www/cott10/wp-settings.php(645): do_action() #20 /var/www/cott10/wp-config.php(100): require_once(&#8216;&#8230;&#8217;) #21 /var/www/cott10/wp-load.php(50): require_once(&#8216;&#8230;&#8217;) #22 /var/www/cott10/wp-blog-header.php(13): require_once(&#8216;&#8230;&#8217;) #23 /var/www/cott10/index.php(17): require(&#8216;&#8230;&#8217;) #24 {main} thrown in&nbsp;<strong>/var/www/cott10/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php</strong>&nbsp;on line&nbsp;<strong>312</strong></p>
+
+
+
+<p class="wp-block-paragraph">There has been a critical error on this website.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/realtime-rates-unauthorized-access-token-missing/</guid>
+					<title>[Shiprocket] Realtime Rates &#8211; Unauthorized! Access token missing.</title>
+					<link>https://wordpress.org/support/topic/realtime-rates-unauthorized-access-token-missing/</link>
+					<pubDate>Sun, 09 Jul 2023 12:32:27 +0000</pubDate>
+					<dc:creator>Deepak Kumar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I&#8217;m getting on every pincode &#8220;This pincode is not serviceable!&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph">I checked the api response what plugin was getting and got this message &#8220;Unauthorized! Access token missing.&#8221;</p>
+
+
+
+<pre class="wp-block-code"><code>{"message":"The given pincode is not serviceable!","status_code":400}</code></pre>
+
+
+<ul id="bbp-topic-revision-log-16881161" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16881161-item-16881163" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wp_debug_display-defined-in-class-shiprocket-woocommerce-shipping-php-on-line-19/</guid>
+					<title>[Shiprocket] WP_DEBUG_DISPLAY defined in class-shiprocket-woocommerce-shipping.php on line 19</title>
+					<link>https://wordpress.org/support/topic/wp_debug_display-defined-in-class-shiprocket-woocommerce-shipping-php-on-line-19/</link>
+					<pubDate>Mon, 03 Jul 2023 13:52:48 +0000</pubDate>
+					<dc:creator>Aryan Chaurasia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Error in PHP:</p>
+
+
+
+<p class="wp-block-paragraph">PHP Warning: Constant WP_DEBUG_DISPLAY already defined in /home/xxxxx.cloudwaysapps.com/kfvcnkkcms/public_html/wp-content/plugins/shiprocket/class-shiprocket-woocommerce-shipping.php on line 19&#8242;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/non-numeric-value-encountered-7/</guid>
+					<title>[Shiprocket] Non-numeric value encountered</title>
+					<link>https://wordpress.org/support/topic/non-numeric-value-encountered-7/</link>
+					<pubDate>Tue, 23 May 2023 13:34:23 +0000</pubDate>
+					<dc:creator>backpackingseries</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi Support,</p>
+
+
+
+<p class="wp-block-paragraph">Could you please advise and help resolve this PHP warning?</p>
+
+
+
+<pre class="wp-block-code"><code>&#091;20-May-2023 14:37:59 UTC] PHP Warning:  A non-numeric value encountered in /wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php on line 312</code></pre>
+
+
+
+<p class="wp-block-paragraph">Thank you,</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wrong-shipping-calculation-because-of-wrong-weight-conversion/</guid>
+					<title>[Shiprocket] Wrong Shipping calculation because of wrong weight conversion</title>
+					<link>https://wordpress.org/support/topic/wrong-shipping-calculation-because-of-wrong-weight-conversion/</link>
+					<pubDate>Tue, 09 May 2023 07:53:23 +0000</pubDate>
+					<dc:creator>Amit Verma</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I&#8217;ve fixed the issue on my own by looking into the code and found that the weight conversion from gram to kilogram is not correct and i fixed it. please consider to do it in the plugin and share update.<br /><br />In file /includes/class-shiprocket-woocommerce-shipping-method.php<br />Line Number 320<br /><br /><strong>Your current code is :</strong><br />// Convert weight into Kgs.<br />if ( ! empty( self::$weight_unit ) &amp;&amp; &#8216;gram&#8217; === self::$weight_unit ) {<br />$weight /= 1000;<br />}</p>
+
+
+
+<p class="wp-block-paragraph"><strong>It should be :</strong><br />// Convert weight into Kgs.<br />if ( ! empty( self::$weight_unit ) &amp;&amp; &#8216;g&#8217; === self::$weight_unit ) {<br />$w /= 1000;<br />}</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Whats wrong with your code</strong>:<br />1. During checking of weight unit gram is used but in woocommerce g is used for gram<br />2. wrong variable is used. in function weight is stored in $w but you are trying to update $ weight which is not used in the function.</p>
+
+
+
+<p class="wp-block-paragraph">Consider to give credit to me. thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/shiprocket-plugin-throws-an-error-when-activating/</guid>
+					<title>[Shiprocket] Shiprocket plugin throws an error when activating</title>
+					<link>https://wordpress.org/support/topic/shiprocket-plugin-throws-an-error-when-activating/</link>
+					<pubDate>Fri, 28 Apr 2023 15:16:00 +0000</pubDate>
+					<dc:creator>fsshubham</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I encountered an &#8216;Error&#8217; on my website. Can you please assist me in identifying the root cause of the issue and guide me on how to fix it? The issue is whenever I try to activate the Shiprocket plugin the website throws an error.<br /><br /><strong>Error message.<br /></strong></p>
+
+
+
+<p class="wp-block-paragraph"><code>Fatal error: Uncaught TypeError: Unsupported operand types: int * string in /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php:312 Stack trace: #0 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php(225): Shiprocket_Woocommerce_Shipping_Method::get_formatted_data() #1 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/abstracts/abstract-wc-shipping-method.php(233): Shiprocket_Woocommerce_Shipping_Method-&gt;calculate_shipping() #2 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(348): WC_Shipping_Method-&gt;get_rates_for_package() #3 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(260): WC_Shipping-&gt;calculate_shipping_for_package() #4 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1423): WC_Shipping-&gt;calculate_shipping() #5 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(339): WC_Cart-&gt;calculate_shipping() #6 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(850): WC_Cart_Totals-&gt;get_shipping_from_cart() #7 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(144): WC_Cart_Totals-&gt;calculate_shipping_totals() #8 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart-totals.php(134): WC_Cart_Totals-&gt;calculate() #9 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1401): WC_Cart_Totals-&gt;__construct() #10 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/shortcodes/class-wc-shortcode-checkout.php(298): WC_Cart-&gt;calculate_totals() #11 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/shortcodes/class-wc-shortcode-checkout.php(67): WC_Shortcode_Checkout::checkout() #12 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-shortcodes.php(72): WC_Shortcode_Checkout::output() #13 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/woocommerce/includes/class-wc-shortcodes.php(95): WC_Shortcodes::shortcode_wrapper() #14 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/shortcodes.php(355): WC_Shortcodes::checkout() #15 [internal function]: do_shortcode_tag() #16 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/shortcodes.php(227): preg_replace_callback() #17 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/pro-elements/modules/woocommerce/widgets/checkout.php(4293): do_shortcode() #18 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/controls-stack.php(2268): ElementorPro\Modules\Woocommerce\Widgets\Checkout-&gt;render() #19 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/widget-base.php(609): Elementor\Controls_Stack-&gt;render_by_mode() #20 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/widget-base.php(750): Elementor\Widget_Base-&gt;render_content() #21 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/element-base.php(449): Elementor\Widget_Base-&gt;print_content() #22 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/element-base.php(1354): Elementor\Element_Base-&gt;print_element() #23 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/element-base.php(449): Elementor\Element_Base-&gt;print_content() #24 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/element-base.php(1354): Elementor\Element_Base-&gt;print_element() #25 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/base/element-base.php(449): Elementor\Element_Base-&gt;print_content() #26 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/core/base/document.php(1680): Elementor\Element_Base-&gt;print_element() #27 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/core/base/document.php(1106): Elementor\Core\Base\Document-&gt;print_elements() #28 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/frontend.php(1179): Elementor\Core\Base\Document-&gt;print_elements_with_wrapper() #29 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/includes/frontend.php(1074): Elementor\Frontend-&gt;get_builder_content() #30 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/class-wp-hook.php(308): Elementor\Frontend-&gt;apply_builder_in_content() #31 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/plugin.php(205): WP_Hook-&gt;apply_filters() #32 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/post-template.php(255): apply_filters() #33 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/modules/page-templates/module.php(190): the_content() #34 [internal function]: Elementor\Modules\PageTemplates\Module-&gt;print_callback() #35 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/modules/page-templates/module.php(207): call_user_func() #36 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/elementor/modules/page-templates/templates/header-footer.php(19): Elementor\Modules\PageTemplates\Module-&gt;print_content() #37 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-includes/template-loader.php(106): include('/home/u40476531…') #38 /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-blog-header.php(19): require_once('/home/u40476531…') #39 /home/u404765319/domains/gannamaster.shop/public_html/staging/index.php(17): require('/home/u40476531…') #40 {main} thrown in /home/u404765319/domains/gannamaster.shop/public_html/staging/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php on line 312<br />There has been a critical error on this website.</code><br /></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-shipping-not-supported-in-this-plugin/</guid>
+					<title>[Shiprocket] free shipping not supported in this plugin</title>
+					<link>https://wordpress.org/support/topic/free-shipping-not-supported-in-this-plugin/</link>
+					<pubDate>Fri, 28 Apr 2023 11:51:55 +0000</pubDate>
+					<dc:creator>lekshmipm00</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">woocommerce free shipping not working using this plugin in at a time</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/please-update-this-plugin-48/</guid>
+					<title>[Shiprocket] Please Update This plugin</title>
+					<link>https://wordpress.org/support/topic/please-update-this-plugin-48/</link>
+					<pubDate>Tue, 18 Apr 2023 05:56:16 +0000</pubDate>
+					<dc:creator>Shaik Maboo Basha</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<ul>
+<li>Please Update This plugin</li>
+</ul>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-status-cancelled-but-confirmed-on-shiprocket/</guid>
+					<title>[Shiprocket] Order Status Cancelled but Confirmed on Shiprocket</title>
+					<link>https://wordpress.org/support/topic/order-status-cancelled-but-confirmed-on-shiprocket/</link>
+					<pubDate>Fri, 03 Mar 2023 07:35:38 +0000</pubDate>
+					<dc:creator>vibbhav</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">The order status on WordPress shows cancelled even after successful payment and pulled to Shiprocket for further processing. Please assist.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/realtime-rates-differ-from-the-actual-shipping-rate/</guid>
+					<title>[Shiprocket] Realtime Rates differ from the actual Shipping Rate</title>
+					<link>https://wordpress.org/support/topic/realtime-rates-differ-from-the-actual-shipping-rate/</link>
+					<pubDate>Tue, 21 Feb 2023 17:43:45 +0000</pubDate>
+					<dc:creator>arifmd</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I have just found a major bug in your Shiprocket WordPress plugin version 2.0.</p>
+
+
+
+<p class="wp-block-paragraph">It’s showing lesser real-time rates on our website at <a href="https://almarfa.in" rel="nofollow ugc">https://almarfa.in</a> as compare to your portal at <a href="https://app.shiprocket.in/" rel="ugc">https://app.shiprocket.in/</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Steps to produce the issue:</strong></p>
+
+
+
+<p class="wp-block-paragraph">1. If I place a prepaid order to the PIN code at 244221 and the weight is 3.58 KG, while Courier Priority is cheapest selected, I get different rates.</p>
+
+
+
+<p class="wp-block-paragraph">2. Now the same product with the same weight/charges and PIN code on your website at <a href="https://app.shiprocket.in/" rel="ugc">https://app.shiprocket</a> shows increased rates and more weighting period to the customer.</p>
+
+
+
+<p class="wp-block-paragraph">Due to the issue from your end our customers have placed orders with less courier charges wherein you have asking more on your seller panel at <a href="https://app.shiprocket.in/seller/orders/" rel="ugc">https://app.shiprocket.in/seller/orders/</a> who would bear the loss now?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/shipping-option-not-working-on-the-cart-and-checkout-page-2/</guid>
+					<title>[Shiprocket] Shipping Option not Working on the cart and checkout page</title>
+					<link>https://wordpress.org/support/topic/shipping-option-not-working-on-the-cart-and-checkout-page-2/</link>
+					<pubDate>Wed, 01 Feb 2023 20:01:54 +0000</pubDate>
+					<dc:creator>abhi6</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello!!</p>
+
+
+
+<p class="wp-block-paragraph">The shipping options on the checkout page is not functioning as it is supposed to. The section to the right of the billing and shipping address where all the payment gateway and shipping details and shipping options are to be displayed keeps on loading.</p>
+
+
+
+<p class="wp-block-paragraph">Kindly help asap </p>
+
+
+
+<p class="wp-block-paragraph">Error Code </p>
+
+
+
+<pre class="wp-block-code"><code>An error of type E_ERROR was caused in line 312 of the file /home3/middlw7t/shopatshagun.com/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php. Error message: Uncaught TypeError: Unsupported operand types: int * string in /home3/middlw7t/shopatshagun.com/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php:312
+Stack trace:
+#0 /home3/middlw7t/shopatshagun.com/wp-content/plugins/shiprocket/includes/class-shiprocket-woocommerce-shipping-method.php(225): Shiprocket_Woocommerce_Shipping_Method::get_formatted_data(Array)
+#1 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/includes/abstracts/abstract-wc-shipping-method.php(233): Shiprocket_Woocommerce_Shipping_Method-&gt;calculate_shipping(Array)
+#2 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(348): WC_Shipping_Method-&gt;get_rates_for_package(Array)
+#3 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/includes/class-wc-shipping.php(260): WC_Shipping-&gt;calculate_shipping_for_package(Array, 0)
+#4 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/includes/class-wc-cart.php(1423): WC_Shipping-&gt;calculate_shipping(Array)
+#5 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Utilities/CartController.php(42): WC_Cart-&gt;calculate_shipping()
+#6 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/StoreApi/Routes/V1/AbstractCartRoute.php(91): Automattic\WooCommerce\StoreApi\Utilities\CartController-&gt;calculate_totals()
+#7 /home3/middlw7t/shopatshagun.com/wp-includes/rest-api/class-wp-rest-server.php(1171): Automattic\WooCommerce\StoreApi\Routes\V1\AbstractCartRoute-&gt;get_response(Object(WP_REST_Request))
+#8 /home3/middlw7t/shopatshagun.com/wp-includes/rest-api/class-wp-rest-server.php(1018): WP_REST_Server-&gt;respond_to_request(Object(WP_REST_Request), '/wc/store/v1/ca...', Array, NULL)
+#9 /home3/middlw7t/shopatshagun.com/wp-includes/rest-api.php(535): WP_REST_Server-&gt;dispatch(Object(WP_REST_Request))
+#10 /home3/middlw7t/shopatshagun.com/wp-includes/rest-api.php(2884): rest_do_request(Object(WP_REST_Request))
+#11 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/Assets/AssetDataRegistry.php(323): rest_preload_api_request(Array, '/wc/store/v1/ca...')
+#12 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/BlockTypes/AllProducts.php(40): Automattic\WooCommerce\Blocks\Assets\AssetDataRegistry-&gt;hydrate_api_request('/wc/store/v1/ca...')
+#13 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/BlockTypes/AllProducts.php(33): Automattic\WooCommerce\Blocks\BlockTypes\AllProducts-&gt;hydrate_from_api()
+#14 /home3/middlw7t/shopatshagun.com/wp-content/plugins/woocommerce/packages/woocommerce-blocks/src/BlockTypes/AbstractBlock.php(100): Automattic\WooCommerce\Blocks\BlockTypes\AllProducts-&gt;enqueue_data()
+#15 /home3/middlw7t/shopatshagun.com/wp-includes/class-wp-hook.php(308): Automattic\WooCommerce\Blocks\BlockTypes\AbstractBlock-&gt;enqueue_editor_assets('')
+#16 /home3/middlw7t/shopatshagun.com/wp-includes/class-wp-hook.php(332): WP_Hook-&gt;apply_filters(NULL, Array)
+#17 /home3/middlw7t/shopatshagun.com/wp-includes/plugin.php(517): WP_Hook-&gt;do_action(Array)
+#18 /home3/middlw7t/shopatshagun.com/wp-admin/edit-form-blocks.php(272): do_action('enqueue_block_e...')
+#19 /home3/middlw7t/shopatshagun.com/wp-admin/post.php(187): require('/home3/middlw7t...')
+#20 {main}</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-warning-constant-wp_debug_display/</guid>
+					<title>[Shiprocket] PHP Warning &#124; Constant WP_DEBUG_DISPLAY</title>
+					<link>https://wordpress.org/support/topic/php-warning-constant-wp_debug_display/</link>
+					<pubDate>Fri, 13 Jan 2023 15:58:02 +0000</pubDate>
+					<dc:creator>backpackingseries</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi Support,</p>
+
+
+
+<p class="wp-block-paragraph">There&#8217;s this message filling up the log files persistently &#8211; 3-5 warnings per minute:</p>
+
+
+
+<pre class="wp-block-code"><code>&#091;13-Jan-2023 15:50:21 UTC] PHP Warning:  Constant WP_DEBUG_DISPLAY already defined in /{serverpath}/wp-content/plugins/shiprocket/class-shiprocket-woocommerce-shipping.php on line 19</code></pre>
+
+
+
+<p class="wp-block-paragraph">Could you please provide a fix?</p>
+
+
+
+<p class="wp-block-paragraph">PS: My site is hosted on OLS and using PHP 8.1</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards,</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/the-2023-1st-jan-update-has-broken-shiprocket-live-rates-functionality/</guid>
+					<title>[Shiprocket] The 2023 1st Jan update has broken Shiprocket Live rate&#8217;s functionality</title>
+					<link>https://wordpress.org/support/topic/the-2023-1st-jan-update-has-broken-shiprocket-live-rates-functionality/</link>
+					<pubDate>Thu, 05 Jan 2023 18:37:20 +0000</pubDate>
+					<dc:creator>Abhinav</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">You guys should not release an update without first being sure of the backward compatibility and the live rate API feature breaking. The Live rate API feature now is broken and will not work no matter what. Tried reassigning the API but still no luck even after hours of trying. You are requested to send us a tutorial or some kind of tutorial or some pdf we can download to understand whats needed to be done about this now? Please do not make such bold releases in which you try to reinvent the wheel. Will someone get in touch with me on nine nine nine zero one four three zero six zero and please explain how to fix this. I mean i know PHP but even for me this is almost impossible to figure out now.  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/access-token-changed-without-backward-compatibility/</guid>
+					<title>[Shiprocket] Access Token Changed Without Backward Compatibility</title>
+					<link>https://wordpress.org/support/topic/access-token-changed-without-backward-compatibility/</link>
+					<pubDate>Sat, 31 Dec 2022 07:08:06 +0000</pubDate>
+					<dc:creator>Hronak Nahar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Shiprocket&#8217;s development team pushed an update to this plugin updating the Shiprocket Access Token without keeping backward compatibility. API calls on existing websites broke due to this.</p>
+
+
+
+<p class="wp-block-paragraph">All this while their plugin was on hold for review by WordPress plugin team due to code issues.</p>
+
+
+
+<p class="wp-block-paragraph">It only took 1 stupid person at Shiprocket to break thousands of websites using their plugin for sales. Great job guys! Your development team deserves an award.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

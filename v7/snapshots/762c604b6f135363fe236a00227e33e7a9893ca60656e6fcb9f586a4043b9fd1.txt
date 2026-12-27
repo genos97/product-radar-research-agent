@@ -1,0 +1,1 @@
+I checked what Postgres's new compression default actually changes. Postgres 19 quietly swapped its default TOAST compression from pglz to lz4. Inserting the same repetitive text was 13 times faster under the new default, but copying rows between tables silently kept the old method regardless of what I'd set.

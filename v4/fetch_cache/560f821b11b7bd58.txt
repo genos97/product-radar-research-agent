@@ -1,0 +1,356 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "I don't know How effective they are, but there are many <em>paywall</em> bypasser <em>extensions</em> on <em>Firefox</em>.<p><a href=\"https://www.google.com/search?q=Firefox+extension+paywall&amp;ie=utf-8&amp;oe=utf-8&amp;client=firefox-b\" rel=\"nofollow\">https://www.google.com/search?q=<em>Firefox</em>+<em>extension</em>+<em>paywall</em>&amp;ie...</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Paywalls"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_The_rationalist",
+        "story_18205371"
+      ],
+      "comment_text": "I don&#x27;t know How effective they are, but there are many paywall bypasser extensions on Firefox.<p><a href=\"https:&#x2F;&#x2F;www.google.com&#x2F;search?q=Firefox+extension+paywall&amp;ie=utf-8&amp;oe=utf-8&amp;client=firefox-b\" rel=\"nofollow\">https:&#x2F;&#x2F;www.google.com&#x2F;search?q=Firefox+extension+paywall&amp;ie...</a>",
+      "created_at": "2018-10-12T23:23:59Z",
+      "created_at_i": 1539386639,
+      "objectID": "18205413",
+      "parent_id": 18205371,
+      "story_id": 18205371,
+      "story_title": "Paywalls",
+      "updated_at": "2024-09-20T03:06:32Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "internet archive, although more easily archive.today, should make a <em>firefox</em> <em>extension</em> to archive <em>paywall</em>ed articles from people who have subscriptions and release them in the future (5, 10 years)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Iran caused more extensive damage to U.S. military bases than publicly known"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.nbcnews.com/world/iran/iran-caused-extensive-damage-us-military-bases-publicly-known-rcna331853"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_catlikesshrimp",
+        "story_47902746"
+      ],
+      "children": [
+        47903543
+      ],
+      "comment_text": "internet archive, although more easily archive.today, should make a firefox extension to archive paywalled articles from people who have subscriptions and release them in the future (5, 10 years)",
+      "created_at": "2026-04-25T18:15:39Z",
+      "created_at_i": 1777140939,
+      "objectID": "47903357",
+      "parent_id": 47903219,
+      "story_id": 47902746,
+      "story_title": "Iran caused more extensive damage to U.S. military bases than publicly known",
+      "story_url": "https://www.nbcnews.com/world/iran/iran-caused-extensive-damage-us-military-bases-publicly-known-rcna331853",
+      "updated_at": "2026-04-27T12:23:40Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "Yes it also supports <em>Firefox</em> <em>extensions</em>. Bypass <em>Paywall</em> Clean is a great one."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Orion Browser by Kagi"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://kagi.com/orion/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_chronicsonic",
+        "story_38441139"
+      ],
+      "children": [
+        38442857
+      ],
+      "comment_text": "Yes it also supports Firefox extensions. Bypass Paywall Clean is a great one.",
+      "created_at": "2023-11-28T05:45:04Z",
+      "created_at_i": 1701150304,
+      "objectID": "38442754",
+      "parent_id": 38442368,
+      "story_id": 38441139,
+      "story_title": "Orion Browser by Kagi",
+      "story_url": "https://kagi.com/orion/",
+      "updated_at": "2025-08-14T22:51:35Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "there is below <em>extension</em> for this purpose which I know of, I think there can be many more if we search for them<p>chrome and <em>firefox</em> <em>extension</em> for removing <em>paywall</em>: <a href=\"https://github.com/iamadamdev/bypass-paywalls-chrome\">https://github.com/iamadamdev/bypass-paywalls-chrome</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Ladder, open source alternative to 12ft.io and 1ft.io"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/kubero-dev/ladder"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_overtomanu",
+        "story_38161452"
+      ],
+      "children": [
+        38163738
+      ],
+      "comment_text": "there is below extension for this purpose which I know of, I think there can be many more if we search for them<p>chrome and firefox extension for removing paywall: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;iamadamdev&#x2F;bypass-paywalls-chrome\">https:&#x2F;&#x2F;github.com&#x2F;iamadamdev&#x2F;bypass-paywalls-chrome</a>",
+      "created_at": "2023-11-06T13:08:33Z",
+      "created_at_i": 1699276113,
+      "objectID": "38162102",
+      "parent_id": 38161982,
+      "story_id": 38161452,
+      "story_title": "Show HN: Ladder, open source alternative to 12ft.io and 1ft.io",
+      "story_url": "https://github.com/kubero-dev/ladder",
+      "updated_at": "2025-08-14T22:53:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "there is an archive.is link posted in the comments and at least <em>firefox</em> has <em>extensions</em> for circumventing <em>paywalls</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How real is America’s chipmaking renaissance?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.economist.com/business/2023/08/07/how-real-is-americas-chipmaking-renaissance"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_gostsamo",
+        "story_37048825"
+      ],
+      "children": [
+        37050499
+      ],
+      "comment_text": "there is an archive.is link posted in the comments and at least firefox has extensions for circumventing paywalls.",
+      "created_at": "2023-08-08T15:09:09Z",
+      "created_at_i": 1691507349,
+      "objectID": "37050141",
+      "parent_id": 37050028,
+      "story_id": 37048825,
+      "story_title": "How real is America’s chipmaking renaissance?",
+      "story_url": "https://www.economist.com/business/2023/08/07/how-real-is-americas-chipmaking-renaissance",
+      "updated_at": "2025-08-15T22:14:44Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "Bypass <em>Paywalls</em> <em>Firefox</em> <em>Extension</em> works for it"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Tech executive Bob Lee led an underground life"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.wsj.com/articles/bob-lee-stabbing-sex-drugs-lifestyle-san-francisco-5a7da970"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_reducesuffering",
+        "story_35939842"
+      ],
+      "comment_text": "Bypass Paywalls Firefox Extension works for it",
+      "created_at": "2023-05-14T18:37:18Z",
+      "created_at_i": 1684089438,
+      "objectID": "35940208",
+      "parent_id": 35940035,
+      "story_id": 35939842,
+      "story_title": "Tech executive Bob Lee led an underground life",
+      "story_url": "https://www.wsj.com/articles/bob-lee-stabbing-sex-drugs-lifestyle-san-francisco-5a7da970",
+      "updated_at": "2024-09-20T14:01:46Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "Bypass <em>paywalls</em> <em>extension</em> for <em>Firefox</em>\nI believe archive.today also works"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "U.S. pending home sales sag more than expected in November"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.reuters.com/markets/us/us-pending-home-sales-sag-more-than-expected-november-2022-12-28/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_klondike_",
+        "story_34213922"
+      ],
+      "children": [
+        34215054
+      ],
+      "comment_text": "Bypass paywalls extension for Firefox\nI believe archive.today also works",
+      "created_at": "2023-01-02T05:19:36Z",
+      "created_at_i": 1672636776,
+      "objectID": "34214632",
+      "parent_id": 34214400,
+      "story_id": 34213922,
+      "story_title": "U.S. pending home sales sag more than expected in November",
+      "story_url": "https://www.reuters.com/markets/us/us-pending-home-sales-sag-more-than-expected-november-2022-12-28/",
+      "updated_at": "2024-09-20T12:57:44Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "firefox",
+            "extension",
+            "paywall"
+          ],
+          "value": "Totally unrelated, but a <em>Firefox</em> <em>extension</em> called bypass <em>paywalls</em> clean is great for avoiding this"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Study finds link between 'forever chemicals' in cookware and liver cancer"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.insider.com/study-confirms-link-between-forever-chemicals-and-liver-cancer-risk-2022-8"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_shadowtamperer",
+        "story_32438368"
+      ],
+      "children": [
+        32446354,
+        32447540
+      ],
+      "comment_text": "Totally unrelated, but a Firefox extension called bypass paywalls clean is great for avoiding this",
+      "created_at": "2022-08-12T21:58:03Z",
+      "created_at_i": 1660341483,
+      "objectID": "32444415",
+      "parent_id": 32443162,
+      "story_id": 32438368,
+      "story_title": "Study finds link between 'forever chemicals' in cookware and liver cancer",
+      "story_url": "https://www.insider.com/study-confirms-link-between-forever-chemicals-and-liver-cancer-risk-2022-8",
+      "updated_at": "2024-09-20T11:49:38Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 269,
+  "nbPages": 34,
+  "page": 0,
+  "params": "query=firefox+extension+paywall&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 41,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 22
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 4
+      },
+      "total": 4
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 20,
+      "total": 35
+    },
+    "total": 41
+  },
+  "query": "firefox extension paywall",
+  "serverTimeMS": 41
+}

@@ -1,0 +1,51 @@
+{
+  "query": "returns RMA exchange",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "returns RMA exchange",
+      "target_product": "Agile Retrospectives for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1218860/agileretrospectivesjira?tab=reviews",
+      "date": "2025-08-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Please add dark mode so it does not hurt my eyes"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "returns RMA exchange",
+      "target_product": "Trump Accounts: Official App (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle",
+      "date": "2026-12-25",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "would be better if it didn't have the name of the trashiest, most vile, corrupt POS who ever lived."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "returns RMA exchange",
+      "target_product": "Trump Accounts: Official App (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle",
+      "date": "2026-12-25",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "can't complete my id expired and I've been trying to get a new one but my birth certificate cannot be located so I don't know what to do. and they won't accept my expired id. I really need this to go through."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "returns RMA exchange",
+      "target_product": "Trump Accounts: Official App (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle",
+      "date": "2026-12-24",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Opened an Opened an account twice and still being directed to download the app."
+    }
+  ]
+}

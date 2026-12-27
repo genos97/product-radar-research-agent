@@ -1,0 +1,29 @@
+{
+  "query": "draw.io",
+  "count": 2,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "draw.io",
+      "target_product": "draw.io Diagrams for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211413/com.mxgraph.jira.plugins.drawio?tab=reviews",
+      "date": "2026-07-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The JIRA app appears to have stopped working, as we can't get it to create new diagrams within JIRA. draw.io is not listed under the \"+\" button in dialogs, and not under `attachments->create`. The entry under the leftside panel only lists exisiting diagrams, which can be then edited. Looks like the "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "draw.io",
+      "target_product": "PlantUML, Swagger, drawio.xml, Mermaid, Numbered Headings",
+      "url": "https://marketplace.atlassian.com/apps/1227600/swagger-for-confluence?tab=reviews",
+      "date": "2025-09-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The so slow to render mermaid uml diagram"
+    }
+  ]
+}

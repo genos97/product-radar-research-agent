@@ -1,0 +1,59 @@
+{
+  "run_id": "v7_run_402",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "V7-CAND-401-04",
+      "b": "V7-CAND-402-02",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    },
+    {
+      "a": "V7-CAND-401-04",
+      "b": "V7-CAND-402-08",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    },
+    {
+      "a": "V7-CAND-402-02",
+      "b": "V7-CAND-402-08",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "V7-CAND-401-04",
+      "state": "KILLED",
+      "reason": "Upheld evidence-backed P0 (1)",
+      "elo": 1454.82,
+      "missing": []
+    },
+    {
+      "cand_id": "V7-CAND-402-02",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:11<15, distinct_groups:4<5, distinct_sources:2<3, confirmed_money:2<3",
+      "elo": 1499.19,
+      "missing": [
+        "independent_signals:11<15",
+        "distinct_groups:4<5",
+        "distinct_sources:2<3",
+        "confirmed_money:2<3"
+      ]
+    },
+    {
+      "cand_id": "V7-CAND-402-08",
+      "state": "RANKED",
+      "reason": "Passed all V6 §6.4 bars (sig=18, grp=7, src=3, mon=4, comm_mon=3, purity=1.0)",
+      "elo": 1522.83,
+      "missing": []
+    }
+  ]
+}

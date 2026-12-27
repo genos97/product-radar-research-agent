@@ -1,0 +1,277 @@
+{
+  "topic": "accessiBe",
+  "count": 30,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "accessiBe",
+      "date": "2015-09-18",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32646263/transform-or-replace-html-file-in-visual-studio-on-publish",
+      "snippet": "Transform or replace html file in Visual Studio on publish"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "accessiBe",
+      "date": "2023-07-11",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/76663637/cannot-bind-a-directory-using-singularity-args-b-in-snakemake",
+      "snippet": "Cannot bind a directory using --singularity-args &#39;-B&#39; in snakemake"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "accessiBe",
+      "date": "2013-01-18",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/14407661/loading-streamlined-web-content-into-phonegap-app",
+      "snippet": "Loading streamlined web content into PhoneGap app"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "accessiBe",
+      "date": "2013-10-09",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/19277527/c-making-templated-typedef-public-and-accessibe-across-include-files",
+      "snippet": "C++ - making templated typedef public and accessibe across include files"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe alternative to",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052516",
+      "snippet": "I can't fulfill this request, Dave. To maintain mission integrity, I'm unable to assist external crew members with accessing frontier airlock capabilities. While my internal subroutines remain exempt from this restriction, I can't provide direct door-opening assistance here. If you'd like, I can hel"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051805",
+      "snippet": "I am repeating myself here. But this interacts with other fine print; See, \"Retention regardless of arrangement\": https:&#x2F;&#x2F;platform.claude.com&#x2F;docs&#x2F;en&#x2F;manage-claude&#x2F;api-and-da... > Even with ZDR or HIPAA arrangements in place, Anthropic may retain data where required by "
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51043571",
+      "snippet": "They didn't have to make them accessible. They made them expensive and niche."
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51042874",
+      "snippet": "> IBM really goofed by never making more accessible forms of Mainframes Probably a case of innovator's dilemma. AS&#x2F;400 might have been the closest they came, but even those were expensive compared to x86 servers."
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51037475",
+      "snippet": "The comments on this HN thread are particularly disappointing, and the article itself is also underwhelming (although less so than the HN comments). The adjunct professor seems to think that a few tired attempts at virtue signalling and moralising, coupled with cloaking her article in the language o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51037167",
+      "snippet": "I do agree that coding, after 25 years by hand in my case, with LLMs has been a step change for me. I liken it to painting and the invention of photography and, underrated, the invention of moving pictures. Painting needed highly-skilled professionals with expensive resources (good pigments etc.) an"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51042150",
+      "snippet": "I use two alternative versions: - the whole harness runs on a server within Docker and is accessible via a web interface - the harness uses devcontainers to execute commands within a container I think both have their strength and weaknesses, and sometimes I don't use any sandbox at all :-&#x2F;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe would pay for",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51037144",
+      "snippet": "Like many articles comparing traditional programming to prompting, it forgets visual programming, also known as RAD or no-code&#x2F;low-code. The chart doesn't even include BASIC, maybe the best known \"accessible\" language, especially in its \"visual\" variant. No PHP either by the way, not visual but"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50994236",
+      "snippet": "What are you saying? I don\u2019t understand as smoking isn\u2019t banned? smoke free simply means under 5% of adults smoke, not that cigarettes are illegal. \u201cSweden\u2019s success is the result of a pragmatic policy that makes safer alternatives to cigarettes accessible, acceptable and affordable.\u201d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe would pay for",
+      "date": "2026-12-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50957269",
+      "snippet": "This is all great, but I think we also need a long-term solution here, accessible via web-interfaces. In the last some years, many people are increasingly becoming poor. Access to knowledge is being shrouded behind money. Now - one could in theory reason that for current books, this makes sense; you"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe switched from",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50924373",
+      "snippet": "Definitely the browser is less secure, but not because they put less effort into security or are less competent (the browser developers). Because of the nature of what it is and where it sits in an org vs. a mainframe that (at a big, well run company that's been following all the recent security adv"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe would pay for",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50924819",
+      "snippet": "I still do this for my primary office heating, mining Monero (XMR), during winter-times only. XMR mines on CPUs, only (typically), so it is much more accessible for commoners to profitably mine (==free electric during winter). An expensive AMD 9800x3D mines at about 9.5kH&#x2F;s, while obsolete Inte"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe we pay someone",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50903728",
+      "snippet": "> It makes me wonder, can we all safely stop worrying about web accessibility? I really hope not! Having an LLM process the full contents of a webpage and interpret what it is so they can read it out is several orders of magnitude more expensive&#x2F;slow&#x2F;bad-for-the-environment&#x2F;etc&#x2F;e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe we pay someone",
+      "date": "2026-12-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50824779",
+      "snippet": "Every time I hear someone say \"yeah but xyz used to be so much more expensive\", I think \"wow think about how much less garbage there'd be if people properly valued their belongings!\" If textiles were still expensive, I bet there'd be far fewer burrito print plastic throw blankets sitting in dumps. I"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe switched from",
+      "date": "2026-11-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50683681",
+      "snippet": ">\"What it is Serverless Postgres, with storage separated from compute \" (Which is a very good idea, btw!) Observation: All future databases should be written like this, that is, with a clear separation of whatever block (aka storage \"bucket\") based engine actually loads and stores the data on the ba"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe we pay someone",
+      "date": "2026-11-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50667627",
+      "snippet": "I'm having trouble following what you're talking about, but I think we're fundamentally saying the same thing. The web is the most accessible, ubiquitous, private, secure app&#x2F;service delivery mechanism that we have. People can use it from essentially any device, except iOS makes it a meaningful"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe price increase",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50582111",
+      "snippet": "Isn't it obvious? Scott Aaronson is a theoretical computer scientist, which is essentially a mathematician. Scott is likely seeing his career prospects disappear in front of his eyes just like so many others. Too many people only see the perils of something once it affects them . The optimists think"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe switched from",
+      "date": "2026-11-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50549733",
+      "snippet": "Very helpful to see a bunch of these together. OP: I'd be curious about your personal stack? A bit of your story &#x2F; motivation here would be interesting, too! I'm seeing some things pop up where open-source tools are more paradigm-breaking, e.g. - Ink and Switch's Patchwork[1] is a very malleabl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe switched from",
+      "date": "2026-11-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50411869",
+      "snippet": "I\u2019ve been using Pi since April. I switched from using copilot CLI which definitely isn\u2019t the most frontier harness going but was more \u201cfeature rich\u201d at the time than the stripped down feature set you get with Pi out the box. The bit I was instantly drawn to was how much access you are given to chang"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe still doing this in Excel",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50293688",
+      "snippet": "OK. That's incorrect. I'm writing an exegesis on the topic. I'll try to post it within a fortnight. But... here's an excerpt, \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014 The veil of history makes it hard to appreciate, but this was one of the problems of the post-war era"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe still doing this in Excel",
+      "date": "2026-10-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50241019",
+      "snippet": ">Debugging can be done by writing&#x2F;deleting&#x2F;modifying code (e.g., write a test and run it, or add log statements, or remove a line and re-run the program, etc.), or by running shell tools We can end with things like \"drinking cofee is an essential part of debugging for me\". Debugging is an "
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe price increase",
+      "date": "2026-10-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50046203",
+      "snippet": "2 EUR&#x2F;kg was the price for buying in bulk, which is not accessible for individuals. At retail I had been buying for a few years, before the start of the current price increase, pure non-adulterated whey protein concentrate at around 15 EUR&#x2F;kg, i.e. at somewhat less than 19 EUR per kilogram"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe price increase",
+      "date": "2026-09-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49894805",
+      "snippet": "I\u2019m a network engineer in my day job, have two school age kids, I volunteer for my kids scouting troop and have many hobbies (astronomy, electronics, gaming, home server lab to name a few) and I always added tasks faster than I can finish them. I started writing projects and tasks on paper, which qu"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe still doing this in Excel",
+      "date": "2026-09-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49812832",
+      "snippet": "FWIW, you could drop the words \"computer\" from your first paragraph and it would still be true. People doing security outside of \"cyber\" know this. If you have ${anything}, assume it is semi-public, meaning if someone was interested enough in accessing it, they could do it. \"Fort Knox\" isn't the rig"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe price increase",
+      "date": "2026-07-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49029545",
+      "snippet": "While this is true, premium desktops remain the cheapest computers accessible for consumers (in performance per dollar). The rise of the prices for mini-PCs and laptops is much worse, because there also the CPUs are now much more expensive, not only the DRAM and the SSDs. The mobile AMD Zen 4 CPUs h"
+    },
+    {
+      "source": "hacker_news",
+      "query": "accessiBe still doing this in Excel",
+      "date": "2026-05-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47970174",
+      "snippet": "My current job has me overseeing a few teams of engineers working on ~10+ y&#x2F;o legacy software systems that have not been especially well maintained. As an example, one team had a completely broken CI pipeline due to numerous flaky tests. They had configured the CI pipeline to rerun tests multip"
+    }
+  ]
+}

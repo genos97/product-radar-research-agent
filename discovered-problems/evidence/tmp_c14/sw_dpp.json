@@ -1,0 +1,34 @@
+{
+  "topic": "Digital Product Passport",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Digital Product Passport",
+      "date": "2020-08-28",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/63640322/how-to-solve-json-loading-issue",
+      "snippet": "How to solve json loading issue?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Digital Product Passport",
+      "date": "2022-02-07",
+      "engagement": 0,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/71017587/lumen-passport-return-500-except-successfully-log-in-request",
+      "snippet": "Lumen Passport return 500 except successfully log in request"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Digital Product Passport",
+      "date": "2015-04-03",
+      "engagement": 0,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/29440444/mybatis-spring-integration-some-resultset-values-not-set-on-pojo",
+      "snippet": "MyBatis Spring Integration - some ResultSet values not set on POJO"
+    }
+  ]
+}

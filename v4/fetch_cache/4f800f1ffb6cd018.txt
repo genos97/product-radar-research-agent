@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 3,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Shopify-to-QBO%2FXero+Deterministic+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 86,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 15,
+      "roundTrip": 20
+    },
+    "fetch": {
+      "query": 86,
+      "total": 86
+    },
+    "total": 86
+  },
+  "query": "Shopify-to-QBO/Xero Deterministic open source",
+  "serverTimeMS": 102
+}

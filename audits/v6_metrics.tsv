@@ -1,0 +1,6 @@
+timestamp	eval_version	target	n_signals	real_pain_rate	money_signal_rate	commercial_money_rate	praise_caught	fine_fp_caught	cluster_purity_median	pii_findings
+2026-12-27T16:52:41.020463+00:00	4.0	evidence.jsonl	63	0.5556	0.0317	0.0317	0	0	NA	0
+2026-12-27T16:56:19.211632+00:00	4.0	evidence.jsonl	140	0.5286	0.0214	0.0214	0	0	NA	0
+2026-12-27T16:57:30.219953+00:00	4.0	evidence.jsonl	233	0.5236	0.0258	0.0258	0	0	NA	0
+2026-12-27T17:03:21.596151+00:00	4.0	evidence.jsonl	490	0.5143	0.1	0.098	0	3	1.0	0
+2026-12-27T17:04:59.975714+00:00	4.0	evidence.jsonl	741	0.5182	0.0918	0.0877	0	5	1.0	0

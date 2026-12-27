@@ -1,0 +1,270 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hey Hacker News community!<p>I'm thrilled to share with you my latest creation <em>Email</em> <em>Marketing</em> &amp; Lead Management app with OpenAI! Send personalized and scheduled emails to your leads effortlessly.<p><em>Free</em> and <em>open</em> <em>source</em>, so you can customize and add your own features to it using our Github repo. Improve your <em>email</em> <em>marketing</em> strategy and engage with your customers in a more relevant and engaging way.<p>Sample lead form: <a href=\"https://ai-email-marketing.vercel.app\" rel=\"nofollow\">https://ai-<em>email</em>-<em>marketing</em>.vercel.app</a><p>* Be informed, you'll receive an <em>email</em> after you submit the form!"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "marketing"
+          ],
+          "value": "Show HN: AI Powered <em>Email</em> <em>Marketing</em> and Lead Management"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "marketing"
+          ],
+          "value": "https://github.com/zinedkaloc/ai-lead-<em>email</em>-<em>marketing</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_zinedkaloc",
+        "story_35166295"
+      ],
+      "comment_text": "Hey Hacker News community!<p>I&#x27;m thrilled to share with you my latest creation Email Marketing &amp; Lead Management app with OpenAI! Send personalized and scheduled emails to your leads effortlessly.<p>Free and open source, so you can customize and add your own features to it using our Github repo. Improve your email marketing strategy and engage with your customers in a more relevant and engaging way.<p>Sample lead form: <a href=\"https:&#x2F;&#x2F;ai-email-marketing.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;ai-email-marketing.vercel.app</a><p>* Be informed, you&#x27;ll receive an email after you submit the form!",
+      "created_at": "2023-03-15T10:54:41Z",
+      "created_at_i": 1678877681,
+      "objectID": "35166296",
+      "parent_id": 35166295,
+      "story_id": 35166295,
+      "story_title": "Show HN: AI Powered Email Marketing and Lead Management",
+      "story_url": "https://github.com/zinedkaloc/ai-lead-email-marketing",
+      "updated_at": "2024-09-20T13:38:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "It's not necessarily better for the users. I'm one of the founders of a <em>free</em> and <em>open</em> <em>source</em> service which simplifies the process of sending CCPA/GDPR data deletion requests. A common request from our users is to give them good recommendation on who to opt out from.<p>A new compatitor has implemented a feature where they use the Gmail API to analyse a user's <em>email</em> exchange (from their servers) in order to recommend who to opt out from. It's very effective, and even though I would never give a 3rd party access to my <em>email</em> account most people do.<p>Now we thought of implementing a similar feature, but from the client side (which is a bit less effective but much more privacy respecting). Now I'm not sure from what I read if we need a security audit or not, but the risk and the extra work isn't worth it for us. We're a nonprofit.<p>Our compatitors on the other hand are a VC backed commercial organization. They make money buy providing a service to the companies they help people opt out of. The whole opt out side is just a way of manufacturing demand, so you can guess where their loyalty lies. But because they are well funded and because sending opt out emails is basically <em>marketing</em> for them, it makes sense for them to pay for an audit.<p>At the end of the day, the user suffers."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Oauth2 support for GMail"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.pmail.com/newsflash.htm"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_yoaviram",
+        "story_31420433"
+      ],
+      "children": [
+        31428722,
+        31429112
+      ],
+      "comment_text": "It&#x27;s not necessarily better for the users. I&#x27;m one of the founders of a free and open source service which simplifies the process of sending CCPA&#x2F;GDPR data deletion requests. A common request from our users is to give them good recommendation on who to opt out from.<p>A new compatitor has implemented a feature where they use the Gmail API to analyse a user&#x27;s email exchange (from their servers) in order to recommend who to opt out from. It&#x27;s very effective, and even though I would never give a 3rd party access to my email account most people do.<p>Now we thought of implementing a similar feature, but from the client side (which is a bit less effective but much more privacy respecting). Now I&#x27;m not sure from what I read if we need a security audit or not, but the risk and the extra work isn&#x27;t worth it for us. We&#x27;re a nonprofit.<p>Our compatitors on the other hand are a VC backed commercial organization. They make money buy providing a service to the companies they help people opt out of. The whole opt out side is just a way of manufacturing demand, so you can guess where their loyalty lies. But because they are well funded and because sending opt out emails is basically marketing for them, it makes sense for them to pay for an audit.<p>At the end of the day, the user suffers.",
+      "created_at": "2022-05-18T22:30:25Z",
+      "created_at_i": 1652913025,
+      "objectID": "31428449",
+      "parent_id": 31424385,
+      "story_id": 31420433,
+      "story_title": "Oauth2 support for GMail",
+      "story_url": "http://www.pmail.com/newsflash.htm",
+      "updated_at": "2024-09-20T11:08:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "<i>But we had to learn everything about <em>email</em>. Every damn bit.</i><p><i>SMTP, relays, MX-records, SPF verification, DKIM signatures, spam filtering, reverse-DNS, blacklisting, &quot;Internet Message Format&quot;, throttling, MIME-encoding, <em>email</em>-antiviruses, bounces, headers, log-parsing, rate-limiting, greylisting, RFC standards (and that no one follows them)... And of course - about IP address reputation (more on that later).</i><p>Are there any <em>open</em> <em>source</em> tools to tackle some of these? Given the maturity of <em>email</em> <em>marketing</em> I would expect some pretty robust <em>free</em> tooling available."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How we send 22k emails every hour"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email"
+          ],
+          "value": "https://www.jitbit.com/news/<em>email</em>-architecture/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_wefarrell",
+        "story_20553028"
+      ],
+      "children": [
+        20555658,
+        20556178,
+        20563167
+      ],
+      "comment_text": "<i>But we had to learn everything about email. Every damn bit.</i><p><i>SMTP, relays, MX-records, SPF verification, DKIM signatures, spam filtering, reverse-DNS, blacklisting, &quot;Internet Message Format&quot;, throttling, MIME-encoding, email-antiviruses, bounces, headers, log-parsing, rate-limiting, greylisting, RFC standards (and that no one follows them)... And of course - about IP address reputation (more on that later).</i><p>Are there any open source tools to tackle some of these? Given the maturity of email marketing I would expect some pretty robust free tooling available.",
+      "created_at": "2019-07-29T15:15:41Z",
+      "created_at_i": 1564413341,
+      "objectID": "20555413",
+      "parent_id": 20553028,
+      "story_id": 20553028,
+      "story_title": "How we send 22k emails every hour",
+      "story_url": "https://www.jitbit.com/news/email-architecture/",
+      "updated_at": "2024-09-20T04:38:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "<p><pre><code>    ============================\n    How I can help your project:\n    ============================\n</code></pre>\nMy friends frequently ask me to revise their writing. I have a very good command of the English language.<p>I am also a very good programmer. As a freelance software consultant I work 100% from home on OLAP web applications. If you're stuck on a data design problem, need someone to riff on for debugging a problem, want help hacking together an HTML5 demo of some kind, need help reviewing software engineering job candidates, or want to do a net-based pair programming session or two, I'm available.<p>If you're in the Alexandria, VA area, I could even meet in person for any of this. Also, beers. Beers for project kibitz. That would help me, too. It's lonely out here.<p><pre><code>    ===========\n    My project:\n    ===========\n</code></pre>\nA few friends and I are developing a web-based tool for writers. We call it &quot;Just Write, Dammit!&quot; (<a href=\"https://www.justwritedammit.com\" rel=\"nofollow\">https://www.justwritedammit.com</a>)<p>It's <em>free</em>, it's <em>open</em> <em>source</em>, it's browser-based, it's responsive, it syncs your writing to Dropbox or Google Drive. It's still pretty raw, but I think there is something here that could really make a great project. Our vision is to build it into a tool that not only works well for writing, but encourages the user to write more, write better, and write to completion.<p><pre><code>    ====================\n    What I think I need:\n    ====================\n</code></pre>\nMentorships. An hour or less a week to talk about where I am, where I should be going.<p>- a <em>marketing</em> mentor: I started a Google AdWords campaign <i>yesterday</i>, but I'm an engineer, not a marketer. I want to learn, but all I'm doing right now is random shots in the dark.<p>- a startup/fundraising mentor: if this is a project that could take off and find traction, I'd like to run a kickstarter or find some other patronage to be able to work on it full-time. What you see here is basically three weeks of part time work. If it were my job, I could make it into something great.<p>- a user experience-centric developer or mentor, for building an on-boarding experience for new users: while part of the experience is that it is a streamlined tool, there isn't much to help people who aren't my best friends who can call or <em>email</em> me at any time they want.<p>My <em>email</em> is in my profile and on the JWD website."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "HMO: Help Me Out"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_moron4hire",
+        "story_7573172"
+      ],
+      "children": [
+        7575321,
+        7575488
+      ],
+      "comment_text": "<p><pre><code>    ============================\n    How I can help your project:\n    ============================\n</code></pre>\nMy friends frequently ask me to revise their writing. I have a very good command of the English language.<p>I am also a very good programmer. As a freelance software consultant I work 100% from home on OLAP web applications. If you&#x27;re stuck on a data design problem, need someone to riff on for debugging a problem, want help hacking together an HTML5 demo of some kind, need help reviewing software engineering job candidates, or want to do a net-based pair programming session or two, I&#x27;m available.<p>If you&#x27;re in the Alexandria, VA area, I could even meet in person for any of this. Also, beers. Beers for project kibitz. That would help me, too. It&#x27;s lonely out here.<p><pre><code>    ===========\n    My project:\n    ===========\n</code></pre>\nA few friends and I are developing a web-based tool for writers. We call it &quot;Just Write, Dammit!&quot; (<a href=\"https://www.justwritedammit.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.justwritedammit.com</a>)<p>It&#x27;s free, it&#x27;s open source, it&#x27;s browser-based, it&#x27;s responsive, it syncs your writing to Dropbox or Google Drive. It&#x27;s still pretty raw, but I think there is something here that could really make a great project. Our vision is to build it into a tool that not only works well for writing, but encourages the user to write more, write better, and write to completion.<p><pre><code>    ====================\n    What I think I need:\n    ====================\n</code></pre>\nMentorships. An hour or less a week to talk about where I am, where I should be going.<p>- a marketing mentor: I started a Google AdWords campaign <i>yesterday</i>, but I&#x27;m an engineer, not a marketer. I want to learn, but all I&#x27;m doing right now is random shots in the dark.<p>- a startup&#x2F;fundraising mentor: if this is a project that could take off and find traction, I&#x27;d like to run a kickstarter or find some other patronage to be able to work on it full-time. What you see here is basically three weeks of part time work. If it were my job, I could make it into something great.<p>- a user experience-centric developer or mentor, for building an on-boarding experience for new users: while part of the experience is that it is a streamlined tool, there isn&#x27;t much to help people who aren&#x27;t my best friends who can call or email me at any time they want.<p>My email is in my profile and on the JWD website.",
+      "created_at": "2014-04-11T18:28:25Z",
+      "created_at_i": 1397240905,
+      "objectID": "7574572",
+      "parent_id": 7573172,
+      "points": null,
+      "story_id": 7573172,
+      "story_title": "HMO: Help Me Out",
+      "updated_at": "2023-09-06T22:39:55Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, I'm Max, I built this.<p>I co-founded a startup this year and as a super small team, couldn't do everything it needed, so I built a set of AI agents to run sales, <em>marketing</em>, support, dev and more. Over time it got to 40+ agents. The bottlenecks I kept hitting tho weren't the models, it was the human work around them: connecting every tool, signing up for every account, fixing every failure, solving captchas. So I built the system to handle almost all of that itself (except the captchas) so it could be almost completely human-out-of-the-loop except for me checking in from time to time to make sure it was still up and running. The funny part is tho, when chatting with customers somehow all our conversations diverted from being about what the startup actually sold to my AI agency.<p>So this is that system, packaged as a <em>free</em> and <em>open</em>-<em>source</em> desktop app (Windows, Mac, Linux, AGPL-3.0). It's Node and React in Electron, and everything runs on your own machine:<p>- Each agent is a few plain files: a charter, the tools it holds, and what counts as its output.<p>- When an agent needs a tool it doesn't have, a built-in engineer agent finds or builds it (HTTP, MCP, or a sandboxed plugin that gets an independent review), tests it, and asks you once to approve it.<p>- Agents sign up for the sites they need in their own browser and keep the logins in the agency's password store. The only thing they wait on a person for is a CAPTCHA.<p>- Every tool can be set to either be silent, logged, or waits for your approval, (goal is to set basically everything to silent eventually) but anything that reaches outside the business (an <em>email</em>, a post, a payment) starts on waiting for approval.<p>- It runs on any AI plan or API or Ollama: Claude, ChatGPT or Copilot plan, an API key, or a local model through Ollama. Each agent has up to three models and falls back if one fails.<p>- A doctor agent checks the fleet every couple of hours for loops, busywork and repeated errors.<p>- You can drive it from Claude Desktop or any AI assistant that uses MCP (tbh this is the only way I interact with it, i hate using UIs).<p>There's a demo at: <a href=\"https://extremely.agency/demo/\" rel=\"nofollow\">https://extremely.agency/demo/</a><p>The app is <em>free</em>, <em>open</em>-<em>source</em> and self-hostable and right now I'm really looking for feedback so I'd love to personally help anyone onboard and hear everything anyone wants to honestly say."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: EXTREMELY Autonomous Agents – an <em>open</em>-<em>source</em> AI agency on your desktop"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/maxkxd/extremely-autonomous-agents"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_maxkxd1",
+        "story_50744631"
+      ],
+      "children": [
+        50751024
+      ],
+      "comment_text": "Hi HN, I&#x27;m Max, I built this.<p>I co-founded a startup this year and as a super small team, couldn&#x27;t do everything it needed, so I built a set of AI agents to run sales, marketing, support, dev and more. Over time it got to 40+ agents. The bottlenecks I kept hitting tho weren&#x27;t the models, it was the human work around them: connecting every tool, signing up for every account, fixing every failure, solving captchas. So I built the system to handle almost all of that itself (except the captchas) so it could be almost completely human-out-of-the-loop except for me checking in from time to time to make sure it was still up and running. The funny part is tho, when chatting with customers somehow all our conversations diverted from being about what the startup actually sold to my AI agency.<p>So this is that system, packaged as a free and open-source desktop app (Windows, Mac, Linux, AGPL-3.0). It&#x27;s Node and React in Electron, and everything runs on your own machine:<p>- Each agent is a few plain files: a charter, the tools it holds, and what counts as its output.<p>- When an agent needs a tool it doesn&#x27;t have, a built-in engineer agent finds or builds it (HTTP, MCP, or a sandboxed plugin that gets an independent review), tests it, and asks you once to approve it.<p>- Agents sign up for the sites they need in their own browser and keep the logins in the agency&#x27;s password store. The only thing they wait on a person for is a CAPTCHA.<p>- Every tool can be set to either be silent, logged, or waits for your approval, (goal is to set basically everything to silent eventually) but anything that reaches outside the business (an email, a post, a payment) starts on waiting for approval.<p>- It runs on any AI plan or API or Ollama: Claude, ChatGPT or Copilot plan, an API key, or a local model through Ollama. Each agent has up to three models and falls back if one fails.<p>- A doctor agent checks the fleet every couple of hours for loops, busywork and repeated errors.<p>- You can drive it from Claude Desktop or any AI assistant that uses MCP (tbh this is the only way I interact with it, i hate using UIs).<p>There&#x27;s a demo at: <a href=\"https:&#x2F;&#x2F;extremely.agency&#x2F;demo&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;extremely.agency&#x2F;demo&#x2F;</a><p>The app is free, open-source and self-hostable and right now I&#x27;m really looking for feedback so I&#x27;d love to personally help anyone onboard and hear everything anyone wants to honestly say.",
+      "created_at": "2026-12-03T12:29:26Z",
+      "created_at_i": 1796300966,
+      "objectID": "50744638",
+      "parent_id": 50744631,
+      "story_id": 50744631,
+      "story_title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+      "story_url": "https://github.com/maxkxd/extremely-autonomous-agents",
+      "updated_at": "2026-12-03T19:21:56Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 94,
+  "nbPages": 19,
+  "page": 0,
+  "params": "query=Email+Marketing+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 89,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 140,
+      "roundTrip": 14
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 28,
+      "scanning": 58,
+      "total": 87
+    },
+    "total": 89
+  },
+  "query": "Email Marketing free open source",
+  "serverTimeMS": 232
+}

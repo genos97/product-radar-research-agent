@@ -1,0 +1,73 @@
+{
+  "query": "JSM Assets CMDB sync",
+  "count": 6,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2026-01-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "In general, for a small company it is not bad. The main drawback is that inventory management (Custody Verifications) is implemented extremely poorly, inconvenient, opaque, without reports."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2025-10-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Hasta el momento me funciona muy bien, completa los informes valores, de pronto al modulo de mantenimiento le falta algo mas detalle, pero bien"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2025-09-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I have only been playing with it for a few days and it does seem to be a very nice app. I find that you are locked into required fields where these requirements may not be needed or that you have to pick from the list of assets, consumables etc but are not able to add to this area. I am looking forw"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-10-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Synchronisation throws up many problems that have to be resolved manually. Main issue is synchronising versions over projects. Often Synchronisation stops and we have to resync manually. Contacting the support on this issue resulted in \"please schedule an appointment\", where no one showed up. Now wa"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-08-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "not working for jira product discovery"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "JSM Assets CMDB sync",
+      "target_product": "Simple Assets: Money Manager (1,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.simpleassetsapp.simple_assets",
+      "date": "2026-11-24",
+      "installs_or_engagement": "1,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "This app wants to link to your bank account, I feel this is unacceptable and unsafe, so have deleted the app."
+    }
+  ]
+}

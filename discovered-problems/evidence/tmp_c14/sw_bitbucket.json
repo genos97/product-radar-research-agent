@@ -1,0 +1,88 @@
+{
+  "topic": "Bitbucket",
+  "count": 9,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Bitbucket",
+      "date": "2009-01-19",
+      "engagement": 1047,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/457927/git-workflow-and-rebase-vs-merge-questions",
+      "snippet": "Git workflow and rebase vs merge questions"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Bitbucket",
+      "date": "2013-11-25",
+      "engagement": 1024,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20195304/how-do-i-update-the-password-for-git",
+      "snippet": "How do I update the password for Git?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Bitbucket",
+      "date": "2016-05-02",
+      "engagement": 608,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/36984371/your-configuration-specifies-to-merge-with-the-branch-name-from-the-remote-bu",
+      "snippet": "Your configuration specifies to merge with the <branch name> from the remote, but no such ref was fetched.?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket alternative to",
+      "date": "2026-08-21",
+      "engagement": 6,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=49386514",
+      "snippet": "Enterprises can self-host, sure. Open source projects uses it for the the network effects of GitHub. But why does a small software team need to use GitHub? I understand the ecosystem argument. Once you've got your repos, CI&#x2F;CD, PRs, code reviews, packages, integrations, etc. all wired into GitH"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket alternative to",
+      "date": "2026-08-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49309816",
+      "snippet": "Hi HN! This is my first post ever here, and I am frankly a bit nervous :) I have been building a European git host called gitoro.com, because I wanted a European alternative to github&#x2F;gitlab&#x2F;bitbucket without selfhosting - and because I thought it was an interesting project. What I ended u"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket alternative to",
+      "date": "2026-05-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48279859",
+      "snippet": "If you want an alternative to GitHub Actions, you could self-host Forgejo Actions, but I'm not that happy with the design. I much prefer Woodpecker CI, which is an open source fork of Drone.io. It supports multiple Git backends like GitHub, Gitea, Forgejo, Gitlab, Bitbucket. It supports running jobs"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket switched from",
+      "date": "2026-04-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47947879",
+      "snippet": "We switched from Bit bucket to Gerrit internally and it was a steep learning curve for the des but it's fine. At a customer we're implementing GitHub Actions and even on our Dev environment there are so many hickups with GitHub."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket switched from",
+      "date": "2026-02-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47038062",
+      "snippet": "If you package software or maintain automated builds, you know the drill. You need the latest stable version of some upstream project, and you'd think it's a simple API call. It isn't. Release tags are wildly inconsistent. Some projects tag `v1.2.3`, others do `release-1.2.3-final`. Quite a few forg"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bitbucket switched from",
+      "date": "2026-01-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46466785",
+      "snippet": "Building 29 separate settings with confusing and overlapping effects is less work than making a single setting of: [Local Only]? Seems to be a much larger amount of work to design, implement, and support a more-or-less dozen-step customer journey that does NOT work than just implementing a few switc"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "topic": "Firefox container enterprise extension",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Firefox container enterprise extension",
+      "date": "2017-05-04",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/43783669/how-to-run-arquillian-tests-with-intellij-idea-and-wildfly-swarm",
+      "snippet": "How to run Arquillian tests with IntelliJ IDEA and Wildfly Swarm"
+    }
+  ]
+}

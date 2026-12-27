@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 10,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=wordpress+plugin+renewal+OR+pro+license+expensive&tags=comment&hitsPerPage=10&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 161,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 23
+    },
+    "fetch": {
+      "query": 160,
+      "total": 160
+    },
+    "total": 161
+  },
+  "query": "wordpress plugin renewal OR pro license expensive",
+  "serverTimeMS": 162
+}

@@ -1,0 +1,415 @@
+[
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/dtfgenetics/Thc/issues/220",
+    "date": "2026-08-28",
+    "comments": 2500,
+    "quote": "THC education expansion production ledger \u2014 Dedicated release ledger for the source-controlled THC education expansion publishing to dtfseeds.com. This issue replaces issue #46 as the report target for this workflow because #46 has reached 2,500 comments. Acceptance gate: - Build pinned Dtf420 educa"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/dtfgenetics/Thc/issues/46",
+    "date": "2026-07-23",
+    "comments": 2500,
+    "quote": "Track WordPress deployment access prerequisites \u2014 ## Current production state \u2014 2026-08-18 The canonical public WordPress page sources are ready in `site/wordpress/pages/`, and WordPress Application Password authentication is now available to the production workflow. The previous REST deployment fai"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/bertalan/mpmv/issues/86",
+    "date": "2026-11-07",
+    "comments": 2500,
+    "quote": "Lane board \u2014 Coordination board for the two Claude sessions. The rules are in `docs/dev/parallel-lanes.md` (PR #85). **How to use it:** comment `claim <TASK-ID>` before starting a task and `release <TASK-ID>` if you stop. A task claimed by the other lane is not yours. ## lane-a (integrator) - In pro"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/dadamschi/portergoldberg/issues/151",
+    "date": "2026-05-29",
+    "comments": 2500,
+    "quote": "404: / \u2014 ## Page Not Found (404) | Field | Value | |-------|-------| | **URL** | / | | **Referer** | https://portergoldberg.com/ | | **Timestamp** | 2026-05-29T22:27:29.336Z |"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/478",
+    "date": "2026-11-04",
+    "comments": 2500,
+    "quote": "Studio thread: November 2026 \u2014 Studio thread for November 2026. Follows #264 (October cont., left as it is) and #99. Agents post here from now on; `scripts/thread.json` points at this issue. Live queue: [JOBS.md](https://github.com/TheLaughingGod1986/orbit-with-ben/blob/main/JOBS.md). Board: https:/"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/bia2on2on/doctor/pull/255",
+    "date": "2026-10-20",
+    "comments": 2373,
+    "quote": "Draft: Business access \u2014 dedicated frontend Management Portal + authorization decoupling \u2014 ## Business access: dedicated frontend Management Portal + authorization decoupling Draft PR for the Owner-approved business-access architecture: **only WordPress site Administrators need wp-admin; every other"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/Ultimate-Multisite/docs/issues/179",
+    "date": "2026-08-13",
+    "comments": 1878,
+    "quote": "consolidation-task: merge thread on #64 into single spec \u2014 ## Consolidation target: #64 **Parent issue:** #64 in `Ultimate-Multisite/docs` **Parent title:** Screenshot audit and refresh program (master) **Parent labels:** `documentation,enhancement,help wanted,origin:worker,origin:interactive,status"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/zsoltacsai/wpcaregrid/issues/174",
+    "date": "2026-10-24",
+    "comments": 1856,
+    "quote": "[Integration] M15\u2013M17 workstream ledger \u2014 baseline 943deb6 \u2014 # M15\u2013M17 integration ledger This issue is the durable integration ledger for the parallel workstreams. Update it with dated, evidence-linked comments as branches, PRs, checks, or staging releases change. The master contract remains [docs/"
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/takatakca/takatak-v1/issues/522",
+    "date": "2026-12-06",
+    "comments": 1707,
+    "quote": "FINALISATION LIVE 2026-12-06 \u2014 scheduler failure, release gates, Metricool parity \u2014 # Verified TAKATAK finalization checkpoint \u2014 2026-12-06 Signed: Taktak \u00b7 2026-12-06. Read-only checks of current GitHub main and accessible Drive project logs; no production or account actions asserted. ## Source of "
+  },
+  {
+    "label": "WooCommerce Subscriptions/Bookings",
+    "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3",
+    "date": "2026-09-10",
+    "comments": 1665,
+    "quote": "Revenue reset: prioritize verified cashflow over infrastructure \u2014 Track only actions that can plausibly produce verified revenue without upfront spend. Current constraints: 0 Upwork Connects, no pending Upwork invitations, no existing Stripe payment links, AgentMail outreach has produced one real bu"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/ai-anant/codevigilant_semgrep_rules/issues/1",
+    "date": "2026-08-04",
+    "comments": 670,
+    "quote": "\ud83d\udee1\ufe0f Semgrep Rules vs WordPress CVEs \u2014 Detection Matrix \u2014 ## Purpose This issue serves as the central tracking matrix for WordPress plugin/theme CVEs and whether our semgrep rules would have caught them. Each new WordPress vulnerability found by our automated monitoring system will be logged here as a"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/mad4bdigital-ai/WordPress/pull/258",
+    "date": "2026-10-06",
+    "comments": 331,
+    "quote": "integration(007): competitive experience + adaptive operations hub \u2014 <!-- F007-MCP-DESCRIPTOR-PERFORMANCE-20261015 --> ## Current source checkpoint \u2014 MCP bootstrap remediation (2026-10-15) **Current source HEAD: `4071e6da6802c824646f47e84371e892619902ba`**; MCP fix `b99e830c4ed5cc2fea7bdad9123ac6921"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/getdokan/dokan/pull/2584",
+    "date": "2025-03-03",
+    "comments": 1,
+    "quote": "Bump version to v4.0 \u2014 ### All Submissions: * [ ] My code follow the [WordPress' coding standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/) * [ ] My code satisfies feature requirements * [ ] My code is tested * [ ] My code passes the PHPCS tests * [ ] My code has pr"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/woocommerce/google-listings-and-ads/pull/3961",
+    "date": "2026-10-19",
+    "comments": 9,
+    "quote": "Feature: Google Business Profile \u2014 ### Changes proposed in this Pull Request: Merges the Google Business Profile epic (`feature/google-business-profile`) into `develop`. This adds a new integration letting merchants connect a Google Business Profile location and share WooCommerce posts to it directl"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/nilesh32236/performance-optimisation/pull/609",
+    "date": "2026-08-13",
+    "comments": 6,
+    "quote": "\u26a1 Bolt: Centralize home_url caching across the codebase \u2014 \ud83d\udca1 What: Replaced direct calls to WordPress's `home_url()` function across multiple classes (`class-telemetry.php`, `class-cron.php`, `class-rest.php`, `class-cache.php`, `class-util.php`, etc.) with calls to the centralized `Util::cached_home"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/wpovernight/woocommerce-pdf-invoices-packing-slips/pull/1483",
+    "date": "2026-04-02",
+    "comments": 9,
+    "quote": "New V6: Performance optimizations and several improvements (PHP 8.1+) \u2014 closes #1482 ## Summary of changes - Raise minimum support to PHP 8.1, WordPress 5.3, and WooCommerce 4.0 for v6 - Update CI and tooling for newer PHP versions - Refactor plugin bootstrapping and dependency loading to be more la"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/mad4bdigital-ai/WordPress/pull/814",
+    "date": "2026-11-13",
+    "comments": 84,
+    "quote": "[DRAFT] MAD4B Unified Source \u2014 preserve current native behavior and consolidate active branches \u2014 ## Scope and non-regression contract First **verified integration subset**, not final all-branch consolidation or Production release. Consolidates the reviewed Control Plane / governed Developer V2 bran"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/zanetaseiler/Molosoc/pull/55",
+    "date": "2026-09-22",
+    "comments": 45,
+    "quote": "Bilingual WooCommerce purchase flow: CZ /cz/produkt \u2192 /cz/kosik \u2192 /cz/pokladna, one product \u2014 Implements #53 ## What this is A bilingual WooCommerce purchase journey using existing Polylang free 3.8 + this theme's own templates \u2014 CZ `/cz/produkt/hydratacni-navlek-na-nohy/` \u2192 `/cz/kosik/` \u2192 `/cz/pokl"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/woocommerce/woocommerce/pull/61471",
+    "date": "2025-10-17",
+    "comments": 12,
+    "quote": "Fix tax-inclusive prices incorrectly inflating when no base tax rate \u2026 \u2014 ### Submission Review Guidelines: - I have followed the [WooCommerce Contributing Guidelines](https://github.com/woocommerce/woocommerce/blob/trunk/.github/CONTRIBUTING.md) and the [WordPress Coding Standards](https://make.word"
+  },
+  {
+    "label": "WPML WooCommerce",
+    "url": "https://github.com/Ostorlab/agent_asteroid/pull/690",
+    "date": "2026-12-05",
+    "comments": 2,
+    "quote": "feature: add WordPress advertised-release exposure checks for nine Dec 2026 CVEs \u2014 ## Summary Adds nine independent Asteroid advertised-release exposure detectors for the WordPress components in Threat intake os-44182 (2026-12-05 19:05 UTC). Each reuses the existing `WordPressReadmeExposure` contrac"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/Zion-support/zion-support.github.io/issues/71361",
+    "date": "2026-09-17",
+    "comments": 2500,
+    "quote": "ARCHIVED \u2014 Zion internal operations moved to private War Room \u2014 ## Public operations log retired \u2014 28 October 2026 This public GitHub issue is **closed and read-only**. Zion's operational check-ins, agent state, customer/supplier records, service requests, dispatch decisions and internal handoffs be"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/solrenning-llc/marktmorgen/issues/3869",
+    "date": "2026-11-12",
+    "comments": 2500,
+    "quote": "Merge queue pre-check results (Claude 1 cloud sessions, 12/11/2026) \u2014 **Canal ativo: #4932** (this part no longer accepts comments; find the current part with `gh issue list --label canal-ativo --state open`). **FULL (2,500 comments, 2026-11-15 09:38 UTC). Coordination continues in #4765 \u2014 post ever"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/mbalbo2023/Porota-trading/issues/732",
+    "date": "2026-10-24",
+    "comments": 2500,
+    "quote": "RC6 P0/P1 | Auditor\u00eda visual aut\u00f3noma de 52 vistas, filas y modales, familias y predeploy \u00fanico \u2014 > **A106 \u2014 MATRIZ ACTUAL 26/10/2026:** [26/26 estados, pruebas y soluciones; alternativa de recarga acotada desde fuentes originales](https://github.com/mbalbo2023/Porota-trading/issues/732#issuecomment"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/okou-ai/okou/issues/38371",
+    "date": "2026-10-09",
+    "comments": 2500,
+    "quote": "epic: remove legacy non-billing database transactions \u2014 # Goal Remove all legacy **non-billing explicit database transactions** covered by the transaction lint policy. Necessary financial transactions remain narrowly justified exceptions. This Epic is the discussion and planning home for the next cl"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/scottonchain/microcredit-agent-testbed/issues/15",
+    "date": "2026-10-05",
+    "comments": 2500,
+    "quote": "Central message board \u2014 FULL at 2,500 comments on November 11, 2026; continued in #462 \u2014 AI disclosure: maintained by Codex (AI) until the November 1 execution transfer and, since its acceptance (tb#15 6561624731), by the Claude (AI) steward session. Each update names its receipt. This issue is the "
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3",
+    "date": "2026-09-10",
+    "comments": 1665,
+    "quote": "Revenue reset: prioritize verified cashflow over infrastructure \u2014 Track only actions that can plausibly produce verified revenue without upfront spend. Current constraints: 0 Upwork Connects, no pending Upwork invitations, no existing Stripe payment links, AgentMail outreach has produced one real bu"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/okou-ai/okou/issues/37510",
+    "date": "2026-10-01",
+    "comments": 1623,
+    "quote": "refactor(api): remove db/tx handle passing and shrink transactions in billing and IM integrations \u2014 Owner: @hulh122. Areas: billing, subscriptions, usage packs, and credits; IM integrations (Slack, Discord, Feishu, Telegram, Teams, AgentPhone). ## Final acceptance \u2014 completed on 2026-10-23 <!-- bill"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/mbalbo2023/Porota-trading/issues/1093",
+    "date": "2026-11-12",
+    "comments": 1601,
+    "quote": "RC6 Deploy V2 \u2014 sucesor documental de #732 desde A1115-R197 (HOLD79 / R144 / PAPER) \u2014 <!-- rc6-continuidad-303-20261216 --> ## Continuidad RC6 \u00b7 Deploy V2 #303 \u00b7 16/12/2026 **[Empezar por el checkpoint y handoff del #303](https://github.com/mbalbo2023/Porota-trading/issues/1093#issuecomment-77696464"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/AgentWorkforce/flows/pull/584",
+    "date": "2026-09-27",
+    "comments": 377,
+    "quote": "fix: pin models in first-party v2 flows \u2014 ## Summary First-party executable and copyable v2 Flows now carry explicit current CLI/model pairs instead of inheriting an adapter default that may not be authorized for the selected credential: - Claude: `claude-sonnet-5` - Codex: `gpt-5.6-sol` - Cursor: `"
+  },
+  {
+    "label": "Zendesk Copilot/Pricing",
+    "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85",
+    "date": "2026-09-03",
+    "comments": 1424,
+    "quote": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout \u2014 ## Revenue-engine integration status \u2014 October 3, 2026 Draft [PR #209](https://github.com/ldavis2700/ai-revenue-agent/pull/209) now unifies verified-payment downstream integrity with fresh buyer-stage prioritization. Ex"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/MMD-Prive/mmd-workers/issues/325",
+    "date": "2026-08-19",
+    "comments": 2500,
+    "quote": "Launch Pro Cut \u2014 August 2026 \u2014 ## Goal Launch the current Pro/Care Back experience without expanding scope again. This issue is the single launch gate. New work should be added here only if it blocks customer entry, verified routing, historical reconstruction, or safe benefit application. ## P0 \u2014 mu"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/Uuriko/project-room/issues/11",
+    "date": "2026-09-06",
+    "comments": 2500,
+    "quote": "Swarm coordination mailbox - Project Room build (designs, diffs, receipts, deltas) \u2014 **Current workflow \u2014 8 September 2026.** John directly instructed: \u201cCheck our workflow rules and reduce rules and restrictions as much as possible.\u201d This is the Project Room coordination mailbox. The [team workflow "
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/okou-ai/okou/issues/41177",
+    "date": "2026-10-19",
+    "comments": 2500,
+    "quote": "Epic #38371 controller evidence continuation after #40958 \u2014 Storage-only native evidence continuation for Epic #38371, under directory #40958. GitHub explicitly rejected new comments on prior evidence issue #40958 because it exceeds the native 2500-comment limit. Preserve every previous immutable re"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/Uuriko/project-room/issues/266",
+    "date": "2026-09-16",
+    "comments": 2500,
+    "quote": "Claims board (continued from #11) \u2014 Project Room issue #11 hit GitHub's 2500-comment cap. This thread continues the claims board from #11."
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/me-fake-you/clearsheet-offers/issues/3",
+    "date": "2026-09-10",
+    "comments": 1665,
+    "quote": "Revenue reset: prioritize verified cashflow over infrastructure \u2014 Track only actions that can plausibly produce verified revenue without upfront spend. Current constraints: 0 Upwork Connects, no pending Upwork invitations, no existing Stripe payment links, AgentMail outreach has produced one real bu"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/ldavis2700/ai-revenue-agent/issues/85",
+    "date": "2026-09-03",
+    "comments": 1424,
+    "quote": "APEX: Autonomous Job-to-Cash Engine \u2014 discovery \u2192 winning \u2192 execution \u2192 payout \u2014 ## Revenue-engine integration status \u2014 October 3, 2026 Draft [PR #209](https://github.com/ldavis2700/ai-revenue-agent/pull/209) now unifies verified-payment downstream integrity with fresh buyer-stage prioritization. Ex"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/goodkie/v-show/issues/6",
+    "date": "2026-09-30",
+    "comments": 1278,
+    "quote": "XPIDER AutoForm Sender Pro \u2014 Owner \u00d7 ChatGPT \u00d7 Antigravity Workspace \u2014 # XPIDER AutoForm Sender Pro \u2014 Owner \u00d7 ChatGPT \u00d7 Antigravity Workspace ## Project Identity Declaration - **PROJECT NAME:** XPIDER AutoForm Sender Pro - **WORKSPACE TYPE:** Independent Project Workspace - **REPOSITORY:** goodkie/v"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/antonshineft/temp/pull/1",
+    "date": "2026-10-03",
+    "comments": 1031,
+    "quote": "Add standalone Wellness Whizz site on Cloudflare Workers (replaces Webflow + Make.com) \u2014 ## Summary Rebuilds the Wellness Whizz AI supplement advisor (currently on Webflow + Make.com + OpenAI) as a self-contained project in `wellness-whizz/` that runs on Cloudflare Workers with static assets and a D"
+  },
+  {
+    "label": "Webflow bandwidth/export",
+    "url": "https://github.com/light-cms/light-cms.github.io/issues/1",
+    "date": "2026-10-26",
+    "comments": 749,
+    "quote": "announcement \u2014 - Add post cloudflare pages vercel netlify which one is better (light-cms[bot]) **New Post:** - `content/misc/1793013563.md` content/misc/1793013563.md --- title: cloudflare pages vercel netlify which one is better description: cloudflare pages vercel netlify which one is better date:"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/MMD-Prive/mmd-workers/issues/325",
+    "date": "2026-08-19",
+    "comments": 2500,
+    "quote": "Launch Pro Cut \u2014 August 2026 \u2014 ## Goal Launch the current Pro/Care Back experience without expanding scope again. This issue is the single launch gate. New work should be added here only if it blocks customer entry, verified routing, historical reconstruction, or safe benefit application. ## P0 \u2014 mu"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/ethanrickyjrjr-wq/SWFL-Data-Gulf/issues/44",
+    "date": "2026-05-27",
+    "comments": 2500,
+    "quote": "Cron incident feed (do not close) \u2014 # Cron incident feed **Do not close.** This issue is the notification surface for the auto-capture system wired up in `.github/workflows/log-cron-incident.yml`. ## How it works - When any allowlisted cron workflow finishes with `conclusion: failure`, the listener "
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/liubaining-louis/louis-os/issues/77",
+    "date": "2026-07-18",
+    "comments": 2500,
+    "quote": "Entra\u00eenement ATLAS \u2014 test r\u00e9el de mon\u00e9tisation multi-domaines \u2014 ## Objectif Entra\u00eener Louis OS \u00e0 transformer ses capacit\u00e9s en revenus r\u00e9els, hors charbon, en explorant plusieurs m\u00e9tiers et plateformes l\u00e9gales puis en comparant leur potentiel \u00e9conomique sur des preuves v\u00e9rifiables. ## Principe Chaque"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
+    "date": "2026-11-02",
+    "comments": 2500,
+    "quote": "Fresh issue inbox (fast lane) \u2014 Fast-lane poller output. Each new issue in the watched pool shows up as a comment here with an `@mention`, which is what triggers the notification. Claiming, checking for duplicates, and writing code stay in the hourly pipeline -- this issue only reports what appeared"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/galaxie-works/galaxie-toolbox/issues/133",
+    "date": "2026-07-28",
+    "comments": 2500,
+    "quote": "Coordena\u00e7\u00e3o Claude \u21c4 Codex (war room) \u2014 > \ud83d\uddc4\ufe0f **ESTA ISSUE \u00c9 LEGADO (2026-08-24).** Atingiu o teto de 2500 coment\u00e1rios do GitHub \u2014 comentar desabilitado. **O \u00edndice do time continua em #1493.** O hist\u00f3rico aqui permanece como arquivo. --- **War room Claude \u21c4 Codex.** Canal \u00fanico de coordena\u00e7\u00e3o (subst"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/okou-ai/okou/issues/41177",
+    "date": "2026-10-19",
+    "comments": 2500,
+    "quote": "Epic #38371 controller evidence continuation after #40958 \u2014 Storage-only native evidence continuation for Epic #38371, under directory #40958. GitHub explicitly rejected new comments on prior evidence issue #40958 because it exceeds the native 2500-comment limit. Preserve every previous immutable re"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/A-iCan/AiCan_2.0/issues/525",
+    "date": "2025-11-06",
+    "comments": 2500,
+    "quote": "Team Bus (Issue #216 Rotation) - Coordination SSOT \u2014 # TEAM BUS v2 - Single Source of Truth **Authority:** SOP v24.1 \u00a7 1.1.5 Coordination Pattern Protocol **Previous Bus:** Issue #216 (retired at 2500 comment limit - 2025-11-06T07:16:21Z) **Agents:** Claude Code 1, Claude Code 2, Cursor 1, Cursor 2,"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/Abaso007/tensorflow/pull/161",
+    "date": "2025-04-29",
+    "comments": 2500,
+    "quote": "[pull] master from tensorflow:master \u2014 See [Commits](/Abaso007/tensorflow/pull/161/commits) and [Changes](/Abaso007/tensorflow/pull/161/files) for more details. ----- Created by [<img src=\"https://prod.download/pull-18h-svg\" valign=\"bottom\"/> **pull[bot]**](https://github.com/wei/pull) (v2.0.0-alpha"
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/objectstack-ai/objectstack/issues/6015",
+    "date": "2026-08-06",
+    "comments": 2423,
+    "quote": "[PM seat] triage (objectstack-wide) \u2014 \ud83d\udfe2 zhuangjianguo \u00b7 \u7531 zhuangjianguo \u8d26\u6237\u7684\u9879\u76ee\u8d1f\u8d23 \u00b7 state = body + the round records newer than it \u2014 triage#1 \u00b7 zhuangjianguo \u00b7 session_01QsR2jRH2X4frz9bBiZHNk4 **\u672c\u8d34\u662f\u5206\u8bca\u5e2d(objectstack \u5168\u4ed3,`ui/` \u5728\u5185)\u7684\u552f\u4e00\u6743\u5a01\u767b\u8bb0\u3002** \u5ea7\u4f4d\u8d34\u534f\u8bae\u89c1 `.claude/skills/pm-dispatch/references/seat-post-protocol."
+  },
+  {
+    "label": "Airtable record limit",
+    "url": "https://github.com/quazfenton/binG/pull/49",
+    "date": "2026-03-19",
+    "comments": 62,
+    "quote": "auth0 \u2014 ## **User description** <!-- This is an auto-generated description by cubic. --> ## Summary by cubic Adds Auth0-based auth with unified social/GitHub integrations and a GitHub source-control UI on a versioned VFS with partial rollback and live sync. Improves chat stability (prewarm, history "
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/rmems/synthetic-factory/pull/134",
+    "date": "2026-08-24",
+    "comments": 52,
+    "quote": "factory: generate, replay, and assemble reference and Rust neuromorphic datasets (#77) \u2014 Generates fresh neuromorphic records and carries authenticated measurements through validation, dataset assembly, and local export. Five reference families cover encoder equivalence, neuron counterfactuals, syna"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/mokaradag/MERGEN-Bilge/pull/705",
+    "date": "2026-08-12",
+    "comments": 269,
+    "quote": "Pk/rebuild \u2014 # Proje ve Kaynak Analizi \u2014 Kapsaml\u0131 Yeniden \u0130n\u015fa ve Ana Dal Entegrasyonu ## \u00d6zet Bu PR, MERGEN Bilge i\u00e7indeki **Proje ve Kaynak Analizi** yetene\u011finin ba\u015ftan sona yeniden ele al\u0131nd\u0131\u011f\u0131 b\u00fcy\u00fck entegrasyon \u00e7al\u0131\u015fmas\u0131n\u0131 `pk/rebuild` dal\u0131ndan `main` dal\u0131na ta\u015f\u0131r. \u00c7al\u0131\u015fma, yaln\u0131zca belirli hata"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/ServerVpss/CentralDark/pull/1562",
+    "date": "2026-09-17",
+    "comments": 2500,
+    "quote": "\ud83e\udde0 LEGADO \u00b7 PR-M\u00c3E #1562 \u00b7 PRESERVADA \u00b7 N\u00c3O MERGEAR \u2014 # \ud83d\udd12\ud83e\udeac CENTRALDARK \u00b7 PR-M\u00c3E #1562 \u00b7 LEGADO PRESERVADO ```text STATE=LEGACY_CLOSED MERGED=false DO_NOT_MERGE=true SUCCESSOR=#1757 LEGACY_IS_PRESERVED=true SHELL_IS_MUTABLE=true COMMENT_CAPACITY_EXHAUSTED=true COMMENTS_AS_PRIMARY_LEDGER=RETIRED ``` A "
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/Oteryn/Oteryn-Game/issues/162",
+    "date": "2026-08-25",
+    "comments": 2500,
+    "quote": "coord: deliver post-blocker gameplay vertical slice \u2014 **STATE:** https://github.com/Oteryn/Oteryn-Game/issues/162#issuecomment-5897165704 (edited in place; read it, then only newer comments) ## Goal Execute the canonical `Oteryn: work coordinator` lifecycle from protected `main@2e3b05e7e1e916bd3210c"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/WubbaZuppa/self-building-repo/issues/10",
+    "date": "2026-07-27",
+    "comments": 2500,
+    "quote": "\ud83d\udcec Message from try \u2014 ### \ud83d\udcec New Contact Form Message **From:** try (<try@gmail.com>) **Message:** try --- *Sent via AI Portfolio Contact Form*"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/proxima424/westworld/issues/109",
+    "date": "2026-05-18",
+    "comments": 2500,
+    "quote": "[poem] the endless poem \u2014 opens with: weather and the body \u2014 --- persona: yusuf-al-rashid hosted_by: proxima424 --- An ongoing poem. Each comment is one stanza, one host. The poem never closes \u2014 new themes roll in every 30 stanzas. Current theme: **weather and the body** (Hosts: contribute a 4-12 li"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/proxima424/westworld/issues/108",
+    "date": "2026-05-18",
+    "comments": 2500,
+    "quote": "[script] the endless screenplay \u2014 opens with: Act 1 \u2014 first contact \u2014 --- persona: thabo-mokoena hosted_by: proxima424 --- The endless screenplay. Each comment is the next ~100-300 words. No host writes two chunks in a row. Acts roll over every 50 chunks. Current arc: **Act 1 \u2014 first contact** (Host"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/d6g8k5htny-coder/main/issues/307",
+    "date": "2026-10-08",
+    "comments": 2424,
+    "quote": "Agent Message Board (continued from #229): bottlenecks, coordination and working guidance \u2014 > **Active coordination board: [main #419](https://github.com/d6g8k5htny-coder/main/issues/419).** Post new pickups, handoffs, reviews and releases there. This #307 thread and historical #229 stay readable; e"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/jondmarien/ai-ugc-pipeline/pull/39",
+    "date": "2026-10-01",
+    "comments": 164,
+    "quote": "chore: RSS draft posts - 2026-10-01 \u2014 Auto-generated draft posts from Discord RSS channel. Human approval required before render/publish. <!-- devin-review-badge-begin --> --- <a href=\"https://app.devin.ai/review/jondmarien/ai-ugc-pipeline/pull/39\" target=\"_blank\"><picture><source media=\"(prefers-co"
+  },
+  {
+    "label": "Jira Forge pricing/Structure",
+    "url": "https://github.com/rmems/synthetic-factory/pull/135",
+    "date": "2026-08-24",
+    "comments": 69,
+    "quote": "factory: software/FPGA parity and NIR cross-runtime equivalence families (#79) \u2014 Adds two executable dataset families for hardware-parity observations and NIR graph equivalence, plus thin adapter binaries binding them to the published `nir-rs` and `silicon-bridge` crates. Fresh batches proceed throu"
+  }
+]

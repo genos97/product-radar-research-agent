@@ -1,0 +1,124 @@
+{
+  "topic": "typeform",
+  "count": 13,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-04-21",
+      "engagement": 26,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47854549",
+      "snippet": "Hey HN, a little over a year ago, I launched https:&#x2F;&#x2F;forms.md, a free, open-source Typeform alternative&#x2F;form builder. It hit 5,000 registered users today, Alhamdulillah. Revenue is minuscule, but I haven't properly monetized it at all (yet?). Either way, very happy with it how things "
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-11-27",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50664795",
+      "snippet": "Hi HN, I'm Rafael. Europe Instead is a directory of European-made software: https:&#x2F;&#x2F;europeinstead.com I built it because every time we needed a new tool at my startup, Upgrid, I ended up doing the same research again: who actually owns this company, where is the data hosted, who are the su"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-06-14",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=48528022",
+      "snippet": "Pouta Forms, open-source alternative to TypeForm"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-04-15",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47785519",
+      "snippet": "I used Claude to build a free alternative to TextExpander"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-06-19",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=48599995",
+      "snippet": "Hey HN, one of my favorite hobby is building good open-source software that's actually well-designed, looks good, and is a joy to use. So far, I've built https:&#x2F;&#x2F;www.gethalfmoon.com (Bootstrap alternative), and https:&#x2F;&#x2F;forms.md (Typeform clone). I'm also a fan of software that's "
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-04-03",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47629084",
+      "snippet": "Most feedback tools skip the hard part: transforming nuanced text responses into actionable intelligence. lumeforms doesn't. No more manually sifting through responses. Delegate it to lumeforms."
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-03-05",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47262865",
+      "snippet": "Most online form builders claim to be free, but their free tier is usually very limited - with unremovable branding, response limits, and many other restrictions. Form81 is simply free, no paid plans, no catch."
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform switched from",
+      "date": "2026-11-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50443345",
+      "snippet": "In my experience, C# and .NET are both \"underappreciated\" in a large part based on the legacy. Some folks out there still think .NET is Windows only. Some folks out there haven't looked at C# since the .NET Framework days. Some folks out there are still salty about some of Microsoft's decision aroun"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-05-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48091571",
+      "snippet": "I'm building an open-source Typeform-alternative: https:&#x2F;&#x2F;forms.md . Also trying to monetize it via a WordPress plugin: https:&#x2F;&#x2F;wp.forms.md"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-04-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47960765",
+      "snippet": "> One subscription to replace them all - Replace Typeform, Linktree, Trello and 57 more. Without leaving the chat - Total if separate 10 logins, 10 invoices - \u20ac182&#x2F;mo - Everything above, cloned&#x2F;used into one app \u20ac16&#x2F;mo Wait, do I actually get a subscription to Typeform, Linktree, Trel"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform would pay for",
+      "date": "2026-03-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47280147",
+      "snippet": "Here are some minor feedback I would like to hear your opinion about: * It seems that it focuses way too much on the pricing. 49$ for something as such might be against the core idea of this because its way easier to trust something Open source in this regards and I hope you realize it as well. Undo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform alternative to",
+      "date": "2026-02-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46987226",
+      "snippet": "> The result is OK. It has all the features I asked for, and includes document sharing, collaborative editing in real time, support for fonts and line spacing, etc. etc. I could not have paid a developer $170 and got this. The problem, of course, is that, while abstractly impressive, this is complet"
+    },
+    {
+      "source": "hacker_news",
+      "query": "typeform would pay for",
+      "date": "2026-01-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46492939",
+      "snippet": "Launching my first product today and would love this community's thoughts. Background: I'm 17, been coding for a while, and kept running into the same problem: I wanted AI features in my apps but didn't want to pay OpenAI's API fees or build a backend just to hide my keys. What I built: Scaffold - a"
+    }
+  ]
+}

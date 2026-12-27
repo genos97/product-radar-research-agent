@@ -1,0 +1,162 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "wp",
+            "open",
+            "source"
+          ],
+          "value": "I've seen threads where devs balked at future potential revenue or ownership based on the risk and fatigue factor since most will already have jobs.  The argument followed that the OP was too lazy, and inept, or the concept was too flawed to obtain VC.<p>I see the merit in those points, but I can't help but think there could be an exception.<p>I'm not particularly gung-ho about bringing in VC at any point. It's more about control than greed. I realize if the business platform I'm developing gets to a certain size, I may have no choice but to bring in VC anyway.  However, I know there are cases where it's been avoided.  I would much rather set aside a chunk of profits for a dev pool both for project contributors and when utilizing <em>open</em> <em>source</em>.  I envision a larger pool for project contributors. Something like 25% of the total profit. 20% for project contributors and 5% for any <em>open</em> <em>source</em> we use in the core system as an example.  I realize that could be a headache to keep track of, but I feel like it's only fair to set aside a portion for the <em>open</em>-<em>source</em> we utilize. I think it would be nice to go beyond just donating and actually quantify and compensate. I also heard that VC's don't like companies where too much is allocated for things like this already, so I would be interested if anyone has an experience with that too in case we do have to go that route eventually.<p>And yes I think there should be a <em>general</em> profit-sharing pool for all non-dev staff when we get there too. I just had a conversation with a friend working for a startup and they stopped giving ownership after the first of the year so half the staff has it and the other half are just employees with no incentive beyond their paycheck. I think that's moronic and a great way to kill morale.<p>Just to be clear, I'm a self-taught LAMP programmer who is expanding my horizons into Laravel, REACT, etc. and rapidly expanding my comfort level with Ubuntu on Windows.  I've been spoiled with WHM and cPanel knowing just enough vi commands to get by, but now I'm making a point to fill in all the gaps in my knowledge.  I've got a long way to go, but I'm learning a lot daily. I only point this out in case I'm using incorrect terminology anywhere in this thread.  Feel free to correct me in any and all aspects.  I'm eager to learn!<p>And I am completely familiar with the reality that most startups fail.  That's why I'm trying to ensure we have multiple revenue streams on the platform.  One of which would be developers leasing or selling their custom modules to end users outside of the core system.  The platform takes a reasonable commission and the devs get their code exposed to another marketplace.  I would like it to support the freemium model too so devs can offer a teaser or sample version and then upsell them like <em>WP</em> modules for example. There's a lot more to all of this and why we will be differentiated from what's out there already, but it's not relevant to this discussion and I don't think any of you want to hear my pitch.  ;)<p>There are several other revenue-generating ideas I envision too, but I think you get the point.  No matter what, there's a risk for a developer if we don't pull it off.  Am I crazy to think I can make this approach work?  Even with conventional thinking, I feel like there's still something to this.  Thoughts?<p>Thank you in advance!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Is My Approach to Developer Compensation Reasonable?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_altdev",
+        "story_33477533",
+        "ask_hn"
+      ],
+      "children": [
+        33477711
+      ],
+      "created_at": "2022-11-05T03:23:54Z",
+      "created_at_i": 1667618634,
+      "num_comments": 2,
+      "objectID": "33477533",
+      "points": 1,
+      "story_id": 33477533,
+      "story_text": "I&#x27;ve seen threads where devs balked at future potential revenue or ownership based on the risk and fatigue factor since most will already have jobs.  The argument followed that the OP was too lazy, and inept, or the concept was too flawed to obtain VC.<p>I see the merit in those points, but I can&#x27;t help but think there could be an exception.<p>I&#x27;m not particularly gung-ho about bringing in VC at any point. It&#x27;s more about control than greed. I realize if the business platform I&#x27;m developing gets to a certain size, I may have no choice but to bring in VC anyway.  However, I know there are cases where it&#x27;s been avoided.  I would much rather set aside a chunk of profits for a dev pool both for project contributors and when utilizing open source.  I envision a larger pool for project contributors. Something like 25% of the total profit. 20% for project contributors and 5% for any open source we use in the core system as an example.  I realize that could be a headache to keep track of, but I feel like it&#x27;s only fair to set aside a portion for the open-source we utilize. I think it would be nice to go beyond just donating and actually quantify and compensate. I also heard that VC&#x27;s don&#x27;t like companies where too much is allocated for things like this already, so I would be interested if anyone has an experience with that too in case we do have to go that route eventually.<p>And yes I think there should be a general profit-sharing pool for all non-dev staff when we get there too. I just had a conversation with a friend working for a startup and they stopped giving ownership after the first of the year so half the staff has it and the other half are just employees with no incentive beyond their paycheck. I think that&#x27;s moronic and a great way to kill morale.<p>Just to be clear, I&#x27;m a self-taught LAMP programmer who is expanding my horizons into Laravel, REACT, etc. and rapidly expanding my comfort level with Ubuntu on Windows.  I&#x27;ve been spoiled with WHM and cPanel knowing just enough vi commands to get by, but now I&#x27;m making a point to fill in all the gaps in my knowledge.  I&#x27;ve got a long way to go, but I&#x27;m learning a lot daily. I only point this out in case I&#x27;m using incorrect terminology anywhere in this thread.  Feel free to correct me in any and all aspects.  I&#x27;m eager to learn!<p>And I am completely familiar with the reality that most startups fail.  That&#x27;s why I&#x27;m trying to ensure we have multiple revenue streams on the platform.  One of which would be developers leasing or selling their custom modules to end users outside of the core system.  The platform takes a reasonable commission and the devs get their code exposed to another marketplace.  I would like it to support the freemium model too so devs can offer a teaser or sample version and then upsell them like WP modules for example. There&#x27;s a lot more to all of this and why we will be differentiated from what&#x27;s out there already, but it&#x27;s not relevant to this discussion and I don&#x27;t think any of you want to hear my pitch.  ;)<p>There are several other revenue-generating ideas I envision too, but I think you get the point.  No matter what, there&#x27;s a risk for a developer if we don&#x27;t pull it off.  Am I crazy to think I can make this approach work?  Even with conventional thinking, I feel like there&#x27;s still something to this.  Thoughts?<p>Thank you in advance!",
+      "title": "Is My Approach to Developer Compensation Reasonable?",
+      "updated_at": "2024-09-20T12:28:54Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "wp",
+            "open",
+            "source"
+          ],
+          "value": "Hey guys! First of all, I am not trying to do some shameless plugs but I am really asking for your advice.\nMy employer’s original business is/was project-based work. Our first step into a product business has been a bit depressing as the product (plug-in for connecting Confluence to Exchange) were not highly requested.\nOur second try has been more successful. We are providing paid support licenses for our <em>open</em> <em>source</em> project [1] to finance the ongoing development.\nOther internal projects, like [2] or [3] are available for free but we did not make any marketing yet. And this is the point why I am posting this:<p>- Are we missing any chances in our service description or plans for [1]? Like <i>not</i> providing any service a customer might want?<p>- As you are - with high probability ;-) - a technical person: Is there any chance to monetize [2] or [3] or is it “too niche”? I am afraid that we are investing time and money into it and not getting any revenue.<p>- Do you have any <em>general</em> advices how to grow a business with <em>open</em> <em>source</em> products?<p>I really appreciate your comments!<p>[1] Next Active Directory Integration - WordPress plug-in for integrating Active Directory authentication, authorization and synchronization (https://active-directory-<em>wp</em>.com/)<p>[2] backmon - Monitor your backups with OMD/check_mk/Nagios (https://github.com/NeosIT/backmon)<p>[3] Generic Exchange Transport  Agent - Configurable listener for Microsoft Exchange events (https://github.com/NeosIT/generic-exchange-transport-agent)"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Ask HN: How to monetize our <em>open</em> <em>source</em> projects?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_schakko",
+        "story_14807660",
+        "ask_hn"
+      ],
+      "created_at": "2017-07-19T20:34:57Z",
+      "created_at_i": 1500496497,
+      "num_comments": 0,
+      "objectID": "14807660",
+      "points": 1,
+      "story_id": 14807660,
+      "story_text": "Hey guys! First of all, I am not trying to do some shameless plugs but I am really asking for your advice.\nMy employer’s original business is&#x2F;was project-based work. Our first step into a product business has been a bit depressing as the product (plug-in for connecting Confluence to Exchange) were not highly requested.\nOur second try has been more successful. We are providing paid support licenses for our open source project [1] to finance the ongoing development.\nOther internal projects, like [2] or [3] are available for free but we did not make any marketing yet. And this is the point why I am posting this:<p>- Are we missing any chances in our service description or plans for [1]? Like <i>not</i> providing any service a customer might want?<p>- As you are - with high probability ;-) - a technical person: Is there any chance to monetize [2] or [3] or is it “too niche”? I am afraid that we are investing time and money into it and not getting any revenue.<p>- Do you have any general advices how to grow a business with open source products?<p>I really appreciate your comments!<p>[1] Next Active Directory Integration - WordPress plug-in for integrating Active Directory authentication, authorization and synchronization (https:&#x2F;&#x2F;active-directory-wp.com&#x2F;)<p>[2] backmon - Monitor your backups with OMD&#x2F;check_mk&#x2F;Nagios (https:&#x2F;&#x2F;github.com&#x2F;NeosIT&#x2F;backmon)<p>[3] Generic Exchange Transport  Agent - Configurable listener for Microsoft Exchange events (https:&#x2F;&#x2F;github.com&#x2F;NeosIT&#x2F;generic-exchange-transport-agent)",
+      "title": "Ask HN: How to monetize our open source projects?",
+      "updated_at": "2024-09-20T01:04:10Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "wp",
+            "open",
+            "source"
+          ],
+          "value": "WordPress dominates the CMS market with overwhelming numbers (61%: http://www.<em>opensource</em>cms.com/<em>general</em>/cms-marketshare.php).  I know very well the strengths and weaknesses of <em>WP</em> - I worked on a single <em>WP</em> site for 2 years, pushing its limits every day.<p>My <em>general</em> understanding is that PHP is being surpassed by Node and Rails.  I'm jumping on the Node bandwagon:  the synergy between JavaScript on the front and back end seems like a game-changer.  Add web sockets and its unbeatable.<p>So maybe a better question is, why aren't there any contenders?  Clearly WordPress thrives on its massive community, and maybe its just a matter of time until a worthy opponent emerges to gain the necessary momentum.  I'd like to help make this happen, and I have a lot of great ideas to do so.<p>Why doesn't Google, Microsoft, Apple, Yahoo, etc. etc. make their own <em>Open Source</em> CMS / web platform that competes with WordPress?  You might say they <i>have</i>, and I'd be interested in looking into these alternatives, yet WordPress + Joomla + Drupal have 86% market share, which is ridiculous.<p>Sidebar: This is my first HN post.  Comparing to the heavily-moderated Stack Overflow, I'm wondering what kind of posts are NOT okay here.  Let's say I have big plans to create the next Google-scale company, and need help to get started.  I need to find people who can help me discuss, collaborate, design, and develop.  Is HN an appropriate place to do this?  If not, is there a better place? Another forum? An IRC channel?"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Why does WordPress dominate the market?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_michi",
+        "story_7932013",
+        "ask_hn"
+      ],
+      "children": [
+        7932280,
+        7932276,
+        7943006,
+        7933281,
+        7937243,
+        7934347,
+        7932161,
+        7948311,
+        7939531,
+        7933893,
+        7934660,
+        7941076,
+        7932196
+      ],
+      "created_at": "2014-06-23T14:11:14Z",
+      "created_at_i": 1403532674,
+      "num_comments": 16,
+      "objectID": "7932013",
+      "points": 11,
+      "story_id": 7932013,
+      "story_text": "WordPress dominates the CMS market with overwhelming numbers (61%: http:&#x2F;&#x2F;www.opensourcecms.com&#x2F;general&#x2F;cms-marketshare.php).  I know very well the strengths and weaknesses of WP - I worked on a single WP site for 2 years, pushing its limits every day.<p>My general understanding is that PHP is being surpassed by Node and Rails.  I&#x27;m jumping on the Node bandwagon:  the synergy between JavaScript on the front and back end seems like a game-changer.  Add web sockets and its unbeatable.<p>So maybe a better question is, why aren&#x27;t there any contenders?  Clearly WordPress thrives on its massive community, and maybe its just a matter of time until a worthy opponent emerges to gain the necessary momentum.  I&#x27;d like to help make this happen, and I have a lot of great ideas to do so.<p>Why doesn&#x27;t Google, Microsoft, Apple, Yahoo, etc. etc. make their own Open Source CMS &#x2F; web platform that competes with WordPress?  You might say they <i>have</i>, and I&#x27;d be interested in looking into these alternatives, yet WordPress + Joomla + Drupal have 86% market share, which is ridiculous.<p>Sidebar: This is my first HN post.  Comparing to the heavily-moderated Stack Overflow, I&#x27;m wondering what kind of posts are NOT okay here.  Let&#x27;s say I have big plans to create the next Google-scale company, and need help to get started.  I need to find people who can help me discuss, collaborate, design, and develop.  Is HN an appropriate place to do this?  If not, is there a better place? Another forum? An IRC channel?",
+      "title": "Ask HN: Why does WordPress dominate the market?",
+      "updated_at": "2024-09-19T20:54:50Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 3,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=General+Wp+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 27,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 17
+    },
+    "afterFetch": {
+      "merge": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 19,
+      "scanning": 5,
+      "total": 25
+    },
+    "total": 27
+  },
+  "query": "General Wp open source",
+  "serverTimeMS": 29
+}

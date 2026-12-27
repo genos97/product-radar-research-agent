@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-26T14:03:10.681144+00:00", "run_id": "v5_run_202", "step": "F0", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:03:10.715151+00:00", "run_id": "v5_run_202", "step": "F1", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:03:39.756609+00:00", "run_id": "v5_run_202", "step": "F2", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:03:39.787609+00:00", "run_id": "v5_run_202", "step": "F3", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:03:39.847890+00:00", "run_id": "v5_run_202", "step": "F4", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:03:39.898320+00:00", "run_id": "v5_run_202", "step": "F5", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:09.798682+00:00", "run_id": "v5_run_202", "step": "F6", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:23.801559+00:00", "run_id": "v5_run_202", "step": "F7a", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:23.865553+00:00", "run_id": "v5_run_202", "step": "F7b", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:23.980633+00:00", "run_id": "v5_run_202", "step": "F8", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:24.043487+00:00", "run_id": "v5_run_202", "step": "F9", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:24.082750+00:00", "run_id": "v5_run_202", "step": "F10", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:25.202601+00:00", "run_id": "v5_run_202", "step": "F11", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:25.229600+00:00", "run_id": "v5_run_202", "step": "F12", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}
+{"timestamp": "2026-12-26T14:04:25.271660+00:00", "run_id": "v5_run_202", "step": "F13", "target": "runs/v5_run_202/fetch_log.jsonl", "allowed": true, "reason": "step_log"}

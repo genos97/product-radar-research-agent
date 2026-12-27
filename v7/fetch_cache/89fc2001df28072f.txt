@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-24T01:02:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14952255779"
+        },
+        "title": {
+          "label": "Bad Update"
+        },
+        "content": {
+          "label": "The recent update has changed the overall design and made it more modern but it lacks a basic thing. From your homescreen you can not search a stock and buy. There is no search option at all",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T22:17:20-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14951888531"
+        },
+        "title": {
+          "label": "Data not updated automatically"
+        },
+        "content": {
+          "label": "After my recent upgrade to latest iOS, experienced that the data not reflects on real time , need to refresh it to get latest rates. Anyone else faces the same issue?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T22:00:36-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14951852145"
+        },
+        "title": {
+          "label": "Great app"
+        },
+        "content": {
+          "label": "Refreshing issue",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T19:50:51-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14951553934"
+        },
+        "title": {
+          "label": "Super update"
+        },
+        "content": {
+          "label": "Very nice to see your updates",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T21:38:21-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14947785334"
+        },
+        "title": {
+          "label": "Portfolio doesn’t refresh"
+        },
+        "content": {
+          "label": "The new updates have a problem. The portfolio value doesn’t refresh after opening the app. You need to go to some other tab and then back to portfolio tab to see current value. This issue was not there is previous versions. Please correct it ASAP since it directly affects decision making.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T20:32:54-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14947635153"
+        },
+        "title": {
+          "label": "Watchlist"
+        },
+        "content": {
+          "label": "There is a bug in app  once watchlist deleted it never show to add option",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T09:16:17-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14945733456"
+        },
+        "title": {
+          "label": "You are right !! It’s your biz not of customers!!"
+        },
+        "content": {
+          "label": "New initiatives are neither cust requirement oriented nor it matches with any global standard apart from prominent daily glitch on latency which is crucial hinderance on cust success. Repeated requests of cust never honoured or fulfilled unless it is backed by revenue story at your end , unfortunately .",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T22:18:08-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14943817888"
+        },
+        "title": {
+          "label": "Buggy"
+        },
+        "content": {
+          "label": "I recently purchased share not reflected in portfolio even i uninstalled and installed again and this bug exist from 1 year",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T20:39:16-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14943594835"
+        },
+        "title": {
+          "label": "Bad experience"
+        },
+        "content": {
+          "label": "I had a really bad experience with this app abd closing my account is a nightmare. I paid over 2000 in charges alone",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T19:06:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14943365332"
+        },
+        "title": {
+          "label": "Excellent transparency, consistency, optimised cost and support"
+        },
+        "content": {
+          "label": "Have been using ZERODHA since so many years and would rank them very highly in terms of all above parameters.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T00:00:54-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14939907448"
+        },
+        "title": {
+          "label": "Holding is not refreshing"
+        },
+        "content": {
+          "label": "The price doesn’t change, you have to manually refresh page everytime to see latest numbers. The stock price numbers are stale",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T05:06:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14932408819"
+        },
+        "title": {
+          "label": "Very while exiting to sell any shares"
+        },
+        "content": {
+          "label": "App performance is very wort need to improve and UI data representation also need to improve.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T19:59:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14930959811"
+        },
+        "title": {
+          "label": "Excellent support .ZERODHA team is very clear about any issue and it resolutions."
+        },
+        "content": {
+          "label": "Excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T05:22:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14928285419"
+        },
+        "title": {
+          "label": "Interface Winner"
+        },
+        "content": {
+          "label": "Uncluttered interface, bandwidth efficient and no unnecessary prompts.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T04:13:22-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14928054574"
+        },
+        "title": {
+          "label": "Refresh issues in holdings"
+        },
+        "content": {
+          "label": "The Kite app frequently faces issues while automatically refreshing the holdings section. The latest portfolio values and stock details do not update properly. It has to be manually refreshed the page. Also it doesn’t get refreshed while reopening the app, the issue often persists.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T22:18:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14927171468"
+        },
+        "title": {
+          "label": "Not updating the current profit"
+        },
+        "content": {
+          "label": "After opening the app, this updated app is not automatically updating the current profit. Kindly fix the bug so that we dont shift to groww app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T21:41:51-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14927091738"
+        },
+        "title": {
+          "label": "❤️ App & Support Team"
+        },
+        "content": {
+          "label": "I have been using Zerodha for the past 4 years. ❤️ the App - simple, sleek & clutter-free UI. As part of my plan to transfer all my Stocks & ETFs from ICICIDirect to Zerodha, I performed Off-Market transactions for 30+ Stocks / ETF. I faced some discrepancies for 2. For the 1st time, I reached out to the Zerodha Support Team. The support team was super responsive, kept me updated & fixed the issue in a timely manner. Kudos ❤️ to all Zerodha Tech & Support Teams.\n\nThanks for Zerodha Global Investment - Launched in recently. It is beta for Kite Web. Have to try. I have been using ICICDirect Global for now.\n\nMy Wishlist to Zerodha. I wish to have Zerodha as my Super-App for all my financial investments.\n1. Introduce Zerodha Bond Platform - It is hard to track & maintain when using various platforms.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T09:00:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14925009004"
+        },
+        "title": {
+          "label": "UI improvement is required"
+        },
+        "content": {
+          "label": "Its UI must be improved. Nowadays many other apps are providing better UI along with speed. Please start working on modernising the UI.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T07:15:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14920550122"
+        },
+        "title": {
+          "label": "User friendly App"
+        },
+        "content": {
+          "label": "I have been using Zerodha for over two years. Whenever there is some issue or query I raise a ticket and get prompt response always providing the solution or clarification. \nI found the Zerodha platform very user friendly and easy to use.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T05:34:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14920178643"
+        },
+        "title": {
+          "label": "Awesome💫"
+        },
+        "content": {
+          "label": "Awesome😇",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T03:32:33-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14919763756"
+        },
+        "title": {
+          "label": "Bad upgrade"
+        },
+        "content": {
+          "label": "Now very difficult to play with charts",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T08:23:11-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14916596884"
+        },
+        "title": {
+          "label": "When I draw Some think on chart it’s not saved"
+        },
+        "content": {
+          "label": "Too worst while drawing a line it not save … u make all fools\nSwifted to dhan",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T06:28:02-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14916186360"
+        },
+        "title": {
+          "label": "Please make Zerodha Kite as it used to be"
+        },
+        "content": {
+          "label": "I’ve been using Zerodha Kite since 10 years now. I love the app for its simplicity & clear user interface over other broker apps. But the new update makes it over-informative and places Kite app in the league of Groww, Dhan and other new apps. The problem is the OG Kite is lost and the new update doesn’t make it better than Groww. Please let Zerodha Kite simple and clean.\nThank you.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T22:27:28-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.12.1"
+        },
+        "id": {
+          "label": "14914851993"
+        },
+        "title": {
+          "label": "Terrible update"
+        },
+        "content": {
+          "label": "The app’s Home Screen simply looks messy. Overflowing with tabs and data. Mobile apps are not supposed to be designed like a full website. \nI liked this app initially simply for its simplicity and quickness. Now I have to painfully search for the right navigation.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T20:45:27-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14910566831"
+        },
+        "title": {
+          "label": "Technical glitch"
+        },
+        "content": {
+          "label": "Everytime I open the app to check the market updates, it shows wrong P&L balance. It takes 10 seconds to correct itself. Moreover, the overall loss/profit keeps changing even after market closing. Please get this resolved ASAP as Groww app is far better than your app in this context.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T19:54:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14910446324"
+        },
+        "title": {
+          "label": "Messy dashboard"
+        },
+        "content": {
+          "label": "Pls keep it simple why u make it crowded application like groww and others and downgrade it remove day high and day low stuff",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T06:17:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14907960060"
+        },
+        "title": {
+          "label": "Wow nice update"
+        },
+        "content": {
+          "label": "Now this the batter update everseen on kite",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T05:26:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14907782765"
+        },
+        "title": {
+          "label": "Updated version is on another level"
+        },
+        "content": {
+          "label": "Update is next level \nNever seen Zerodha so sorted this is the best version i have ever seen👌",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T16:49:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14901598127"
+        },
+        "title": {
+          "label": "Always an error"
+        },
+        "content": {
+          "label": "Useless app, I thought it would be better than others, but even it is not allowing me to sign up. Thank god I am safe",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T23:26:30-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14898517499"
+        },
+        "title": {
+          "label": "the simple ui was better"
+        },
+        "content": {
+          "label": "the ui is quite confusing. there are so many options, charts and prices, it looks so unclean. please fix the issue. esp for trading, the simple ui was better.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T21:50:48-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14898305535"
+        },
+        "title": {
+          "label": "Thanks for the phone interaction"
+        },
+        "content": {
+          "label": "Excellent customer care",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T21:08:36-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14898212739"
+        },
+        "title": {
+          "label": "Not so clean"
+        },
+        "content": {
+          "label": "The new updated version is not so clean and easy to use. Kindly switch back to the older version. Lot of trade type of tools for an investor is disturbing. Kindly take a note. Thanks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T18:47:52-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14897870247"
+        },
+        "title": {
+          "label": "Appreciate Bringing in Market Scanners in the mobile App"
+        },
+        "content": {
+          "label": "The only feature I really wanted has finally been added to the app. The ability to quickly gauge market sentiment by gainers/losers 52W H/L was something I really wanted in the mobile app and finally, it is here",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T08:47:20-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14896129521"
+        },
+        "title": {
+          "label": "Tabs reshuffled"
+        },
+        "content": {
+          "label": "Good but didn’t really like the latest update where the positions of tabs have been reshuffled…i mean my hands had learned the positions of tabs and now i get little confused as they are reshuffled 😑",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T05:06:52-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14895353074"
+        },
+        "title": {
+          "label": "Best platform"
+        },
+        "content": {
+          "label": "Best online broker in india",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T03:48:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14895093412"
+        },
+        "title": {
+          "label": "Very Helpful Knowledge And Support Team Tq"
+        },
+        "content": {
+          "label": "Tq",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T21:03:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14894114754"
+        },
+        "title": {
+          "label": "Best app to invest and trade"
+        },
+        "content": {
+          "label": "Good UI/UX, low down time, constant new enhancement, Nithin Kamat comes across very ethical and customer centric, gives me trust to deploy large capital through Zerodha",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T20:02:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14893973304"
+        },
+        "title": {
+          "label": "Single invester"
+        },
+        "content": {
+          "label": "Customer care assistant’s guidance is awesome !!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T07:38:52-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14891769887"
+        },
+        "title": {
+          "label": "Rent stock"
+        },
+        "content": {
+          "label": "Needed Rent stock mechanism with simple way like other apps Dhan etc",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T20:34:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14889876466"
+        },
+        "title": {
+          "label": "Bad update - too many UI change"
+        },
+        "content": {
+          "label": "Really bad update from team. It should release as opt based not fully . Header bar need to be hide from settings and old tab is fine home tile can be add in at end.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T19:54:04-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14889784050"
+        },
+        "title": {
+          "label": "View Chart option not working"
+        },
+        "content": {
+          "label": "View chart is not opening since month",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T07:26:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14887639957"
+        },
+        "title": {
+          "label": "Please add separate etf section in holding portfolio"
+        },
+        "content": {
+          "label": "1. Please add separate etf section in holding portfolio \n2.  There are only nifty 50 and bank nifty index option to wach on top Add edit option to  which index i want to watch",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T06:43:36-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14887488858"
+        },
+        "title": {
+          "label": "Best decision with money"
+        },
+        "content": {
+          "label": "Absolutely fantastic company, easiest to reach customer care but best part is you won’t have to. Systems are that easy to even open an account",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T23:34:38-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14886319818"
+        },
+        "title": {
+          "label": "Ken"
+        },
+        "content": {
+          "label": "Excellent support",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T10:37:22-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14884305842"
+        },
+        "title": {
+          "label": "Unplanned ui"
+        },
+        "content": {
+          "label": "When kite give a separate ipo button then why they put another ipo list in home page and same as holdings and position .. kindly fixs all these. I love kite app for its simplicity please don’t kill it. Thank you",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T08:42:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14883927274"
+        },
+        "title": {
+          "label": "Watchlist add option is missing"
+        },
+        "content": {
+          "label": "There is no add option in watchlist tab after upgraded",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T23:53:59-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.12.0"
+        },
+        "id": {
+          "label": "14882320088"
+        },
+        "title": {
+          "label": "Worst chart buy sell update"
+        },
+        "content": {
+          "label": "After buy sell on chart update everything is worst now, it’s self place sell order you can’t put your own price. I will exit Zerodha now, downfall started. 😡😡",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T20:40:43-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14881895613"
+        },
+        "title": {
+          "label": "Very supportive team, resolves problems in just seconds"
+        },
+        "content": {
+          "label": "Very mch happy",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T05:25:33-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14870609819"
+        },
+        "title": {
+          "label": "Defective Application"
+        },
+        "content": {
+          "label": "Surprised such a big company a defective and primitive method of login system when any bank app. Or even public sector undertaking accepts Face ID and ease of operation since phone number registered,why everytime Kite app. Sensitive Pan addhar \nNumber is total FRUSTATING.Sebi must be aware about,better equivalent sites for trading applications,thanks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T03:00:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.11.14"
+        },
+        "id": {
+          "label": "14870135013"
+        },
+        "title": {
+          "label": "Kite review"
+        },
+        "content": {
+          "label": "Any app is not even close to zerodha",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1449453802&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:26:01-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=1449453802/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1449453802/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1449453802/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=10/id=1449453802/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1449453802/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1449453802/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1449453802/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=1449453802/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1449453802/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=1449453802/sortBy=mostRecent/json"
+    }
+  }
+}

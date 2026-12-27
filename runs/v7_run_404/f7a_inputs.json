@@ -1,0 +1,84 @@
+[
+  {
+    "cand_id": "V7-CAND-403-13",
+    "problem_statement": "Block from more then 3 years: My Paytm account has been blocked for the past 3 years due to alleged unusual activity. Despite repeated emails, tweets, and attempts to contact customer support, I have received no response",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-v7_run_401-IOS4-001",
+      "EV-v7_run_402-IOS3-004",
+      "EV-v7_run_402-V7-CAND-402-08-GP3-010",
+      "EV-v7_run_402-V7-CAND-402-08-IOS3-009",
+      "EV-v7_run_403-GPIN4-001",
+      "EV-v7_run_403-GPIN4-006",
+      "EV-v7_run_403-IOS4-006",
+      "EV-v7_run_403-V7-CAND-403-13-GP1-007",
+      "EV-v7_run_403-V7-CAND-403-13-IOS1-004",
+      "EV-v7_run_403-V7-CAND-403-13-IOS1-005",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-003",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-004",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-006",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-007",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-010",
+      "EV-v7_run_403-V7-CAND-403-13-IOS2-007",
+      "EV-v7_run_403-V7-CAND-403-13-GP3-003",
+      "EV-v7_run_403-V7-CAND-403-13-GP3-008",
+      "EV-v7_run_404-GPIN2-001"
+    ],
+    "claim_ids": [
+      "CL-v7_run_403-V7-CAND-403-13-01",
+      "CL-v7_run_403-V7-CAND-403-13-02"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-404-08",
+    "problem_statement": "it's too much annoying, earlier ok credit was good, I don't know after I start using there paid subscription package, their service become getting worse day by day,",
+    "who_pays": "Indian B2B suppliers & local SMBs buying leads",
+    "evidence_ids": [
+      "EV-v7_run_402-GPIN4-004",
+      "EV-v7_run_404-GPIN1-001",
+      "EV-v7_run_404-GPIN1-002",
+      "EV-v7_run_404-GPIN1-003",
+      "EV-v7_run_404-GPIN2-005",
+      "EV-v7_run_404-GPIN2-006",
+      "EV-v7_run_404-IOS2-002",
+      "EV-v7_run_404-IOS2-003",
+      "EV-v7_run_404-V7-CAND-404-08-GP1-005",
+      "EV-v7_run_404-V7-CAND-404-08-GP1-007",
+      "EV-v7_run_404-V7-CAND-404-08-GP1-008",
+      "EV-v7_run_404-V7-CAND-404-08-IOS1-008",
+      "EV-v7_run_404-V7-CAND-404-08-GP2-007"
+    ],
+    "claim_ids": [
+      "CL-v7_run_404-V7-CAND-404-08-01"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-404-12",
+    "problem_statement": "> Great app for daily business ledger! However, please add an option in the Bill/Invoice feature to show the customer's Previous Pending Balance and Total Payable Amount (Current Bill + Old Due) together. Right now, a ne",
+    "who_pays": "Indian SMBs, kiranas & CAs",
+    "evidence_ids": [
+      "EV-v7_run_402-GPIN4-001",
+      "EV-v7_run_402-GPIN4-006",
+      "EV-v7_run_404-GPIN3-001",
+      "EV-v7_run_404-GPIN3-003",
+      "EV-v7_run_404-GPIN3-004",
+      "EV-v7_run_404-GPIN4-003",
+      "EV-v7_run_404-IOS3-001",
+      "EV-v7_run_404-IOS3-003",
+      "EV-v7_run_404-IOS3-004",
+      "EV-v7_run_404-V7-CAND-404-12-GP1-005",
+      "EV-v7_run_404-V7-CAND-404-12-GP1-006",
+      "EV-v7_run_404-V7-CAND-404-12-GP1-007",
+      "EV-v7_run_404-V7-CAND-404-12-IOS2-002",
+      "EV-v7_run_404-V7-CAND-404-12-GP3-004",
+      "EV-v7_run_404-V7-CAND-404-12-GP3-005",
+      "EV-v7_run_404-V7-CAND-404-12-GP3-007",
+      "EV-v7_run_404-V7-CAND-404-12-WP1-001",
+      "EV-v7_run_404-V7-CAND-404-12-WP1-002",
+      "EV-v7_run_404-V7-CAND-404-12-WP1-003"
+    ],
+    "claim_ids": [
+      "CL-v7_run_404-V7-CAND-404-12-01"
+    ]
+  }
+]

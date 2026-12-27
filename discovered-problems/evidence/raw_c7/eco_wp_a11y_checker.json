@@ -1,0 +1,18 @@
+{
+  "query": "accessibility checker",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "accessibility checker",
+      "target_product": "Equalize Digital Accessibility Checker \u2013 WCAG, ADA, EAA and Section 508 compliance (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/thumbs-down-to-the-bait-and-switch-approach/",
+      "date": "2026-06-19",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Equalize Digital Accessibility Checker - WCAG, ADA, EAA and Section 508 compliance] Thumbs Down to the Bait-and-switch approach (1 star): Replies: 1 Rating: 1 star I did not choose to install this plugin on my WordPress site\u2014it appeared one day without my consent. While it was functional, it provid"
+    }
+  ]
+}

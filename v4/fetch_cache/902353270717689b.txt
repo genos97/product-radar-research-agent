@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=GitHub+Actions+macOS+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 48,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 33,
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 48,
+      "total": 48
+    },
+    "total": 48
+  },
+  "query": "GitHub Actions macOS pricing OR manual",
+  "serverTimeMS": 82
+}

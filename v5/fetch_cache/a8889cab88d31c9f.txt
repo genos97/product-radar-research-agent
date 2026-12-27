@@ -1,0 +1,2344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Elementor Agent Ready Website Builder] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/elementor/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/elementor/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:29:55 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/widget-that-saves-a-shortcode-as-plain-content-still-the-right-way/</guid>
+					<title>[Elementor Agent Ready Website Builder] Widget that saves a shortcode as plain content: still the right way?</title>
+					<link>https://wordpress.org/support/topic/widget-that-saves-a-shortcode-as-plain-content-still-the-right-way/</link>
+					<pubDate>Sun, 27 Dec 2026 08:38:53 +0000</pubDate>
+					<dc:creator>Robert Seyfriedsberger</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I develop a mapping plugin (Maps Marker Pro). Its new version registers a widget with <code>elementor/widgets/register</code>: users search and select one of their maps and see it in the editor. The widget renders our shortcode, and <code>render_plain_content()</code> leaves the shortcode in <code>post_content</code>, so the page still shows the map when Elementor is switched off and our plugin can list the pages that use a map. It works with Elementor 4.4.4.</p>
+
+
+
+<p class="wp-block-paragraph">One question to the developers: is <code>render_plain_content()</code> still the recommended way for this, also with the new editor, or is there another method we should use for future versions?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you Robert</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/conflict-elementor-free-and-photo-galery-pluging-in-php-8-4/</guid>
+					<title>[Elementor Agent Ready Website Builder] Conflict elementor free and Photo Galery Pluging in PHP 8.4</title>
+					<link>https://wordpress.org/support/topic/conflict-elementor-free-and-photo-galery-pluging-in-php-8-4/</link>
+					<pubDate>Sat, 26 Dec 2026 20:53:10 +0000</pubDate>
+					<dc:creator>csabyga</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Dear Elementor Team,</p>
+
+
+
+<p class="wp-block-paragraph">When updating from PHP 8.2 to 8.4, the following error message appears:</p>
+
+
+
+<p class="wp-block-paragraph">Warning: Incrementing a boolean value has no effect; this will change in the next major version of PHP on line 741 of the file /data/a/7/a7a80646-57e0-4595-83f3-ae96164f5555/balintsuli.hu/web/wp-content/plugins/elementor/includes/base/controls-stack.php</p>
+
+
+
+<p class="wp-block-paragraph">The error is caused by version 1.8.52 of the Photo Gallery plugin | Author: Photo Gallery Team! If it is enabled, Elementor displays an error message; if it is disabled, the error message disappears.</p>
+
+
+
+<p class="wp-block-paragraph">I have already reported the error to the Photo Gallery developer, but there have been no changes so far.</p>
+
+
+
+<p class="wp-block-paragraph">Elementor free version: 4.4.4<br />Photo Gallery: 1.8.52<br />WordPress: 7.2<br />PHP: 8.4.29</p>
+
+
+
+<p class="wp-block-paragraph">Best regards,</p>
+
+
+
+<p class="wp-block-paragraph">Csaba F.</p>
+
+
+
+<p class="wp-block-paragraph">Translated with DeepL.com (free version)</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wordpress-mcp-adapter-v0-7-1-issue/</guid>
+					<title>[Elementor Agent Ready Website Builder] WordPress MCP Adapter v0.7.1 issue</title>
+					<link>https://wordpress.org/support/topic/wordpress-mcp-adapter-v0-7-1-issue/</link>
+					<pubDate>Tue, 22 Dec 2026 01:46:45 +0000</pubDate>
+					<dc:creator>doffey11</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Message on WordPress Updates: <br />WooCommerce abilities need MCP Adapter 0.7.2 or later, but version 0.7.1 is active. Update the MCP Adapter plugin so MCP clients can keep using WooCommerce<br /><br /><br />Elementor 4.4.4 is bundling WordPress MCP Adapter v0.7.1, which is causing a compatibility warning in WooCommerce 11.4.1, requiring v0.7.2 or later.</p>
+
+
+
+<p class="wp-block-paragraph">I have confirmed the bundled version in:</p>
+
+
+
+<p class="wp-block-paragraph"><code>wp-content/plugins/elementor/vendor/composer/installed.json</code></p>
+
+
+
+<p class="wp-block-paragraph">Both Elementor and Elementor Pro are updated to version 4.4.4.</p>
+
+
+
+<p class="wp-block-paragraph">Is a patch or supported workaround currently available to resolve this compatibility issue?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-editor-stalls-on-two-large-drafts-safe-recovery-without-content-loss/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor editor stalls on two large drafts; safe recovery without content loss</title>
+					<link>https://wordpress.org/support/topic/elementor-editor-stalls-on-two-large-drafts-safe-recovery-without-content-loss/</link>
+					<pubDate>Mon, 21 Dec 2026 19:24:38 +0000</pubDate>
+					<dc:creator>jiadhassan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hi Elementor team,</p>
+
+
+
+<p class="wp-block-paragraph">The Elementor editor stalls on two unpublished drafts on the same WordPress site. I am looking for a supported way to reopen the editor and finish the existing drafts without losing native Elementor content. The issue is in the editor and native template insertion, not public page rendering.</p>
+
+
+
+<p class="wp-block-paragraph">Draft A: 11 of 21 sections are saved. I preserved the draft, its revision and the templates. Smaller batches and simplifying the container structure did not unblock editing. To reproduce the most measurable failure, insert the optimised 21-section native template once into an otherwise empty temporary Elementor draft and monitor the editor without clicking Insert again. The insertion AJAX request returned HTTP 200 after 44.8 seconds. The editor remained mostly unresponsive: a brief check at about 153 seconds saw only two sections, and a complete render or save was not verified after 300 seconds. During the test, Chrome metrics showed DOM nodes growing from about 18,000 to 428,000, and JavaScript heap from about 89 MB to 1.45 GB. Opening the original draft also timed out in a separate attempt.</p>
+
+
+
+<p class="wp-block-paragraph">Draft B: 16 of 21 sections and 132 of 167 comparison rows are saved and verified in the authenticated preview. WordPress admin and the preview loaded. Opening the full draft in Elementor timed out at browser automation calls Page.createIsolatedWorld and Page.getLayoutMetrics. In a separate authenticated Chrome environment, the editor stayed on the visible LOADING screen and stopped responding, with no dialog visible. Smaller native section templates are already imported into the template library, but were not inserted or saved to this draft during those attempts.</p>
+
+
+
+<p class="wp-block-paragraph">The first trace shows substantial browser work after a successful HTTP response. That may point to editor initialisation or rendering, but it does not establish a root cause, rule out server latency, or prove that the two drafts share one cause. I have paused further attempts on the originals.</p>
+
+
+
+<p class="wp-block-paragraph">What would you recommend capturing to distinguish a heavy layout from an editor initialisation issue or resource limit? Is there a supported staging-first workflow to recover editing and insert the remaining small batches without replacing the original drafts or losing revisions, native containers and widgets? I can provide redacted timing excerpts and environment details if useful. Thanks.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/i-cant-edit-in-an-existing-page/</guid>
+					<title>[NSFW] [Elementor Agent Ready Website Builder] I can’t edit in an existing page.</title>
+					<link>https://wordpress.org/support/topic/i-cant-edit-in-an-existing-page/</link>
+					<pubDate>Wed, 16 Dec 2026 16:45:37 +0000</pubDate>
+					<dc:creator>leonschils</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I want to edit. The page is existed and I want new information put in existing columns.</p>
+
+
+
+<p class="wp-block-paragraph">when I log in in the sitepage the + I click on and in the container box at the left site is no element to see . Clicking on element there is no possibility to choose and the container stars empathie</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-editor-crashes-on-one-specific-page-music-page-id-15/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor editor crashes on one specific page – MUSIC (Page ID 15)</title>
+					<link>https://wordpress.org/support/topic/elementor-editor-crashes-on-one-specific-page-music-page-id-15/</link>
+					<pubDate>Mon, 14 Dec 2026 08:56:21 +0000</pubDate>
+					<dc:creator>marioz08</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I need help diagnosing a problem with the Elementor editor on my website:</p>
+
+
+
+<p class="wp-block-paragraph">Website: <a href="https://mariozmusic.com/" rel="ugc">https://mariozmusic.com/</a></p>
+
+
+
+<p class="wp-block-paragraph">The problem originally affected only one page: <strong>MUSIC (WordPress Page ID 15)</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">The Elementor editor works correctly on other pages, including SONIC ATELIER, but when I try to edit MUSIC, the editor takes a long time to load, sometimes reloads, and eventually returns an HTTP 500 error.</p>
+
+
+
+<p class="wp-block-paragraph">The MUSIC page contains many music covers, Beatport links and SoundCloud embeds. I must preserve all this content.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Technical information:</strong></p>
+
+
+
+<ul>
+<li>WordPress: 7.2</li>
+
+
+
+<li>Elementor: 4.3.3</li>
+
+
+
+<li>Theme: Astra 4.13.4</li>
+
+
+
+<li>PHP: 8.5.13</li>
+
+
+
+<li>WordPress memory limit: 256 MB</li>
+
+
+
+<li>WordPress maximum memory: 512 MB</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I have already tried clearing caches, disabling Envato Elements and testing Safe Mode, without resolving the original problem.</p>
+
+
+
+<p class="wp-block-paragraph">During troubleshooting, the whole website started returning HTTP 500 errors. IONOS has now restored the website from a backup.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>My questions:</strong></p>
+
+
+
+<ol start="1">
+<li>What could cause the Elementor editor to crash on just one specific page?</li>
+
+
+
+<li>Could the page&#8217;s Elementor data or structure be corrupted?</li>
+
+
+
+<li>How can I diagnose and repair this without losing the existing content?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">I would appreciate help from an experienced Elementor developer or support specialist.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-1-stuck-loading-on-two-pages-is-not-a-constructor-in-initelements/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.1 stuck loading on two pages: is not a constructor in initElements</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-1-stuck-loading-on-two-pages-is-not-a-constructor-in-initelements/</link>
+					<pubDate>Sun, 13 Dec 2026 18:12:11 +0000</pubDate>
+					<dc:creator>editorcheck25</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I’m using Elementor Free 4.4.1. The public site works, but in a remote Chrome session two particular pages remain stuck on Loading while another page opens. The site owner can edit one affected page in their own browser with the same account. Logging out and back in did not help. Elementor Safe Mode opens the first affected page but not the second. Clearing generated Elementor files and switching the editor loader did not help. The console reports TypeError: l is not a constructor at new model (editor.min.js:9:17426), Editor.createBackboneElementsCollection (179:33403) and Editor.initElements (179:33200). The main document returned HTTP 200; no full network trace is available. What supported diagnostic would help identify the failing element or module?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/problem-with-elementors-agent-ready-scanner/</guid>
+					<title>[Elementor Agent Ready Website Builder] Problem with Elementor&#8217;s Agent Ready Scanner</title>
+					<link>https://wordpress.org/support/topic/problem-with-elementors-agent-ready-scanner/</link>
+					<pubDate>Wed, 09 Dec 2026 05:19:27 +0000</pubDate>
+					<dc:creator>denislh</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph"></p><p>&lt;span&gt;I am experiencing problems with Elementor&#8217;s Agent Ready readiness scanner.&lt;/span&gt;</p><p>&lt;span&gt;My XML sitemap, robots.txt and llms.txt files are accessible through my browser. Google Search Console successfully reads my sitemap.&lt;/span&gt;</p><p>&lt;span&gt;With Cloudflare Bot Fight Mode enabled, my readiness score is 10/100. Temporarily disabling it increased the score to 62/100.&lt;/span&gt;</p><p>&lt;span&gt;Following the latest Elementor update, the score has returned to 10/100, despite my Agent Access settings remaining enabled.&lt;/span&gt;</p><p>&lt;span&gt;Could the developers investigate compatibility with Cloudflare&#8217;s free Bot Fight Mode and advise how legitimate scanner requests can be accommodated without weakening website security?&lt;/span&gt;</p><p>&lt;span&gt;Thank you.&lt;/span&gt;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-agent-discovery-fails-on-siteground-nginx-despite-static-agent-json/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor Agent Discovery fails on SiteGround Nginx despite static agent.json</title>
+					<link>https://wordpress.org/support/topic/elementor-agent-discovery-fails-on-siteground-nginx-despite-static-agent-json/</link>
+					<pubDate>Sun, 06 Dec 2026 14:44:21 +0000</pubDate>
+					<dc:creator>1amahajan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello Elementor Team,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m experiencing an issue with Elementor Agent Discovery on pulpcanada.com.</p>
+
+
+
+<p class="wp-block-paragraph">The Discovery Files feature is enabled, but the Agent Readiness assessment continues to report:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Agent Skills index: Fail. No agent discovery file found.</strong></p>
+
+
+
+<p class="wp-block-paragraph">SiteGround confirmed that its Nginx configuration does not forward dynamic requests under <code>/.well-known/</code> to WordPress.</p>
+
+
+
+<p class="wp-block-paragraph">I manually created <code>/.well-known/agent.json</code>, which is accessible, but Elementor still reports the same failure.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please confirm:</p>
+
+
+
+<ol>
+<li>What exact URL does Elementor&#8217;s Agent Skills readiness check look for?</li>
+
+
+
+<li>What JSON schema does it require?</li>
+
+
+
+<li>Can a manually created static file satisfy this check?</li>
+
+
+
+<li>Is there an officially supported workaround for SiteGround hosting?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">My goal is public AI discovery only, without enabling authenticated agent actions.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/mixpanel-library-causing-hanging-cron-jobs-high-cpu-usage-woocommerce/</guid>
+					<title>[Elementor Agent Ready Website Builder] Mixpanel Library Causing Hanging Cron Jobs, High CPU Usage WooCommerce</title>
+					<link>https://wordpress.org/support/topic/mixpanel-library-causing-hanging-cron-jobs-high-cpu-usage-woocommerce/</link>
+					<pubDate>Sat, 05 Dec 2026 11:34:50 +0000</pubDate>
+					<dc:creator>mrice12154</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">My hosting provider has implemented debugging and identified Elementor&#8217;s Mixpanel PHP library as the likely source of recurring hanging Cron jobs and excessive CPU usage.</p>
+
+
+
+<p class="wp-block-paragraph">WordPress is also reporting the following fatal error:</p>
+
+
+
+<p class="wp-block-paragraph">Call to a member function getNumThreads() on null</p>
+
+
+
+<p class="wp-block-paragraph">File: elementor/vendor_prefixed/mixpanel/lib/Producers/MixpanelBaseProducer.php, line 88.</p>
+
+
+
+<p class="wp-block-paragraph">The fatal error occurred when WooCommerce was reading order metadata.</p>
+
+
+
+<p class="wp-block-paragraph">My hosting provider confirmed that the hanging Cron jobs are occurring around the same Mixpanel code.</p>
+
+
+
+<p class="wp-block-paragraph">Elementor data sharing is already disabled.</p>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>WordPress 7.0.3</li>
+
+
+
+<li>Elementor 4.4.2</li>
+
+
+
+<li>PHP 8.4.28</li>
+
+
+
+<li>WooCommerce</li>
+
+
+
+<li>Custom WordPress theme</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Has anyone encountered this issue? Is there a safe way to completely disable the Mixpanel PHP library without deactivating Elementor?</p>
+
+
+
+<p class="wp-block-paragraph">Is the Elementor development team aware of this problem?</p>
+
+
+
+<p class="wp-block-paragraph">This is an active e-commerce website, so I need a solution that does not disrupt normal website functionality.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/recurring-elementor-compatibility-issues-after-updates/</guid>
+					<title>[Elementor Agent Ready Website Builder] Recurring Elementor Compatibility Issues After Updates</title>
+					<link>https://wordpress.org/support/topic/recurring-elementor-compatibility-issues-after-updates/</link>
+					<pubDate>Fri, 04 Dec 2026 07:18:16 +0000</pubDate>
+					<dc:creator>Cinematographer Tool</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Dear Elementor Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am writing to express my concern regarding the recurring technical issues with Elementor on our website:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website:</strong> <a href="https://www.cinematographer-tool.com" rel="ugc">https://www.cinematographer-tool.com</a></p>
+
+
+
+<p class="wp-block-paragraph">We use Elementor as our primary website builder. However, we frequently experience problems whenever a new version of Elementor is released. After updating, the editor sometimes fails to load, certain pages become inaccessible in the editor, or JavaScript errors prevent us from editing and managing our website properly.</p>
+
+
+
+<p class="wp-block-paragraph">We have also experienced issues similar to the one reported here:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://wordpress.org/support/topic/about-us-page-editor-is-blank-in-safe-mode-elementor-4-4-1-javascript-error/" rel="ugc">https://wordpress.org/support/topic/about-us-page-editor-is-blank-in-safe-mode-elementor-4-4-1-javascript-error/</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Our Current Issue</strong></p>
+
+
+
+<p class="wp-block-paragraph">The Elementor editor is currently not loading properly on our website. We are also experiencing JavaScript-related errors that prevent us from accessing and editing website pages.</p>
+
+
+
+<p class="wp-block-paragraph">We request the Elementor technical team to investigate this issue and provide a permanent solution.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Our Suggestions and Requests</strong></p>
+
+
+
+<ol start="1">
+<li><strong>Proper Testing Before Releases:</strong> We request your development team to thoroughly test every new update across different WordPress environments, themes, plugins, hosting configurations, and website setups before making it publicly available.</li>
+
+
+
+<li><strong>Backward Compatibility:</strong> Please ensure that new updates do not break existing websites or interfere with previously designed pages and website functionality.</li>
+
+
+
+<li><strong>JavaScript Error Resolution:</strong> Please investigate and resolve JavaScript errors that prevent the Elementor editor from loading or functioning correctly.</li>
+
+
+
+<li><strong>Technical Troubleshooting:</strong> Kindly share all possible technical solutions, particularly for JavaScript errors, editor loading failures, plugin conflicts, and compatibility issues.</li>
+
+
+
+<li><strong>Update Stability:</strong> Please ensure that Elementor updates are stable and reliable so website owners can update their plugins without worrying about unexpected website problems.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We appreciate the work your team is doing to develop the <strong>Elementor – Agent Ready Website Builder</strong>. However, frequent technical issues after updates create unnecessary difficulties, consume valuable time, and affect our website management and business operations.</p>
+
+
+
+<p class="wp-block-paragraph">We strongly request your technical team to take this matter seriously, investigate the root cause, and provide step-by-step instructions to restore Elementor&#8217;s functionality on our website.</p>
+
+
+
+<p class="wp-block-paragraph">We look forward to receiving a detailed technical response and a permanent resolution.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your support.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Best regards,</strong><br />Website: <a href="https://www.cinematographer-tool.com" rel="ugc">https://www.cinematographer-tool.com</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/agent-ready-cannot-validate-about-contact-and-privacy-pages/</guid>
+					<title>[Elementor Agent Ready Website Builder] Agent Ready cannot validate About, Contact and Privacy pages</title>
+					<link>https://wordpress.org/support/topic/agent-ready-cannot-validate-about-contact-and-privacy-pages/</link>
+					<pubDate>Thu, 03 Dec 2026 17:44:22 +0000</pubDate>
+					<dc:creator>segurarsaude</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello! After running a fresh scan in Elementor → Agent Ready → Readiness Score, I still get the warning that no About, Contact or Privacy pages were found with sufficient content.</p>
+
+
+
+<p class="wp-block-paragraph">The three pages are publicly accessible and linked from the site menu or footer:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://planodesaudesegurar.com.br/sobre/" rel="nofollow ugc">https://planodesaudesegurar.com.br/sobre/</a><br /><a href="https://planodesaudesegurar.com.br/contato/" rel="nofollow ugc">https://planodesaudesegurar.com.br/contato/</a><br /><a href="https://planodesaudesegurar.com.br/politica-de-privacidade/" rel="nofollow ugc">https://planodesaudesegurar.com.br/politica-de-privacidade/</a></p>
+
+
+
+<p class="wp-block-paragraph">I verified that the updated text is visible on all three pages. The About page identifies the business, the Contact page lists the address and contact details in plain text, and the Privacy Policy explains how personal data is handled. I also verified that the Privacy Policy now serves an index, follow directive. The WebMCP tools toggle is enabled in the Elementor dashboard.</p>
+
+
+
+<p class="wp-block-paragraph">Could you clarify which URLs this check inspected and what was missing? Does the scanner recognize localized page names and URLs in Brazilian Portuguese, such as /sobre/, /contato/ and /politica-de-privacidade/?</p>
+
+
+
+<p class="wp-block-paragraph">&lt;font dir=&#8221;auto&#8221; style=&#8221;vertical-align: inherit;&#8221;&gt;&lt;font dir=&#8221;auto&#8221; style=&#8221;vertical-align: inherit;&#8221;&gt;Obrigado!&lt;/font&gt;&lt;/font&gt;!!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/agent-ready-nao-reconhece-paginas-sobre-contato-e-privacidade-ja-publicadas/</guid>
+					<title>[Elementor Agent Ready Website Builder] Agent Ready não reconhece páginas Sobre, Contato e Privacidade já publicadas</title>
+					<link>https://wordpress.org/support/topic/agent-ready-nao-reconhece-paginas-sobre-contato-e-privacidade-ja-publicadas/</link>
+					<pubDate>Thu, 03 Dec 2026 17:41:52 +0000</pubDate>
+					<dc:creator>segurarsaude</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello! After running a fresh scan in Elementor → Agent Ready → Readiness Score, I still get the warning that no About, Contact or Privacy pages were found with sufficient content.</p>
+
+
+
+<p class="wp-block-paragraph">The three pages are publicly accessible and linked from the site menu or footer:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://planodesaudesegurar.com.br/sobre/" rel="nofollow ugc">https://planodesaudesegurar.com.br/sobre/</a><br /><a href="https://planodesaudesegurar.com.br/contato/" rel="nofollow ugc">https://planodesaudesegurar.com.br/contato/</a><br /><a href="https://planodesaudesegurar.com.br/politica-de-privacidade/" rel="nofollow ugc">https://planodesaudesegurar.com.br/politica-de-privacidade/</a></p>
+
+
+
+<p class="wp-block-paragraph">I verified that the updated text is visible on all three pages. The About page identifies the business, the Contact page lists the address and contact details in plain text, and the Privacy Policy explains how personal data is handled. I also verified that the Privacy Policy now serves an index, follow directive. The WebMCP tools toggle is enabled in the Elementor dashboard.</p>
+
+
+
+<p class="wp-block-paragraph">Could you clarify which URLs this check inspected and what was missing? Does the scanner recognize localized page names and URLs in Brazilian Portuguese, such as /sobre/, /contato/ and /politica-de-privacidade/?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/high-severity-security-vulnerability-swiper-v8-4-5-cve-2026-27212/</guid>
+					<title>[Elementor Agent Ready Website Builder] High Severity Security Vulnerability – Swiper v8.4.5 (CVE-2026-27212)</title>
+					<link>https://wordpress.org/support/topic/high-severity-security-vulnerability-swiper-v8-4-5-cve-2026-27212/</link>
+					<pubDate>Thu, 03 Dec 2026 14:03:32 +0000</pubDate>
+					<dc:creator>selisehabibullah</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Our OWASP ZAP security scan has identified a <strong>High Severity vulnerability</strong> in the Swiper JavaScript library (v8.4.5) bundled with Elementor.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Security Finding:</strong></p>
+
+
+
+<ul>
+<li><strong>Library:</strong> Swiper</li>
+
+
+
+<li><strong>Detected Version:</strong> 8.4.5</li>
+
+
+
+<li><strong>CVE:</strong> CVE-2026-27212</li>
+
+
+
+<li><strong>Vulnerability:</strong> Prototype Pollution</li>
+
+
+
+<li><strong>Affected Versions:</strong> &gt;= 6.5.1 and &lt; 12.1.2</li>
+
+
+
+<li><strong>Instances Found:</strong> 1</li>
+
+
+
+<li><strong>Recommended Fix:</strong> Upgrade to Swiper v12.1.2 or later.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>References:</strong></p>
+
+
+
+<ul>
+<li>GitHub Security Advisory: <a href="https://github.com/nolimits4web/swiper/security/advisories/GHSA-hmx5-qpq5-p643" rel="ugc">https://github.com/nolimits4web/swiper/security/advisories/GHSA-hmx5-qpq5-p643</a></li>
+
+
+
+<li>Security Fix Commit: <a href="https://github.com/nolimits4web/swiper/commit/d3e663322a13043ca63aaba235d8cf3900e0c8cf" rel="ugc">https://github.com/nolimits4web/swiper/commit/d3e663322a13043ca63aaba235d8cf3900e0c8cf</a></li>
+
+
+
+<li>Fixed Release: <a href="https://github.com/nolimits4web/swiper/releases/tag/v12.1.2" rel="ugc">https://github.com/nolimits4web/swiper/releases/tag/v12.1.2</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We are already using the latest versions of both Elementor and Elementor Pro. However, the bundled Swiper library remains at v8.4.5 and is flagged by our security scan.</p>
+
+
+
+<p class="wp-block-paragraph">As Swiper is a core dependency of Elementor, manually replacing it could break existing widgets.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Could you please:</strong></p>
+
+
+
+<ol start="1">
+<li>Confirm whether Elementor is affected by CVE-2026-27212.</li>
+
+
+
+<li>Confirm whether any security mitigation is already implemented.</li>
+
+
+
+<li>Provide an estimated timeline for updating the bundled Swiper library to v12.1.2 or later.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We would appreciate your technical team&#8217;s assistance in resolving this security vulnerability.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/e-mails-not-being-sent-3/</guid>
+					<title>[Elementor Agent Ready Website Builder] E-mails Not Being Sent</title>
+					<link>https://wordpress.org/support/topic/e-mails-not-being-sent-3/</link>
+					<pubDate>Thu, 03 Dec 2026 10:21:17 +0000</pubDate>
+					<dc:creator>Editor Mike</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I was checking my site the other day and I noticed that the home page was blank and nothing was showing.<br />I logged into my dashboard and saw a notice saying that Elementor needed to be updated.<br />So I did that and my front page re-appeared.<br />I am not sure why it stopped working as I had made no changes.<br /><br />However I HAD to do that update to make my site work, but since doing that I am getting no e-mails from the site.<br />This includes contact form notifications.<br />Notifications of replies to topics.<br />Notifications of new PMs.<br />Plus other back end things.<br /><br />Please note these things all worked fine prior to the update.<br />I have tried a number of SMTP plugins (which should not be needed as the site has been sending emails for the last 10+ years ok without one). However none of them worked and they all suggested the e-mails are being blocked by something.<br />I turned off all my security and no joy.<br />Regular e-mails sent to my inbox through the server are working fine, it is e-mail notifications sent by the site that have all stopped.<br /><br />I am not sure what has gone wrong but ever since the update to 4.4.2 which I forced to do in order for my home page to work, e-mail notifications from the site have stopped.<br /><br />Can you help please?<br /><br /></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-8-5-issue/</guid>
+					<title>[Elementor Agent Ready Website Builder] PHP 8.5 issue</title>
+					<link>https://wordpress.org/support/topic/php-8-5-issue/</link>
+					<pubDate>Wed, 02 Dec 2026 10:51:18 +0000</pubDate>
+					<dc:creator>Paul Backus (BackuPs)</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I am getting this in php 8.5 <br /><br /><strong>Deprecated</strong>: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in <strong>/var/myserver.com/public_html/wp-content/plugins/elementor/modules/atomic-widgets/prop-types/responsive-prop-type.php</strong> on line <strong>139</strong><br /><br />Deprecated: Method ReflectionProperty::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in /var/myserver.com/public_html/wp-content/plugins/elementor/modules/atomic-widgets/prop-types/responsive-prop-type.php on line 143<br /><br />How to resolve?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/code-404-2/</guid>
+					<title>[Elementor Agent Ready Website Builder] Code 404</title>
+					<link>https://wordpress.org/support/topic/code-404-2/</link>
+					<pubDate>Tue, 01 Dec 2026 23:23:38 +0000</pubDate>
+					<dc:creator>justinelengrais</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello, </p>
+
+
+
+<p class="wp-block-paragraph">What&#8217;s problem ? </p>
+
+
+
+<pre class="wp-block-code"><code><strong>Elementor editor stuck on loading screen</strong><br /><br />WordPress works correctly.<br /><br />Elementor 4.4.2.<br /><br />PHP 8.3.<br /><br />Tested with Twenty Twenty-Four theme.<br /><br />All plugins disabled except Elementor.<br /><br />Safe Mode does not resolve the issue.<br /><br />REST API is working.<br /><br />Preview fails with 404.<br /><br />Editor stays on "Loading" indefinitely.<br /><br />Reinstalled Elementor and restored backups without success.<br /><br />Debug log shows no recent PHP fatal errors.</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/jetwidgets-for-elementor-and-woocommerce/</guid>
+					<title>[Elementor Agent Ready Website Builder] JetWidgets for Elementor and WooCommerce</title>
+					<link>https://wordpress.org/support/topic/jetwidgets-for-elementor-and-woocommerce/</link>
+					<pubDate>Wed, 25 Nov 2026 12:29:07 +0000</pubDate>
+					<dc:creator>Rapidetech</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Carroussel stops working when updated to 4.42 version pls verify</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-1-widget-panel-loading-issue/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.1 Widget Panel Loading Issue</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-1-widget-panel-loading-issue/</link>
+					<pubDate>Tue, 24 Nov 2026 15:06:28 +0000</pubDate>
+					<dc:creator>Celeste</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I am having an issue where the left side widget panel is not loading on my site. After going through all of the standard troubleshooting steps, I determined the issue is caused by a conflict with the WPForms Lite plugin. When I deactivate that plugin, the widget panel loads normally. </p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">Any tips on resolving this issue? </p>
+
+
+
+<p class="wp-block-paragraph">Thanks.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-php-8-6-compatible-2/</guid>
+					<title>[Elementor Agent Ready Website Builder] Not PHP 8.6 compatible</title>
+					<link>https://wordpress.org/support/topic/not-php-8-6-compatible-2/</link>
+					<pubDate>Tue, 24 Nov 2026 13:57:16 +0000</pubDate>
+					<dc:creator>Paul Backus (BackuPs)</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph"><strong>Deprecated</strong>: Returning a value from a constructor is deprecated in <strong>/var/public/wp-content/plugins/elementor/modules/atomic-widgets/prop-dependencies/manager.php</strong> on line <strong>49</strong><br /><br />Can you please fix php8.6 compatibility?<br /></p>
+
+
+
+<p class="wp-block-paragraph">Thank you</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-1-flexbox-crash-usehascontentonlyaccess-is-not-a-function/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.1 Flexbox crash: useHasContentOnlyAccess is not a function</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-1-flexbox-crash-usehascontentonlyaccess-is-not-a-function/</link>
+					<pubDate>Tue, 24 Nov 2026 12:25:31 +0000</pubDate>
+					<dc:creator>comante75</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing a persistent JavaScript error in the Elementor editor that first appeared after the automatic update from Elementor 4.3.5 to 4.4.0 on November 10, 2026.</p>
+
+
+
+<p class="wp-block-paragraph">Updating to Elementor 4.4.1 has not resolved the issue.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Description of the problem</strong></p>
+
+
+
+<p class="wp-block-paragraph">When I select certain Flexbox containers by clicking their six-dot handle, the Elementor editing panel crashes and displays the message “Something went wrong.”</p>
+
+
+
+<p class="wp-block-paragraph">The issue also occurs when creating and selecting new Flexbox containers. Other containers and widgets can still be edited normally.</p>
+
+
+
+<p class="wp-block-paragraph">The JavaScript console consistently reports the following error:</p>
+
+
+
+<p class="wp-block-paragraph"><code>TypeError: (0 , u.useHasContentOnlyAccess) is not a function</code></p>
+
+
+
+<p class="wp-block-paragraph">The first two relevant entries in the stack trace are:</p>
+
+
+
+<ul>
+<li>useUserStylesCapability (editor-styles-repository.min.js:1:2377)</li>
+
+
+
+<li>StyleProvider (editor-editing-panel.min.js:7:1969)</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>2. System environment</strong></p>
+
+
+
+<ul>
+<li>Hosting: WordPress.com</li>
+
+
+
+<li>WordPress: 7.1.5</li>
+
+
+
+<li>Elementor: 4.4.1 (free version)</li>
+
+
+
+<li>Theme: Photography 7.7.7 by ThemeGoods</li>
+
+
+
+<li>PHP: 8.4.28</li>
+
+
+
+<li>PHP memory limit: 512 MB</li>
+
+
+
+<li>WordPress profile language: Italian</li>
+
+
+
+<li>Elementor Editor V4: enabled by default</li>
+
+
+
+<li>Atomic Widgets: enabled by default</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>3. Troubleshooting already performed</strong></p>
+
+
+
+<ul>
+<li>Updated Elementor from 4.4.0 to 4.4.1.</li>
+
+
+
+<li>Tested Chrome and Firefox.</li>
+
+
+
+<li>Tested Chrome in incognito mode.</li>
+
+
+
+<li>Cleared browser cache and site-specific cookies.</li>
+
+
+
+<li>Cleared Elementor files and data.</li>
+
+
+
+<li>Purged the WordPress.com server-side caches.</li>
+
+
+
+<li>Disabled Page Optimize.</li>
+
+
+
+<li>Disabled Photography Theme Elements for Elementor.</li>
+
+
+
+<li>Simultaneously disabled all manually deactivatable plugins except Elementor. Only Elementor and the WordPress.com-managed Akismet and Jetpack plugins remained active.</li>
+
+
+
+<li>Tested from a different computer, running macOS, with a separate administrator account.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">None of these tests resolved the issue.</p>
+
+
+
+<p class="wp-block-paragraph">However, the error disappears when Elementor Safe Mode is enabled.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4. Investigation by ThemeGoods and WordPress.com support</strong></p>
+
+
+
+<p class="wp-block-paragraph">Both ThemeGoods support and a WordPress.com Happiness Engineer have investigated the issue directly on my website.</p>
+
+
+
+<p class="wp-block-paragraph">Interestingly, neither support representative was able to reproduce the crash in their own browsing environment.</p>
+
+
+
+<p class="wp-block-paragraph">There is also a noticeable difference between the editing interfaces:</p>
+
+
+
+<ul>
+<li>My developer and I see the traditional “Edit Container” panel, with Layout, Style and Advanced tabs.</li>
+
+
+
+<li>The support representatives have demonstrated the V4 “Edit Flexbox” interface, with General, Style and Interactions tabs.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The WordPress.com Happiness Engineer also tested the website while viewing it as my own administrator account, without reproducing the crash.</p>
+
+
+
+<p class="wp-block-paragraph">This suggests that the difference may not be strictly account-related.</p>
+
+
+
+<p class="wp-block-paragraph">WordPress.com support believes that the issue is more likely related to Elementor&#8217;s editor JavaScript, editor-version selection or experiment state than to its hosting environment. They recommended contacting Elementor support directly.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5. Additional observations</strong></p>
+
+
+
+<p class="wp-block-paragraph">Before triggering the crash, the browser console also displays WordPress React compatibility warnings concerning React 17/18 and React 19.</p>
+
+
+
+<p class="wp-block-paragraph">One warning indicates that a React element created by an older React runtime has been detected and is being handled by a compatibility patch.</p>
+
+
+
+<p class="wp-block-paragraph">I do not know whether these warnings are related to the crash.</p>
+
+
+
+<p class="wp-block-paragraph">Additionally, Elementor&#8217;s System Information marks “Photography Theme Elements for Elementor” as incompatible. However, disabling this plugin does not resolve the issue.</p>
+
+
+
+<p class="wp-block-paragraph">I have not manually switched the entire website to a default WordPress theme or modified wp-config.php, as the website is hosted on WordPress.com and I wish to avoid unnecessary changes to its configuration.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6. Requested diagnostic information</strong></p>
+
+
+
+<p class="wp-block-paragraph">System Information:<br /><a href="https://pastebin.com/Vx0SJCSL" rel="ugc">https://pastebin.com/Vx0SJCSL</a></p>
+
+
+
+<p class="wp-block-paragraph">JavaScript console error, isolated by clearing the console immediately before reproducing the crash:<br /><a href="https://pastebin.com/4wSAhg2e" rel="ugc">https://pastebin.com/4wSAhg2e</a></p>
+
+
+
+<p class="wp-block-paragraph">Both documents are available for 30 days. Identifying website information has been redacted from the System Information for privacy.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7. Questions</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could you please investigate the following?</p>
+
+
+
+<ul>
+<li>Is this a known regression introduced in Elementor 4.4.0?</li>
+
+
+
+<li>Why might the useHasContentOnlyAccess function be unavailable at runtime?</li>
+
+
+
+<li>Could this be related to the interaction between the traditional editor and the V4 / Atomic editor?</li>
+
+
+
+<li>What could explain the different editing interfaces and behaviour when accessing the same website, even when using the same administrator account?</li>
+
+
+
+<li>Are there any additional diagnostic steps you would recommend?</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I can provide screenshots, screen recordings and additional browser console or network information if required.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you very much for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-1-stuck-loading-http-500-and-rest-api-errors/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.1 stuck loading – HTTP 500 and REST API errors</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-1-stuck-loading-http-500-and-rest-api-errors/</link>
+					<pubDate>Tue, 24 Nov 2026 11:59:57 +0000</pubDate>
+					<dc:creator>chrisadverson</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing a persistent issue with Elementor 4.4.1 on my WordPress website. The Elementor editor stays indefinitely on the loading screen, while the public website remains accessible.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website environment:</strong></p>
+
+
+
+<ul>
+<li>WordPress: 7.1.5</li>
+
+
+
+<li>Elementor: 4.4.1</li>
+
+
+
+<li>Elementor Pro: 4.4.1</li>
+
+
+
+<li>PHP: 8.3.36</li>
+
+
+
+<li>PHP memory limit: 512 MB</li>
+
+
+
+<li>WordPress memory limit: 40 MB (admin max: 512 MB)</li>
+
+
+
+<li>Hosting: OVHcloud (Apache)</li>
+
+
+
+<li>Theme: OceanWP 4.2.9</li>
+
+
+
+<li>Atomic Editor / V4: Enabled</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Errors observed in the browser console:</strong></p>
+
+
+
+<ul>
+<li>HTTP 500 on <code>/wp-admin/admin-ajax.php</code></li>
+
+
+
+<li>HTTP 500 on <code>/wp-json/elementor/v1/globals</code></li>
+
+
+
+<li>HTTP 500 on <code>/wp-json/elementor/v1/variables/list</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Server error logs:</strong></p>
+
+
+
+<p class="wp-block-paragraph">OVHcloud reports repeated FastCGI errors:</p>
+
+
+
+<ul>
+<li>AH10143: FastCGI communication aborted (read failed)</li>
+
+
+
+<li>AH10149: Incomplete headers (0 bytes)</li>
+
+
+
+<li>AH10157: FastCGI processing error</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting already performed:</strong></p>
+
+
+
+<ol start="1">
+<li>Disabled all Facebook feed plugins.</li>
+
+
+
+<li>Tested Elementor Safe Mode — editor still stuck.</li>
+
+
+
+<li>Tested the alternative editor loader method — no improvement.</li>
+
+
+
+<li>Cleared WordPress caches.</li>
+
+
+
+<li>Temporarily disabled the Web Accessibility plugin — no improvement.</li>
+
+
+
+<li>Verified that Elementor and Elementor Pro use matching versions.</li>
+
+
+
+<li>Enabled WordPress debugging — no PHP fatal error was captured in the log.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The Elementor logs also show an upgrade from version 4.4.0-beta3 to 4.4.0, followed by an upgrade to 4.4.1.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>My questions:</strong></p>
+
+
+
+<ul>
+<li>Is this a known issue with Elementor 4.4.1 or the Atomic Editor?</li>
+
+
+
+<li>Could V4 initialization cause excessive REST API requests or server resource consumption?</li>
+
+
+
+<li>Is there a safe workaround that preserves existing Atomic Editor content?</li>
+
+
+
+<li>What additional diagnostic information would help identify the cause?</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I did not disable Atomic Editor because Elementor warned that content created with Atomic features might become unavailable.</p>
+
+
+
+<p class="wp-block-paragraph">An OVHcloud support ticket has also been opened to investigate the FastCGI errors.</p>
+
+
+
+<p class="wp-block-paragraph">Any assistance would be greatly appreciated.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/publish-500-512-mb-exhausted-loading-full-revision-rows/</guid>
+					<title>[Elementor Agent Ready Website Builder] Publish 500: 512 MB exhausted loading full revision rows</title>
+					<link>https://wordpress.org/support/topic/publish-500-512-mb-exhausted-loading-full-revision-rows/</link>
+					<pubDate>Tue, 24 Nov 2026 08:06:19 +0000</pubDate>
+					<dc:creator>shawnholmes2003</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I own this business website and need help restoring normal Elementor publishing while preserving its current design and content. Home (page 612) and Volleyball Training (page 18) return HTTP 500 on Publish/Update after many earlier successful saves. The public site remains working. Current environment: WordPress 7.1.5, Elementor core 4.4.1 active, PHP 8.4, Hello Elementor 3.5.1. Elementor Pro 3.35.1 is installed but inactive. The failure began before the latest WordPress/Elementor updates and persists afterward. Hosting support confirms the effective PHP memory limit is 512 MB, the account maximum. Fatal error: Allowed memory size of 536870912 bytes exhausted (tried to allocate 2519040 bytes) in wp-includes/class-wpdb.php line 2324. Earlier scoped tracing identified wp_get_post_revisions / wp_save_post_revision during the Elementor page-settings save, with a SELECT retrieving all full posts-table rows for revisions of the affected page, ordered by post_date DESC and ID DESC. Host read-only measurements: page 18 has 98 revisions, total post_content 119533612 bytes, largest 1402239 bytes; page 612 has 86 revisions, total 209006188 bytes, largest 2518693 bytes. Current content is approximately 1.4 MB and 2.5 MB respectively. Host reports no evidence of duplicated or corrupted content from its review; this does not establish the root cause. Host testing with Elementor active, other active plugins disabled, and an alternate theme did not fix publishing. A PHP reset also failed. Configuration was restored. Other active plugins are WP File Manager, Debug Log Manager (logging OFF), and All-in-One WP Migration (backup available). No revisions have been deleted. Can the Elementor team advise a supported memory-efficient solution for this revision-loading save failure, or the next specific diagnostic needed? Please explain whether any proposed revision-limit setting or workaround would delete existing revisions. We need to preserve current content, recent edits, and appearance. Private server paths, credentials, and database identifiers are intentionally omitted. Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/about-us-page-editor-is-blank-in-safe-mode-elementor-4-4-1-javascript-error/</guid>
+					<title>[Elementor Agent Ready Website Builder] About Us page editor is blank in Safe Mode; Elementor 4.4.1 JavaScript error</title>
+					<link>https://wordpress.org/support/topic/about-us-page-editor-is-blank-in-safe-mode-elementor-4-4-1-javascript-error/</link>
+					<pubDate>Tue, 24 Nov 2026 05:03:25 +0000</pubDate>
+					<dc:creator>ascendedhearts</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-v4-editor-slow-loading-high-cpu-and-rest-requests/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor V4 editor slow loading – high CPU and REST requests</title>
+					<link>https://wordpress.org/support/topic/elementor-v4-editor-slow-loading-high-cpu-and-rest-requests/</link>
+					<pubDate>Mon, 23 Nov 2026 19:55:47 +0000</pubDate>
+					<dc:creator>shhhhteph</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph"><strong>Subject: Elementor V4 editor taking 90–120 seconds to load — high CPU usage and slow Global Classes requests</strong></p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m experiencing a substantial slowdown when opening pages in the Elementor V4 editor. Pages previously opened reasonably quickly, but the problem became noticeable around early November 2026, possibly following an Elementor update.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>My environment</strong></p>
+
+
+
+<ul>
+<li>Elementor Free 4.4.1</li>
+
+
+
+<li>WordPress 7.1.5</li>
+
+
+
+<li>PHP 8.4.28</li>
+
+
+
+<li>Apache shared hosting with 123 Reg</li>
+
+
+
+<li>PHP memory limit: 512 MB</li>
+
+
+
+<li>WordPress memory limit: 512 MB</li>
+
+
+
+<li>Theme: Physio-qt 3.4.10</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The website is being redeveloped using Elementor V4, with 25 completed replacement pages currently saved as drafts.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Diagnostic findings</strong></p>
+
+
+
+<ol start="1">
+<li>Normal editor loading takes more than 90 seconds, sometimes considerably longer.</li>
+
+
+
+<li>Elementor Safe Mode reduced loading to 68 seconds, but the editor remained very slow.</li>
+
+
+
+<li>Chrome DevTools recorded approximately 790 network requests and 60 MB of resources during a page load.</li>
+
+
+
+<li>Several Elementor REST requests, including <code>global-classes?context=frontend</code>, <code>global-classes?context=preview</code> and <code>current-user?context=edit</code>, took approximately 20–28 seconds.</li>
+
+
+
+<li>One Global Classes request spent 8.68 seconds stalled and 18.84 seconds waiting for a server response.</li>
+
+
+
+<li>cPanel recorded 70 CPU resource-limit faults and two I/O faults on 23 November.</li>
+
+
+
+<li>A server snapshot taken during the testing showed several simultaneous PHP processes consuming approximately 25–29% CPU each.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">I found a potentially related report:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://github.com/elementor/elementor/issues/36205" rel="ugc">https://github.com/elementor/elementor/issues/36205</a></p>
+
+
+
+<p class="wp-block-paragraph">My editor eventually loads, and I haven&#8217;t established the HTTP 508 errors described in that report. However, the excessive requests and CPU-limit faults appear similar.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Could you advise:</strong></p>
+
+
+
+<ul>
+<li>Whether this is a known performance issue with Elementor V4 or version 4.4.1.</li>
+
+
+
+<li>Whether there is an available fix or planned improvement to Global Classes request handling.</li>
+
+
+
+<li>Whether there is a safe configuration change or workaround to reduce editor loading time on Apache shared hosting.</li>
+
+
+
+<li>Whether reverting to an earlier V4 version would be advisable without compromising pages already built using V4.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I would prefer not to disable the Atomic Editor, since the redevelopment depends on it.</p>
+
+
+
+<p class="wp-block-paragraph">I can provide screenshots of Chrome&#8217;s Network timings, cPanel resource usage and Elementor System Info if required.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-loading-issue-3/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor loading issue</title>
+					<link>https://wordpress.org/support/topic/elementor-loading-issue-3/</link>
+					<pubDate>Sat, 21 Nov 2026 08:51:55 +0000</pubDate>
+					<dc:creator>karthikrsane</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Elementor Widget Panel Stuck Loading – HTTP 500 Error<br /><strong>Theme:</strong> WoodMart<br /><strong>Page Builder:</strong> Elementor Free<br /><strong>Elementor version tested:</strong> 4.4.1 and 4.3.6<br /><strong>WordPress version shown:</strong> 7.1.5Problem</p>
+
+
+
+<p class="wp-block-paragraph">The Elementor editor&#8217;s left-hand widget panel gets stuck on a continuous loading spinner.</p>
+
+
+
+<p class="wp-block-paragraph">The page preview loads, but the widget panel does not finish loading.Error identified</p>
+
+
+
+<p class="wp-block-paragraph">The Chrome Network tab shows:</p>
+
+
+
+<ul>
+<li>Request: <code>/wp-admin/admin-ajax.php</code></li>
+
+
+
+<li>HTTP status: 500 Internal Server Error</li>
+
+
+
+<li>WordPress action: <code>elementor_ajax</code></li>
+
+
+
+<li>Operation: <code>get_widgets_config</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The server response is:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;There has been a critical error on this website.&#8221;Troubleshooting already completed</p>
+
+
+
+<ol start="1">
+<li>Cleared Bluehost cache.</li>
+
+
+
+<li>Cleared Elementor generated files and data.</li>
+
+
+
+<li>Created a staging website.</li>
+
+
+
+<li>Tested Elementor on a new blank page.</li>
+
+
+
+<li>Tested with Safe Mode enabled.</li>
+
+
+
+<li>Tested multiple plugins individually.</li>
+
+
+
+<li>Deactivated Angie and WoodMart MCP.</li>
+
+
+
+<li>Tested Elementor 4.3.6 instead of 4.4.1.</li>
+
+
+
+<li>Tested in Chrome Incognito.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The problem persists.Request</p>
+
+
+
+<p class="wp-block-paragraph">Could you please help identify why the <code>get_widgets_config</code> request is returning HTTP 500?</p>
+
+
+
+<p class="wp-block-paragraph">I would appreciate guidance on identifying the PHP error, checking Elementor widget registration, and determining whether this is an Elementor compatibility issue or a third-party integration conflict.</p>
+
+
+
+<p class="wp-block-paragraph">I can provide screenshots of the browser Console and Network errors.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-editor-error-accordion-preview-typeerror-on-multiple-pages/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor editor error: Accordion preview TypeError on multiple pages</title>
+					<link>https://wordpress.org/support/topic/elementor-editor-error-accordion-preview-typeerror-on-multiple-pages/</link>
+					<pubDate>Wed, 18 Nov 2026 16:18:08 +0000</pubDate>
+					<dc:creator>inspiredresources</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello Elementor Support,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m experiencing a persistent JavaScript error in the Elementor editor on my WordPress staging website. I would appreciate guidance on the safest officially supported correction.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>THE PROBLEM</strong></p>
+
+
+
+<p class="wp-block-paragraph">When opening two existing Elementor documents, the editor canvas appears, but the browser console repeatedly reports:</p>
+
+
+
+<p class="wp-block-paragraph"><code>TypeError: Cannot read properties of undefined (reading 'children')</code></p>
+
+
+
+<p class="wp-block-paragraph">The stack trace includes:</p>
+
+
+
+<ul>
+<li><code>findViewById</code></li>
+
+
+
+<li><code>findContainerById</code></li>
+
+
+
+<li><code>Editor.getContainer</code></li>
+
+
+
+<li><code>getRootSetting</code></li>
+
+
+
+<li><code>applyDefaultState</code></li>
+
+
+
+<li><code>triggerAtomicRender</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Relevant scripts include <code>editor.min.js</code> and <code>accordion-preview-handler.min.js</code>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>AFFECTED DOCUMENTS</strong></p>
+
+
+
+<ul>
+<li>Global footer template</li>
+
+
+
+<li>Unpublished Communities page</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Both produce the same error. The front-end design still displays correctly, including images, backgrounds, layout and footer elements.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>SYSTEM INFORMATION</strong></p>
+
+
+
+<ul>
+<li>WordPress: 7.1.4</li>
+
+
+
+<li>Elementor Core: 4.3.6</li>
+
+
+
+<li>Elementor Pro: 4.3.2</li>
+
+
+
+<li>Elementor Pro compatibility: Reported compatible</li>
+
+
+
+<li>PHP: 8.3.36</li>
+
+
+
+<li>PHP memory limit: 512 MB</li>
+
+
+
+<li>WordPress memory limit: 40 MB</li>
+
+
+
+<li>WordPress maximum memory limit: 512 MB</li>
+
+
+
+<li>Theme: Hello Elementor 3.5.1</li>
+
+
+
+<li>Server: LiteSpeed</li>
+
+
+
+<li>Editor V4: Active</li>
+
+
+
+<li>Atomic Widgets: Active</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Recorded plugins include Elementor, Elementor Pro, Hostinger AI, Hostinger Hub, Hostinger Tools and LiteSpeed Cache. The full active-plugin inventory has not yet been confirmed.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>TROUBLESHOOTING COMPLETED</strong></p>
+
+
+
+<ol start="1">
+<li>Confirmed the same JavaScript error occurs on both documents.</li>
+
+
+
+<li>Enabled Elementor Safe Mode temporarily. The error continued on both documents.</li>
+
+
+
+<li>Disabled Safe Mode and verified the original settings were restored.</li>
+
+
+
+<li>Cleared Elementor Files &amp; Data.</li>
+
+
+
+<li>Cleared LiteSpeed LSCache using Purge All.</li>
+
+
+
+<li>Cleared LiteSpeed CSS/JS Cache.</li>
+
+
+
+<li>Retested both documents. The identical error persists.</li>
+
+
+
+<li>Verified that front-end rendering remains correct.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">No documents were saved or published during testing.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>IMPORTANT OBSERVATIONS</strong></p>
+
+
+
+<p class="wp-block-paragraph">Elementor reported that some plugins remained active during Safe Mode. Therefore, a plugin conflict has not been completely excluded.</p>
+
+
+
+<p class="wp-block-paragraph">The error occurs in the Accordion preview-handler stack, but the exact underlying cause has not been confirmed.</p>
+
+
+
+<p class="wp-block-paragraph">I have not performed an isolated clean-install reproduction or an all-plugin-disabled test.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>EXPECTED BEHAVIOR</strong></p>
+
+
+
+<p class="wp-block-paragraph">Existing pages and templates should open in Elementor without JavaScript errors and remain fully editable.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>REQUEST</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could you please advise:</p>
+
+
+
+<ol start="1">
+<li>Whether this Accordion preview-handler error is a known issue with Elementor 4.3.6, Editor V4 or Atomic Widgets.</li>
+
+
+
+<li>Whether an officially supported patch or compatible version update addresses it.</li>
+
+
+
+<li>What the smallest safe corrective step would be, without risking existing Elementor layouts and saved content.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We have a verified staging backup available. I would prefer to avoid unnecessary changes to the production website.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/editor-takes-20-s-to-load-on-an-empty-page-editor-atomic-many-global-classes/</guid>
+					<title>[Elementor Agent Ready Website Builder] Editor takes ~20 s to load on an empty page (Editor Atomic, many global-classes</title>
+					<link>https://wordpress.org/support/topic/editor-takes-20-s-to-load-on-an-empty-page-editor-atomic-many-global-classes/</link>
+					<pubDate>Mon, 16 Nov 2026 11:50:44 +0000</pubDate>
+					<dc:creator>florencestan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">The Elementor editor takes about 18-22 seconds to load on our site, even on a brand-new empty page. Before updating to 4.4.0 it took 30-45 seconds. The frontend is fast (cached pages answer in about 0.05 s) and the WordPress pages list loads in about 1.3 s, so the problem is only the editor.</p>
+
+
+
+<p class="wp-block-paragraph">What we see:</p>
+
+
+
+<ul>
+<li>On 4.3.5, the browser Network tab showed about 660 requests while loading the editor, many of them to /wp-json/elementor/v1/global-classes/post?context=preview&amp;post_id=&#8230; Each one took about 5-6 s on the server and they finished together.</li>
+
+
+
+<li>Any WordPress REST request (even plain /wp-json/) takes about 1.1-1.2 s on this server; static files take 0.02 s.</li>
+
+
+
+<li>Still slow in a private window and with Elementor Safe Mode on.</li>
+
+
+
+<li>The site uses Atomic elements (Editor Atomic) and has only one global class.</li>
+
+
+
+<li>The requests are not failing (no 500 errors), they are just slow. The global-classes endpoint belongs to the free Elementor plugin (Editor Atomic).</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Already tried:</p>
+
+
+
+<ul>
+<li>Updated Elementor and Elementor Pro to 4.4.0, then Tools &gt; Clear Files &amp; Data.</li>
+
+
+
+<li>Settings &gt; Advanced &gt; Switch Editor Loader Method: enabled (no real change).</li>
+
+
+
+<li>Saved permalinks again (no change).</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>WordPress 7.1.4, PHP 8.3 (memory limit 1024 MB), LiteSpeed, shared hosting (no resource limits reached).</li>
+
+
+
+<li>Persistent object cache (Redis) is currently off.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Questions:</p>
+
+
+
+<ol>
+<li>Is it expected that the editor sends a separate global-classes request for each element/template? Can this be reduced?</li>
+
+
+
+<li>Is this a known issue in 4.4.0 with Editor Atomic?</li>
+
+
+
+<li>Would enabling a persistent object cache help these REST requests?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-0-icon-library-completely-empty-icons-not-loading/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.0 Icon Library Completely Empty – Icons Not Loading</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-0-icon-library-completely-empty-icons-not-loading/</link>
+					<pubDate>Sun, 15 Nov 2026 08:16:48 +0000</pubDate>
+					<dc:creator>almodala1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello Elementor Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am experiencing a persistent issue with Elementor 4.4.0.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Problem:</strong><br />The Elementor Icon Library opens, but the icon grid is completely empty. No icons appear under Font Awesome Solid, Regular, or Brands, even when searching for specific icons.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Website:</strong> <a href="https://expertse.com" rel="ugc">https://expertse.com</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting already completed:</strong></p>
+
+
+
+<ol start="1">
+<li>Reinstalled Elementor 4.4.0 successfully.</li>
+
+
+
+<li>Verified that solid.json, regular.json, and brands.json exist on the server.</li>
+
+
+
+<li>Confirmed that solid.json is accessible and returns valid icon data.</li>
+
+
+
+<li>Disabled other WordPress plugins individually to test for conflicts.</li>
+
+
+
+<li>Tested LiteSpeed Cache JavaScript optimization settings.</li>
+
+
+
+<li>Cleared website caches.</li>
+
+
+
+<li>Tested Elementor&#8217;s Inline Font Icons setting.</li>
+
+
+
+<li>Logged out and back into WordPress.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>JavaScript Console Error:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><code>Uncaught QuotaExceededError: Failed to execute 'setItem' on 'Storage': Setting the value of 'elementor' exceeded the quota.</code></p>
+
+
+
+<p class="wp-block-paragraph">Despite all these steps, the Icon Library remains completely empty.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please investigate whether this is a JavaScript initialization issue, a browser storage issue, or a bug in Elementor 4.4.0?</p>
+
+
+
+<p class="wp-block-paragraph">I would appreciate a specific technical solution rather than repeating the standard troubleshooting steps.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/elementor-4-4-0-woocommerce-checkout-page-editor-stuck-loading-fix-identified/</guid>
+					<title>[Elementor Agent Ready Website Builder] Elementor 4.4.0 – WooCommerce Checkout Page Editor Stuck Loading (Fix Identified</title>
+					<link>https://wordpress.org/support/topic/elementor-4-4-0-woocommerce-checkout-page-editor-stuck-loading-fix-identified/</link>
+					<pubDate>Sat, 14 Nov 2026 17:07:25 +0000</pubDate>
+					<dc:creator>jrc67</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">After updating to Elementor 4.4.0, I discovered that I could no longer edit my WooCommerce Checkout page using Elementor.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment:</strong></p>
+
+
+
+<ul>
+<li>WordPress with WooCommerce</li>
+
+
+
+<li>Elementor 4.4.0</li>
+
+
+
+<li>WoodMart theme</li>
+
+
+
+<li>WP Engine hosting</li>
+
+
+
+<li>Issue reproduced on our development website</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Symptoms:</strong></p>
+
+
+
+<ul>
+<li>All other pages open normally in Elementor.</li>
+
+
+
+<li>The Checkout page works correctly for customers.</li>
+
+
+
+<li>Attempting to edit the Checkout page results in Elementor remaining stuck on its loading screen.</li>
+
+
+
+<li>Elementor Safe Mode does not resolve the problem.</li>
+
+
+
+<li>The Checkout page previously opened normally in the Elementor editor.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Browser Console Error:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><code>Uncaught SecurityError: Failed to read a named property 'elementorFrontend' from 'Window': Blocked a frame with origin from accessing a cross-origin frame.</code></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Investigation:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Using Chrome Developer Tools, I discovered that Elementor&#8217;s Checkout preview request was receiving an HTTP 302 redirect.</p>
+
+
+
+<p class="wp-block-paragraph">Requested URL:</p>
+
+
+
+<p class="wp-block-paragraph"><code>/checkout/?elementor-preview=6&amp;ver=...</code></p>
+
+
+
+<p class="wp-block-paragraph">Redirect destination:</p>
+
+
+
+<p class="wp-block-paragraph"><code>/cart/</code></p>
+
+
+
+<p class="wp-block-paragraph">Response header:</p>
+
+
+
+<p class="wp-block-paragraph"><code>X-Redirect-By: WordPress</code></p>
+
+
+
+<p class="wp-block-paragraph">It appears that WooCommerce&#8217;s empty-cart redirect is interfering with Elementor&#8217;s Checkout page preview.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Workaround Found and Confirmed Working:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Adding the following PHP snippet through Code Snippets Pro immediately restored the ability to edit the Checkout page:</p>
+
+
+
+<pre class="wp-block-code"><code>/**
+ * Elementor Checkout Editor Fix
+ * November 14, 2026
+ */
+
+add_filter( 'woocommerce_checkout_redirect_empty_cart', function( $redirect ) {
+
+    if (
+        isset( $_GET['elementor-preview'] ) &amp;&amp;
+        absint( $_GET['elementor-preview'] ) === wc_get_page_id( 'checkout' )
+    ) {
+        return false;
+    }
+
+    return $redirect;
+
+} );</code></pre>
+
+
+
+<p class="wp-block-paragraph">After activating the snippet, the Checkout page opened successfully in Elementor 4.4.0.</p>
+
+
+
+<p class="wp-block-paragraph">The workaround is limited to the Elementor preview and does not disable normal empty-cart redirects for customers.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Request to Elementor:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could your development team investigate why Elementor 4.4.0 does not properly handle the WooCommerce Checkout preview when WooCommerce redirects an empty cart?</p>
+
+
+
+<p class="wp-block-paragraph">Ideally, Elementor has always allowed administrators to edit the Checkout page without requiring a custom PHP workaround.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "tags": [
+        "php",
+        "database",
+        "wordpress",
+        "plugins"
+      ],
+      "question_score": -2,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 48624335,
+      "item_type": "question",
+      "score": -2,
+      "last_activity_date": 1517839742,
+      "creation_date": 1517839461,
+      "body": "Ok so long and short of this is, I built a custom plugin for a Wordpress site and was working on a small update. Think perhaps I have a small typo error in the code but after saving the update my site is now showing a 500 error. \n\nI have already attempted the following usual methods without success: \n\n1: renamed the plugin and plugins directories to attempt to both disable individual/all plugins. \n\n2: disabled all plugins via db. \n\nNow the change itself was made via the wp back end, which updated the file. However I cannot see this change via FTP. This baffles me. I would assume somehow the database updated the file somewhere within itself which is perhaps overriding the original file? I haven&#39;t seen Wordpress do this before. \n\nI&#39;m not sure but would like to be able to figure out why this happened and if it&#39;s fixable. \n\nFor now I am just going to do a rollback. Any thoughts on this would be most welcome.",
+      "excerpt": "Ok so long and short of this is, I built a custom <span class=\"highlight\">plugin</span> for a <span class=\"highlight\">Wordpress</span> <span class=\"highlight\">site</span> and was working on a small update. &hellip; Think perhaps I have a small typo error in the code but after saving the update my <span class=\"highlight\">site</span> is now showing a 500 error. &hellip; ",
+      "title": "Wordpress Plugin Broke My Site &amp; Cant Figure Out How To Resolve?"
+    },
+    {
+      "tags": [
+        "wordpress"
+      ],
+      "question_score": 3,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 1328644,
+      "item_type": "question",
+      "score": 3,
+      "last_activity_date": 1501315971,
+      "creation_date": 1251210413,
+      "body": "I&#39;m modifying the Recent-Changes WordPress plugin to display dates. I can echo the date but can&#39;t format it; e.g., mm/dd/yyyy.\n\nI&#39;d like the post_modified date to be in mm/dd/yyyy.\n\nI&#39;ve tried--\n\n\n\n-- but that caused the plugin to stop displaying posts, and generally broke the site.\n\nBelow is the relevant chunk from the plugin--\n\n",
+      "excerpt": "I&#39;m modifying the Recent-Changes <span class=\"highlight\">WordPress</span> <span class=\"highlight\">plugin</span> to display dates. I can echo the date but can&#39;t format it; e.g., mm/dd/yyyy.\n\nI&#39;d like the post_modified date to be in mm/dd/yyyy. &hellip; $RecentChange-&gt;post_modified(&#39;m/d/Y&#39;). \n\n\n-- but that caused the <span class=\"highlight\">plugin</span> to stop displaying posts, and generally <span class=\"highlight\">broke</span> the <span class=\"highlight\">site</span>. &hellip; ",
+      "title": "Format dates in a WordPress plugin"
+    },
+    {
+      "tags": [
+        "jquery",
+        "plugins"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 64210898,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1601909068,
+      "creation_date": 1601909068,
+      "body": "Updated site to latest WordPress version (5.5.1) and unfortunately a plugin broke.\nI found the SO (jQuery - change from live() to on()) helpful and I know what needs to be done but I don&#39;t know how to apply it to the existing syntax. This is a WordPress plugin (https://wordpress.org/plugins/netgo-expandablecollapsible-menu/#description) that isn&#39;t being supported by the developer any more (couple of years now). I&#39;d like to try and update the plugin to work with WordPress 5.5.1 instead of having to find a new plugin and update every page that used the old plugin.\nThe existing code is\n\nand I believe I need to provide a static parent (which I have) but I don&#39;t know how to apply it to the current syntax as shown above. My assumption was I could simply change  to  and it would be fixed since I thought the  would provide the &#39;static&#39; parent but that doesn&#39;t seem to be the case.\n\nWhat else do I need to do?\nNOTE: I originally asked my question on the wordpress.stackexchange.com site and they said it was off topic because it was more JavaScript-centric than it was WordPress so I&#39;m asking my question here.",
+      "excerpt": "Updated <span class=\"highlight\">site</span> to latest <span class=\"highlight\">WordPress</span> version (5.5.1) and unfortunately a <span class=\"highlight\">plugin</span> <span class=\"highlight\">broke</span>. &hellip; I&#39;d like to try and update the <span class=\"highlight\">plugin</span> to work with <span class=\"highlight\">WordPress</span> 5.5.1 instead of having to find a new <span class=\"highlight\">plugin</span> and update every page that used the old <span class=\"highlight\">plugin</span>. &hellip; ",
+      "title": "Fixing broken plugin to use jQuery .on() instead of .live()"
+    },
+    {
+      "tags": [
+        "wordpress"
+      ],
+      "question_score": -1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 43602854,
+      "item_type": "question",
+      "score": -1,
+      "last_activity_date": 1493102560,
+      "creation_date": 1493100398,
+      "body": "As I understand it, the normal process for copying a live wordpress site to local is done through the Wordpress Admin panel, unfortunately this is broken and giving me an error.\n\nHow would a person download a wordpress site to local the hard way by copying the files over FTP?\n\nI am not the site owner, and am being brought in as a favor to the site owner, the site has been live for years and suddenly broke (probably the plugins)",
+      "excerpt": "How would a person download a <span class=\"highlight\">wordpress</span> <span class=\"highlight\">site</span> to local the hard way by copying the files over FTP? &hellip; I am not the <span class=\"highlight\">site</span> owner, and am being brought in as a favor to the <span class=\"highlight\">site</span> owner, the <span class=\"highlight\">site</span> has been live for years and suddenly <span class=\"highlight\">broke</span> (probably the plugins) &hellip; ",
+      "title": "Wordpress Admin is broken due to error, how can I download a wordpress site from FTP to local?"
+    },
+    {
+      "tags": [
+        "wordpress",
+        "woocommerce"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 39176023,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1472271845,
+      "creation_date": 1472254963,
+      "body": "I have updated wooCommerce plugin that broke my wordpress site and getting this error in log.\n\n\n\nAny Help?",
+      "excerpt": "I have updated wooCommerce <span class=\"highlight\">plugin</span> that <span class=\"highlight\">broke</span> my <span class=\"highlight\">wordpress</span> <span class=\"highlight\">site</span> and getting this error in log. &hellip; ",
+      "title": "PHP Fatal error: Cannot make non static method WC_Shipping_Method::is_enabled() static in class enda_woocommerce_bundlerate_shipping"
+    },
+    {
+      "tags": [
+        "wordpress",
+        "installation",
+        "wordpress-theming",
+        "move",
+        "subdirectory"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": false,
+      "question_id": 14843749,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1360740666,
+      "creation_date": 1360711416,
+      "body": "I tried to move my beta Wordpress site to my live domain, and now everything&#39;s broken. I have no idea how to fix this. Here&#39;s what I did:\n\n\nI had a site running at mydomain.com, but I wanted to rebuild it. So I downloaded a new installation of WordPress at mydomain.com/test and built a new theme.\nI finished the new theme and was ready to move it to mydomain.com. I decided to leave everything in the subdomain for the move, so I followed these instructions.\nIt worked fine. Mydomain.com was displaying the new site.\nThen, I stupidly decided that I wanted to rename the subdirectory from /test to /v2 (because I wanted a cleaner name and I wanted to leave /test open for testing rather than use it for my new site).\nEverything broke.\nI tried to change the subdirectory back to /test because the site was working with that, but everything is still broken. The theme doesn&#39;t seem to be loading. My site is not displaying any styles. My photos aren&#39;t displaying correctly. My plugins are gone.\n\n\nIs there any way to fix this?  Please tell me I didn&#39;t just lose 3 months of work...\n\nThis is my site.",
+      "excerpt": "I tried to move my beta <span class=\"highlight\">Wordpress</span> <span class=\"highlight\">site</span> to my live domain, and now everything&#39;s broken. I have no idea how to fix this. &hellip; Everything <span class=\"highlight\">broke</span>.\nI tried to change the subdirectory back to /test because the <span class=\"highlight\">site</span> was working with that, but everything is still broken. The theme doesn&#39;t seem to be loading. &hellip; ",
+      "title": "Tried to Move Wordpress from Subdirectory to Domain, Site Broke"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 112
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "run_105",
+  "rebuilt_at": "2026-12-26T09:38:36.797691+00:00",
+  "ledger_counts": {
+    "evidence.jsonl": 311,
+    "claims.jsonl": 26,
+    "candidates.jsonl": 144,
+    "weak_signals.jsonl": 13
+  },
+  "objective_exists": true,
+  "sources_exists": true,
+  "unresolved_incidents": 0
+}

@@ -1,0 +1,110 @@
+{
+  "items": [
+    {
+      "tags": [
+        "html",
+        "email",
+        "testing"
+      ],
+      "question_score": 282,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 9,
+      "is_answered": true,
+      "question_id": 1018078,
+      "item_type": "question",
+      "score": 282,
+      "last_activity_date": 1618860934,
+      "creation_date": 1245419592,
+      "body": "Are there any good tools to easily test how HTML email will look across different email clients? I prefer something with instant feed back rather than a submit and wait service like http://litmusapp.com Or at the very least a way to test the Outlook 2007/MS Word rendering?\n\nI found this related question but it doesn&#39;t specifically address testing. What guidelines for HTML email design are there?",
+      "excerpt": "Are there any good tools to easily test how <span class=\"highlight\">HTML</span> <span class=\"highlight\">email</span> will look across different <span class=\"highlight\">email</span> clients? &hellip; What guidelines for <span class=\"highlight\">HTML</span> <span class=\"highlight\">email</span> design are there? &hellip; ",
+      "title": "Testing HTML email rendering"
+    },
+    {
+      "tags": [
+        "html",
+        "email",
+        "html-email"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 3,
+      "is_answered": true,
+      "question_id": 23285155,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1398455312,
+      "creation_date": 1398405236,
+      "body": "Outlook is adding an extra pixel on the right to my HTML email. Any idea on how to fix this? from what I read on the net  should of fixed it but its not. Outlook HTML Tricks/Tips\n\n\n\n",
+      "excerpt": "<span class=\"highlight\">Outlook</span> is adding an extra pixel on the right to my <span class=\"highlight\">HTML</span> <span class=\"highlight\">email</span>. Any idea on how to fix this? from what I read on the net border-collapse: collapse !important; should of fixed it but its not. &hellip; <span class=\"highlight\">Outlook</span> <span class=\"highlight\">HTML</span> Tricks/Tips\n\n&lt;tr style=&quot;vertical-align: top; text-align: left; padding: 0;&quot; align=&quot;left&quot;&gt;\n&lt;td width=&quot;15&quot; valign=&quot;top&quot; style=&quot;word-break: break-word; -webkit-hyphens: auto; -moz-hyphens: auto &hellip; ",
+      "title": "Email HTML: Outlook adding extra pixel"
+    },
+    {
+      "tags": [
+        "html",
+        "css",
+        "email",
+        "templates",
+        "outlook"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 22375185,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1394721284,
+      "creation_date": 1394705374,
+      "body": "Could anybody prove/confirm the statement that the same emails may look different in Outlook 2010 vs Outlook 2013 (so I&#39;d better test it in both Outlooks).\nThe reason I&#39;m asking is a building email html template with proper rules (using tables etc.) and testing it.",
+      "excerpt": "Could anybody prove/confirm the statement that the same emails may look different in <span class=\"highlight\">Outlook</span> 2010 vs <span class=\"highlight\">Outlook</span> 2013 (so I&#39;d better test it in both Outlooks). &hellip; The reason I&#39;m asking is a building <span class=\"highlight\">email</span> <span class=\"highlight\">html</span> template with proper rules (using tables etc.) and testing it. &hellip; ",
+      "title": "Email html template for Outlook 2010 vs Outlook 2013"
+    },
+    {
+      "tags": [
+        "html",
+        "css",
+        "outlook"
+      ],
+      "question_score": 35,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 3,
+      "is_answered": true,
+      "question_id": 5861714,
+      "item_type": "question",
+      "score": 35,
+      "last_activity_date": 1510660982,
+      "creation_date": 1304365419,
+      "body": "I have an html newsletter which works in most email clients, but the formatting is messed up in Outlook. \n\n\n\nWhat changes do I need to make in order to get it to display correctly in Outlook?",
+      "excerpt": "I have an <span class=\"highlight\">html</span> newsletter which works in most <span class=\"highlight\">email</span> clients, but the formatting is messed up in <span class=\"highlight\">Outlook</span>. \n\n&lt;! &hellip; DOCTYPE <span class=\"highlight\">html</span> PUBLIC &quot;-//W3C//DTD <span class=\"highlight\">HTML</span> 4.01 Transitional//EN&quot; &quot;http://www.w3.org/TR/html4/loose.dtd&quot;&gt;\n&lt;<span class=\"highlight\">html</span>&gt;\n&lt;head&gt;\n&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/<span class=\"highlight\">html</span>; charset=UTF-8&quot;&gt;\n&lt;style type=&quot;text/ &hellip; ",
+      "title": "Formatting html email for Outlook"
+    },
+    {
+      "tags": [
+        "html",
+        "email",
+        "outlook",
+        "outlook-2007"
+      ],
+      "question_score": 4,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 8078572,
+      "item_type": "question",
+      "score": 4,
+      "last_activity_date": 1336655611,
+      "creation_date": 1320923318,
+      "body": "\n\nI&#39;m providing the above source as an html email to Outlook 2007, and it&#39;s rendering 7.5px font. Any ideas of what hack I need to make this work? \n\nEdit: I&#39;m setting the mail contents with , like:\n\n\n\nI don&#39;t believe this is related though. Note that if I view source in the generated email the html is as expected. The problem seems to be only that outlook doesn&#39;t render it correctly for whatever reason.",
+      "excerpt": "&lt;div style=&quot;font-family: Arial; font-size: 10px;&quot;&gt;TEST&lt;/div&gt;\n\n\nI&#39;m providing the above source as an <span class=\"highlight\">html</span> <span class=\"highlight\">email</span> to <span class=\"highlight\">Outlook</span> 2007, and it&#39;s rendering 7.5px font. &hellip; Note that if I view source in the generated <span class=\"highlight\">email</span> the <span class=\"highlight\">html</span> is as expected. The problem seems to be only that <span class=\"highlight\">outlook</span> doesn&#39;t render it correctly for whatever reason. &hellip; ",
+      "title": "Email html font size in Outlook"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 135
+}

@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C9-CAND-07,Shopify B2B Wholesale Pricing & Checkout Breakage,INVESTIGATE FURTHER (Pre-Code Validation Required),85.1,High,8.5,8.0,9.0,8.0,8.5,9.0,9.0,8.0,9.0,8.0,$59.9k-$119.3k,Shopify App Store (0% <$1M + 2.9% proc.)
+C9-CAND-04,Jira Issue/PDF/Excel Export Hard Caps & Broken Cloud Renderers,REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,$33.7k-$67.4k,Atlassian Marketplace (0% <$1M Forge)
+C9-CAND-01,Jira Cloud Backup Silent Permission Gaps & Unrecoverable Deletions,REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$17.6k-$52.9k,Atlassian Marketplace (0% <$1M Forge)
+C9-CAND-08,WooCommerce EU VAT Store API Miscalculation & PDF Suite Bloat,REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$8.4k-$16.8k,Paddle (5% + $0.50) / Polar.sh

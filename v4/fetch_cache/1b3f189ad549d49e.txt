@@ -1,0 +1,221 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I think the big problem with stuff like <em>JIRA</em>, Monday.com etc. is that the boss <i>knows about it</i>. Pretty much by definition, a tool that the boss controls will not be one that you have a <em>free</em> hand to optimize your work with. Even if it does help, you're no better off as an employee because that's just the new baseline, and the boss gets all the credit for having forced you to adopt it, rather than you getting the credit for being a diligent employee.<p>Then there are other pieces of software that are really for ICs. I'm in SRE/<em>DevOps</em> type work so for me those are mostly <em>open</em> <em>source</em> things or little tools I've written myself. Chief in my arsenal is Emacs and especially org-mode. It literally does help me do things at work that I couldn't have managed without it:<p>-&gt; remembering to &quot;circle back&quot; on conversations where that was the agreed-upon resolution weeks ago (middle managers and VPs love to &quot;circle back&quot; on the same topic for years with no real decisions being made -- makes no sense but you usually get brownie points for &quot;remembering&quot;).<p>-&gt; keeping <i>executable</i> (via org-babel) notes of finicky operations tasks that haven't been automated yet -- and these notes are also gold if and when the time comes to actually do that automation, since they mostly consist of already-debugged code and notes about corner cases.<p>-&gt; keeping track of deadlines other people (including my boss) forget about.<p>-&gt; organizing my notes about what I worked on in a day so that I can easily fill out my <em>JIRA</em>-based TPS reports before our twice-weekly &quot;standup&quot; with the &quot;project manager&quot; who also covers 10 other teams and has no clue what any of them really do.<p>-&gt; planning around upcoming PTO/holidays/company events/product launches.<p>If all of this stuff were seamlessly tracked by <em>JIRA</em> directly, I would get essentially no personal benefit from it. As it is, and because nobody has any clue about my org-mode system, I look like a hyper-focused and organized employee with a mind like a steel trap.<p>Thinking about this often leads me to wonder if there isn't a market for &quot;secret&quot; productivity software for individual contributors: imagine a slickly-produced analogue of org-mode with built-in <em>JIRA</em>/email/Slack clients. Use your own personal productivity system locally and sync it to shared systems in exactly the way you want, when you want.<p>The main obstacles I see to selling software like this are:<p>-&gt; Closed platforms like Slack don't want interoperability (though <em>JIRA</em> offers &quot;personal access tokens&quot; and you can probably get IMAP access for your corporate email if you push with the IT department) because their business model is about lock-in.<p>-&gt; People are generally not enthusiastic to shell out of their own pocket for work tools, and telling the boss about it to get reimbursed is sort of definitionally out of the question here.<p>-&gt; Corporate InfoSec folks aren't going to like any of this, probably even if it is a client-only executable and the data never leaves company hardware.<p>-&gt; Individual employees generally don't want to buy &quot;erector set&quot; software that requires tons of config, which this problem space kind of inherently requires.<p>Maybe there are solutions to these problems. I dunno. I hope someone works it out, if only so I can be a happy customer."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Project Management Software Can't Save You"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.wired.com/story/project-management-software-productivity/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ElevenLathe",
+        "story_37749608"
+      ],
+      "comment_text": "I think the big problem with stuff like JIRA, Monday.com etc. is that the boss <i>knows about it</i>. Pretty much by definition, a tool that the boss controls will not be one that you have a free hand to optimize your work with. Even if it does help, you&#x27;re no better off as an employee because that&#x27;s just the new baseline, and the boss gets all the credit for having forced you to adopt it, rather than you getting the credit for being a diligent employee.<p>Then there are other pieces of software that are really for ICs. I&#x27;m in SRE&#x2F;DevOps type work so for me those are mostly open source things or little tools I&#x27;ve written myself. Chief in my arsenal is Emacs and especially org-mode. It literally does help me do things at work that I couldn&#x27;t have managed without it:<p>-&gt; remembering to &quot;circle back&quot; on conversations where that was the agreed-upon resolution weeks ago (middle managers and VPs love to &quot;circle back&quot; on the same topic for years with no real decisions being made -- makes no sense but you usually get brownie points for &quot;remembering&quot;).<p>-&gt; keeping <i>executable</i> (via org-babel) notes of finicky operations tasks that haven&#x27;t been automated yet -- and these notes are also gold if and when the time comes to actually do that automation, since they mostly consist of already-debugged code and notes about corner cases.<p>-&gt; keeping track of deadlines other people (including my boss) forget about.<p>-&gt; organizing my notes about what I worked on in a day so that I can easily fill out my JIRA-based TPS reports before our twice-weekly &quot;standup&quot; with the &quot;project manager&quot; who also covers 10 other teams and has no clue what any of them really do.<p>-&gt; planning around upcoming PTO&#x2F;holidays&#x2F;company events&#x2F;product launches.<p>If all of this stuff were seamlessly tracked by JIRA directly, I would get essentially no personal benefit from it. As it is, and because nobody has any clue about my org-mode system, I look like a hyper-focused and organized employee with a mind like a steel trap.<p>Thinking about this often leads me to wonder if there isn&#x27;t a market for &quot;secret&quot; productivity software for individual contributors: imagine a slickly-produced analogue of org-mode with built-in JIRA&#x2F;email&#x2F;Slack clients. Use your own personal productivity system locally and sync it to shared systems in exactly the way you want, when you want.<p>The main obstacles I see to selling software like this are:<p>-&gt; Closed platforms like Slack don&#x27;t want interoperability (though JIRA offers &quot;personal access tokens&quot; and you can probably get IMAP access for your corporate email if you push with the IT department) because their business model is about lock-in.<p>-&gt; People are generally not enthusiastic to shell out of their own pocket for work tools, and telling the boss about it to get reimbursed is sort of definitionally out of the question here.<p>-&gt; Corporate InfoSec folks aren&#x27;t going to like any of this, probably even if it is a client-only executable and the data never leaves company hardware.<p>-&gt; Individual employees generally don&#x27;t want to buy &quot;erector set&quot; software that requires tons of config, which this problem space kind of inherently requires.<p>Maybe there are solutions to these problems. I dunno. I hope someone works it out, if only so I can be a happy customer.",
+      "created_at": "2023-10-04T16:13:16Z",
+      "created_at_i": 1696435996,
+      "objectID": "37767296",
+      "parent_id": 37749608,
+      "story_id": 37749608,
+      "story_title": "Project Management Software Can't Save You",
+      "story_url": "https://www.wired.com/story/project-management-software-productivity/",
+      "updated_at": "2024-09-20T15:17:51Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who is hiring? (April 2014)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_erre",
+        "story_7507765"
+      ],
+      "comment_text": "",
+      "created_at": "2014-04-02T09:14:21Z",
+      "created_at_i": 1396430061,
+      "objectID": "7514352",
+      "parent_id": 7507765,
+      "points": null,
+      "story_id": 7507765,
+      "story_title": "Ask HN: Who is hiring? (April 2014)",
+      "updated_at": "2023-09-06T22:34:41Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other <em>sources</em>. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We're growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We're obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You'll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript/TypeScript. The core technologies you'll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we've built that are capable of dealing with the volumes of data we process. We've implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you'll spend half of your time in meetings, and the other half fixing bugs from <em>Jira</em> tickets— at MixRank you'll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We're looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an <em>open</em>-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend/backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you've already graduated, but if you still have one or more years left of school, please feel <em>free</em> to apply anyway, and if you're the right fit for the team we'll figure out a way to accomodate your schedule.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We're hiring generalist software engineers to work on web applications, data mining, machine learning/data science, data transformation/ETL, data modeling, database scaling, infrastructure, <em>devops</em>, and more. We'll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend/backend web development, and data mining.<p>--<p>I'm Scott, Founder/CEO/CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https://www.ycombinator.com/companies/mixrank/jobs\" rel=\"nofollow\">https://www.ycombinator.com/companies/mixrank/jobs</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who is hiring? (March 2023)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_smilliken",
+        "story_34983767"
+      ],
+      "comment_text": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other sources. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We&#x27;re growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We&#x27;re obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You&#x27;ll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript&#x2F;TypeScript. The core technologies you&#x27;ll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we&#x27;ve built that are capable of dealing with the volumes of data we process. We&#x27;ve implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you&#x27;ll spend half of your time in meetings, and the other half fixing bugs from Jira tickets— at MixRank you&#x27;ll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We&#x27;re looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an open-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend&#x2F;backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you&#x27;ve already graduated, but if you still have one or more years left of school, please feel free to apply anyway, and if you&#x27;re the right fit for the team we&#x27;ll figure out a way to accomodate your schedule.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We&#x27;re hiring generalist software engineers to work on web applications, data mining, machine learning&#x2F;data science, data transformation&#x2F;ETL, data modeling, database scaling, infrastructure, devops, and more. We&#x27;ll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend&#x2F;backend web development, and data mining.<p>--<p>I&#x27;m Scott, Founder&#x2F;CEO&#x2F;CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs</a>",
+      "created_at": "2023-03-01T23:01:52Z",
+      "created_at_i": 1677711712,
+      "objectID": "34989553",
+      "parent_id": 34983767,
+      "story_id": 34983767,
+      "story_title": "Ask HN: Who is hiring? (March 2023)",
+      "updated_at": "2024-09-20T13:31:29Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other <em>sources</em>. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We're growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We're obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You'll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript/TypeScript. The core technologies you'll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we've built that are capable of dealing with the volumes of data we process. We've implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you'll spend half of your time in meetings, and the other half fixing bugs from <em>Jira</em> tickets— at MixRank you'll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We're hiring generalist software engineers to work on web applications, data mining, machine learning/data science, data transformation/ETL, data modeling, database scaling, infrastructure, <em>devops</em>, and more. We'll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend/backend web development, and data mining.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We're looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an <em>open</em>-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend/backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you've already graduated, but if you still have one or more years left of school, please feel <em>free</em> to apply anyway, and if you're the right fit for the team we'll figure out a way to accomodate your schedule.<p>--<p>I'm Scott, Founder/CEO/CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https://www.ycombinator.com/companies/mixrank/jobs\" rel=\"nofollow\">https://www.ycombinator.com/companies/mixrank/jobs</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who is hiring? (February 2023)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_smilliken",
+        "story_34612353"
+      ],
+      "comment_text": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other sources. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We&#x27;re growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We&#x27;re obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You&#x27;ll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript&#x2F;TypeScript. The core technologies you&#x27;ll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we&#x27;ve built that are capable of dealing with the volumes of data we process. We&#x27;ve implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you&#x27;ll spend half of your time in meetings, and the other half fixing bugs from Jira tickets— at MixRank you&#x27;ll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We&#x27;re hiring generalist software engineers to work on web applications, data mining, machine learning&#x2F;data science, data transformation&#x2F;ETL, data modeling, database scaling, infrastructure, devops, and more. We&#x27;ll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend&#x2F;backend web development, and data mining.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We&#x27;re looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an open-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend&#x2F;backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you&#x27;ve already graduated, but if you still have one or more years left of school, please feel free to apply anyway, and if you&#x27;re the right fit for the team we&#x27;ll figure out a way to accomodate your schedule.<p>--<p>I&#x27;m Scott, Founder&#x2F;CEO&#x2F;CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs</a>",
+      "created_at": "2023-02-01T19:58:31Z",
+      "created_at_i": 1675281511,
+      "objectID": "34616673",
+      "parent_id": 34612353,
+      "story_id": 34612353,
+      "story_title": "Ask HN: Who is hiring? (February 2023)",
+      "updated_at": "2024-09-20T13:11:33Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "devops",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other <em>sources</em>. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We're growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We're obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You'll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript/TypeScript. The core technologies you'll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we've built that are capable of dealing with the volumes of data we process. We've implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you'll spend half of your time in meetings, and the other half fixing bugs from <em>Jira</em> tickets— at MixRank you'll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We're hiring generalist software engineers to work on web applications, data mining, machine learning/data science, data transformation/ETL, data modeling, database scaling, infrastructure, <em>devops</em>, and more. We'll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend/backend web development, and data mining.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We're looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an <em>open</em>-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend/backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you've already graduated, but if you still have one or more years left of school, please feel <em>free</em> to apply anyway, and if you're the right fit for the team we'll figure out a way to accomodate your schedule.<p>--<p>I'm Scott, Founder/CEO/CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https://www.ycombinator.com/companies/mixrank/jobs\" rel=\"nofollow\">https://www.ycombinator.com/companies/mixrank/jobs</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who is hiring? (January 2023)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_smilliken",
+        "story_34219335"
+      ],
+      "comment_text": "MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time<p>MixRank processes petabytes of data every month from web crawls, Google Play Store, Apple App Store, social media, and dozens of other sources. We have hundreds of customers using our data products including Google, Amazon, Facebook, Intel, and Adobe, across industries Sales, Marketing, Finance, and Security.<p>Team is 32 full-time, full-remote. We&#x27;re growing, profitable, employee-owned, no dependence on outside funding.<p>We are looking for passionate individuals for whom programming is not just a job but it’s something they love to do. We&#x27;re obsessed with computers, programming, big data, databases, compilers, hardware, math, data science, and the internet. Does this sound like you? Please apply to join our team.<p>Our code base is very friendly to new contributors. You&#x27;ll have a fully-functional development environment within hours (fully automated) and be pushing commits on your first day. Deployments to production happen multiple times per day and finish in less than 2 minutes. Effectively all of our codebase is written in Python, SQL, and Javascript&#x2F;TypeScript. The core technologies you&#x27;ll need familiarity with to be productive are Python, PostgreSQL, Linux, and Git.<p>We operate at a larger scale than typical startups. We operate two datacenters with high performance servers we&#x27;ve built that are capable of dealing with the volumes of data we process. We&#x27;ve implemented our own distributed file system. We do full-scale web crawls. We download and perform static analysis on all Android APKs and iOS IPAs that are published. Unlike a typical startup where you&#x27;ll spend half of your time in meetings, and the other half fixing bugs from Jira tickets— at MixRank you&#x27;ll get to challenge yourself with difficult technical problems that will force you to grow as an individual.<p>--<p>Software Engineer - Remote (Global), Full-Time<p>We&#x27;re hiring generalist software engineers to work on web applications, data mining, machine learning&#x2F;data science, data transformation&#x2F;ETL, data modeling, database scaling, infrastructure, devops, and more. We&#x27;ll cater the role to whatever subset of these areas match your interests.<p>Beneficial experience includes PostgreSQL, Python, Linux, TypeScript, Nix, frontend&#x2F;backend web development, and data mining.<p>--<p>Junior Software Engineer - Remote (Global), Full-Time<p>We&#x27;re looking for remote junior engineers that have 0-3 years of professional experience in software, and 5+ years of curiosity exploring computers, programming, and technical hobby projects. This is an open-ended entry role with mentorship and diverse opportunities to work on all areas of our product: databases, distributed systems, infrastructure and tooling, data analysis, machine learning, frontend&#x2F;backend web development, APIs, data mining, data modeling, and more. To stand out, please highlight what makes you unique: passion for computing, curiosity and side projects, work ethic, niche research, etc.<p>Ideally you&#x27;ve already graduated, but if you still have one or more years left of school, please feel free to apply anyway, and if you&#x27;re the right fit for the team we&#x27;ll figure out a way to accomodate your schedule.<p>--<p>I&#x27;m Scott, Founder&#x2F;CEO&#x2F;CTO. To apply, please email dev at company name dot com or apply here: <a href=\"https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;mixrank&#x2F;jobs</a>",
+      "created_at": "2023-01-02T16:31:22Z",
+      "created_at_i": 1672677082,
+      "objectID": "34219800",
+      "parent_id": 34219335,
+      "story_id": 34219335,
+      "story_title": "Ask HN: Who is hiring? (January 2023)",
+      "updated_at": "2024-09-20T12:58:15Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 8,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=Jira+Devops+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 32,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 8,
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 2,
+        "total": 2
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 13,
+      "scanning": 14,
+      "total": 28
+    },
+    "total": 32
+  },
+  "query": "Jira Devops free open source",
+  "serverTimeMS": 44
+}

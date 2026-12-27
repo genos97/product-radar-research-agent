@@ -1,0 +1,36 @@
+{
+  "run_id": "v5_run_201",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "V5-CAND-201-01",
+      "b": "V5-CAND-201-02",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "V5-CAND-201-01",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:11<15, confirmed_money:2<3",
+      "elo": 1512.0,
+      "missing": [
+        "independent_signals:11<15",
+        "confirmed_money:2<3"
+      ]
+    },
+    {
+      "cand_id": "V5-CAND-201-02",
+      "state": "PARKED",
+      "reason": "Missing: confirmed_money:0<3",
+      "elo": 1488.0,
+      "missing": [
+        "confirmed_money:0<3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "query": "woocommerce",
+  "count": 7,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "WooCommerce: Store & POS (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.woocommerce.android",
+      "date": "2026-11-25",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "The buyer raised a dispute: Transaction unauthorised. Payment done via Woopayments, and Woocommerce didn't help at all. They left me to deal with the bank alone. I had tracking number and all, but the bank decided on favour of their client (of course). This is unfair. Woopayments dealt with the tran"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "Woocer - WooCommerce app (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.woocer.woocommerceapp",
+      "date": "2026-05-18",
+      "installs_or_engagement": "10,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "doesn't fit the screen of my pixel 10. can't click buttons on top of screen. Can't even use the app even though I subscribed to their plan. it's been a waste of money. been a issue for months. no help from support to correct problem."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "Woocer - WooCommerce app (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.woocer.woocommerceapp",
+      "date": "2026-02-13",
+      "installs_or_engagement": "10,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "banner showing for one time payment offer. but it's not clickable"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "Woocer - WooCommerce app (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.woocer.woocommerceapp",
+      "date": "2025-12-30",
+      "installs_or_engagement": "10,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "getting tired of waiting for an update to fix the last update that puts functionality buttons off the top of screen on my pixel 10. it's been months. I've seen others mention this and the developer acknowledges knowing this is an issue. fix it and I'll change my rating. otherwise this app is not fun"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "AppMySite - WooCommerce App (50,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.appmysite.shop",
+      "date": "2024-08-31",
+      "installs_or_engagement": "50,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Wrost application time wasting,,,bring me here to test appmysite app on real device"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "AppMySite - WooCommerce App (50,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.appmysite.shop",
+      "date": "2024-06-23",
+      "installs_or_engagement": "50,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Doesn't save changes to my app even though I pressed save"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "woocommerce",
+      "target_product": "AppMySite - WooCommerce App (50,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.appmysite.shop",
+      "date": "2024-04-26",
+      "installs_or_engagement": "50,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "As i can't be able to review app in mobile even in preview tap , i won't upgrade plan !!!"
+    }
+  ]
+}

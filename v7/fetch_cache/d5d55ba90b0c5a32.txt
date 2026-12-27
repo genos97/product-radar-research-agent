@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-19T08:26:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14933148049"
+        },
+        "title": {
+          "label": "The best"
+        },
+        "content": {
+          "label": "Super accurate and very accurate",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T14:13:06-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14925951697"
+        },
+        "title": {
+          "label": "So easy to use but missing some key functions for me"
+        },
+        "content": {
+          "label": "The interface is great! It’s user friendly and pretty straightforward. But I wish it had the functionality for payment plans, as well as an option to have one coupon code work for multiple services. I thought maybe the higher tier pricing plans had those functions but they don’t. These are pretty important feature for small service-based businesses, imo. But otherwise no complaints!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T16:57:09-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14897566502"
+        },
+        "title": {
+          "label": "This sucks"
+        },
+        "content": {
+          "label": "This sucks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T11:55:32-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14896727084"
+        },
+        "title": {
+          "label": "Fraud Alert: Standard Plan Functionality of App Doesn’t Match online"
+        },
+        "content": {
+          "label": "Purchased Calendly Standard plan this morning and functionality/features do not match Standard desktop/web version- i.e., Callie and Notetaker are unavailable - though presented as Standard on web interface.  Calendly advises users must cancel Standard Plan-mobile plan, request Refund from Apple, then by the desktop/web Standard version directly from Calendly.  This whole process is fraudulent.  Even though Calendly customer service suggests users purchase a Standard+ plan, yet no such plan is available on Calendly website or in Apple App Store. I’ve been denied a refund from Apple despite same-day purchase, which is even more maddening!!! Both Apple and Calendly failed today.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T01:22:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14890538688"
+        },
+        "title": {
+          "label": "Business Saver"
+        },
+        "content": {
+          "label": "I use AI and Calendly to organize and run my business. Life saver.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T06:32:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14887450637"
+        },
+        "title": {
+          "label": "Best and most efficient Booking App ever"
+        },
+        "content": {
+          "label": "Really helpful.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T08:59:11-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14858655224"
+        },
+        "title": {
+          "label": "Updates are glitching"
+        },
+        "content": {
+          "label": "updated the new app. It won’t let me make changes to the schedule. Says I  don’t have permission. It won’t let me update my availability. I wonder if they test things before rolling them out.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T11:30:39-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14854877199"
+        },
+        "title": {
+          "label": "THE BEST SCHEDULER!!!"
+        },
+        "content": {
+          "label": "Far and away the most user-friendly, elegant, efficient scheduler! I was an early adopter in 2020 and it single-handedly changed my business. I’ve watched this company grow and make consistently intelligent upgrades that show it really understands its users’ needs. Incredible! Highly recommend to all!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-21T02:29:48-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.7.1"
+        },
+        "id": {
+          "label": "14815964955"
+        },
+        "title": {
+          "label": "App isn’t working with the iOS update"
+        },
+        "content": {
+          "label": "App isn’t working with the iOS update I cannot view who is scheduled on my calendar. Just keep getting an error.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-11T14:31:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.7.1"
+        },
+        "id": {
+          "label": "14779167246"
+        },
+        "title": {
+          "label": "Muy estable y interesante"
+        },
+        "content": {
+          "label": "La mejor de todas",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-11T11:41:37-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.7.1"
+        },
+        "id": {
+          "label": "14778687044"
+        },
+        "title": {
+          "label": "iPhone Duo Support"
+        },
+        "content": {
+          "label": "iPhone Duo Support Please",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-07T10:43:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.7.0"
+        },
+        "id": {
+          "label": "14762691988"
+        },
+        "title": {
+          "label": "Best tool"
+        },
+        "content": {
+          "label": "This tool has allowed me to manage my business effortlessly as well supporting me with helping others develop their businesses using this tool",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-20T05:29:05-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.6.0"
+        },
+        "id": {
+          "label": "14689145651"
+        },
+        "title": {
+          "label": "Didn't think they could make this app any worse"
+        },
+        "content": {
+          "label": "Not quite sure how the guy who created this app is a billionaire cause it is a P. O. S.\nForced to use this app by the company I work for and can't wait till the day I can delete it. \nWhen I block a day off, it's still schedules me with appointments.  All of my coworkers also complain about it, but I work for a DEI company and they're just as dumb as the guy who created this app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-14T11:45:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.6.0"
+        },
+        "id": {
+          "label": "14666642001"
+        },
+        "title": {
+          "label": "Perspective"
+        },
+        "content": {
+          "label": "I like the old logo better",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-11T06:09:37-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14653753378"
+        },
+        "title": {
+          "label": "Needs an Update"
+        },
+        "content": {
+          "label": "This app needs an updated asap. It does not allow me to see any of my appointments that’s scheduled in Calendly.com. The app is very generic and I’m frustrated as this affects the flow of my business. I would like to use the app without always having to login to Calendly.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-10T08:31:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14650228629"
+        },
+        "title": {
+          "label": "Free is great"
+        },
+        "content": {
+          "label": "He hesitated using this app because I knew I wasn’t gonna pay for the full version. I found a way to leverage the free version and a very successful way and I am very happy.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-08T10:08:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14642757534"
+        },
+        "title": {
+          "label": "Used to be great!"
+        },
+        "content": {
+          "label": "Automatic App upgrades have made it not sync or as easily navigated as before. Frustrated. Watched help videos. Tried to update account settings in app… impossible!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-07T09:07:33-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14638729964"
+        },
+        "title": {
+          "label": "Super slow app"
+        },
+        "content": {
+          "label": "This app is super slow. You don’t have title for appointment only name and last name",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-05T15:22:59-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14632203081"
+        },
+        "title": {
+          "label": "Needs improvement"
+        },
+        "content": {
+          "label": "The app does not refresh on its own when the calendar changes. Require requires a app restart to get the most current calendar.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-03T01:57:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14622024907"
+        },
+        "title": {
+          "label": "The app sucks"
+        },
+        "content": {
+          "label": "I’ve updated my hours on her multiple times and the app has an issue where it simply will not save the changes.  So annoying!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-30T11:29:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.5.0"
+        },
+        "id": {
+          "label": "14611975449"
+        },
+        "title": {
+          "label": "It’s okay"
+        },
+        "content": {
+          "label": "I book lessons once a month and have to stop in the middle of scheduling because of “recaptcha.” The lessons don’t always update when you reschedule either, sending old appointment times to clients. Not the most professional app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-27T20:15:51-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.1"
+        },
+        "id": {
+          "label": "14601931238"
+        },
+        "title": {
+          "label": "Great app"
+        },
+        "content": {
+          "label": "AI powered",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-26T08:31:57-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.4.1"
+        },
+        "id": {
+          "label": "14596047389"
+        },
+        "title": {
+          "label": "Thoroughly garbage, unintuitive interface"
+        },
+        "content": {
+          "label": "It'll tell you it’s synced with your Google Calendar, but it won’t be. Events that are in your Google Calendar plain as day, will fail to appear in Calendly and vice versa. Trying to add things into Calendly is like pulling teeth. Touch the date, nothing happens.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-25T15:48:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.1"
+        },
+        "id": {
+          "label": "14593373655"
+        },
+        "title": {
+          "label": "Excelente"
+        },
+        "content": {
+          "label": "Amo el app. Muy útil para coordinar y recordar",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-24T14:35:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.1"
+        },
+        "id": {
+          "label": "14589292561"
+        },
+        "title": {
+          "label": "Great with 1 exception"
+        },
+        "content": {
+          "label": "Not easy to make a 1 off meeting. Has to follow availability and it’s not easy to create without going through several hoops. I’d like to choose: create, pick a meeting type, pick a time, and schedule it manually in 4 clicks or less",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-19T08:59:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.0"
+        },
+        "id": {
+          "label": "14568847362"
+        },
+        "title": {
+          "label": "Great App"
+        },
+        "content": {
+          "label": "This has been great to schedule and maintain meetings. I have been able to save so much time planning out my day.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-18T10:52:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.0"
+        },
+        "id": {
+          "label": "14565180806"
+        },
+        "title": {
+          "label": "My go to business builder"
+        },
+        "content": {
+          "label": "Only scheduling app I’ve used since starting my business in 2020.. yes I know their may be others but for what I need and easy of use and rinse and repeatability.. this is the best for me! Just please don’t raise the price anymore lol!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-16T13:46:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.4.0"
+        },
+        "id": {
+          "label": "14557933833"
+        },
+        "title": {
+          "label": "Get this tool"
+        },
+        "content": {
+          "label": "I love this tool. It has saved me time and money, and it’s very convenient for someone to be able to set an appointment with you based on the parameters that you set up. I highly recommend this tool.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-12T16:01:24-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.3.0"
+        },
+        "id": {
+          "label": "14542800789"
+        },
+        "title": {
+          "label": "Worse with every update"
+        },
+        "content": {
+          "label": "Successive updates make it harder to block off time you’re unavailable. You have to go into your account in a web browser on your computer. Why isn’t this a super obvious feature on the home page of the app?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-10T19:55:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.3.0"
+        },
+        "id": {
+          "label": "14535470961"
+        },
+        "title": {
+          "label": "Money"
+        },
+        "content": {
+          "label": "So sick",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-05T07:43:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.3.0"
+        },
+        "id": {
+          "label": "14513854136"
+        },
+        "title": {
+          "label": "Love it but…"
+        },
+        "content": {
+          "label": "I do love Calendly, as it has made my life as a business owner so much easier; however, I do not love the AI features.  I feel like it just adds more noise into my life. I do not want a price increase for all these new AI features I did not ask for or want. Please keep Calendly as a basic option",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-01T16:23:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.3.0"
+        },
+        "id": {
+          "label": "14499663981"
+        },
+        "title": {
+          "label": "Makes scheduled so easy!"
+        },
+        "content": {
+          "label": "I love setting my availability and sending off links for people to schedule themselves! It makes my life so much easier and makes meetings simple and easy to access for everyone. I love this app!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-31T19:10:36-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.3.0"
+        },
+        "id": {
+          "label": "14496116971"
+        },
+        "title": {
+          "label": "Your loosing the theme"
+        },
+        "content": {
+          "label": "Cale fly is awesome for letting others book time on my gCal with a Zoom meeting. Why change the app so I need extra clicks to get to a shareable link?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-28T12:31:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.2.0"
+        },
+        "id": {
+          "label": "14483242085"
+        },
+        "title": {
+          "label": "Too sensitive"
+        },
+        "content": {
+          "label": "The app is beautifully displayed and very organized though the app is too sensitive itself and I had to try multiple times in order to have my hours available without merging with other ones when I should have the option to override that, but there is none.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-28T11:54:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.2.0"
+        },
+        "id": {
+          "label": "14483134325"
+        },
+        "title": {
+          "label": "Going down hill"
+        },
+        "content": {
+          "label": "I’ve been using the ap for about 5 years. Every update they do has made the ap more flakey, increased calendar sync issues, make the layout harder to use. \nWith the latest ap update… \nNow the ap sends a notice that you have a new event scheduled but when you get to the ap’s calendar isn’t not there all. Sometimes it takes hours to show up. \nThe Google Calendar sync as of two updates ago sometimes takes days for it to sync and show up. It used to be almost instant. They say a google issue but it didn’t have that issue at all until Calendly did their update. It can’t be a coincidence. \nIcons sometimes are overlayed with your events and are randomly in the obviously wrong spots. It’s a mess. \nWhat was a straight forward easy to use ap now has slowly tried to become more fluffy that ultimately uses too many resources and lost functionality.   Please slim back down the ap to more utility less bubble gum graphics and get out your bug spray out. Cause it’s infested with bugs and likely redundant programming eating up bandwidth. Later gators.  I’m going shopping.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-26T06:52:10-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.2.0"
+        },
+        "id": {
+          "label": "14474353830"
+        },
+        "title": {
+          "label": "I love this app"
+        },
+        "content": {
+          "label": "Not being paid to write this so I hope it helps. Calendly reached out to me and showed me how to fix the issue I had (you can instantly change your availability in your profile under accessibility!) This is the greatest app, and I’m only using the free version. It is my favorite app on my phone for my small business. I can schedule clients, or they can schedule themselves. I can email them after, and it’s very user friendly. Thank you for making an amazing product, thank you for reaching out!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-25T06:27:24-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.2.0"
+        },
+        "id": {
+          "label": "14470349754"
+        },
+        "title": {
+          "label": "new app is buggy"
+        },
+        "content": {
+          "label": "The updated version of what was once a great app is not great. Bring back the reliable Calendly, please!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-18T10:38:48-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14443671960"
+        },
+        "title": {
+          "label": "Nope to new changes"
+        },
+        "content": {
+          "label": "I hate that I can’t change the wording now from my Microsoft calendar. All you’re letting me do is reschedule or delete - but sometimes I just need to add a note for the client to see or add a Zoom link - I can’t even make changes in the notes *within* the Calendly app for the meetings.  This will end my use of Calendly.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-16T12:13:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14435944361"
+        },
+        "title": {
+          "label": "No help"
+        },
+        "content": {
+          "label": "No recurring appointment option, flags you when you try to book a recurring",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-15T16:09:30-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14432590421"
+        },
+        "title": {
+          "label": "Challenging"
+        },
+        "content": {
+          "label": "This app is like capitalism. It's terrible, but it's the best available. I rate it at three, but I would rate its competitors at a one. It's user interface is hard to navigate, even on a desktop, it only gives you a tiny section of space to see what you're editing, it's super inconsistent about changes and we have the enter updates in more than one place before updates show up on events. Bottom line, Calendly it's hard to use but everything else I've tried is even worse.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-10T13:02:50-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14411817690"
+        },
+        "title": {
+          "label": "Update is not great"
+        },
+        "content": {
+          "label": "They just vibe coded the most recent update and the UI sucks. It’s looks bad and doesn’t flow well.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-08T13:34:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14404144450"
+        },
+        "title": {
+          "label": "This has been the best"
+        },
+        "content": {
+          "label": "I run a personal growth and love coaching business, and this app has been the absolute best. I will always recommend it to all of my friends who are in the same industry.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-07T07:23:11-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.1.0"
+        },
+        "id": {
+          "label": "14399137051"
+        },
+        "title": {
+          "label": "Manage Availability"
+        },
+        "content": {
+          "label": "I can’t find a way to change availability for a meeting type in the mobile app. Do I need to go to the desktop app to do this? I wish I could on my phone.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-04T14:46:48-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.0.2"
+        },
+        "id": {
+          "label": "14388456097"
+        },
+        "title": {
+          "label": "iPad"
+        },
+        "content": {
+          "label": "There are bugs. That don’t allow keyboard to appear at login for iPad mini",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-28T16:57:53-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.0.2"
+        },
+        "id": {
+          "label": "14360335745"
+        },
+        "title": {
+          "label": "Simply indispensable"
+        },
+        "content": {
+          "label": "I can’t live without Calendly. It has everything I need. It’s intuitive and easy to use. Love the automated reminders.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-28T09:21:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.0.2"
+        },
+        "id": {
+          "label": "14359013879"
+        },
+        "title": {
+          "label": "Terrible Mobile App"
+        },
+        "content": {
+          "label": "I cannot explain how frustrating it is to use the app for this on your phone. I run an insurance agency and schedule appointments on this app on a consistent basis.\n\nThe amount of times I would book an appointment and would have to refresh and close out the app to have it reflect the correct new schedule was absolutely ridiculous. \n\nEven canceled appointment still show on the calendar. I don’t know what the hell they did to this app, but it has gone downhill tremendously. I’ll probably just gonna stick to booking my appointments on Zoom and stay away from this app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-27T15:59:14-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.0.2"
+        },
+        "id": {
+          "label": "14356114191"
+        },
+        "title": {
+          "label": "Good work calendly"
+        },
+        "content": {
+          "label": "Makes everything so streamlined, couldn’t ask for anything better 🙂‍↕️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-17T12:25:34-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.0.0"
+        },
+        "id": {
+          "label": "14315480464"
+        },
+        "title": {
+          "label": "Create Availability"
+        },
+        "content": {
+          "label": "Not as user-friendly in regards to creating availability creating multiple availability props and the mobile app is not as robust as the desktop version they should try and fix that",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-14T17:38:37-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.0.0"
+        },
+        "id": {
+          "label": "14304152598"
+        },
+        "title": {
+          "label": "Inconsistent"
+        },
+        "content": {
+          "label": "Using the Calendly app and using the web client is like using two different platforms, minimal consistency to use both.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-09T09:21:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.7.0"
+        },
+        "id": {
+          "label": "14282658243"
+        },
+        "title": {
+          "label": "Private Coach"
+        },
+        "content": {
+          "label": "It does make my life easier and my clients has no issues with it ❤️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1451094657&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:20:48-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=us&id=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/id=1451094657/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1451094657/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1451094657/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=1451094657/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1451094657/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1451094657/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1451094657/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=2/id=1451094657/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1451094657/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/id=1451094657/sortBy=mostRecent/json"
+    }
+  }
+}

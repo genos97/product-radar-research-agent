@@ -1,0 +1,1 @@
+[Feature]: Normalize Shiprocket / Delhivery tracking stages to ShipmentStage. Create a pure mapper in src/lib/shipping/ that normalizes external courier webhook statuses into ShipmentStage.

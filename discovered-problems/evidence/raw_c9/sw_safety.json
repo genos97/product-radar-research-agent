@@ -1,0 +1,79 @@
+{
+  "topic": "SafetyCulture",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "SafetyCulture",
+      "date": "2012-06-07",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/10933780/xcode-storyboard-change-initial-view-controller",
+      "snippet": "Xcode: Storyboard change initial view controller"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "SafetyCulture",
+      "date": "2024-06-21",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/78651000/compile-error-in-stdis-same-v-when-using-a-type-nested-in-a-class-that-contain",
+      "snippet": "Compile error in std::is_same_v when using a type nested in a class that contains a member function with the same name"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "SafetyCulture",
+      "date": "2021-02-15",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66205835/fail-in-using-grpc-web-dev-tools-chrome-extension-in-my-angular-ionic-5-project",
+      "snippet": "Fail in using gRPC Web Dev Tools Chrome extension in my Angular Ionic 5 project"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "SafetyCulture",
+      "date": "2012-06-07",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/10935429/xcode-storyboarding-with-coredata",
+      "snippet": "Xcode: Storyboarding with CoreData"
+    },
+    {
+      "source": "hacker_news",
+      "query": "SafetyCulture alternative to",
+      "date": "2026-12-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50970507",
+      "snippet": "Things that never come up in these conversations: - Russia used Claude to build a vision system for drones: https:&#x2F;&#x2F;theconversation.com&#x2F;russian-team-misused-claude-ai-t... - Russia used a fully autonomous drone to kill civilians: https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;08&#x2"
+    },
+    {
+      "source": "hacker_news",
+      "query": "SafetyCulture too expensive",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50291781",
+      "snippet": "There is no doubt whatsoever that trains are far safer than cars. But often that fact is used as an excuse to not invest in safety. \"We don't need to do anything to make thing X safer, because look at that other thing Y that people do which is way more dangerous.\" (I assume you didn't mean it that w"
+    },
+    {
+      "source": "hacker_news",
+      "query": "SafetyCulture alternative to",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49163366",
+      "snippet": "I think this actually demonstrates why Rust's safety culture is what's crucial, not the safety technology they have built to enable that culture and which is relatively easier to duplicate. The natural instinct of humans is to deny problems. Their safety culture very strongly encourages Rustaceans e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "SafetyCulture too expensive",
+      "date": "2026-05-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48349612",
+      "snippet": "Codecs are difficult and expensive to develop. Therefore they get reused in many contexts, including security critical ones. Sandboxing is shown over and over to not be a great security solution, so what this means in practice is that security-critical software that needs software decoding get pwned"
+    }
+  ]
+}

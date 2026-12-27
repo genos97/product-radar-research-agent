@@ -1,0 +1,106 @@
+{
+  "topic": "Firefox Containers",
+  "count": 11,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Firefox Containers",
+      "date": "2008-10-17",
+      "engagement": 897,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/211383/what-methods-of-clearfix-can-i-use",
+      "snippet": "What methods of \u2018clearfix\u2019 can I use?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Firefox Containers",
+      "date": "2013-08-22",
+      "engagement": 642,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/18391212/is-it-not-possible-to-stringify-an-error-using-json-stringify",
+      "snippet": "Is it not possible to stringify an Error using JSON.stringify?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Firefox Containers",
+      "date": "2013-04-30",
+      "engagement": 521,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/16296753/can-you-run-gui-applications-in-a-linux-docker-container",
+      "snippet": "Can you run GUI applications in a Linux Docker container?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Firefox Containers",
+      "date": "2011-07-17",
+      "engagement": 518,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/6725890/location-host-vs-location-hostname-and-cross-browser-compatibility",
+      "snippet": "location.host vs location.hostname and cross-browser compatibility?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers switched from",
+      "date": "2026-11-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50506909",
+      "snippet": "I suppose so. It was just part of my job. My boss in my first job said to me something like \"PCs are fun, but it's networking where the really interesting stuff is these days.\" Compared to 21st century stuff, there was a little more complexity. TCP&#x2F;IP was not yet standard and most office-level "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers alternative to",
+      "date": "2026-10-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50115572",
+      "snippet": "> you can't opt out of apt without changing distros Yes, however apt&#x2F;dnf&#x2F;emerge&#x2F;etc. are main package managers of the systems. They don't slowly overtake packages you use or the repositories of other distributions do not quietly offload package installations to other package managers "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers alternative to",
+      "date": "2026-09-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49535791",
+      "snippet": "I left Firefox for the first time since... well, I _think_ I used it before it was Firefox. This self-imposed exile only lasted a couple months. I left looking for low-friction answers to my need to organize tabs and content. I didn't love giving up control to some central organization to process my"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers alternative to",
+      "date": "2026-09-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49530859",
+      "snippet": ">Chrome is the only alternative The future looks pretty clear to me. We will have to use two browsers. One government approved, google (or some other thing) vetted browser for all the official and banking stuff. One other for all the other causal stuff. This would be bundled as a single package, wit"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers switched from",
+      "date": "2026-07-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49054155",
+      "snippet": "I worked on Google Fiber's TV distribution system so know something about this although GFiber's TV offering was IPv4 multicast not IPv6. For anyone unfamiliar, modern video codecs tend to break up a video into a group of pictures (GOP) and you have a mix of different frame types. Some of these are "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers alternative to",
+      "date": "2026-07-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49010360",
+      "snippet": "This has been one of my use cases for the Multi-Account Containers extension for some time now. It's actually such a motivating use case that one of Firefox explorations into a \"simpler\" focused UX alternative to the Multi-Account Container extension is called \"Facebook Container\" and does only that"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Firefox Containers switched from",
+      "date": "2026-06-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48515282",
+      "snippet": "This is why I refuse to donate to Mozilla, despite only paying for open source products, believing that 100% open source should be mandatory in every democractic government, Firefox and Thunderbird being my daily drivers for many years, and donating several hundred dollars every year on FLOSS projec"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "topic": "WPML",
+  "count": 9,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WPML",
+      "date": "2022-12-02",
+      "engagement": 19,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/74653740/call-to-undefined-function-trailingslashit-wordpress-php-fatal-error-when-tr",
+      "snippet": "\"Call to undefined function trailingslashit()\" wordpress PHP fatal error when trying to update plugins"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WPML",
+      "date": "2022-11-02",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/74287781/call-to-undefined-method-wp-textdomain-registryreset",
+      "snippet": "Call to undefined method WP_Textdomain_Registry::reset()"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WPML",
+      "date": "2013-12-03",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20346340/hide-language-wpml",
+      "snippet": "Hide language WPML"
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML would pay for",
+      "date": "2026-12-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50846510",
+      "snippet": "Glad at least one brand out there has tackled this problem without head-in-ass syndrome. I get why its probably not a thing but a thermal printer for the receipt would be the cherry on top. I should not have to have an email or a cell phone to complete any part of the charging transaction, anymore t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML would pay for",
+      "date": "2026-11-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50628099",
+      "snippet": "> but that kinda reads like \"yeah we wouldn't have beaten you up if you just gave us your lunch money\". Does it? I would have happily shelled out $100 to play it on PC instead of having to watch streamers have all the fun because they happened to either buy a console they hardly used years ago or bo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML price increase",
+      "date": "2026-09-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49705160",
+      "snippet": "The price is basically the same as the Index was at launch 7 years ago. With the devaluing of the currency, the increase in specs and capabilities, and the current component suppy crisis, it is a deal. Adjusted for inflation the Index would cost $1300 today, which now gets you a Frame with 1TB of in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML would pay for",
+      "date": "2026-08-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49473454",
+      "snippet": "You send a request to a web indexer with a page you want added to the network, it scans your page for outgoing links and sends an email to the owners of any domains who are also on the service. One can imagine making it a little more featureful, for instance indexing OPML blogrolls which would allow"
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML price increase",
+      "date": "2026-07-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49077323",
+      "snippet": "They did absorb them, this price madness began a year ago and they only increased prices last month."
+    },
+    {
+      "source": "hacker_news",
+      "query": "WPML price increase",
+      "date": "2026-03-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47218890",
+      "snippet": "Rumor has it that Samsung hit them with a 100% price increase on RAM and Apple took it without even trying to negotiate"
+    }
+  ]
+}

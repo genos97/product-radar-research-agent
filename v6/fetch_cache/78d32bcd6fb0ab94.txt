@@ -1,0 +1,75 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "rental",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Their tagline is &quot;Fair and Balanced&quot;. In reality they're nothing of the sort.<p>Here is a link describing how Trending topics works:<p><a href=\"https://www.facebook.com/help/737806312958641\" rel=\"nofollow\">https://www.facebook.com/help/737806312958641</a><p>Where does it state Trending topics is a neutral <em>source</em> for unbiased news? They admit readily that an algorithm does much of the work, but that it also relies on human intervention. And the Valley, including Zuckerberg, have worn their &quot;liberal&quot; ideals all over their sleeves via their actions.<p>They sold people on a tagline, while never really being up front. Need I again quote Zuckerberg's infamous opinion on people trusting him? Let's not forget his shenanigans in <em>India</em> with &quot;<em>free</em>&quot; but hobbled internet.<p>They're as <em>open</em> about how things really work as Fox. Unless Fox is suddenly inviting people into their meetings where editorial directives are discussed. They put some friendly language on there, making a vague claim, then feed people bullshit.<p>The <em>mental</em> gymnastics people go through by blindly accepting such shallow rhetoric like &quot;Fair and Balanced&quot; or &quot;We're neutral&quot; without really verifying is bizarre.<p>Facebook has competition in the form of dozens of news aggregators; Apple, Google, Microsoft, Pocket... This is about one feature of Facebook. Not the entire enchilada.<p>My frustration is not with Facebook lacking competition. It's the aforementioned obtuse behavior of the populace at large, the mind-boggling <em>mental</em> gymnastics being employed, in thinking that these large, opaque corporate machines are focusing on the end user. The phrase &quot;if it's a <em>free</em> service, you're the product, not the customer&quot; comes to mind. Facebook sells eyeballs to others. They have little interest in being neutral."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Facebook admits rogue employees may have shown bias against conservatives"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.washingtontimes.com/news/2016/may/23/facebook-admits-rogue-employees-may-have-shown-bia/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_thisargisARGH23",
+        "story_11762835"
+      ],
+      "children": [
+        11765101
+      ],
+      "comment_text": "Their tagline is &quot;Fair and Balanced&quot;. In reality they&#x27;re nothing of the sort.<p>Here is a link describing how Trending topics works:<p><a href=\"https:&#x2F;&#x2F;www.facebook.com&#x2F;help&#x2F;737806312958641\" rel=\"nofollow\">https:&#x2F;&#x2F;www.facebook.com&#x2F;help&#x2F;737806312958641</a><p>Where does it state Trending topics is a neutral source for unbiased news? They admit readily that an algorithm does much of the work, but that it also relies on human intervention. And the Valley, including Zuckerberg, have worn their &quot;liberal&quot; ideals all over their sleeves via their actions.<p>They sold people on a tagline, while never really being up front. Need I again quote Zuckerberg&#x27;s infamous opinion on people trusting him? Let&#x27;s not forget his shenanigans in India with &quot;free&quot; but hobbled internet.<p>They&#x27;re as open about how things really work as Fox. Unless Fox is suddenly inviting people into their meetings where editorial directives are discussed. They put some friendly language on there, making a vague claim, then feed people bullshit.<p>The mental gymnastics people go through by blindly accepting such shallow rhetoric like &quot;Fair and Balanced&quot; or &quot;We&#x27;re neutral&quot; without really verifying is bizarre.<p>Facebook has competition in the form of dozens of news aggregators; Apple, Google, Microsoft, Pocket... This is about one feature of Facebook. Not the entire enchilada.<p>My frustration is not with Facebook lacking competition. It&#x27;s the aforementioned obtuse behavior of the populace at large, the mind-boggling mental gymnastics being employed, in thinking that these large, opaque corporate machines are focusing on the end user. The phrase &quot;if it&#x27;s a free service, you&#x27;re the product, not the customer&quot; comes to mind. Facebook sells eyeballs to others. They have little interest in being neutral.",
+      "created_at": "2016-05-24T18:51:37Z",
+      "created_at_i": 1464115897,
+      "objectID": "11764445",
+      "parent_id": 11764048,
+      "story_id": 11762835,
+      "story_title": "Facebook admits rogue employees may have shown bias against conservatives",
+      "story_url": "http://www.washingtontimes.com/news/2016/may/23/facebook-admits-rogue-employees-may-have-shown-bia/",
+      "updated_at": "2024-09-19T23:16:20Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=India+Rental+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 30,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 57,
+      "roundTrip": 29
+    },
+    "afterFetch": {
+      "total": 1
+    },
+    "fetch": {
+      "query": 27,
+      "total": 28
+    },
+    "total": 30
+  },
+  "query": "India Rental open source free",
+  "serverTimeMS": 88
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "WooCommerce Core / Bookings / Subscriptions",
+    "url": "https://wordpress.org/support/topic/frustrating-38/",
+    "date": "Sat, 28 Nov 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[WooCommerce] Frustrating (2 stars): Replies: 3 Rating: 2 stars I\u2019ve been trying to update products in my store for 4 days. The site has been \u201cupdating\u201d changes from 4 days ago for the entire 4 days, AND IS STILL \u201cUPDATING\u201d. The site also can\u2019t seem to SAVE any changes without reverting to"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "WooCommerce Core / Bookings / Subscriptions",
+    "url": "https://wordpress.org/support/topic/everything-is-hard/",
+    "date": "Wed, 09 Sep 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[WooCommerce] Everything is hard (1 star): Replies: 2 Rating: 1 star It works\u2026 But I dread having to add or change anything. Simple bulk editing like changing tags of more than 5 products leads to gateway timeout, with some being changed and some not. Editing them one-by-one takes about as"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "WooCommerce Core / Bookings / Subscriptions",
+    "url": "https://wordpress.org/support/topic/every-release-is-a-new-surprise-on-how-it-breaks-my-website/",
+    "date": "Thu, 03 Sep 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[WooCommerce] Every release is a new surprise on how it breaks my website. (2 stars): Replies: 6 Rating: 2 stars WooCommerce update 11.1.0 \u2013 Endless scroll of fixes \u2013 because of the endless bugs. They have NO concept of Quality! Woo was once pretty good. Now, it is endless bugs and abysmal"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "WooCommerce Core / Bookings / Subscriptions",
+    "url": "https://wordpress.org/support/topic/defunct-mcp-shipped-with-latest-woocommerce-11-0-1-autoloads-and-breaks-site/",
+    "date": "Sat, 15 Aug 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[WooCommerce] Defunct MCP shipped with latest WooCommerce (11.0.1) autoloads and breaks site (3 stars): Replies: 3 Rating: 3 stars I don\u2019t have any idea why you\u2019d ship a defunct MCP adapter (0.1) and have it autoload, even if someone has the feature turned off in settings. However, you\u2019ve "
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "KadenceWP / StellarWP",
+    "url": "https://wordpress.org/support/topic/kadence-blocks-pro-failing/",
+    "date": "Tue, 23 Jun 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[Kadence Blocks \u2014 Page Builder Toolkit for Gutenberg Editor] Kadence Blocks & Pro Failing (1 star): Replies: 1 Rating: 1 star I genuinely wanted Kadence Blocks and Pro to work. Purchased the pro version and am using the Kadence free WP theme. When this plugin is activated about 50% of the "
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "KadenceWP / StellarWP",
+    "url": "https://wordpress.org/support/topic/clusterfck/",
+    "date": "Tue, 05 May 2026",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[Kadence Blocks \u2014 Page Builder Toolkit for Gutenberg Editor] Clusterf*ck (1 star): Replies: 1 Rating: 1 star Premium user. I\u2019ve never seen anything so convoluted, confusing and UNINTUITIVE! I can\u2019t get any work done as I\u2019m constantly trying to uncover how the stupid thing functions. And th"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "wordpress_org_reviews",
+    "target_product_or_topic": "KadenceWP / StellarWP",
+    "url": "https://wordpress.org/support/topic/for-us-major-disappointments/",
+    "date": "Thu, 11 Sep 2025",
+    "installs_or_engagement": "WP Plugin Review",
+    "rating_or_score": "1-3\u2605",
+    "spend_signal": "wp_paid_plugin_or_upsell_complaint",
+    "verbatim_quote": "[Kadence Blocks \u2014 Page Builder Toolkit for Gutenberg Editor] For Us, Major Disappointments (2 stars): Replies: 1 Rating: 2 stars As in my other reviews, if you are coming in from working with Gutenberg you will likely LOVE Kadence\u2019s Pro Blocks. If you are coming in from Divi or Elementor y"
+  }
+]

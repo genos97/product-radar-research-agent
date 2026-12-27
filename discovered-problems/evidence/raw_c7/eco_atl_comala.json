@@ -1,0 +1,62 @@
+{
+  "query": "comala",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "comala",
+      "target_product": "Comala Document Management",
+      "url": "https://marketplace.atlassian.com/apps/142/com.comalatech.workflow?tab=reviews",
+      "date": "2025-11-14",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We migrated from Comala Document Management for Data Center to the Cloud version as part of our Atlassian platform transition. Unfortunately, we observed that several critical functions available in the Data Center edition are either missing or heavily limited in the Cloud version. Key features such"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "comala",
+      "target_product": "Comala Document Management",
+      "url": "https://marketplace.atlassian.com/apps/142/com.comalatech.workflow?tab=reviews",
+      "date": "2025-08-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Hi Appfire, Any update on supporting global workflow management across multiple Confluence spaces? Last July 17th it was promised to deploy by end of Q2, but until now problem still exists and persists. I would appreciate to hear more updates please."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "comala",
+      "target_product": "Comala Document Management",
+      "url": "https://marketplace.atlassian.com/apps/142/com.comalatech.workflow?tab=reviews",
+      "date": "2025-07-17",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We are extremely disappointed that this app still does not support global workflow management across multiple Confluence spaces. Our customer has 10 predefined workflows that need to be applied to over 300 spaces. That means we are forced to copy & paste the same workflow markup 3,000 times manually"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "comala",
+      "target_product": "Comala Publishing",
+      "url": "https://marketplace.atlassian.com/apps/143/com.comalatech.publishing?tab=reviews",
+      "date": "2025-07-31",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'm using Comala Publishing on Confluence Cloud along with Comala Document Management. It is helpful to connect publishing to a document management workflow. However, there are two issues that make this very challenging to scale. First, publishing does not retain a document's location in a page tree"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "comala",
+      "target_product": "Dashboard Hub Pro (Charts, Reports, Time in Status for Jira)",
+      "url": "https://marketplace.atlassian.com/apps/1223898/com.roninpixels.dashboards.jira?tab=reviews",
+      "date": "2026-05-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The app itself is fine, but ultimately pretty underwhelming in scope. The feature set feels basic and not particularly differentiated, and it doesn\u2019t really stand out from other tools in the same category. Where things really fall apart is support, especially for APAC customers. Response times are p"
+    }
+  ]
+}

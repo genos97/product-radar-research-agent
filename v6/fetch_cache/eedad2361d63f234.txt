@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=nobroker+OR+mygate+india+deposit+OR+refund&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 27,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 26,
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 27,
+      "total": 27
+    },
+    "total": 27
+  },
+  "query": "nobroker OR mygate india deposit OR refund",
+  "serverTimeMS": 54
+}

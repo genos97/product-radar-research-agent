@@ -1,0 +1,43 @@
+{
+  "query": "Atlassian Guard ScriptRunner Rewind",
+  "count": 3,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Atlassian Guard ScriptRunner Rewind",
+      "target_product": "Rewind Backups for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1226389/rewind-backups?tab=reviews",
+      "date": "2026-04-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After more than a year of using Rewind, I received an email from Atlassian that an item had been accidentally deleted and was unrecoverable. Rewind had not backed it up. Because their onboarding team didn't ensure that it had the proper permissions. So I setup a call with their support team to..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Atlassian Guard ScriptRunner Rewind",
+      "target_product": "ScriptRunner for Jira",
+      "url": "https://marketplace.atlassian.com/apps/6820/com.onresolve.jira.groovy.groovyrunner?tab=reviews",
+      "date": "2026-09-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'd really love to use scriptrunner again, but the EULA has some of the biggest red flags I've ever seen, especially regarding liability, unitlaterally changing terms and conditions, security and indemnity. Our legal team could never agree to these..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Atlassian Guard ScriptRunner Rewind",
+      "target_product": "ScriptRunner for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1215215/com.onresolve.confluence.groovy.groovyrunner?tab=reviews",
+      "date": "2026-10-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "With their botched migration of ScriptRunner Custom Macros to Forge, my rating has gone from 4 (out of 5) stars to 1. What was a great (but not quite perfect) and unique tool has become a critical failure for us. I don't believe in throwing around 1-star reviews just because a few small things..."
+    }
+  ]
+}

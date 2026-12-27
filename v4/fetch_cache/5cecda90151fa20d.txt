@@ -1,0 +1,160 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "open",
+            "source"
+          ],
+          "value": "His opinion is misinformed and ignorant of the reality of hosting <em>open</em> <em>source</em> applications.<p>If you want to host your own blog... sure, run a local copy of nginx or apache.<p>That's not what this conversation is about.  We're not hosting our own websites - we're replacing crappy ad driven/<em>subscription</em> <em>SaaS</em> companies with <em>open</em> <em>source</em> applications, running on our own hardware/networks.<p>The use case there for containers is both obvious and compelling, and his comment shows that he has <i>zero</i> understanding of the space.  So he's making an uninformed rant while talking about the &quot;good ol' days&quot; when everything was SO simple.<p>Will Docker, specifically, be around in 20 years?  Who gives a shit.<p>Will the concept of an isolated &amp; preconfigured runtime environment (containers)?  Fuck yes it will."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "A guide for getting started with self hosting"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/mikeroyal/Self-Hosting-Guide"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_horsawlarway",
+        "story_33312336"
+      ],
+      "children": [
+        33325301,
+        33392712
+      ],
+      "comment_text": "His opinion is misinformed and ignorant of the reality of hosting open source applications.<p>If you want to host your own blog... sure, run a local copy of nginx or apache.<p>That&#x27;s not what this conversation is about.  We&#x27;re not hosting our own websites - we&#x27;re replacing crappy ad driven&#x2F;subscription SaaS companies with open source applications, running on our own hardware&#x2F;networks.<p>The use case there for containers is both obvious and compelling, and his comment shows that he has <i>zero</i> understanding of the space.  So he&#x27;s making an uninformed rant while talking about the &quot;good ol&#x27; days&quot; when everything was SO simple.<p>Will Docker, specifically, be around in 20 years?  Who gives a shit.<p>Will the concept of an isolated &amp; preconfigured runtime environment (containers)?  Fuck yes it will.",
+      "created_at": "2022-10-24T18:23:35Z",
+      "created_at_i": 1666635815,
+      "objectID": "33320390",
+      "parent_id": 33319822,
+      "story_id": 33312336,
+      "story_title": "A guide for getting started with self hosting",
+      "story_url": "https://github.com/mikeroyal/Self-Hosting-Guide",
+      "updated_at": "2024-09-20T12:21:27Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "open",
+            "source"
+          ],
+          "value": "I have projects that I could change from an <em>open</em> <em>source</em> CLI to a <em>subscription</em> <em>SaaS</em>, but what's the point of that? That's what Silicon Valley is doing and I hate it. I'm not desperate enough for money to do that. The other part is that bootstrapping a business to the point where you can quit your dayjob - while still working at your dayjob - is very difficult."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Why aren't you charging money for your side project?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_c7DJTLrn",
+        "story_30490637"
+      ],
+      "comment_text": "I have projects that I could change from an open source CLI to a subscription SaaS, but what&#x27;s the point of that? That&#x27;s what Silicon Valley is doing and I hate it. I&#x27;m not desperate enough for money to do that. The other part is that bootstrapping a business to the point where you can quit your dayjob - while still working at your dayjob - is very difficult.",
+      "created_at": "2022-02-27T19:33:37Z",
+      "created_at_i": 1645990417,
+      "objectID": "30491695",
+      "parent_id": 30490637,
+      "story_id": 30490637,
+      "story_title": "Ask HN: Why aren't you charging money for your side project?",
+      "updated_at": "2024-09-20T10:40:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "open",
+            "source"
+          ],
+          "value": "Defining &quot;self-host&quot; so narrowly as meaning that the software has to run on a server in your home closet ensures that it will always remain niche and insignificant. We should encourage anything that's not <em>SaaS</em>: <em>open</em> <em>source</em> non-<em>subscription</em> phone apps, plain old installable software that runs on Windows, cloud apps that can easily be run (and moved) between different hosts, etc.<p>Anything that prevents lock-in and gives control to the user is what we want."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Why Self-Host?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://romanzipp.com/blog/why-a-homelab-why-self-host"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_xnx",
+        "story_45528342"
+      ],
+      "children": [
+        45529025,
+        45529334,
+        45529506
+      ],
+      "comment_text": "Defining &quot;self-host&quot; so narrowly as meaning that the software has to run on a server in your home closet ensures that it will always remain niche and insignificant. We should encourage anything that&#x27;s not SaaS: open source non-subscription phone apps, plain old installable software that runs on Windows, cloud apps that can easily be run (and moved) between different hosts, etc.<p>Anything that prevents lock-in and gives control to the user is what we want.",
+      "created_at": "2025-10-09T15:17:12Z",
+      "created_at_i": 1760023032,
+      "objectID": "45528887",
+      "parent_id": 45528342,
+      "story_id": 45528342,
+      "story_title": "Why Self-Host?",
+      "story_url": "https://romanzipp.com/blog/why-a-homelab-why-self-host",
+      "updated_at": "2026-03-05T22:48:46Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 317,
+  "nbPages": 106,
+  "page": 0,
+  "params": "query=Saas+Subscription+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 49,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 10,
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 30,
+      "total": 45
+    },
+    "total": 49
+  },
+  "query": "Saas Subscription open source",
+  "serverTimeMS": 59
+}

@@ -1,0 +1,55 @@
+{
+  "topic": "docusign",
+  "checked_at_utc": "2026-12-25T19:58:07Z",
+  "autocomplete": {
+    "docusign alternative": {
+      "suggestions": [
+        "docusign alternatives",
+        "docusign alternatives free",
+        "docusign alternatives open source",
+        "docusign alternatives for small business",
+        "docusign alternative signing method",
+        "docusign alternatives uk",
+        "docusign alternatives australia",
+        "docusign alternative github"
+      ]
+    },
+    "docusign pricing": {
+      "suggestions": [
+        "docusign pricing",
+        "docusign pricing india",
+        "docusign pricing plans",
+        "docusign pricing canada",
+        "docusign pricing uk",
+        "docusign pricing australia",
+        "docusign pricing south africa",
+        "docusign pricing tiers"
+      ]
+    },
+    "best docusign tool": {
+      "suggestions": []
+    },
+    "how to automate docusign": {
+      "suggestions": [
+        "how to automate docusign",
+        "can you schedule a docusign"
+      ]
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 157,
+    "prior_12m_hits": 135,
+    "yoy_ratio": 1.16,
+    "direction": "rising",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://www.docusign.com/products-and-pricing",
+      "http_status": 0,
+      "reachable": false,
+      "error": "IncompleteRead(0 bytes read, 163 more expected)",
+      "text_preview": ""
+    }
+  ]
+}

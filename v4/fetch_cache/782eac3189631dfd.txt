@@ -1,0 +1,73 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "deterministic",
+            "open",
+            "source"
+          ],
+          "value": "Hi, I'm the author. Quick tour before the comments do it for me.<p>StuntAPI, `stunt` for CLI friends, runs local, stateful stand-ins for the public APIs your code talks to.\n`brew install --cask stuntapi/tap/stunt`, then `stunt demo` — you get a Stripe-style sim on a local port, and the curl it prints actually means it:<p>create a charge, list it back (the charge is there — state persists across requests and restarts), capture it, and watch the signed webhook fire at a local sink. All synthetic, all offline, no Stripe account.<p>Why I built it: I've spent twenty-odd years integrating other people's APIs — commodities trading and market data in London, fintech, payments, blockchain RPC infra — and the test story never got better. Sandbox accounts, live secrets in CI, rate limits, flaky suites because the mock didn't behave like the real thing. "
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Stunt – a stunt double for the APIs you integrate (95 adapters)"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/stuntapi/stunt"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_polymatto",
+        "story_49345189",
+        "show_hn"
+      ],
+      "children": [
+        49354899
+      ],
+      "created_at": "2026-08-18T13:15:51Z",
+      "created_at_i": 1787058951,
+      "num_comments": 2,
+      "objectID": "49345189",
+      "points": 2,
+      "story_id": 49345189,
+      "story_text": "Hi, I&#x27;m the author. Quick tour before the comments do it for me.<p>StuntAPI, `stunt` for CLI friends, runs local, stateful stand-ins for the public APIs your code talks to.\n`brew install --cask stuntapi&#x2F;tap&#x2F;stunt`, then `stunt demo` — you get a Stripe-style sim on a local port, and the curl it prints actually means it:<p>create a charge, list it back (the charge is there — state persists across requests and restarts), capture it, and watch the signed webhook fire at a local sink. All synthetic, all offline, no Stripe account.<p>Why I built it: I&#x27;ve spent twenty-odd years integrating other people&#x27;s APIs — commodities trading and market data in London, fintech, payments, blockchain RPC infra — and the test story never got better. Sandbox accounts, live secrets in CI, rate limits, flaky suites because the mock didn&#x27;t behave like the real thing. ",
+      "title": "Show HN: Stunt – a stunt double for the APIs you integrate (95 adapters)",
+      "updated_at": "2026-08-19T04:21:08Z",
+      "url": "https://github.com/stuntapi/stunt"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+Deterministic+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 28,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "fetch": {
+      "query": 24,
+      "scanning": 2,
+      "total": 27
+    },
+    "total": 28
+  },
+  "query": "Shopify Deterministic open source",
+  "serverTimeMS": 29
+}

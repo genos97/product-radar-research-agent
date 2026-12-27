@@ -1,0 +1,82 @@
+{
+  "phonepe": {
+    "app_id": "1170055821",
+    "track_name": "PhonePe UPI, Payment, Recharge",
+    "theme": "india_upi_refund_autopay"
+  },
+  "paytm": {
+    "app_id": "473941634",
+    "track_name": "Paytm: Secure UPI Payments",
+    "theme": "india_upi_refund_autopay"
+  },
+  "zomato": {
+    "app_id": "434613896",
+    "track_name": "Zomato: Food Delivery & Dining",
+    "theme": "india_qcomm_food_refunds"
+  },
+  "swiggy": {
+    "app_id": "989540920",
+    "track_name": "Swiggy: Food Instamart Dineout",
+    "theme": "india_qcomm_food_refunds"
+  },
+  "cred": {
+    "app_id": "1428580080",
+    "track_name": "CRED: Credit Cards, Bills, UPI",
+    "theme": "india_fintech_broker_kyc"
+  },
+  "makemytrip": {
+    "app_id": "530488359",
+    "track_name": "MakeMyTrip Flight, Hotel, Bus",
+    "theme": "india_travel_cancel_refunds"
+  },
+  "flipkart": {
+    "app_id": "742044692",
+    "track_name": "Flipkart - Online Shopping App",
+    "theme": "india_qcomm_food_refunds"
+  },
+  "khatabook": {
+    "app_id": "1488204139",
+    "track_name": "Khatabook Vyapar App",
+    "theme": "india_gst_erp_reconcile"
+  },
+  "vyapar": {
+    "app_id": "6478382307",
+    "track_name": "Vyapar Billing & Invoice App",
+    "theme": "india_gst_erp_reconcile"
+  },
+  "groww": {
+    "app_id": "1404871703",
+    "track_name": "Groww Stocks, Mutual Fund, IPO",
+    "theme": "india_fintech_broker_kyc"
+  },
+  "blinkit": {
+    "app_id": "960335206",
+    "track_name": "Blinkit: Groceries & more",
+    "theme": "india_qcomm_food_refunds"
+  },
+  "nobroker": {
+    "app_id": "1200507100",
+    "track_name": "NoBroker Rent, Buy, Sell Flats",
+    "theme": "india_housing_rental_ops"
+  },
+  "mygate": {
+    "app_id": "1101762651",
+    "track_name": "Mygate Premium",
+    "theme": "india_housing_rental_ops"
+  },
+  "urbancompany": {
+    "app_id": "1032480595",
+    "track_name": "Urban Company: Home Services",
+    "theme": "india_qcomm_food_refunds"
+  },
+  "policybazaar": {
+    "app_id": "956740142",
+    "track_name": "Policybazaar - Buy Insurance",
+    "theme": "india_fintech_broker_kyc"
+  },
+  "zerodha": {
+    "app_id": "1449453802",
+    "track_name": "Zerodha Kite - Trade & Invest",
+    "theme": "india_fintech_broker_kyc"
+  }
+}

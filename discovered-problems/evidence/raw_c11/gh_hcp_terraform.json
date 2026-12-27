@@ -1,0 +1,43 @@
+{
+  "topic": "HCP Terraform",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "HCP Terraform alternative OR expensive",
+      "date": "2026-12-19",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/erritum-poc-ai/landing-zone-aws/issues/34",
+      "snippet": "Evaluate alternatives to email for HCP Terraform apply approvals - ## Problem Email is currently the main way to find out that an HCP Terraform run is waiting for **Confirm & Apply**. The goal is to surface pending approvals where the operator already works, without changing who approves runs or whe"
+    },
+    {
+      "source": "github_issues",
+      "query": "HCP Terraform alternative OR expensive",
+      "date": "2026-12-10",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/AlexJelani/jerney-devsecops/issues/40",
+      "snippet": "Revoke HCP Terraform tokens and clean up HCP - Once HCP Terraform is back online (it's suspended after HashiCorp's 2026-12-09 incident). Owner: Jay. - [x] Revoke the personal HCP API token (app.terraform.io \u2192 User settings \u2192 Tokens) \u2014 \"terraform login\" token revoked 2026-12-19 - [x] Revoke the owner"
+    },
+    {
+      "source": "github_issues",
+      "query": "HCP Terraform alternative OR expensive",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/eduhub-org/eduhub/issues/2317",
+      "snippet": "Delete HCP Terraform from the path - ## Parent #2306 (spec), implementing ADR 0013 (PR #2305), decision 6. ## What to build Nothing of EduHub remains at HashiCorp, and nothing left over from the migration holds a secret. Operator work. - Delete the two application workspaces in the `opencampus` HCP "
+    },
+    {
+      "source": "github_issues",
+      "query": "HCP Terraform alternative OR expensive",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/iT3E/tnwks-ops/issues/3072",
+      "snippet": "Terraform: remove the HCP Terraform leftovers - Goal: Turn on the drift run for each root, and remove the tfc actions, the HCP run monitor and, after a decision of the owner, the tfc module and aws-init. Acceptance criteria: - A search finds no HCP host name, organization or login - The drift run pa"
+    }
+  ]
+}

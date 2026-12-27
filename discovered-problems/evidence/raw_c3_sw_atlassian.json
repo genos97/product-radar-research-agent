@@ -1,0 +1,403 @@
+{
+  "topic": "atlassian",
+  "count": 44,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2014-09-22",
+      "engagement": 277,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/25984310/how-to-see-remote-tags",
+      "snippet": "How to see remote tags?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2017-04-13",
+      "engagement": 146,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/43391223/sourcetree-change-password-of-existing-account",
+      "snippet": "Sourcetree change password of existing account"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2013-12-03",
+      "engagement": 132,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20351051/git-fatal-ref-head-is-not-a-symbolic-ref-while-using-maven-release-plugin",
+      "snippet": "\"Git fatal: ref HEAD is not a symbolic ref\" while using maven release plugin"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2015-06-26",
+      "engagement": 131,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/31081919/atlassian-logo-after-pushing-to-bitbucket",
+      "snippet": "Atlassian \"logo\" after pushing to bitbucket"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2019-01-31",
+      "engagement": 109,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/54451856/how-can-i-tell-if-a-file-will-be-uploaded-to-git-lfs-correctly",
+      "snippet": "How can I tell if a file will be uploaded to git lfs correctly?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2022-10-06",
+      "engagement": 75,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/73968791/in-java-is-there-still-a-point-in-using-char-instead-of-string-to-store-passw",
+      "snippet": "In Java, is there still a point in using char[] instead of String to store passwords?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2014-03-12",
+      "engagement": 71,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/22365370/how-to-rollback-everything-to-previous-commit",
+      "snippet": "How to rollback everything to previous commit"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2016-12-14",
+      "engagement": 70,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/41139783/gitflow-should-i-squash-commits-when-merging-from-a-release-branch-into-master",
+      "snippet": "Gitflow: Should I squash commits when merging from a release branch into master?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2013-11-29",
+      "engagement": 70,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20289599/are-pull-requests-part-of-git-or-a-feature-of-tools-like-github-gerrit-and-atl",
+      "snippet": "Are pull requests part of Git, or a feature of tools like GitHub, Gerrit and Atlassian Stash?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2015-09-23",
+      "engagement": 69,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32729049/filemerge-quits-immediately-after-launching-from-sourcetree",
+      "snippet": "FileMerge quits immediately after launching from SourceTree"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2017-04-08",
+      "engagement": 67,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/43295151/creating-a-branch-from-issue-in-gitlab",
+      "snippet": "Creating a branch from issue in GitLab"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2014-07-11",
+      "engagement": 63,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/24688700/android-studio-push-failed-fatal-could-not-read-from-remote-repository",
+      "snippet": "Android Studio - Push failed: fatal: Could not read from remote repository"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2018-04-23",
+      "engagement": 60,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/49982137/how-to-use-vs-code-as-merge-and-diff-tool-in-sourcetree",
+      "snippet": "How to use VS Code as merge and diff tool in SourceTree?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2014-07-31",
+      "engagement": 60,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/25068543/what-exactly-do-we-mean-by-branch",
+      "snippet": "What exactly do we mean by \"branch\"?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "atlassian",
+      "date": "2010-01-15",
+      "engagement": 59,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2070499/running-javascript-unit-tests-headlessly-in-a-continuous-integration-build",
+      "snippet": "Running JavaScript unit tests headlessly in a Continuous Integration build"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50988590",
+      "snippet": "Is there any commonly used SaaS out there today that prevents you from using it for building a competitor? I'm sure many would be hesitant to close deals with directly competing companies, but this is not what Anthropic does - they sell you the service, and then prevent certain uses of it that may c"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian switched from",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50904523",
+      "snippet": "Location: Bengaluru, India (IST, UTC+5:30) Remote: Yes (Asia, Gulf or EU hours; US if async) Willing to relocate: Yes Technologies: Figma, Cursor, Claude Code, React + Tailwind prototypes, design systems, user research R\u00e9sum\u00e9&#x2F;CV: https:&#x2F;&#x2F;www.harpreetjaggi.in Email: jaggikharpreet@gmai"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian switched from",
+      "date": "2026-11-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50661367",
+      "snippet": "Urgh, years ago I worked at a place that switched from Slack to HipChat (pushed by one guy, who I assume was trying to ingratiate himself with some penny-pinching higher-up). It was terrible - no delete button for messages and the only way to edit was using sed expressions (barely tolerable for devs"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian switched from",
+      "date": "2026-11-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50630522",
+      "snippet": "Yeah I'm sure there are some switching costs, but I'd put it closer to something like JIRA. Yes they can charge a premium and have some lockin for corporate. But this has a few effects: 1. Consumers don't care -- they use whatever (Todoist, etc) 2. There aren't network effects or heavy lock-in, its "
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian would pay for",
+      "date": "2026-11-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50564256",
+      "snippet": "I think integrating libraries into a product will be essentially free. Novel solutions that require an understanding of the problem space to such an extent that unorthodox solutions seem viable is still the limit in my experience. LLMs, at least in my experience, need lots of guidance when the solut"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian too expensive",
+      "date": "2026-11-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50521230",
+      "snippet": "Software wasn't exactly hard 12 years ago either, the barriers to entry were being lowered at a rapid pace. 2014 was the dawn of the software bootcamp where JS became more and more pronounced in web architecture. I feel this piece is either more alarmist than it deserves to be, or it is late to the "
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50285766",
+      "snippet": "Atlassian is a US-parented company and this means that CLOUD act can affect it. Even this only can make it unsuitable. Then there are questions to data-in-transit. Also nothing is legally tested. Vibe-coding an alternative is much safer if you have sensitive customer data (even simple support ticket"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50283632",
+      "snippet": "I know a lot of companies vibe-coding alternatives. I'm not an expert but it's perhaps even illegal for most European companies to migrate any customer data to Atlassian servers."
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian we pay someone",
+      "date": "2026-10-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50262247",
+      "snippet": "Well... I think the converse to this is the companies that WOULD pay you (slightly less than they currently pay Atlassian) TO replicate those products. I expect some BRUTAL competition for these larger software companies. My company just recently replaced our CRM with an in-house tool. (Of course, t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-10-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50198124",
+      "snippet": "I had to look Arc up because I forgot what it was. For others confused like me: Arc was an alternative web browser with novel UX and AI features built-in. The company was acquired for $610 million by Atlassian and development was halted in favorite of Dia, another browser with AI features and novel "
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-10-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50163015",
+      "snippet": "There are already many open-source Jira alternatives. So why are not every > 100 person company just hosting and using those for free instead of paying tens of thousands of dollars to Atlassian?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-10-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50154310",
+      "snippet": "I\u2019m going to hope they can figure things out and improve their uptime. It\u2019s so engrained in my teams workflow at this point, tearing it out and switching to anything else would be extremely disruptive. I did work for a group using Atlassian bitbucket once, and that had its own problems at the time. "
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-09-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49571049",
+      "snippet": "> Privacy is non-negotiable for corporate. Corporate doesn't care at all about privacy. It's why the run outlook and windows and let Microsoft scoop up all of their company secrets. It's why they hand every scrap of data they have on their customers to salesforce and surrender their data to Atlassia"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-09-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49559960",
+      "snippet": "I am not using MCP in be production- but, my team is. My team also produces MCP servers for other teams, and I find it a bit maddening. I wonder if anyone can relate to my experience here. It feels like there is a significant amount of baggage with MCP. It had first mover advantage- coming in at a t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-08-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49340924",
+      "snippet": "Its good to see alternatives, .. but its sad to see, that this is getting more and more a \"salt grain in the ocean\" thing. like, everyone can now build their own personalized \"experience\", and then try to grift out the stuff (BSL), without even knowing what the blackbox did, nor giving back (disclai"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-08-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49191721",
+      "snippet": "I hate working with Atlassian, years and years ago moved to youtrack instead of Jira mainly because it handles teams who work on multiple projects way better. But confluence remains, just need to spend some time re-evaluating other wikis (there's always been some blocking reason why the alternatives"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-07-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48918330",
+      "snippet": "The point isn't that people will vibecode their own SaaS. It could mean the end of extremely high-margin software businesses, as building cheaper, better alternatives becomes easier. You'll see more people with deep domain expertise trying their hand at startups. For example, Atlassian employees wit"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian too expensive",
+      "date": "2026-06-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48618239",
+      "snippet": "Moats for software&#x2F;web companies that are entirely \"we've built it, it would be too expensive for you to replicate it\" are getting much weaker. It's now quick to produce something that at least looks close to an existing product. You can't clone the backend, the know-how to handle some weird in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-06-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48523148",
+      "snippet": "I make decisions on implementation and payment for our Enterprise use of Atlassian today (mid 6 figures per annum of spend) - and I'm definitely shopping for alternatives!"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-06-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48444200",
+      "snippet": "XWiki and OpenProject are hosting a webinar on 24 June at 15:00 CET about using the two tools together as an open-source alternative stack to Atlassian. The session will cover: XWiki as an alternative to Confluence for structured knowledge management and documentation OpenProject as an alternative t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian alternative to",
+      "date": "2026-05-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48134761",
+      "snippet": "I've built a developer platform around GitLab, and it's got some nice stuff, but it's not revolutionary. But that's not all that relevant to the opportunity in front of them. The opportunity, generally, exists because of their place in an industry that most folk believe will be very different a deca"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian price increase",
+      "date": "2026-05-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48056739",
+      "snippet": "It is May 2026, there is no difference between AI and non-AI bills. Most (if not all) major enterprises in the US have gone through at least one round of org-wide subscription renewals (eg: Atlassian product packs, Microsoft product packs, etc) where 1) price increases were mandatory, 2) AI features"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian too expensive",
+      "date": "2026-05-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48061340",
+      "snippet": "Atlassian has a moat of features despite being expensive. You see nibbles by stuff like Monday.com but never big chunks. CloudFlare is honestly still iterating to find a moat other than 'really cheap'. High P&#x2F;E means a good moat. (Too high and everyone is looking for a start-up to eradicate you"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian too expensive",
+      "date": "2026-03-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47537392",
+      "snippet": "Reading this blog post scared me a bit. The use case I proposed was building a \"simple\" RAG chatbot for some (~50 confluence docs and somewhat growing) on elasticsearch and another process that my team handles. I was just planning on using a stack like streamlit, text-embedding-3-small,FAISS for the"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian price increase",
+      "date": "2026-03-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47267632",
+      "snippet": "I don't post much on HN, but this topic is near and dear to my heart, so here we go. Context: been helpdesk, sysadmin & network admin, DevOps, Site Reliability Engineer, in that progression, starting in the 90's. Max on-prem was 40 racks, scaled up and down over years. Many comments talking about ho"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian too expensive",
+      "date": "2026-02-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46894748",
+      "snippet": "Agree on the valuations. Most have come down and many have overcorrected imho. As expensive as some of these software seem in terms of cost per seat, most of the subscription contract rarely exceed a few hundred thousand &#x2F; year if even $1mm, which is drop in a bucket for many companies. (vs run"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian price increase",
+      "date": "2026-01-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46717376",
+      "snippet": "> hopefully that's a good reference It is! > what with Atlassian's price increases And the end of their self hosting offerings (Server, Data Center), which is currently driving a lot of people towards XWiki, for other reasons than money. XWiki SAS being mainly in Europe makes it attractive to EU use"
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian price increase",
+      "date": "2026-01-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46711625",
+      "snippet": "Interesting. First I've heard of Xwiki - it does look nice, and what with Atlassian's price increases... do you have any migration tips? [edit] I found https:&#x2F;&#x2F;extensions.xwiki.org&#x2F;xwiki&#x2F;bin&#x2F;view&#x2F;Extension&#x2F;Conflu... - hopefully that's a good reference."
+    },
+    {
+      "source": "hacker_news",
+      "query": "atlassian price increase",
+      "date": "2025-12-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46443470",
+      "snippet": "> The \"industrialisation\" concept is an analogy to emphasize how the costs of production are plummeting. Don't get hung up pointing out how one aspect of software doesn't match the analogy. Are they, though? I am not aware of any indicators that software costs are precipitously declining. At least a"
+    }
+  ]
+}

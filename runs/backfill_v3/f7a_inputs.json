@@ -1,0 +1,361 @@
+[
+  {
+    "cand_id": "V3-C2-CAND-07",
+    "problem_statement": "Litmus killed $79-$199/mo tiers on Aug 1, 2025 (Core now ~$500/mo, $5,000/yr) and Email on Acid starts at $99/mo metered—yet existing screenshot tools only show broken Windows Outlook Word-engine layouts and inverted Gma",
+    "who_pays": "Email Developers, Lifecycle Marketers & CRM Agencies",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C3-CAND-01",
+    "problem_statement": "Xray (~$7,280/yr at 100 Jira users) and Zephyr Scale (~$6.35-$9.52/user/mo) force whole-instance Jira seat billing—making a 100-person org with 5-8 QA engineers pay for all 100 seats and pushing teams back to brittle Exc",
+    "who_pays": "QA Leads, Engineering Managers & Agencies on Jira Cloud",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C3-CAND-03",
+    "problem_statement": "Tempo Timesheets (25,300+ installs) forces whole-instance Jira billing (~$5.99/user/mo), hiked prices 15-25% on Sep 15, 2025, logs worklogs as Tempo Service (breaking currentUser() JQL), and times out on bulk raw-data/JQ",
+    "who_pays": "Engineering Ops, Agencies & R&D Finance Teams on Jira",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C3-CAND-07",
+    "problem_statement": "WooCommerce Stripe Gateway 10.8.x-11.x auto-enabled Adaptive Pricing/Checkout Sessions that dropped order_id metadata, leaving paid orders stuck in Pending until auto-cancelled; Chargeflow also takes a 25% cut on won cha",
+    "who_pays": "WooCommerce Store Owners (>$10k/mo GMV) & WP Agencies",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C4-CAND-02",
+    "problem_statement": "GitHub Actions macOS runners bill $0.062-$0.102+/min (10x minute multiplier) with actions/cache 10 GB caps and Xcode mtime invalidation; Cirrus Runners closed to new customers in Apr 2026 after joining OpenAI.",
+    "who_pays": "iOS/macOS Mobile CI & Platform Engineering Teams",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C4-CAND-09",
+    "problem_statement": "Gorgias ($40-$1,430/mo) and Tidio ($39-$350+/mo) face 1-star backlash for AI resolution double-billing (counting AI replies against both ticket caps and AI allotments); free Shopify Inbox forces Shop login gates and AI l",
+    "who_pays": "Shopify Merchants (>$10k/mo GMV) fleeing AI helpdesk overages",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C5-CAND-01",
+    "problem_statement": "Loop Returns charges $340+/mo and locks brands onto Ship by Loop rates (weeks of tickets to swap negotiated Canada Post/USPS accounts); ReturnGO starts at $147-$297/mo with overages; native Shopify returns lack exchanges",
+    "who_pays": "Scaling Shopify Brands (>100 orders/mo) fleeing Loop fees & carrier lock-in",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C5-CAND-07",
+    "problem_statement": "Intuit's rebuilt Official QBO Connector drops orders, stalls review queues, and breaks SKU mapping; Synder ($52-$275/mo) burns transaction quotas on duplicate/retry loops and paywalls tax-code mapping; CSVs take hours mo",
+    "who_pays": "Shopify Merchants (300-10k orders/mo) & Ecommerce Bookkeepers/CPAs",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C6-CAND-01",
+    "problem_statement": "Post-Bending Spoons acquisition, Vimeo retired legacy plans and forces commercial accounts onto $400/mo ($4,800/yr upfront) Studio renewals; lock-in stems from hardcoded player.vimeo.com embeds and domain-privacy rules.",
+    "who_pays": "Agencies, Course Creators & SMBs fleeing Bending Spoons' $4,800/yr Vimeo Studio renewal",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C7-CAND-02",
+    "problem_statement": "Hybrid Shopify + Square POS and multi-supplier merchants suffer slow-tier overselling and silent catalog wipeouts from unmapped CSV columns on Stock Sync ($7-$10/mo scaling); Trunk charges by order volume and Inventory S",
+    "who_pays": "Shopify Merchants with Square POS & multi-supplier feeds",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C8-CAND-05",
+    "problem_statement": "Shopify permanently sunset Stocky on Aug 31, 2026, leaving POS/DTC stores without forecasting; Inventory Planner by Sage shifted to ~$245+/mo quote-only hikes (8% 1-star rate); Prediko/Fabrikator add GMV ladders and $0.7",
+    "who_pays": "<$5M GMV Shopify & POS Merchants fleeing Stocky sunset & Sage hikes",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C9-CAND-07",
+    "problem_statement": "Non-Plus Shopify plans cap native B2B at 3 catalogs vs ~$2,300/mo Shopify Plus; legacy Wholesale Pricing Discount/Gorilla apps inject Liquid hacks or draft-order redirects causing checkout price mismatches and losing Sho",
+    "who_pays": "Non-Plus Shopify Brands running hybrid DTC+B2B wholesale (>3 tiers)",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C10-CAND-09",
+    "problem_statement": "Growing Shopify stores hit steep order cliffs on ShipperHQ ($75 -> $350 -> $600/mo) and Intuitive Shipping ($70 -> $150 -> $300+/mo), while custom rules break Google Merchant Center (GMC) shipping parity and risk ad disa",
+    "who_pays": "High-Volume Shopify Merchants (>500 orders/mo, CCS-enabled) & PPC/Plus Agencies",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C11-CAND-11",
+    "problem_statement": "EU CRA Article 14 24h/72h ENISA SRP reporting went live Sept 11, 2026 (penalties up to €15M / 2.5% turnover). Free OSS scanners don't track shipped-release KEV drift; Aikido ($350-$1,050/mo) and FOSSA (~$1,500+/mo) price",
+    "who_pays": "EU-selling Software/IoT SMEs & Release/AppSec Engineers",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C11-CAND-10",
+    "problem_statement": "Deviniti Issue Templates for Jira (3.6-3.9 stars, $162-$3,010/yr) creates child tasks/subtasks out of order and breaks silently on missing workflow post-functions. (BI/Power BI half was P0-killed due to Alpha Serve's 4.7",
+    "who_pays": "Jira Cloud Scrum Masters, PMO Leads & Admins",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C13-CAND-09",
+    "problem_statement": "Jira Standard teams lack cross-project hierarchy & Gantt rollups without upgrading to Jira Premium (+$7-$10/seat/mo) or buying Structure by Tempo ($20.01/mo Advanced) with cryptic EXPR formulas that block non-technical P",
+    "who_pays": "VP Engineering, PMO Leads & Jira Admins on Jira Standard",
+    "evidence_ids": [],
+    "claim_ids": []
+  },
+  {
+    "cand_id": "V3-C2-CAND-07",
+    "problem_statement": "Litmus killed $79-$199/mo tiers on Aug 1, 2025 (Core now ~$500/mo, $5,000/yr) and Email on Acid starts at $99/mo metered—yet existing screenshot tools only show broken Windows Outlook Word-engine layouts and inverted Gma",
+    "who_pays": "Email Developers, Lifecycle Marketers & CRM Agencies",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C2-CAND-07-WP-001",
+      "EV-backfill_v3-V3-C2-CAND-07-WP-002",
+      "EV-backfill_v3-V3-C2-CAND-07-WP-003",
+      "EV-backfill_v3-V3-C2-CAND-07-WP-004",
+      "EV-backfill_v3-V3-C2-CAND-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C2-CAND-07-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C3-CAND-01",
+    "problem_statement": "Xray (~$7,280/yr at 100 Jira users) and Zephyr Scale (~$6.35-$9.52/user/mo) force whole-instance Jira seat billing—making a 100-person org with 5-8 QA engineers pay for all 100 seats and pushing teams back to brittle Exc",
+    "who_pays": "QA Leads, Engineering Managers & Agencies on Jira Cloud",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C3-CAND-01-GH-001",
+      "EV-backfill_v3-V3-C3-CAND-01-WP-001",
+      "EV-backfill_v3-V3-C3-CAND-01-WP-002",
+      "EV-backfill_v3-V3-C3-CAND-01-WP-003",
+      "EV-backfill_v3-V3-C3-CAND-01-WP-004",
+      "EV-backfill_v3-V3-C3-CAND-01-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C3-CAND-01-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C3-CAND-03",
+    "problem_statement": "Tempo Timesheets (25,300+ installs) forces whole-instance Jira billing (~$5.99/user/mo), hiked prices 15-25% on Sep 15, 2025, logs worklogs as Tempo Service (breaking currentUser() JQL), and times out on bulk raw-data/JQ",
+    "who_pays": "Engineering Ops, Agencies & R&D Finance Teams on Jira",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C3-CAND-03-GH-002",
+      "EV-backfill_v3-V3-C3-CAND-03-WP-001",
+      "EV-backfill_v3-V3-C3-CAND-03-WP-002",
+      "EV-backfill_v3-V3-C3-CAND-03-WP-003",
+      "EV-backfill_v3-V3-C3-CAND-03-WP-004",
+      "EV-backfill_v3-V3-C3-CAND-03-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C3-CAND-03-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C3-CAND-07",
+    "problem_statement": "WooCommerce Stripe Gateway 10.8.x-11.x auto-enabled Adaptive Pricing/Checkout Sessions that dropped order_id metadata, leaving paid orders stuck in Pending until auto-cancelled; Chargeflow also takes a 25% cut on won cha",
+    "who_pays": "WooCommerce Store Owners (>$10k/mo GMV) & WP Agencies",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C3-CAND-07-WP-001",
+      "EV-backfill_v3-V3-C3-CAND-07-WP-002",
+      "EV-backfill_v3-V3-C3-CAND-07-WP-003",
+      "EV-backfill_v3-V3-C3-CAND-07-WP-004",
+      "EV-backfill_v3-V3-C3-CAND-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C3-CAND-07-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C4-CAND-02",
+    "problem_statement": "GitHub Actions macOS runners bill $0.062-$0.102+/min (10x minute multiplier) with actions/cache 10 GB caps and Xcode mtime invalidation; Cirrus Runners closed to new customers in Apr 2026 after joining OpenAI.",
+    "who_pays": "iOS/macOS Mobile CI & Platform Engineering Teams",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C4-CAND-02-WP-001",
+      "EV-backfill_v3-V3-C4-CAND-02-WP-002",
+      "EV-backfill_v3-V3-C4-CAND-02-WP-003",
+      "EV-backfill_v3-V3-C4-CAND-02-WP-004",
+      "EV-backfill_v3-V3-C4-CAND-02-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C4-CAND-02-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C4-CAND-09",
+    "problem_statement": "Gorgias ($40-$1,430/mo) and Tidio ($39-$350+/mo) face 1-star backlash for AI resolution double-billing (counting AI replies against both ticket caps and AI allotments); free Shopify Inbox forces Shop login gates and AI l",
+    "who_pays": "Shopify Merchants (>$10k/mo GMV) fleeing AI helpdesk overages",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C4-CAND-09-WP-001",
+      "EV-backfill_v3-V3-C4-CAND-09-WP-002",
+      "EV-backfill_v3-V3-C4-CAND-09-WP-003",
+      "EV-backfill_v3-V3-C4-CAND-09-WP-004",
+      "EV-backfill_v3-V3-C4-CAND-09-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C4-CAND-09-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C5-CAND-01",
+    "problem_statement": "Loop Returns charges $340+/mo and locks brands onto Ship by Loop rates (weeks of tickets to swap negotiated Canada Post/USPS accounts); ReturnGO starts at $147-$297/mo with overages; native Shopify returns lack exchanges",
+    "who_pays": "Scaling Shopify Brands (>100 orders/mo) fleeing Loop fees & carrier lock-in",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C5-CAND-01-HN-001",
+      "EV-backfill_v3-V3-C5-CAND-01-WP-001",
+      "EV-backfill_v3-V3-C5-CAND-01-WP-002",
+      "EV-backfill_v3-V3-C5-CAND-01-WP-003",
+      "EV-backfill_v3-V3-C5-CAND-01-WP-004",
+      "EV-backfill_v3-V3-C5-CAND-01-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C5-CAND-01-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C5-CAND-07",
+    "problem_statement": "Intuit's rebuilt Official QBO Connector drops orders, stalls review queues, and breaks SKU mapping; Synder ($52-$275/mo) burns transaction quotas on duplicate/retry loops and paywalls tax-code mapping; CSVs take hours mo",
+    "who_pays": "Shopify Merchants (300-10k orders/mo) & Ecommerce Bookkeepers/CPAs",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C5-CAND-07-WP-001",
+      "EV-backfill_v3-V3-C5-CAND-07-WP-002",
+      "EV-backfill_v3-V3-C5-CAND-07-WP-003",
+      "EV-backfill_v3-V3-C5-CAND-07-WP-004",
+      "EV-backfill_v3-V3-C5-CAND-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C5-CAND-07-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C6-CAND-01",
+    "problem_statement": "Post-Bending Spoons acquisition, Vimeo retired legacy plans and forces commercial accounts onto $400/mo ($4,800/yr upfront) Studio renewals; lock-in stems from hardcoded player.vimeo.com embeds and domain-privacy rules.",
+    "who_pays": "Agencies, Course Creators & SMBs fleeing Bending Spoons' $4,800/yr Vimeo Studio renewal",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C6-CAND-01-WP-001",
+      "EV-backfill_v3-V3-C6-CAND-01-WP-002",
+      "EV-backfill_v3-V3-C6-CAND-01-WP-003",
+      "EV-backfill_v3-V3-C6-CAND-01-WP-004",
+      "EV-backfill_v3-V3-C6-CAND-01-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C6-CAND-01-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C7-CAND-02",
+    "problem_statement": "Hybrid Shopify + Square POS and multi-supplier merchants suffer slow-tier overselling and silent catalog wipeouts from unmapped CSV columns on Stock Sync ($7-$10/mo scaling); Trunk charges by order volume and Inventory S",
+    "who_pays": "Shopify Merchants with Square POS & multi-supplier feeds",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C7-CAND-02-WP-001",
+      "EV-backfill_v3-V3-C7-CAND-02-WP-002",
+      "EV-backfill_v3-V3-C7-CAND-02-WP-003",
+      "EV-backfill_v3-V3-C7-CAND-02-WP-004",
+      "EV-backfill_v3-V3-C7-CAND-02-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C7-CAND-02-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C8-CAND-05",
+    "problem_statement": "Shopify permanently sunset Stocky on Aug 31, 2026, leaving POS/DTC stores without forecasting; Inventory Planner by Sage shifted to ~$245+/mo quote-only hikes (8% 1-star rate); Prediko/Fabrikator add GMV ladders and $0.7",
+    "who_pays": "<$5M GMV Shopify & POS Merchants fleeing Stocky sunset & Sage hikes",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C8-CAND-05-GH-001",
+      "EV-backfill_v3-V3-C8-CAND-05-GH-005",
+      "EV-backfill_v3-V3-C8-CAND-05-WP-001",
+      "EV-backfill_v3-V3-C8-CAND-05-WP-002",
+      "EV-backfill_v3-V3-C8-CAND-05-WP-003",
+      "EV-backfill_v3-V3-C8-CAND-05-WP-004",
+      "EV-backfill_v3-V3-C8-CAND-05-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C8-CAND-05-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C9-CAND-07",
+    "problem_statement": "Non-Plus Shopify plans cap native B2B at 3 catalogs vs ~$2,300/mo Shopify Plus; legacy Wholesale Pricing Discount/Gorilla apps inject Liquid hacks or draft-order redirects causing checkout price mismatches and losing Sho",
+    "who_pays": "Non-Plus Shopify Brands running hybrid DTC+B2B wholesale (>3 tiers)",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C9-CAND-07-WP-001",
+      "EV-backfill_v3-V3-C9-CAND-07-WP-002",
+      "EV-backfill_v3-V3-C9-CAND-07-WP-003",
+      "EV-backfill_v3-V3-C9-CAND-07-WP-004",
+      "EV-backfill_v3-V3-C9-CAND-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C9-CAND-07-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C10-CAND-09",
+    "problem_statement": "Growing Shopify stores hit steep order cliffs on ShipperHQ ($75 -> $350 -> $600/mo) and Intuitive Shipping ($70 -> $150 -> $300+/mo), while custom rules break Google Merchant Center (GMC) shipping parity and risk ad disa",
+    "who_pays": "High-Volume Shopify Merchants (>500 orders/mo, CCS-enabled) & PPC/Plus Agencies",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C10-CAND-09-GH-003",
+      "EV-backfill_v3-V3-C10-CAND-09-WP-001",
+      "EV-backfill_v3-V3-C10-CAND-09-WP-002",
+      "EV-backfill_v3-V3-C10-CAND-09-WP-003",
+      "EV-backfill_v3-V3-C10-CAND-09-WP-004",
+      "EV-backfill_v3-V3-C10-CAND-09-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C10-CAND-09-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C11-CAND-11",
+    "problem_statement": "EU CRA Article 14 24h/72h ENISA SRP reporting went live Sept 11, 2026 (penalties up to €15M / 2.5% turnover). Free OSS scanners don't track shipped-release KEV drift; Aikido ($350-$1,050/mo) and FOSSA (~$1,500+/mo) price",
+    "who_pays": "EU-selling Software/IoT SMEs & Release/AppSec Engineers",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C11-CAND-11-GH-004",
+      "EV-backfill_v3-V3-C11-CAND-11-WP-001",
+      "EV-backfill_v3-V3-C11-CAND-11-WP-002",
+      "EV-backfill_v3-V3-C11-CAND-11-WP-003",
+      "EV-backfill_v3-V3-C11-CAND-11-WP-004",
+      "EV-backfill_v3-V3-C11-CAND-11-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C11-CAND-11-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C11-CAND-10",
+    "problem_statement": "Deviniti Issue Templates for Jira (3.6-3.9 stars, $162-$3,010/yr) creates child tasks/subtasks out of order and breaks silently on missing workflow post-functions. (BI/Power BI half was P0-killed due to Alpha Serve's 4.7",
+    "who_pays": "Jira Cloud Scrum Masters, PMO Leads & Admins",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C11-CAND-10-WP-001",
+      "EV-backfill_v3-V3-C11-CAND-10-WP-002",
+      "EV-backfill_v3-V3-C11-CAND-10-WP-003",
+      "EV-backfill_v3-V3-C11-CAND-10-WP-004",
+      "EV-backfill_v3-V3-C11-CAND-10-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C11-CAND-10-01"
+    ]
+  },
+  {
+    "cand_id": "V3-C13-CAND-09",
+    "problem_statement": "Jira Standard teams lack cross-project hierarchy & Gantt rollups without upgrading to Jira Premium (+$7-$10/seat/mo) or buying Structure by Tempo ($20.01/mo Advanced) with cryptic EXPR formulas that block non-technical P",
+    "who_pays": "VP Engineering, PMO Leads & Jira Admins on Jira Standard",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C13-CAND-09-WP-001",
+      "EV-backfill_v3-V3-C13-CAND-09-WP-002",
+      "EV-backfill_v3-V3-C13-CAND-09-WP-003",
+      "EV-backfill_v3-V3-C13-CAND-09-WP-004",
+      "EV-backfill_v3-V3-C13-CAND-09-WP-005"
+    ],
+    "claim_ids": [
+      "CL-backfill_v3-V3-C13-CAND-09-01"
+    ]
+  }
+]

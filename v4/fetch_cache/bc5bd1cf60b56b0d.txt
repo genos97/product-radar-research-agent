@@ -1,0 +1,205 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "actions",
+            "open",
+            "source"
+          ],
+          "value": "Keeping things simple there were lot of issues with existing remote desktop softwares - paid plans , lack of features , no <em>options</em> for virtual screens , slow and laggy , doesn't allow more than one connection at a time.<p>So I created a remote desktop of my own named FluxDesk that has all the features and is far better than existing remote desktop softwares in the market and is completely free and <em>open</em> <em>source</em> to use.<p>Don't forget to star the repo if you like FluxDesk !! thanks"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: FluxDesk – <em>Open</em>-<em>source</em> remote desktop that is fast and better"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://<em>github</em>.com/Fluxdeskk/FluxDesk"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_FinceptTerminal",
+        "story_51024123",
+        "show_hn"
+      ],
+      "children": [
+        51024152,
+        51049793
+      ],
+      "created_at": "2026-12-23T15:11:44Z",
+      "created_at_i": 1798038704,
+      "num_comments": 1,
+      "objectID": "51024123",
+      "points": 4,
+      "story_id": 51024123,
+      "story_text": "Keeping things simple there were lot of issues with existing remote desktop softwares - paid plans , lack of features , no options for virtual screens , slow and laggy , doesn&#x27;t allow more than one connection at a time.<p>So I created a remote desktop of my own named FluxDesk that has all the features and is far better than existing remote desktop softwares in the market and is completely free and open source to use.<p>Don&#x27;t forget to star the repo if you like FluxDesk !! thanks",
+      "title": "Show HN: FluxDesk – Open-source remote desktop that is fast and better",
+      "updated_at": "2026-12-25T14:33:31Z",
+      "url": "https://github.com/Fluxdeskk/FluxDesk"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "github",
+            "actions",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective <em>action</em> without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn't replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer's DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google/Microsoft SSO. The work email / ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator's browser and kept only e2ee sealed on the server), the group's e2ee key is sent from an existing member's browser sealed to the new member's key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group's closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn't linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is <em>open</em> <em>source</em> (AGPL-3.0) at <a href=\"https://github.com/collectivvsa/collectivvsa\" rel=\"nofollow\">https://<em>github</em>.com/collectivvsa/collectivvsa</a> (exceptions: the main visual theme's code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https://collectivvsa.com/tutorial\" rel=\"nofollow\">https://collectivvsa.com/tutorial</a> and log in to a demo initiative at <a href=\"https://collectivvsa.com/demo\" rel=\"nofollow\">https://collectivvsa.com/demo</a> (app's frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don't have spare funds for a professional pentest, at least not until I'm sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https://turbopentest.com/\" rel=\"nofollow\">https://turbopentest.com/</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto/security experts willing to poke holes in the code. \nThank you for reading! I'm ready to be grilled and happy to answer your questions!"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: CollectivvsA, an <em>open</em>-<em>source</em> E2EE tool for early workplace organizing"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://collectivvsa.com/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_bojanm07",
+        "story_50928922",
+        "show_hn"
+      ],
+      "children": [
+        50941149,
+        50957309
+      ],
+      "created_at": "2026-12-17T01:06:30Z",
+      "created_at_i": 1797469590,
+      "num_comments": 1,
+      "objectID": "50928922",
+      "points": 2,
+      "story_id": 50928922,
+      "story_text": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach to attempt to contribute a small part to a more equitable society, so over the past several months I have developed CollectivvsA.<p>The concept is simple: it is a space for employees with a confirmed company account to chat and test the waters for collective action without fear of being singled out. Joining a group starts with a flyer with the join code handed in person or displayed in common spaces. The target case is the very first stage when people may be reluctant to engage publicly, it doesn&#x27;t replace face-to-face conversations, and if there is enough interest in forming a union, the authorization card signing and NLRB filings happen outside the app.<p>Users prove once that they have an account at the employer. The method that leaves the least trace, alas not the smoothest experience, is sending an email from work to a personal email containing 4 random words (from a category) provided by the app. After uploading the received email (.eml) the app checks the employer&#x27;s DKIM signature and presence of the words. Alternatives are a code sent to the work email or Google&#x2F;Microsoft SSO. The work email &#x2F; ID is never kept, only its one-way HMAC fingerprint made with the per-group key is used for rejecting the same person creating multiple accounts. A group can also allow people to join with the invite code alone, without workplace confirmation, losing the one account per employee guarantee.<p>What users write is end-to-end encrypted in the browser with Web Crypto (ECDH P-256, HKDF, AES-256-GCM). After a new user proves they belong to the group (invite code plus 5 invite words created in the group creator&#x27;s browser and kept only e2ee sealed on the server), the group&#x27;s e2ee key is sent from an existing member&#x27;s browser sealed to the new member&#x27;s key. The user content is further encrypted on the server with a per-group key held in GCP Secret Manager.<p>Upon the group&#x27;s closure, either by the organizer or after 2 weeks of organizer team inactivity (so a dead initiative doesn&#x27;t linger), the data is erased and the keys are destroyed making the encrypted content unreadable even from stray copies. Not every data field is double-encrypted, some are encrypted only on the server side (we need to read &quot;Contact us&quot; messages so no e2ee layer) and some fields are not encrypted at all (post timestamps, etc.). The &quot;Data&quot; tab lists every stored field, its encryption (double, just server, none) and who can access it.<p>The app is free and the code is open source (AGPL-3.0) at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;collectivvsa&#x2F;collectivvsa</a> (exceptions: the main visual theme&#x27;s code is view-only, while theme images, tests and dev tools are excluded for now). A script in the repo downloads the theme images and rebuilds the web app. Each release lists the SHA-256 of every file the site serves, so anyone can compare what collectivvsa.com serves with the build from public code.<p>Without creating an account you can check the walkthrough at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;tutorial</a> and log in to a demo initiative at <a href=\"https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo\" rel=\"nofollow\">https:&#x2F;&#x2F;collectivvsa.com&#x2F;demo</a> (app&#x27;s frontend with pre-recorded server responses played back in the browser). To try the real thing without an email, create an initiative with the &quot;Invite code + in-person vouch&quot; option.<p>Right now I don&#x27;t have spare funds for a professional pentest, at least not until I&#x27;m sure people will actually use it. I did run a couple of automated pentest scans (<a href=\"https:&#x2F;&#x2F;turbopentest.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;turbopentest.com&#x2F;</a>) with smaller issues found and fixed. I would really appreciate any feedback from the HN community, with extra gratitude for crypto&#x2F;security experts willing to poke holes in the code. \nThank you for reading! I&#x27;m ready to be grilled and happy to answer your questions!",
+      "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+      "updated_at": "2026-12-18T21:14:33Z",
+      "url": "https://collectivvsa.com/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "github",
+            "actions",
+            "open",
+            "source"
+          ],
+          "value": "I’m Archit, and I created AgentJam (<a href=\"https://agentjam.com\">https://agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https://www.youtube.com/watch?v=tOZc3SI-F5w\" rel=\"nofollow\">https://www.youtube.com/watch?v=tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and <em>GitHub</em> to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.<p>2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam/mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.<p>3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam/factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they're resilient to agent crashes or failures.<p>4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam/research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam/video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.<p>5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.<p>6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local/remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam/video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.<p>7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve <em>open</em> <em>source</em>d (see <em>GitHub</em> link below), enabling agents you’re running locally to communicate with one another.<p>All the agents mentioned above and in the demo video are also <em>open</em> <em>source</em>, available at the same <em>GitHub</em> link at the bottom of this post.<p>There were two key goals I had in mind when building the system: reliability and security.<p>AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.<p>We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad <em>actors</em>:<p>1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.<p>2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.<p>3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.<p>You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.<p>You can sign up today at <a href=\"https://agentjam.com\">https://agentjam.com</a>, the site also has a built-in agent that can delegate tasks to any agent on the network.<p>You can also connect existing agents via MCP at mcp.agentjam.com/mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).<p>All platform hosted agents and our SDKs are <em>open</em> <em>source</em>, you can find them here: <a href=\"https://github.com/AgentJams/agentjam\" rel=\"nofollow\">https://<em>github</em>.com/AgentJams/agentjam</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_4architmehta",
+        "story_50891739",
+        "launch_hn"
+      ],
+      "children": [
+        50902194,
+        51023764,
+        50893414,
+        50974578,
+        50894467,
+        50894211,
+        50981728,
+        50949730,
+        50892168,
+        50897914,
+        50941612,
+        50896488,
+        50935662,
+        50909281,
+        50904164,
+        50893086,
+        50894515,
+        50902820,
+        50893529,
+        50900046,
+        50898337,
+        50898630,
+        50897842,
+        50906267,
+        50896555,
+        50900551,
+        50898931,
+        50917768,
+        50901992,
+        50899517,
+        50903660,
+        50903067,
+        50893456
+      ],
+      "created_at": "2026-12-14T15:50:47Z",
+      "created_at_i": 1797263447,
+      "num_comments": 52,
+      "objectID": "50891739",
+      "points": 84,
+      "story_id": 50891739,
+      "story_text": "I’m Archit, and I created AgentJam (<a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam&#x2F;factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.<p>2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam&#x2F;mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.<p>3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam&#x2F;factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they&#x27;re resilient to agent crashes or failures.<p>4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam&#x2F;research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam&#x2F;video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.<p>5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.<p>6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com&#x2F;mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local&#x2F;remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam&#x2F;video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.<p>7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another.<p>All the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post.<p>There were two key goals I had in mind when building the system: reliability and security.<p>AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.<p>We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:<p>1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.<p>2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.<p>3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.<p>You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.<p>You can sign up today at <a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>, the site also has a built-in agent that can delegate tasks to any agent on the network.<p>You can also connect existing agents via MCP at mcp.agentjam.com&#x2F;mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).<p>All platform hosted agents and our SDKs are open source, you can find them here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam</a>",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "updated_at": "2026-12-26T06:33:18Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 770,
+  "nbPages": 257,
+  "page": 0,
+  "params": "query=GitHub+Actions+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 45,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 29,
+      "total": 44
+    },
+    "total": 45
+  },
+  "query": "GitHub Actions open source",
+  "serverTimeMS": 47
+}

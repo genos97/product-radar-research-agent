@@ -1,0 +1,26 @@
+# Human Approvals Ledger (Product Radar v4)
+# Agents NEVER write to this file in production.
+# Only the human owner edits this file to approve locked file changes or candidate launches.
+#
+# Schema:
+# approvals:
+#   - id: "APR-001"
+#     date: "YYYY-MM-DD"
+#     type: "lock_change" | "candidate_build" | "experiment_budget"
+#     target: "config/objective.yaml"
+#     reason: "Why this change was approved"
+#     approved_by: "human"
+
+approvals:
+  - id: "APR-001"
+    date: "2026-12-26"
+    type: "experiment_budget"
+    target: "TEST-102-01"
+    reason: "Approve ₹2,500 paid_pilot validation kit"
+    approved_by: "human"
+  - id: "APR-002"
+    date: "2026-12-27"
+    type: "lock_change"
+    target: "tools/v5/money_verifier.py"
+    reason: "Fix Subscription plugin-feature false positive per v5_run_203 audit and user blanket approval"
+    approved_by: "human"

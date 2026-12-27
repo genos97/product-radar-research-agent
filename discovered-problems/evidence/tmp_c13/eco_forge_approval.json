@@ -1,0 +1,43 @@
+{
+  "query": "jira approval",
+  "count": 3,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira approval",
+      "target_product": "Page Approval for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/144/net.customware.confluence.plugin.pageapproval?tab=reviews",
+      "date": "2026-12-07",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "This plugin is extremely buggy and I do not recommend it. The support people I've dealt with have been helpful but it has taken up a lot of my time, and it has taken too long for the bug fixes to be released to production."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira approval",
+      "target_product": "Page Approval for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/144/net.customware.confluence.plugin.pageapproval?tab=reviews",
+      "date": "2025-12-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It's good, but what about Updates? No version for Confluence 10 and i can not Update Confluence :( 06.01.26 and still no update :("
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira approval",
+      "target_product": "Workflows for Confluence (Document Management & Approvals)",
+      "url": "https://marketplace.atlassian.com/apps/1222276/com.automation-consultants.accloud.workflows?tab=reviews",
+      "date": "2025-12-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The app is easy to configure and provides a comprehensive workflow configuration tool. However, for our purposes, creating neat documentation would require an additional metadata app or inelegant workarounds, as the in-app macros are not sufficiently customizable. Additionally, the UI can be..."
+    }
+  ]
+}

@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T05:23:04-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "26.12.1"
+        },
+        "id": {
+          "label": "14956751349"
+        },
+        "title": {
+          "label": "President"
+        },
+        "content": {
+          "label": "Price is too high, especially for functions that are AI operated.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T06:38:14-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.12.1"
+        },
+        "id": {
+          "label": "14953230570"
+        },
+        "title": {
+          "label": "Great for small business"
+        },
+        "content": {
+          "label": "I switch from another company because of cost and found QuickBooks works seamlessly with my existing tax preparation software.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T17:22:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.12.1"
+        },
+        "id": {
+          "label": "14947150782"
+        },
+        "title": {
+          "label": "Crashes and misses trips"
+        },
+        "content": {
+          "label": "I have used this for years and it just keeps getting worse with reading the wrong people I do t use. The AI has screwed it up. It stopped tracking trips and it is a bug that keeps crashing Ming up over and over. It will also take FOREVER to load now. Find another company I’m getting a refund",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T07:22:48-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14945335570"
+        },
+        "title": {
+          "label": "LC3 Payments"
+        },
+        "content": {
+          "label": "I really enjoyed the quick turnaround on payments that are made online Intuit Quickbooks for Bussiness is the best!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T11:36:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14942098650"
+        },
+        "title": {
+          "label": "Great"
+        },
+        "content": {
+          "label": "Great platform!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T12:06:35-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14938074707"
+        },
+        "title": {
+          "label": "iPhone Duo support"
+        },
+        "content": {
+          "label": "It doesn’t work at all, also they change things in the app to make you less efficient, you have to tap several menus to do a minimal task",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T09:40:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14937592838"
+        },
+        "title": {
+          "label": "Confusing"
+        },
+        "content": {
+          "label": "I started this as a very small business to do verifications on vehicles since then I’ve been asked to do this that and this and that and I can’t find where you want me to do this and that. I believe I’ve done everything I’m supposed to do, but it’s just to make sure that this person pays me for the work that I do.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T08:55:24-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14937434530"
+        },
+        "title": {
+          "label": "Glitchy and frustrating"
+        },
+        "content": {
+          "label": "This app is really kinda worthless. I use it for receipt snaps only and that is a disaster.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T13:58:36-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14934217646"
+        },
+        "title": {
+          "label": "It fits!"
+        },
+        "content": {
+          "label": "Perfect for one man shows like me! Also good for any sized business, by why on earth would you want THAT headache?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T12:38:42-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14933988269"
+        },
+        "title": {
+          "label": "Worst modern finance company there is"
+        },
+        "content": {
+          "label": "Their customer support is abysmal. They say it is open 7 days a week but that is a blatant lie, they hold checks from customers that have paid thousands month over month so the checks should clear immediately, and weeks will go but while they just sit with the check saying \"pending\" in your bank account and when you attempt to contact them for help, there are no humans in the company to help, they use an AI chat bot that is useless and doesn't even attempt to assist, says it will transfer you to an \"expert\" who can help and gives you their weekend hours (in my case today, 9am to 6pm EST, it is 3:30pm right now, and their system hung up on me and said call back during support hours, so the 40 minutes I waited for the \"expert\" they said would help me that's on the clock today was just a blatant lie. Worst FinTech company there is. be careful! Don't use them if there's any chance you need access to your funds in less than 2-4 weeks after deposit",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T07:43:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14932989487"
+        },
+        "title": {
+          "label": "Worst app ever"
+        },
+        "content": {
+          "label": "App never works. Over a year ! I have to use website . Worst company to deal with",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T09:16:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14929118007"
+        },
+        "title": {
+          "label": "QuickBooks and accounting software not a marketing company for Loans"
+        },
+        "content": {
+          "label": "I’ve loved QuickBooks for years, but the constant push for term loans is getting ridiculous. Every other click comes with a banner, pop-up, or loan offer, on top of the emails. I pay for this service and shouldn’t be harassed to take out loans I don’t want. I don’t need your money. Let me use the software I’m paying for in peace.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T00:43:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14927499083"
+        },
+        "title": {
+          "label": "666"
+        },
+        "content": {
+          "label": "Ok",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T21:06:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14927014059"
+        },
+        "title": {
+          "label": "Great Company"
+        },
+        "content": {
+          "label": "Highly recommended for any Businesses",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T19:52:06-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14926841414"
+        },
+        "title": {
+          "label": "It’s an ok app"
+        },
+        "content": {
+          "label": "So you pay a monthly subscription and 25% of your screen real estate is ads for their products. \n\nUgh. Frustrating \n\nPay and ads 😱",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T09:55:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14925192215"
+        },
+        "title": {
+          "label": "QuickBooks rocks"
+        },
+        "content": {
+          "label": "We have been a customer of QuickBooks since the early 90s. Version 1. You don’t have to be a CPA to use the program and CPAS love the reports you give them for end of year",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T08:23:56-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14924886042"
+        },
+        "title": {
+          "label": "Love all but passcode"
+        },
+        "content": {
+          "label": "Requiring your phone to now have a passcode has made it more difficult to access QuickBooks. I do not have a passcode and do not plan to put one on for various reasons.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T15:40:58-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14917926880"
+        },
+        "title": {
+          "label": "Much improved with updates."
+        },
+        "content": {
+          "label": "Thank you for making it easier to upload receipts to my account. That has made a huge difference in my workflow. I am looking forward to having more improvements on my time management in the future.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T14:28:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14917733386"
+        },
+        "title": {
+          "label": "Awesome"
+        },
+        "content": {
+          "label": "Best decision I made in a long time. So glad I joined",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T13:53:39-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14917637279"
+        },
+        "title": {
+          "label": "Love the mobile app"
+        },
+        "content": {
+          "label": "The mobile option is so awesome for recording receipts and getting work done on the go. Thanks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T06:19:52-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14912094136"
+        },
+        "title": {
+          "label": "Not working on iPhone Duo"
+        },
+        "content": {
+          "label": "The app isn’t loading on my iPhone Duo which is unfortunate. I also can’t login without my passkey now. I’m not sure why I can’t still opt to use a text code.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T06:28:49-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14908001765"
+        },
+        "title": {
+          "label": "Works as it should"
+        },
+        "content": {
+          "label": "I used to have problems with occasional crashes, and I would lose invoices that I had put a great deal of work into when the phone rang, but it seems that all of that has been corrected, and I haven’t had an issue in at least six months. Good job, guys!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T09:42:03-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14904539314"
+        },
+        "title": {
+          "label": "Works only with plan for $1680"
+        },
+        "content": {
+          "label": "This app doesn’t work with plan for $960\n😂",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T09:11:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14904433079"
+        },
+        "title": {
+          "label": "Omg"
+        },
+        "content": {
+          "label": "Love it",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T07:10:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14903993828"
+        },
+        "title": {
+          "label": "Qbo loses invoices randomly."
+        },
+        "content": {
+          "label": "Qbo lost invoices that were paid and emailed me a confirmation and when I asked tech support for help they said there were no records of the paid invoices. This software is garbage!\nAfter denying any king of a refund and ignoring me when I needed help now you want to “help me when I make a public bad review” again this company is garbage! By the way qbo is online so the lost invoice was not on an app I was on my desktop talking to a qbo professional who could not help me and when I wanted to cancel and get a refund I was denied and it’s qbo that lost my paid invoice.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T20:32:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14898130559"
+        },
+        "title": {
+          "label": "Absolutely Awful"
+        },
+        "content": {
+          "label": "You need two authentication methods. Except authentication methods crash the app. If you try 17-20 times, not exaggerating, you may successfully get logged in. You’ll reopen the app, it’ll confirm you just signed in, and make you do it again. The organization/user interface lags and is not congruent to the desktop version. The AI operates poorly. The cost is immense and never-ending. All of these issues have been ongoing for a year. They know there need to be more competitors before they HAVE to do better. It rates right up there with everyone’s favorite pdf app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T05:28:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14895429727"
+        },
+        "title": {
+          "label": "Worry-free accounting."
+        },
+        "content": {
+          "label": "Having my business run through QB has improved my productivity and given me more time to spend with my family.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T19:59:52-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14893967389"
+        },
+        "title": {
+          "label": "Works well enough i suppose"
+        },
+        "content": {
+          "label": "It is just slow and freezes up sometimes. As long as you restart it, it works most of the time.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T06:31:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14891522091"
+        },
+        "title": {
+          "label": "Harder to read after update, loss of features"
+        },
+        "content": {
+          "label": "The new P&L graph is much harder to read. Sales receipts no longer viable on sales page. Wish in could roll back to previous version\n\nNot all improvements are needed, please stop unnecessary changes",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T20:33:53-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14889874948"
+        },
+        "title": {
+          "label": "Subscription"
+        },
+        "content": {
+          "label": "Es ist überhaupt nicht schön, eine unglaubliche Steigerung für so kleine Unternehmen zu bekommen.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T11:25:10-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14888423109"
+        },
+        "title": {
+          "label": "Everything works 80%"
+        },
+        "content": {
+          "label": "Data doesn’t import easily into TurboTax, the button to access “QuickBooks checking” is constantly in a new spot, for the past two days bank Transfers have failed, the mileage tracker doesn’t consistently work, I suppose it’s worth the $30/month and I need to upgrade to something more professional and expensive",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T10:00:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14888157842"
+        },
+        "title": {
+          "label": "So much useless AI"
+        },
+        "content": {
+          "label": "Don’t expect to get invoices done quickly, but you will be advertised a bunch of useless tasks that are completely unnecessary and make you X out multiple windows before you get to your workflow",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T09:33:49-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14888073020"
+        },
+        "title": {
+          "label": "Accurate and on time"
+        },
+        "content": {
+          "label": "Service so far is great other than the fees from taking out of your invoice payment. It works for me. It helps me to maintain all my books efficiently. JS. MICHIGAN.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T06:50:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14887512092"
+        },
+        "title": {
+          "label": "Switching from another platform"
+        },
+        "content": {
+          "label": "Much easier to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T16:43:26-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14885338572"
+        },
+        "title": {
+          "label": "Unreliable"
+        },
+        "content": {
+          "label": "The app won’t even load on my duo.  Has been consistently unreliable and slow for years though.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T09:36:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14884109139"
+        },
+        "title": {
+          "label": "GOOD"
+        },
+        "content": {
+          "label": "THE BEST",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T08:15:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14883831334"
+        },
+        "title": {
+          "label": "QB"
+        },
+        "content": {
+          "label": "Lo mejor de lo mejor",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T08:31:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14875516662"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "This is better then any of the free apps that do the same thing I tried to be cheep and regret it glad I switched over",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T10:18:19-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14871655230"
+        },
+        "title": {
+          "label": "Quickbooks? More like slow books"
+        },
+        "content": {
+          "label": "Horrible they tried to charge my bank instead of depositing the funds after 2 weeks. Back and forth on phone no one wants to be accountable. What a joke.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T09:27:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14871486792"
+        },
+        "title": {
+          "label": "Payments"
+        },
+        "content": {
+          "label": "Trying to take credit card payments through Quickbooks is absolutely miserable. I’ve turned off the option and started using a different app for payments",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T07:47:56-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14871137728"
+        },
+        "title": {
+          "label": "Unreliable"
+        },
+        "content": {
+          "label": "Most of the time the app doesn’t open. Makes me want to leave QuickBooks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-03T14:35:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14868237335"
+        },
+        "title": {
+          "label": "More expensive, less useful"
+        },
+        "content": {
+          "label": "Every time the app updates it becomes more glitchy. 0 US based phone support, no agent I have spoken with demonstrated a mastery of the English Language, every call has ended in more frustration than I went in with.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-02T18:55:35-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14864646148"
+        },
+        "title": {
+          "label": "Never works"
+        },
+        "content": {
+          "label": "This app is incredibly slow. Fails to even open, just spins. When it works, it’s slow. Every page takes literally 30 seconds to load. Feels like dialup and doesn’t even matter if on WiFi or 5g.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-02T09:43:12-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14862979400"
+        },
+        "title": {
+          "label": "App issues"
+        },
+        "content": {
+          "label": "Using the app on my iPhone has several issues. Two big ones is many times it takes forever to load or just won't load at all, the other is they removed the box for PO numbers.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-02T05:46:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14862129753"
+        },
+        "title": {
+          "label": "Best Program"
+        },
+        "content": {
+          "label": "I love this app. I use it 100% mobile and it is the best thing ever",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T11:38:33-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14859174860"
+        },
+        "title": {
+          "label": "Terrible"
+        },
+        "content": {
+          "label": "For as big of a company as Quickbooks this is the worst app I have ever dealt with. I am a bookkeeper and have multiple clients. I have had this app for years and they never make any substantial improvements. Half the time I can’t even get the app to work on my phone despite doing all the troubleshooting. This needs to be top priority for a company like that to improve this app so it at least works every time! - that’s not even mentioning how not seamless it is. Please give this app some attention!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T11:09:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.2"
+        },
+        "id": {
+          "label": "14859084471"
+        },
+        "title": {
+          "label": "Makes running my business as easy as could be."
+        },
+        "content": {
+          "label": "We love it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T23:39:56-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "26.11.1"
+        },
+        "id": {
+          "label": "14856902308"
+        },
+        "title": {
+          "label": "Line of credit"
+        },
+        "content": {
+          "label": "They took my entire line for 2 missed payments after explaining there was a protein my credit. Ard processor aft over 4 years of on time payments",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T17:37:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.1"
+        },
+        "id": {
+          "label": "14855966486"
+        },
+        "title": {
+          "label": "Great useable"
+        },
+        "content": {
+          "label": "Really good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T14:50:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "26.11.1"
+        },
+        "id": {
+          "label": "14855477757"
+        },
+        "title": {
+          "label": "Easy"
+        },
+        "content": {
+          "label": "The app is very very easy to use. I’ve gotten so many compliments from many of my customers and they all love how professional these estimates and invoices look.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=584606479&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:27:08-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=us&id=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/id=584606479/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=584606479/sortby=mostrecent/xml?urlDesc=/customerreviews/id=584606479/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=584606479/sortby=mostrecent/xml?urlDesc=/customerreviews/id=584606479/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=584606479/sortby=mostrecent/xml?urlDesc=/customerreviews/id=584606479/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=2/id=584606479/sortby=mostrecent/xml?urlDesc=/customerreviews/id=584606479/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/id=584606479/sortBy=mostRecent/json"
+    }
+  }
+}

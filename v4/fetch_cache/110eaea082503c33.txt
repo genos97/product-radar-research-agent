@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=shopify+OR+invoice+OR+webhook&tags=story&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 124,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 124,
+      "total": 124
+    },
+    "total": 124
+  },
+  "query": "shopify OR invoice OR webhook",
+  "serverTimeMS": 125
+}

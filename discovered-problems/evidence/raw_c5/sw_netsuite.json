@@ -1,0 +1,79 @@
+{
+  "topic": "netsuite",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2026-11-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50511746",
+      "snippet": "I am working on Bloomberry, an alternative to technographic data tools like Builtwith. It focuses more on finding companies that use a specific enterprise tech product like Workday and Netsuite rather than Javascript frameworks or frontend tech. https:&#x2F;&#x2F;bloomberry.com"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2026-09-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49844584",
+      "snippet": "The agentic part is just marketing. What companies really want is a better alternative to SAP or NetSuite"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2026-07-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48885447",
+      "snippet": "I am building Bloomberry ( https:&#x2F;&#x2F;bloomberry.com ), an alternative to tools like BuiltWith&#x2F;Wappalyzer to provide sales signals when companies subscribe or churn from over 1600 B2B tech products. Think backend&#x2F;backoffice tools like Hubspot CRM, or Netsuite, or Microsoft 365, rath"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2026-03-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47589254",
+      "snippet": "NetSuite There are alternatives, but NetSuite is the gold standard unless you want to fork over for SAP."
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite would pay for",
+      "date": "2026-03-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47594257",
+      "snippet": "What larger procurement teams are saying is \"we would rather pay Accenture+Anthropic $50M for 2 years and if they fail, sign a $75M contract with Epic in 3 years instead of spending $150M for 5 years\". Even at the lower ends of the funnel, companies are now extracting significant discounts from mark"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2025-07-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=44657452",
+      "snippet": "As remote work, digital businesses, and AI tools become the norm, traditional ERP and CRM systems are starting to feel outdated. Barawave is a modern alternative\u2014an AI-powered cloud platform that combines ERP + CRM + automation into one unified dashboard. Key features: AI-driven workflows and task a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2025-07-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=44554484",
+      "snippet": "We run a mid-sized operation (~40 people) and used NetSuite for about 2 years before switching to Barawave, an AI-powered ERP built for modern businesses. We were frustrated by how slow, clunky, and expensive NetSuite became as we grew \u2014 and how hard it was to adapt the system to our workflows witho"
+    },
+    {
+      "source": "hacker_news",
+      "query": "netsuite alternative to",
+      "date": "2025-05-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43978926",
+      "snippet": "As businesses seek more agile and user-friendly ERP solutions, Barawave emerges as a compelling alternative to traditional systems like Oracle NetSuite. While NetSuite offers comprehensive features suitable for large enterprises, Barawave focuses on simplicity, affordability, and rapid deployment, m"
+    }
+  ]
+}

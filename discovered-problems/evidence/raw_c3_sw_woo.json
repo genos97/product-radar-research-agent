@@ -1,0 +1,178 @@
+{
+  "topic": "woocommerce",
+  "count": 19,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2016-09-08",
+      "engagement": 146,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39401393/how-to-get-woocommerce-order-details",
+      "snippet": "How to get WooCommerce order details"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2012-11-14",
+      "engagement": 105,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/13374883/get-custom-product-attributes-in-woocommerce",
+      "snippet": "Get custom product attributes in Woocommerce"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2016-05-01",
+      "engagement": 83,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/36965352/woocommerce-finding-the-products-in-database",
+      "snippet": "WooCommerce: Finding the products in database"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2014-01-09",
+      "engagement": 82,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/21009516/get-woocommerce-product-categories-from-wordpress",
+      "snippet": "Get WooCommerce product categories from WordPress"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2015-02-18",
+      "engagement": 75,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/28576667/get-cart-item-name-quantity-all-details-woocommerce",
+      "snippet": "Get cart item name, quantity all details woocommerce"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2014-01-09",
+      "engagement": 69,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/21028830/woocommerce-get-products",
+      "snippet": "Woocommerce get products"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2016-09-02",
+      "engagement": 65,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39287308/woocommerce-remove-downloads-from-menu-in-my-account-page",
+      "snippet": "WooCommerce - Remove downloads from menu in my account page"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2014-12-09",
+      "engagement": 64,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/27385920/woocommerce-get-current-product-id",
+      "snippet": "Woocommerce, get current product id"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2014-04-03",
+      "engagement": 64,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/22843504/how-can-i-get-customer-details-from-an-order-in-woocommerce",
+      "snippet": "How can I get customer details from an order in WooCommerce?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2013-03-08",
+      "engagement": 63,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15303031/woocommerce-get-category-for-product-page",
+      "snippet": "WooCommerce - get category for product page"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2012-09-24",
+      "engagement": 61,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/12561611/woocommerce-return-product-object-by-id",
+      "snippet": "WooCommerce return product object by id"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2015-09-29",
+      "engagement": 60,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32837968/how-to-get-featured-image-of-a-product-in-woocommerce",
+      "snippet": "How to get featured image of a product in woocommerce"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2015-05-11",
+      "engagement": 59,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/30165014/how-to-display-woocommerce-product-price-by-id-number-on-a-custom-page",
+      "snippet": "How to display Woocommerce product price by ID number on a custom page?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2014-07-08",
+      "engagement": 51,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/24639288/woocommerce-products-showing-out-of-stock-message-when-not-actually-out-of-sto",
+      "snippet": "WooCommerce products showing \u201cOut of stock\u201d message when not actually out of stock"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce",
+      "date": "2013-08-21",
+      "engagement": 51,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/18365551/woocommerce-get-woocommerce-currency-symbol",
+      "snippet": "woocommerce get_woocommerce_currency_symbol()"
+    },
+    {
+      "source": "hacker_news",
+      "query": "woocommerce alternative to",
+      "date": "2026-09-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49858380",
+      "snippet": "WooCommerce. Unless you want and can go with Shopify and go all in on their platform, WooCommerce is what you need to host an online store on hosting of your own choosing. Alternatives seem to lack the numbers to tackle issues when something goes wrong without too much downtime. (WooCommerce being a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "woocommerce alternative to",
+      "date": "2026-08-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49202448",
+      "snippet": "You still have to apply and this still makes ChatGPT the gate keeper for which shops and platforms they want to support. As far as I know, the open-source alternatives like Medusa and Woocommerce are not on ChatGPT. Do you read the things you post? https:&#x2F;&#x2F;chatgpt.com&#x2F;merchants&#x2F; "
+    },
+    {
+      "source": "hacker_news",
+      "query": "woocommerce alternative to",
+      "date": "2026-08-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49197994",
+      "snippet": "I hope buyers understand that ChatGPT isn\u2019t recommending the best products or the best sellers, they are in a paid partnership with Shopify and will show products from their stores above others. Some of the best e-commerce brands I know have a custom platform or use WooCommerce. That\u2019s why I\u2019m build"
+    },
+    {
+      "source": "hacker_news",
+      "query": "woocommerce would pay for",
+      "date": "2025-12-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46424499",
+      "snippet": "I really doesn't. I just ditched my wordpress&#x2F;woocommerce webshop for a custom one that I made in 3 days with Claude, in C# blazor. It is better in every single way than my old webshop, and I have control over every aspect of it. It's totally production ready. The code is as good or even better"
+    }
+  ]
+}

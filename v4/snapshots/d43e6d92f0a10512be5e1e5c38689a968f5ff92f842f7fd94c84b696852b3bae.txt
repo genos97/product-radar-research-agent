@@ -1,0 +1,168 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "mozilla",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN!<p>this was originally a specific question, but because I am totally naïve to the entire subject personally, what do you consider as being the boundaries of engagement with <em>open</em> <em>source</em> development as a corporate sponsor of GPL licensed features and even discreet tools and applications?<p>The original question is from a attorney who is fed up with the difficulties with printing from iPhone and so thoroughly annoyed I've been told to come back with a price on this problems head. Well, the request was unusually emotionally made, by a client unknown for emotion and definitely known for following through, plus the business logic exists for this for sure.<p>So can a real small, but dedicated and I'll wager socially beneficial attorneys firm of 5 lawyers, succeed in financing successful pieces of <em>open</em> <em>source</em> software?<p>I've so much to add about this client I've known for 30 years, which I think will help understand the particular motivations, sincerity and needs of this client, however the <em>general</em> case is interesting to me increasingly, after a morning thinking about it. Are there any good case studies available? Could it be helped by a kind of agency assistance, such as the framework for rewards and delivery that a really good attorney can provide? I was daydreaming I'd find a clearing house where talented programmers are offering the prices for professional completion of their existing interests which are only not justified by reason of inability to support or release to quality that reflects their true abilities, and so on. My client is of a generation to automatically have been skeptical, assuming that the burden of compliance with regulations and standards and statutory testing is a burden on software developers. I didn't play that down too much, thinking how good a test budget would be to have - I mention this because couldn't a more organised exchange for bounties and code be at a advantage to automatically allocate budgets for such sensible purposes? I expect I am simply naïve and don't see why this shouldn't work in the event the right initiative is started. I can't stop thinking that eg a talented games developer could offer to write a popularly desired code on the condition of meeting the bounty necessary for fulfilment of a serious concern or any unresolved ancient <em>Mozilla</em> bug..."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: How far can OSS development bounties go?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Cullinet",
+        "story_27961630",
+        "ask_hn"
+      ],
+      "created_at": "2021-07-26T16:41:40Z",
+      "created_at_i": 1627317700,
+      "num_comments": 0,
+      "objectID": "27961630",
+      "points": 1,
+      "story_id": 27961630,
+      "story_text": "Hi HN!<p>this was originally a specific question, but because I am totally naïve to the entire subject personally, what do you consider as being the boundaries of engagement with open source development as a corporate sponsor of GPL licensed features and even discreet tools and applications?<p>The original question is from a attorney who is fed up with the difficulties with printing from iPhone and so thoroughly annoyed I&#x27;ve been told to come back with a price on this problems head. Well, the request was unusually emotionally made, by a client unknown for emotion and definitely known for following through, plus the business logic exists for this for sure.<p>So can a real small, but dedicated and I&#x27;ll wager socially beneficial attorneys firm of 5 lawyers, succeed in financing successful pieces of open source software?<p>I&#x27;ve so much to add about this client I&#x27;ve known for 30 years, which I think will help understand the particular motivations, sincerity and needs of this client, however the general case is interesting to me increasingly, after a morning thinking about it. Are there any good case studies available? Could it be helped by a kind of agency assistance, such as the framework for rewards and delivery that a really good attorney can provide? I was daydreaming I&#x27;d find a clearing house where talented programmers are offering the prices for professional completion of their existing interests which are only not justified by reason of inability to support or release to quality that reflects their true abilities, and so on. My client is of a generation to automatically have been skeptical, assuming that the burden of compliance with regulations and standards and statutory testing is a burden on software developers. I didn&#x27;t play that down too much, thinking how good a test budget would be to have - I mention this because couldn&#x27;t a more organised exchange for bounties and code be at a advantage to automatically allocate budgets for such sensible purposes? I expect I am simply naïve and don&#x27;t see why this shouldn&#x27;t work in the event the right initiative is started. I can&#x27;t stop thinking that eg a talented games developer could offer to write a popularly desired code on the condition of meeting the bounty necessary for fulfilment of a serious concern or any unresolved ancient Mozilla bug...",
+      "title": "Ask HN: How far can OSS development bounties go?",
+      "updated_at": "2024-09-20T09:05:47Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "mozilla",
+            "open",
+            "source"
+          ],
+          "value": "What are some good <em>open</em> <em>source</em> projects for beginners here in early 2018?\nIdeally I'd love pointers to projects that have a culture of nurturing new programmers - people who have had a couple quarters/semesters of programming at the college level, but are otherwise just getting started.<p>(I saw https://news.ycombinator.com/item?id=9305398 - the <em>general</em> advice in it is great; I was hoping to get an updated list for here in February 2018.)(Personally, I'd love to find smaller projects - it seems like a bunch of the projects listed in the earlier post are big things, such as <em>Mozilla</em>, Mercurial, Ruby)<p>(Side-question: I <i>think</i> this is a reasonable 'AskHN' topic, but if it's not I'd be happy to revise it and/or take it down)."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Ask HN: Good <em>open</em> <em>source</em> projects for beginners? (early 2018)"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_MikeTheGreat",
+        "story_16498744",
+        "ask_hn"
+      ],
+      "children": [
+        16498994,
+        16498988,
+        16500049,
+        16498955,
+        16507681
+      ],
+      "created_at": "2018-03-02T03:26:59Z",
+      "created_at_i": 1519961219,
+      "num_comments": 5,
+      "objectID": "16498744",
+      "points": 6,
+      "story_id": 16498744,
+      "story_text": "What are some good open source projects for beginners here in early 2018?\nIdeally I&#x27;d love pointers to projects that have a culture of nurturing new programmers - people who have had a couple quarters&#x2F;semesters of programming at the college level, but are otherwise just getting started.<p>(I saw https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=9305398 - the general advice in it is great; I was hoping to get an updated list for here in February 2018.)(Personally, I&#x27;d love to find smaller projects - it seems like a bunch of the projects listed in the earlier post are big things, such as Mozilla, Mercurial, Ruby)<p>(Side-question: I <i>think</i> this is a reasonable &#x27;AskHN&#x27; topic, but if it&#x27;s not I&#x27;d be happy to revise it and&#x2F;or take it down).",
+      "title": "Ask HN: Good open source projects for beginners? (early 2018)",
+      "updated_at": "2024-09-20T02:09:17Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "mozilla",
+            "open",
+            "source"
+          ],
+          "value": "This morning I woke up - feeling good for some reason which then I remembered: I had installed Firefox 57 on Ubuntu and Android and experienced the new speed. It may seem a small update in some small <em>open</em> <em>source</em> software but it results in an improvement in the lives of hundreds of millions of people in 1 day.<p>So thanks <em>Mozilla</em>, Firefox and <em>open</em> <em>source</em> software in <em>general</em>."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "mozilla"
+          ],
+          "value": "Thanks <em>Mozilla</em> Firefox"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_diminish",
+        "story_15720474",
+        "ask_hn"
+      ],
+      "children": [
+        15724779,
+        15732953,
+        15722086,
+        15724093,
+        15732108,
+        15721459,
+        15721456,
+        15720606
+      ],
+      "created_at": "2017-11-17T09:26:13Z",
+      "created_at_i": 1510910773,
+      "num_comments": 8,
+      "objectID": "15720474",
+      "points": 40,
+      "story_id": 15720474,
+      "story_text": "This morning I woke up - feeling good for some reason which then I remembered: I had installed Firefox 57 on Ubuntu and Android and experienced the new speed. It may seem a small update in some small open source software but it results in an improvement in the lives of hundreds of millions of people in 1 day.<p>So thanks Mozilla, Firefox and open source software in general.",
+      "title": "Thanks Mozilla Firefox",
+      "updated_at": "2024-09-20T01:37:39Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 4,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=General+Mozilla+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 73,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 18
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 50,
+      "scanning": 19,
+      "total": 70
+    },
+    "total": 73
+  },
+  "query": "General Mozilla open source",
+  "serverTimeMS": 74
+}

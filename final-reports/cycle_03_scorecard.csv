@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C3-CAND-01,Jira QA-Seat-Only Test Management + Playwright/JUnit Sync,INVESTIGATE FURTHER (Pre-Code Validation Required),84.3,Medium-High,9,8,9,7,9,9,8,8,9,8,"$360,000-$720,000","Paddle / Polar.sh ($49-$129/mo)"
+C3-CAND-03,Jira Active-Tracker-Only Timesheets & Clean CapEx/OpEx Export,INVESTIGATE FURTHER (Pre-Code Validation Required),74.3,Medium-High,8,6,7,6,8,9,7,9,9,8,"$333,000-$660,000","Paddle ($49-$129/mo)"
+C3-CAND-07,WooCommerce Stripe Checkout-Lock & Webhook/Dispute Layer,INVESTIGATE FURTHER (Pre-Code Validation Required),71.2,Medium,8,7,6,7,8,7,6,8,7,8,"$351,000-$702,000","Paddle / Dodo Payments ($29-$79/mo)"
+C3-CAND-08,Offloaded WooCommerce Ad/Feed/Tax Sync SaaS,REJECT (P0),49.1,High,5,4,4,4,6,5,6,7,5,6,"$0","N/A (Killed P0)"

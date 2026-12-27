@@ -1,0 +1,79 @@
+{
+  "topic": "Zendesk",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Zendesk",
+      "date": "2011-04-01",
+      "engagement": 63,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/5511589/securing-an-api-ssl-http-basic-authentication-vs-signature",
+      "snippet": "Securing an API: SSL & HTTP Basic Authentication vs Signature"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Zendesk",
+      "date": "2011-01-16",
+      "engagement": 59,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/4708369/injecting-variable-values-into-javascript-and-haml-in-ror",
+      "snippet": "Injecting variable values into javascript and HAML in RoR"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Zendesk",
+      "date": "2014-04-27",
+      "engagement": 35,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/23329991/how-can-you-make-an-iframe-have-pointer-events-none-but-not-on-a-div-inside-th",
+      "snippet": "How can you make an iframe have pointer-events: none; but not on a div inside that?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Zendesk",
+      "date": "2011-03-15",
+      "engagement": 26,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/5315513/rails-choosing-captcha-plugin",
+      "snippet": "rails - Choosing captcha plugin"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Zendesk alternative to",
+      "date": "2026-09-04",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=49559724",
+      "snippet": "We are planning to move our software from closed to open source, and we are looking on how we can market this product to reach our target market. Btw: Its an alternative to Zendesk, Jira, and linear."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Zendesk alternative to",
+      "date": "2026-09-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49561719",
+      "snippet": "The three products you named each had a sharp, different target. Zendesk for support teams, Jira for engineering orgs, Linear for startup product teams. What's missing from your post is who your target is. Who is the real target of the thing you're building? Not \"we want to be an alternative to thes"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Zendesk alternative to",
+      "date": "2026-06-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48384684",
+      "snippet": "Translation with DeepL: There was turmoil not only behind the scenes but also in the public eye at the Bavarian State Government when Digital Minister Fabian Mehring (Free Voters) clashed with his cabinet colleague, Finance Minister Albert F\u00fcracker (CSU), earlier this year. The latter wanted to conc"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Zendesk alternative to",
+      "date": "2026-05-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48023759",
+      "snippet": "Just want to call out a couple of nuances in our methodology. In general, we tried our best to do apples-to-apples comparisons where we could, and gave ourselves a discount where we couldn\u2019t. Unsurprisingly, it\u2019s a challenge to find MCPs for various vendors (which is another reason we are trying to "
+    }
+  ]
+}

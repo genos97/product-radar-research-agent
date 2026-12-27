@@ -1,0 +1,52 @@
+{
+  "topic": "amazon fba",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "amazon fba price increase",
+      "date": "2026-10-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50091719",
+      "snippet": "I own a dozen brands that sell primarily on Amazon, and I have to say that this whole issue seems quite overstated, especially with regard to its impact on consumers. I don't get the impression that the person writing this actually sells things on Amazon, which seems to be par for the course with th"
+    },
+    {
+      "source": "hacker_news",
+      "query": "amazon fba too expensive",
+      "date": "2026-05-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48320775",
+      "snippet": "I'm very much pro EU, and I don't want to deviate from the OP's excellent original article too much, but here are few Belgium specific examples. Not too many of them hold for all EU member states, but those would still make for significant hurdles: - You need to formally set up as a company. Where a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "amazon fba price increase",
+      "date": "2026-04-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47620240",
+      "snippet": "Amazon third party seller (low 8s) here: last time this happened was during COVID and it ended up being a permanent FBA shipping price increase. Practically speaking shipping accounts for 10-20% of the sale price, so realistically it's the seller who will absorb it and maybe pass on costs to the buy"
+    },
+    {
+      "source": "hacker_news",
+      "query": "amazon fba would pay for",
+      "date": "2026-02-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47146783",
+      "snippet": "I can say how this worked for books. Used to be Amazon didn't enforce their pricing policy. So a bookseller could price their book's list price lower on a different site than on amazon. Amazon would discount to match, but pay the bookseller based on the list price. It was effectively a way to get an"
+    },
+    {
+      "source": "hacker_news",
+      "query": "amazon fba price increase",
+      "date": "2025-09-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=45109951",
+      "snippet": "Or increased prices outside of Amazon. If you sold a shirt from your own website with 10% in selling costs and also sold on FBA where Amazon takes ~30%, do you lower prices on Amazon to match the price on your site(not allowed) or do raise prices on your own store? Factor in your gross margins that "
+    }
+  ]
+}

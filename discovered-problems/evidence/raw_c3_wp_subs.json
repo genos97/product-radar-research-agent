@@ -1,0 +1,172 @@
+{
+  "query": "subscriptions",
+  "count": 15,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Paid Membership Subscriptions \u2013 Effortless Memberships, Recurring Payments & Content Restriction (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/nonsense-plugin/",
+      "date": "Tue, 11 Aug 2026",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Paid Membership Subscriptions - Effortless Memberships, Recurring Payments & Content Restriction] Nonsense Plugin (1 star): Replies: 4 Rating: 1 star This is an awful plugin with too many rabbit holes to descend into. And\u2026 they will sneakily take 2% of your proceeds when using Stripe (which was imp"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Subscriptions for WooCommerce (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/lopnak/",
+      "date": "Mon, 16 Nov 2026",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Subscriptions for WooCommerce] Lopnak (1 star): Replies: 1 Rating: 1 star Lemondod a megrendel\u00e9st, \u0151k letagadj\u00e1k \u00e9s ugyan\u00fagy leh\u00fazz\u00e1k a p\u00e9nzt. Nagyon szem\u00e9t egy dolog\u2026 Hi\u00e1ba levelez\u00fcnk vel\u00fck, feket\u00e9n-feh\u00e9ren l\u00e1tszik, hogy lemondtam a rendel\u00e9st, erre nem adj\u00e1k vissza a p\u00e9nzt. \u00d3va intek mindenkit\u2026"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Easy Digital Downloads \u2013 eCommerce Payments and Subscriptions made easy (30,000+ installs)",
+      "url": "https://wordpress.org/support/topic/yikes-9/",
+      "date": "Sat, 03 Oct 2026",
+      "installs_or_engagement": "30,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Easy Digital Downloads \u2013 eCommerce Payments and Subscriptions made easy] yikes (1 star): Replies: 0 Rating: 1 star A 3% PayPal fee? Yikes."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Easy Digital Downloads \u2013 eCommerce Payments and Subscriptions made easy (30,000+ installs)",
+      "url": "https://wordpress.org/support/topic/free-plugin-until-it-wasnt/",
+      "date": "Tue, 04 Aug 2026",
+      "installs_or_engagement": "30,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Easy Digital Downloads \u2013 eCommerce Payments and Subscriptions made easy] Free plugin, until it wasn\u2019t (1 star): Replies: 0 Rating: 1 star I built my entire storefront around Easy Digital Downloads specifically because it offered free PayPal integration for digital products. That was the whole reaso"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "WooCommerce (7,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/frustrating-38/",
+      "date": "Sat, 28 Nov 2026",
+      "installs_or_engagement": "7,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce] Frustrating (2 stars): Replies: 3 Rating: 2 stars I\u2019ve been trying to update products in my store for 4 days. The site has been \u201cupdating\u201d changes from 4 days ago for the entire 4 days, AND IS STILL \u201cUPDATING\u201d. The site also can\u2019t seem to SAVE any changes without reverting to the origi"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/bad-tool-2/",
+      "date": "Mon, 14 Dec 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Bad tool (1 star): Replies: 1 Rating: 1 star bad user experience"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/google-site-kit-22/",
+      "date": "Sun, 13 Dec 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Google Site Kit (1 star): Replies: 7 Rating: 1 star The following review concerns Google Site Kit and is based on my personal experience. I use WordPress exclusively\u2014always the latest, fully updated version\u2014and I observed an increase i"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/dont-work-418/",
+      "date": "Sat, 12 Dec 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Don\u2019t work (1 star): Replies: 1 Rating: 1 star Cant\u2019 get it to connect to Google"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/always-trouble-2/",
+      "date": "Tue, 24 Nov 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Always trouble (1 star): Replies: 1 Rating: 1 star The code in this plugin often messes with layouts that only disabling it will fix. Pretty useless with 90% of the themes IMO."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/meh-fix-dashboard-widgets/",
+      "date": "Fri, 13 Nov 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Meh. Fix Dashboard widgets (2 stars): Replies: 4 Rating: 2 stars definitely makes things easy to set up, but the widgets in the dashboard are terrible, and most of the time don\u2019t load on the initial rendering, sometimes never. Example:"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/issues-right-from-the-start/",
+      "date": "Wed, 04 Nov 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Issues right from the start (1 star): Replies: 2 Rating: 1 star Upon install the plug-in offers to set up a container in GTM, although I had multiple ready to go already, but ok. Then after setting a new one up, gives an error requesti"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/loads-50-of-the-time/",
+      "date": "Mon, 02 Nov 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] loads 50% of the time (3 stars): Replies: 2 Rating: 3 stars im on a shared hodting and the stats load maybe half the the time\u2026 i need to retry multiple times each block to see results\u2026"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Site Kit by Google \u2013 Analytics, Search Console, AdSense, Speed (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/too-bad-it-isnt-reliable/",
+      "date": "Mon, 05 Oct 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Site Kit by Google - Analytics, Search Console, AdSense, Speed] Too bad it isn\u2019t reliable (3 stars): Replies: 2 Rating: 3 stars When it works, Site Kit provides useful information. Unfortunately, half the time Site Kit doesn\u2019t work."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Jetpack \u2013 AI Agents & MCP, Security, Backup & Analytics (3,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/dont-update-of-latest-version-16-5-3/",
+      "date": "Wed, 23 Dec 2026",
+      "installs_or_engagement": "3,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jetpack - AI Agents & MCP, Security, Backup & Analytics] Don\u2019t Update Of latest Version: 16.5.3 (3 stars): Replies: 1 Rating: 3 stars I updated the plugin, but my website started showing a critical error. So, I deleted the updated plugin and reinstalled the older version. Now the website is working"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "subscriptions",
+      "target_product": "Jetpack \u2013 AI Agents & MCP, Security, Backup & Analytics (3,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/useless-bloat-avoid/",
+      "date": "Mon, 09 Nov 2026",
+      "installs_or_engagement": "3,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jetpack - AI Agents & MCP, Security, Backup & Analytics] Useless bloat. Avoid. (1 star): Replies: 1 Rating: 1 star Has become utterly useless, bloated and complex over time."
+    }
+  ]
+}

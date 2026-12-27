@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C6-CAND-01,Vimeo Studio Refugee Flat-Rate B2B Video Hosting,INVESTIGATE FURTHER (Pre-Code Validation Required),73.6,High,9,8,8,4,8,8,6,6,7,8,"$220,500-$441,000","Paddle / Polar.sh ($29-$79/mo)"
+C6-CAND-08,Jira Forge Timesheet & Clean Export,REJECT (P0),63.8,High,6,6,7,4.5,6,8,8,8,7,4,"$0","N/A (Killed P0)"
+C6-CAND-06,Flat-Rate BYO-Stripe Agency Time-Tracking & Invoicing,REJECT (P0),61.1,Medium-High,7,6,5,4,6,9,6,7,6,6,"$0","N/A (Killed P0)"
+C6-CAND-05,Lightweight Gutenberg Quiz/Survey Plugin,REJECT (P0),46.5,High,3,6,3,3,5,5,8,7,5,5,"$0","N/A (Killed P0)"

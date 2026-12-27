@@ -1,0 +1,16 @@
+{
+  "topic": "Atlassian Guard",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Atlassian Guard",
+      "date": "2020-10-17",
+      "engagement": 0,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/64406736/is-it-possible-to-send-a-file-object-in-a-request-from-base64-string-without-nee",
+      "snippet": "Is it possible to send a file object in a request from base64 string without needing to writing it to a file and then read from it?"
+    }
+  ]
+}

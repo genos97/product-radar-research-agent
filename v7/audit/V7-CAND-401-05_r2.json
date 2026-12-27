@@ -1,0 +1,13 @@
+{
+  "cand_id": "V7-CAND-401-05",
+  "rev": 2,
+  "checked_evidence": 40,
+  "quote_in_snapshot_rate": 1.0,
+  "canonical_url_ok": true,
+  "confirmed_money_count": 8,
+  "commercial_money_count": 8,
+  "cluster_purity": 1.0,
+  "unverified_claims": [],
+  "failed_evidence": [],
+  "verdict": "pass"
+}

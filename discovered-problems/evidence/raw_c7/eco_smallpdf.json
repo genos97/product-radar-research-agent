@@ -1,0 +1,62 @@
+{
+  "query": "smallpdf",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "google_play_reviews",
+      "query": "smallpdf",
+      "target_product": "Smallpdf: Scanner & PDF Editor (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.smallpdf.app.android",
+      "date": "2026-12-21",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "when I save the edited pdf to my device, it just duplicates the original file and doesn't keep any of my changes. disappointing."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "smallpdf",
+      "target_product": "Smallpdf: Scanner & PDF Editor (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.smallpdf.app.android",
+      "date": "2026-12-08",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Its just like a CONDOM good for one time use. if want to use twice you have to pay"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "smallpdf",
+      "target_product": "Smallpdf: Scanner & PDF Editor (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.smallpdf.app.android",
+      "date": "2026-12-02",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "This is the worst app. The refund amount has still not been credited to my account. There are too many advertising videos, and the results page also takes a very long time to load. The overall app performance and user experience are very poor. Please fix these issues as soon as possible."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "smallpdf",
+      "target_product": "Acrobat Reader: PDF Converter (500,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+      "date": "2026-12-25",
+      "installs_or_engagement": "500,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Have to pay for any feature you would use"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "smallpdf",
+      "target_product": "Acrobat Reader: PDF Converter (500,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.adobe.reader",
+      "date": "2026-12-25",
+      "installs_or_engagement": "500,000,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "makes older established tasks confusing and hides the straight forward method such as printing your file/document!! darn right-brain intuitive mucker making changes when no change was needed!!"
+    }
+  ]
+}

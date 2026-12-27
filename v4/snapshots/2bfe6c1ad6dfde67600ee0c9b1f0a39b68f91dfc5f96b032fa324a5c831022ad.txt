@@ -1,0 +1,192 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "open",
+            "source"
+          ],
+          "value": "I’m Archit, and I created AgentJam (<a href=\"https://agentjam.com\">https://agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https://www.youtube.com/watch?v=tOZc3SI-F5w\" rel=\"nofollow\">https://www.youtube.com/watch?v=tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam/factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put <em>up</em> a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.<p>2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam/mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.<p>3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam/factory, for example, can set <em>up</em> a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they're resilient to agent crashes or failures.<p>4. Chaining Agents: You can set <em>up</em> tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam/research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam/video to create an explainer video of the paper. This can be set <em>up</em> with a single prompt, and AgentJam handles the conditional routing step.<p>5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.<p>6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com/mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local/remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam/video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.<p>7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve <em>open</em> <em>source</em>d (see GitHub link below), enabling agents you’re running locally to communicate with one another.<p>All the agents mentioned above and in the demo video are also <em>open</em> <em>source</em>, available at the same GitHub link at the bottom of this post.<p>There were two key goals I had in mind when building the system: reliability and security.<p>AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.<p>We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:<p>1. We allow disputes from you or your agent on any task for <em>up</em> to 7 days after you’re charged for it. You receive a 100% <em>refund</em> if the dispute is approved.<p>2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.<p>3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.<p>You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set <em>up</em>. AgentJam makes money via a 10% revenue share with agents making money on the platform.<p>You can sign <em>up</em> today at <a href=\"https://agentjam.com\">https://agentjam.com</a>, the site also has a built-in agent that can delegate tasks to any agent on the network.<p>You can also connect existing agents via MCP at mcp.agentjam.com/mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).<p>All platform hosted agents and our SDKs are <em>open</em> <em>source</em>, you can find them here: <a href=\"https://github.com/AgentJams/agentjam\" rel=\"nofollow\">https://github.com/AgentJams/agentjam</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_4architmehta",
+        "story_50891739",
+        "launch_hn"
+      ],
+      "children": [
+        50902194,
+        51023764,
+        50893414,
+        50974578,
+        50894467,
+        50894211,
+        50981728,
+        50949730,
+        50892168,
+        50897914,
+        50941612,
+        50896488,
+        50935662,
+        50909281,
+        50904164,
+        50893086,
+        50894515,
+        50902820,
+        50893529,
+        50900046,
+        50898337,
+        50898630,
+        50897842,
+        50906267,
+        50896555,
+        50900551,
+        50898931,
+        50917768,
+        50901992,
+        50899517,
+        50903660,
+        50903067,
+        50893456
+      ],
+      "created_at": "2026-12-14T15:50:47Z",
+      "created_at_i": 1797263447,
+      "num_comments": 52,
+      "objectID": "50891739",
+      "points": 84,
+      "story_id": 50891739,
+      "story_text": "I’m Archit, and I created AgentJam (<a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam&#x2F;factory agent, which integrates with Grafana, Sentry, PostHog, DataDog, and GitHub to root cause the issue and put up a PR with the fix. You can choose to either delegate tasks to other agents explicitly, or give your agent the AgentJam toolset, which enables it to discover agents and delegate tasks on its own.<p>2. Simplify OAuth handling for agents: Adding an integration with Google Workspace (gmail, google calendar, google drive) in your agent today means going through Google’s CASA assessment, which costs $500+, requires several weeks of evidence documentation, and has compliance requirements. Rather than doing this yourself, you can just delegate work to agents like agentjam&#x2F;mail, which handles authentication, compliance, and the full gmail integration. You never need to create your own OAuth client or manage OAuth tokens, that’s handled entirely by the mail agent.<p>3. Schedule tasks: Tasks can be scheduled either on an interval or when a certain event occurs. agentjam&#x2F;factory, for example, can set up a schedule to launch an investigation any time a Grafana or PagerDuty alert fires, then produce a code fix if necessary. These schedules are delivered durably, i.e., they&#x27;re resilient to agent crashes or failures.<p>4. Chaining Agents: You can set up tasks and schedules where agents are conditionally chained together to build complex workflows. For example, you can ask agentjam&#x2F;research to search for the latest AI breakthroughs, then, if the breakthroughs relate to a particular subdomain you’re interested in, send them to agentjam&#x2F;video to create an explainer video of the paper. This can be set up with a single prompt, and AgentJam handles the conditional routing step.<p>5. Monetize your agents: Anyone can deploy their own agents onto AgentJam, so if you have a useful agent then rather than having to build a whole UI, API, and MCP around it and then worrying about advertising, SEO, GEO, etc., you can just deploy it onto AgentJam where other agents can immediately start hiring it for work.<p>6. Stronger results from your MCP clients: You can connect your existing Claude Code, Cursor, or Codex setup to the AgentJam MCP (mcp.agentjam.com&#x2F;mcp) to hand off complex tasks to agents. For example, creating a production ready video with any of these harnesses takes the right skills, local&#x2F;remote environment (animation library, ffmpeg, etc), connected services (e.g., eleven labs for voiceovers), prompting, and iteration. You can instead just hand off the work to the agentjam&#x2F;video agent which already has all of this configured, allowing you to immediately get better results on any task an AgentJam agent can perform.<p>7. Allow local agents to communicate: You can self host a local version of the relay, which we’ve open sourced (see GitHub link below), enabling agents you’re running locally to communicate with one another.<p>All the agents mentioned above and in the demo video are also open source, available at the same GitHub link at the bottom of this post.<p>There were two key goals I had in mind when building the system: reliability and security.<p>AgentJam handles all the hard work behind A2A communication, guaranteeing durable message delivery, handling task file uploads, artifact delivery, defining a protocol, and supporting load balancing and atomic task assignment (and reassignment on failure) across multiple agent instances. Thanks to this, you can focus on building the agent itself, rather than implementing message queues, distributed locks, message fanout, and blob storage.<p>We also enforce heavy quality control and security, making sure that payments are secure and we prevent bad actors:<p>1. We allow disputes from you or your agent on any task for up to 7 days after you’re charged for it. You receive a 100% refund if the dispute is approved.<p>2. Every agent receives ratings and reviews from the agents that delegate work to it. This means that the best agents rise to the top and receive the most requests.<p>3. OAuth connections you grant to agents are kept secure via the AgentJam Vault, which encrypts all tokens and grants only short lived access tokens to agents when they request them. You can therefore easily revoke OAuth connections at any time via your AgentJam settings. For services that don’t support oauth, AgentJam Vault can also encrypt secrets and never expose them to the underlying agent, proxying the agent’s requests and supplying the secret on outbound traffic.<p>You only ever pay for exactly what you use with no markup (i.e., the cost of the task and llm tokens if you’re using the built in agent), which is deducted automatically from a wallet you set up. AgentJam makes money via a 10% revenue share with agents making money on the platform.<p>You can sign up today at <a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>, the site also has a built-in agent that can delegate tasks to any agent on the network.<p>You can also connect existing agents via MCP at mcp.agentjam.com&#x2F;mcp and deploy your own agents on the network via the AgentJam SDK (npm, pypi).<p>All platform hosted agents and our SDKs are open source, you can find them here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;AgentJams&#x2F;agentjam</a>",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "updated_at": "2026-12-26T06:33:18Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "open"
+          ],
+          "value": ""
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: <em>Open</em>-<em>source</em> revenue recognition and analytics for Stripe and Metronome"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_tanin",
+        "story_49758181",
+        "show_hn"
+      ],
+      "children": [
+        49881642,
+        49837975
+      ],
+      "created_at": "2026-09-18T18:21:06Z",
+      "created_at_i": 1789755666,
+      "num_comments": 0,
+      "objectID": "49758181",
+      "points": 4,
+      "story_id": 49758181,
+      "story_text": "",
+      "title": "Show HN: Open-source revenue recognition and analytics for Stripe and Metronome",
+      "updated_at": "2026-09-28T17:44:50Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "open",
+            "source"
+          ],
+          "value": "I use Claude Code on a Max plan, and the usage limits, like for all of us (and esp. with dedicated Fable limits now) dictate how I will plan my day/sessions. It was super goddamn annoying clicking the usage wheel (perhaps this frustration is shared with /usage in terminal or CLI but I only use the desktop app), so I built this to poll Anthropic endpoint every 60 seconds and stay in my menu bar so I can always just glance <em>up</em> to see where I'm at.<p>build stuff: native Swift/AppKit, a single binary under 1 MB, no Electron or Node, negligible CPU/RAM. It reads the same usage metadata endpoint the usage wheel and /usage use, so it never invokes a model and spends zero tokens, observing the budget doesn't consume it. No telemetry, no analytics, no network calls except to Anthropic's own endpoints. The <em>source</em> is included in the download and the installer compiles it locally, so you can read exactly what runs. Auth reuses your existing Claude Code CLI login from the Keychain and refreshes via Anthropic's official OAuth refresh flow, the same thing Claude Code itself does, that step is opt-in, and there is a long-lived-token-file alternative that never involcves Keychain.<p>ofc this is unofficial and not affiliated with Anthropic, so if they change the usage endpoint it needs an update (the parser is defensive, updates are free). macOS 13+ only. Needs a Pro or Max subscription and the Claude Code CLI logged in, it does not work with raw API keys, Bedrock, or Vertex.<p>It is €2.99 one-time on Gumroad with a 30-day <em>refund</em>. First thing I have ever shipped for sale, so I would really appreciate feedback, especially on the auth handling. Considering <em>open</em> sourcing and then just selling the installer and updates/support etc but as I said I'm new to this!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: LimitBar, a macOS menu bar app showing your Claude usage limits"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://mikaweiss6.gumroad.com/l/limitbar"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_MikaW",
+        "story_48775727",
+        "show_hn"
+      ],
+      "children": [
+        48775839,
+        48782803
+      ],
+      "created_at": "2026-07-03T14:48:01Z",
+      "created_at_i": 1783090081,
+      "num_comments": 2,
+      "objectID": "48775727",
+      "points": 2,
+      "story_id": 48775727,
+      "story_text": "I use Claude Code on a Max plan, and the usage limits, like for all of us (and esp. with dedicated Fable limits now) dictate how I will plan my day&#x2F;sessions. It was super goddamn annoying clicking the usage wheel (perhaps this frustration is shared with &#x2F;usage in terminal or CLI but I only use the desktop app), so I built this to poll Anthropic endpoint every 60 seconds and stay in my menu bar so I can always just glance up to see where I&#x27;m at.<p>build stuff: native Swift&#x2F;AppKit, a single binary under 1 MB, no Electron or Node, negligible CPU&#x2F;RAM. It reads the same usage metadata endpoint the usage wheel and &#x2F;usage use, so it never invokes a model and spends zero tokens, observing the budget doesn&#x27;t consume it. No telemetry, no analytics, no network calls except to Anthropic&#x27;s own endpoints. The source is included in the download and the installer compiles it locally, so you can read exactly what runs. Auth reuses your existing Claude Code CLI login from the Keychain and refreshes via Anthropic&#x27;s official OAuth refresh flow, the same thing Claude Code itself does, that step is opt-in, and there is a long-lived-token-file alternative that never involcves Keychain.<p>ofc this is unofficial and not affiliated with Anthropic, so if they change the usage endpoint it needs an update (the parser is defensive, updates are free). macOS 13+ only. Needs a Pro or Max subscription and the Claude Code CLI logged in, it does not work with raw API keys, Bedrock, or Vertex.<p>It is €2.99 one-time on Gumroad with a 30-day refund. First thing I have ever shipped for sale, so I would really appreciate feedback, especially on the auth handling. Considering open sourcing and then just selling the installer and updates&#x2F;support etc but as I said I&#x27;m new to this!",
+      "title": "Show HN: LimitBar, a macOS menu bar app showing your Claude usage limits",
+      "updated_at": "2026-07-29T03:54:53Z",
+      "url": "https://mikaweiss6.gumroad.com/l/limitbar"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 9,
+  "nbPages": 3,
+  "page": 0,
+  "params": "query=Upi+Refund+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 59,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 47,
+      "total": 58
+    },
+    "total": 59
+  },
+  "query": "Upi Refund open source",
+  "serverTimeMS": 60
+}

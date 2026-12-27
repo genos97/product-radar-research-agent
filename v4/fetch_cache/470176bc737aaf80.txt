@@ -1,0 +1,234 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "A <em>free</em>, <em>open</em>-<em>source</em> <em>browser</em> <em>extension</em> called Karaoke Pitch that lets you adjust the pitch of a YouTube video (and optionally store that chosen pitch for later).<p>I find it to be a great way to practice singing/music.<p>Firefox: <a href=\"https://addons.mozilla.org/en-US/firefox/addon/karaoke-pitch\" rel=\"nofollow\">https://addons.mozilla.org/en-US/firefox/addon/karaoke-pitch</a>...<p>Chrome: <a href=\"https://chromewebstore.google.com/detail/karaoke-pitch/facck\" rel=\"nofollow\">https://chromewebstore.google.com/detail/karaoke-pitch/facck</a>...<p><a href=\"https://github.com/djeastm/karaoke-pitch\" rel=\"nofollow\">https://github.com/djeastm/karaoke-pitch</a><p>The Firefox one has 40 average daily users and the Chrome one has 287 installs as of today.<p>There was a big jump in late October that might have had something to do with Halloween? I have no idea if people do karaoke more on Halloween. Still no ratings yet for either version, but maybe someday someone will."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: What are you working on? (November 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_djeastm",
+        "story_50417407"
+      ],
+      "comment_text": "A free, open-source browser extension called Karaoke Pitch that lets you adjust the pitch of a YouTube video (and optionally store that chosen pitch for later).<p>I find it to be a great way to practice singing&#x2F;music.<p>Firefox: <a href=\"https:&#x2F;&#x2F;addons.mozilla.org&#x2F;en-US&#x2F;firefox&#x2F;addon&#x2F;karaoke-pitch\" rel=\"nofollow\">https:&#x2F;&#x2F;addons.mozilla.org&#x2F;en-US&#x2F;firefox&#x2F;addon&#x2F;karaoke-pitch</a>...<p>Chrome: <a href=\"https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;karaoke-pitch&#x2F;facck\" rel=\"nofollow\">https:&#x2F;&#x2F;chromewebstore.google.com&#x2F;detail&#x2F;karaoke-pitch&#x2F;facck</a>...<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;djeastm&#x2F;karaoke-pitch\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;djeastm&#x2F;karaoke-pitch</a><p>The Firefox one has 40 average daily users and the Chrome one has 287 installs as of today.<p>There was a big jump in late October that might have had something to do with Halloween? I have no idea if people do karaoke more on Halloween. Still no ratings yet for either version, but maybe someday someone will.",
+      "created_at": "2026-11-08T23:26:47Z",
+      "created_at_i": 1794180407,
+      "objectID": "50418801",
+      "parent_id": 50417407,
+      "story_id": 50417407,
+      "story_title": "Ask HN: What are you working on? (November 2026)",
+      "updated_at": "2026-11-17T11:47:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "You can save a web page or a text selection as ebook with this <em>free</em> and <em>open</em> <em>source</em> <em>browser</em> <em>extension</em> <a href=\"https://github.com/alexadam/save-as-ebook\" rel=\"nofollow\">https://github.com/alexadam/save-as-ebook</a><p>It can also apply Readability before saving and it has a simple editor that you can use to remove unwanted html elements from a page."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "If you love a website, back it up"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_eg312",
+        "story_50336518"
+      ],
+      "comment_text": "You can save a web page or a text selection as ebook with this free and open source browser extension <a href=\"https:&#x2F;&#x2F;github.com&#x2F;alexadam&#x2F;save-as-ebook\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;alexadam&#x2F;save-as-ebook</a><p>It can also apply Readability before saving and it has a simple editor that you can use to remove unwanted html elements from a page.",
+      "created_at": "2026-11-03T13:59:54Z",
+      "created_at_i": 1793714394,
+      "objectID": "50352075",
+      "parent_id": 50340290,
+      "story_id": 50336518,
+      "story_title": "If you love a website, back it up",
+      "story_url": "https://blog.mistys-internet.website/post/2026/10/29/if-you-love-a-website-back-it-up/",
+      "updated_at": "2026-11-03T14:03:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "In the same spirit as this initiative and uBlock Origin and NoScript:<p>&gt; Decentraleyes is a <em>free</em> and <em>open</em>-<em>source</em> <em>browser</em> <em>extension</em> used for local content delivery network (CDN) emulation. Its primary task is to block connections to major CDNs such as Cloudflare and Google (for privacy and anti-tracking purposes) and serve popular web libraries (such as JQuery and AngularJS) locally on the user's machine.<p><a href=\"https://en.wikipedia.org/wiki/Decentraleyes\" rel=\"nofollow\">https://en.wikipedia.org/wiki/Decentraleyes</a><p><a href=\"https://decentraleyes.org\" rel=\"nofollow\">https://decentraleyes.org</a><p>And a popular fork which may be more up-to-date:<p><a href=\"https://www.localcdn.org\" rel=\"nofollow\">https://www.localcdn.org</a><p>And since it can’t hurt and is useful for the advanced\nusage and modes of uBlock Origin:<p>The Ultimate Superuser’s Guide to uBlock Origin<p><a href=\"https://www.maketecheasier.com/ultimate-ublock-origin-superusers-guide/\" rel=\"nofollow\">https://www.maketecheasier.com/ultimate-ublock-origin-superu...</a><p>which I have submitted as its own post here:<p><a href=\"https://news.ycombinator.com/item?id=40105518\">https://news.ycombinator.com/item?id=40105518</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "April 24 is JavaScript Naked Day – Browse the web without JavaScript"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://js-naked-day.org/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_aspenmayer",
+        "story_40104842"
+      ],
+      "comment_text": "In the same spirit as this initiative and uBlock Origin and NoScript:<p>&gt; Decentraleyes is a free and open-source browser extension used for local content delivery network (CDN) emulation. Its primary task is to block connections to major CDNs such as Cloudflare and Google (for privacy and anti-tracking purposes) and serve popular web libraries (such as JQuery and AngularJS) locally on the user&#x27;s machine.<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Decentraleyes\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Decentraleyes</a><p><a href=\"https:&#x2F;&#x2F;decentraleyes.org\" rel=\"nofollow\">https:&#x2F;&#x2F;decentraleyes.org</a><p>And a popular fork which may be more up-to-date:<p><a href=\"https:&#x2F;&#x2F;www.localcdn.org\" rel=\"nofollow\">https:&#x2F;&#x2F;www.localcdn.org</a><p>And since it can’t hurt and is useful for the advanced\nusage and modes of uBlock Origin:<p>The Ultimate Superuser’s Guide to uBlock Origin<p><a href=\"https:&#x2F;&#x2F;www.maketecheasier.com&#x2F;ultimate-ublock-origin-superusers-guide&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.maketecheasier.com&#x2F;ultimate-ublock-origin-superu...</a><p>which I have submitted as its own post here:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=40105518\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=40105518</a>",
+      "created_at": "2024-04-21T13:10:52Z",
+      "created_at_i": 1713705052,
+      "objectID": "40105513",
+      "parent_id": 40104842,
+      "story_id": 40104842,
+      "story_title": "April 24 is JavaScript Naked Day – Browse the web without JavaScript",
+      "story_url": "https://js-naked-day.org/",
+      "updated_at": "2024-09-20T16:48:50Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "True, you pretty much have to <em>open</em> <em>source</em> your code if you are gonna build a <em>browser</em> <em>extension</em>.<p>I have tried WhatRuns and it is pretty bare bones. Not useful at all. Wappalyzer’s <em>browser</em> <em>extension</em> is <em>free</em> as well and much better data. It just is missing a lot of data on companies that use backend tools like ChatGPT and Claude, but so far Bloomberry has been pretty useful in that area."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Any Recommended Alternative to Wappalyzer?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Kuraptka",
+        "story_46899540"
+      ],
+      "children": [
+        46934002
+      ],
+      "comment_text": "True, you pretty much have to open source your code if you are gonna build a browser extension.<p>I have tried WhatRuns and it is pretty bare bones. Not useful at all. Wappalyzer’s browser extension is free as well and much better data. It just is missing a lot of data on companies that use backend tools like ChatGPT and Claude, but so far Bloomberry has been pretty useful in that area.",
+      "created_at": "2026-02-07T16:01:30Z",
+      "created_at_i": 1770480090,
+      "objectID": "46924862",
+      "parent_id": 46912399,
+      "story_id": 46899540,
+      "story_title": "Ask HN: Any Recommended Alternative to Wappalyzer?",
+      "updated_at": "2026-03-05T23:31:59Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "extension",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hey! :waving_hand:<p>I’m working on a small <em>open</em>-<em>source</em> project that grew from a simple feeling:\nI love Anki, but I always wished it felt more modern, smoother, and easier to use.<p>At first, I tried doing everything through the Anki API, but the limitations made it hard to bring the ideas I really wanted. So I decided to build my own backend and frontend — not to “compete,” but to reimagine the flashcard experience from the ground up, with full freedom to experiment.<p>:glowing_star: What we’re building\nA flashcard platform that keeps the spaced-repetition idea, but adds:<p>a clean, calm, modern UI\nfast, smooth workflows\nAI-generated flashcards from text, screenshots, videos, audio — anywhere you learn\nsimple flows like: highlight → get a ready card\nintuitive design that removes friction instead of adding it\nIt’s still early, but the direction is clear:\nmake flashcards feel like a 2025 product, not a 2005 tool.<p>:artist_palette: Looking for a UI/UX designer (All python and kotlin kobweb developers are also welcome)\nWe’re looking for someone who wants to help shape:<p>the visual language\ninteractions and small animations\nstudy views, browsing, reading mode, dark/light themes\noverall “feel” of the app — clean, cozy, modern\nNo deadlines. No pressure. Just a creative space where your ideas matter a lot because nothing is set in stone yet.<p>Duplicate the vision of the project\nflashcards_backend\nA next-generation AI flashcard learning platform.<p>:glowing_star: What is This Project?\nflashcards_backend is more than just another study app. Our mission is to create a <em>free</em>, <em>open</em>-<em>source</em>, next-generation flashcard learning platform—smarter, faster, and more enjoyable thanks to AI.<p>Why We’re Building This\nCurrent tools like Anki are powerful, but…<p>Making flashcards is tedious.\nThe UI is outdated and feels like work.\nMost apps only support manual, text-based learning.\nWe believe:<p>Everyone should have access to cutting-edge memory &amp; AI tools.\nLearning should be effortless, modern, and fun.\nYou should be able to learn from what you love—books, videos, memes, anything.\nOur Big Ideas<p>Smarter, Effortless Flashcards\nAI-powered creation. Instantly create rich, context-aware cards from anything—books, web text, videos, audio, screenshots.\nAutomatic extras: Definitions, images, sample sentences, grammar tips, and even audio—all generated by AI.\nLess typing: Just highlight text or pause a video, and let the AI do the rest.\nLearn From What You Love\nRead: <em>Open</em> books (public domain or uploads), highlight text, instantly get study cards.\nWatch: Watch YouTube/lessons inside the app, highlight phrases, and create cards on the spot.\nListen/See: Grab vocabulary or concepts from spoken or visual content with instant card creation.\nAll these feed into your “personal Anki”—but way easier.\nBeautiful, Modern UI\nDesigned to feel as intuitive and delightful as Instagram, Notion, or Duolingo—not like homework.\nWorks great on web and Android (and more to come).\nTruly <em>Free</em> and <em>Open</em>\nAll features are <em>free</em>—no limits, no hidden fees.\n100% <em>open</em>-<em>source</em>, so anyone can reuse, remix, or self-host.\nOur dream: Host public web/mobile versions powered by <em>open</em> AI models, but you’ll always own your data and learning journey.\nExtensible and Social\nFuture: <em>Browser</em> <em>extension</em> so you can add cards while reading or browsing anywhere online.\n<em>Open</em> to other learning modes—image cards, AI quizzes, chat with an AI teacher, and more.\nWhy It Matters\nInstant, personalized flashcards: No more tedious typing—learn while you live.\nMemorable learning: Context-rich cards help you remember faster—backed by science, supercharged by AI.\nAccessible for all: We’re democratizing memory, AI, and joy of learning.<p>:link: Contact\nWe’re building something familiar, but new — and we’d love help making it beautiful."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "<em>Open</em>-<em>source</em>, AI-powered flashcards with modern UX"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/maltsevmki/flashcards_backend"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_maltsevmki",
+        "story_46206644"
+      ],
+      "comment_text": "Hey! :waving_hand:<p>I’m working on a small open-source project that grew from a simple feeling:\nI love Anki, but I always wished it felt more modern, smoother, and easier to use.<p>At first, I tried doing everything through the Anki API, but the limitations made it hard to bring the ideas I really wanted. So I decided to build my own backend and frontend — not to “compete,” but to reimagine the flashcard experience from the ground up, with full freedom to experiment.<p>:glowing_star: What we’re building\nA flashcard platform that keeps the spaced-repetition idea, but adds:<p>a clean, calm, modern UI\nfast, smooth workflows\nAI-generated flashcards from text, screenshots, videos, audio — anywhere you learn\nsimple flows like: highlight → get a ready card\nintuitive design that removes friction instead of adding it\nIt’s still early, but the direction is clear:\nmake flashcards feel like a 2025 product, not a 2005 tool.<p>:artist_palette: Looking for a UI&#x2F;UX designer (All python and kotlin kobweb developers are also welcome)\nWe’re looking for someone who wants to help shape:<p>the visual language\ninteractions and small animations\nstudy views, browsing, reading mode, dark&#x2F;light themes\noverall “feel” of the app — clean, cozy, modern\nNo deadlines. No pressure. Just a creative space where your ideas matter a lot because nothing is set in stone yet.<p>Duplicate the vision of the project\nflashcards_backend\nA next-generation AI flashcard learning platform.<p>:glowing_star: What is This Project?\nflashcards_backend is more than just another study app. Our mission is to create a free, open-source, next-generation flashcard learning platform—smarter, faster, and more enjoyable thanks to AI.<p>Why We’re Building This\nCurrent tools like Anki are powerful, but…<p>Making flashcards is tedious.\nThe UI is outdated and feels like work.\nMost apps only support manual, text-based learning.\nWe believe:<p>Everyone should have access to cutting-edge memory &amp; AI tools.\nLearning should be effortless, modern, and fun.\nYou should be able to learn from what you love—books, videos, memes, anything.\nOur Big Ideas<p>Smarter, Effortless Flashcards\nAI-powered creation. Instantly create rich, context-aware cards from anything—books, web text, videos, audio, screenshots.\nAutomatic extras: Definitions, images, sample sentences, grammar tips, and even audio—all generated by AI.\nLess typing: Just highlight text or pause a video, and let the AI do the rest.\nLearn From What You Love\nRead: Open books (public domain or uploads), highlight text, instantly get study cards.\nWatch: Watch YouTube&#x2F;lessons inside the app, highlight phrases, and create cards on the spot.\nListen&#x2F;See: Grab vocabulary or concepts from spoken or visual content with instant card creation.\nAll these feed into your “personal Anki”—but way easier.\nBeautiful, Modern UI\nDesigned to feel as intuitive and delightful as Instagram, Notion, or Duolingo—not like homework.\nWorks great on web and Android (and more to come).\nTruly Free and Open\nAll features are free—no limits, no hidden fees.\n100% open-source, so anyone can reuse, remix, or self-host.\nOur dream: Host public web&#x2F;mobile versions powered by open AI models, but you’ll always own your data and learning journey.\nExtensible and Social\nFuture: Browser extension so you can add cards while reading or browsing anywhere online.\nOpen to other learning modes—image cards, AI quizzes, chat with an AI teacher, and more.\nWhy It Matters\nInstant, personalized flashcards: No more tedious typing—learn while you live.\nMemorable learning: Context-rich cards help you remember faster—backed by science, supercharged by AI.\nAccessible for all: We’re democratizing memory, AI, and joy of learning.<p>:link: Contact\nWe’re building something familiar, but new — and we’d love help making it beautiful.",
+      "created_at": "2025-12-09T16:14:02Z",
+      "created_at_i": 1765296842,
+      "objectID": "46206645",
+      "parent_id": 46206644,
+      "story_id": 46206644,
+      "story_title": "Open-source, AI-powered flashcards with modern UX",
+      "story_url": "https://github.com/maltsevmki/flashcards_backend",
+      "updated_at": "2026-03-05T23:07:21Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 221,
+  "nbPages": 45,
+  "page": 0,
+  "params": "query=Browser+Extension+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 54,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 23
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 18,
+      "scanning": 33,
+      "total": 52
+    },
+    "total": 54
+  },
+  "query": "Browser Extension free open source",
+  "serverTimeMS": 56
+}

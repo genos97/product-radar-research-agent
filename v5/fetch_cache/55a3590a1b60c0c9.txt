@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=upi+refund+failed+india+OR+razorpay&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 153,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 55,
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 151,
+      "total": 152
+    },
+    "total": 153
+  },
+  "query": "upi refund failed india OR razorpay",
+  "serverTimeMS": 208
+}

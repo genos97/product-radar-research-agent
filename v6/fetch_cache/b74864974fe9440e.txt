@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=swiggy+OR+zomato+OR+makemytrip+refund+india&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 21,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 14
+    },
+    "fetch": {
+      "query": 20,
+      "total": 20
+    },
+    "total": 21
+  },
+  "query": "swiggy OR zomato OR makemytrip refund india",
+  "serverTimeMS": 21
+}

@@ -1,0 +1,55 @@
+{
+  "topic": "loom",
+  "checked_at_utc": "2026-12-25T19:58:00Z",
+  "autocomplete": {
+    "loom alternative": {
+      "suggestions": [
+        "loom alternatives",
+        "loom alternatives free",
+        "loom alternatives open source",
+        "loom alternative github"
+      ]
+    },
+    "loom pricing": {
+      "suggestions": [
+        "loom pricing",
+        "loom pricing plans",
+        "loom pricing increase",
+        "loom pricing monthly",
+        "loom pricing atlassian",
+        "loom pricing australia",
+        "loom pricing tiers",
+        "loom pricing uk"
+      ]
+    },
+    "best loom tool": {
+      "suggestions": []
+    },
+    "how to automate loom": {
+      "suggestions": []
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 408423,
+    "prior_12m_hits": 393416,
+    "yoy_ratio": 1.04,
+    "direction": "stable",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://www.loom.com/pricing",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Loom Pricing | Start Recording For Free | Loom Skip to content Toggle menu close Choose the plan that fits your needs. Team size: users Bill me: Monthly Annually SAVE UP TO 17% Starter Get started with video communication $0 Sign up Key Features 25 videos 5 minute screen recordings Unlimited meeting length Transcriptions in 50+ languages Comments and emoji reactions See all features Workspace Members &amp; Videos Up to 50 Members Up to 25 videos/person 5 min per video recording length Unlimited screenshots Team Workspace Personal Library Shared Library Team Library Video Recording Video qualit"
+    },
+    {
+      "url": "https://www.tella.tv/pricing",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Pricing | Tella Features AI Teams Pricing Log in Sign up Pricing Monthly Annual Up to 45% off Users 1 Pro The essentials for creating pro video. $ 16 per user/month Buy now Unlimited videos 9,000 credits / month 106 languages Export in 4K Team collaboration Track analytics Premium Advanced features for greater control. $ 24 per user/month Buy now Everything in Pro 18,000 credits / month Add a custom domain Domain restriction Remove Tella branding Share in 4K Export at 60 FPS Advanced analytics Enterprise Custom solutions for specific requirements. Custom Contact sales Everything in Premium SSO"
+    }
+  ]
+}

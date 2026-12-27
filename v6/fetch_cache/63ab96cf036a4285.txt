@@ -1,0 +1,211 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "upi",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Destroying what? Precious value for C-suites to exploit, money to lure you into the life of luxury alongside them? I don't care about that. To be frank with you, 99% of those seats were outsourced before the 2008 financial crisis to Pakistan and <em>India</em> already. Those people already lost their jobs, your coding skills are only worth whatever the market will pay you for them. Go look at the running rate for a Javascript SRE, it's been through the floor for a decade.<p>My overall point is that I've already cast my die. The only thing I care about vis-a-vis the licensing of my software is protecting my users from commercial exploitation. You won't convince me or anyone to take a stand against contribution because someone might try to vibe-code an alternative. FOSS, particularly examples like Linux and Git, aren't just popular because they're <em>free</em>. They're popular because they're well-supported, standardized, transparent, secure and peer-reviewed. Don't take my word for it, ask anyone you know that works in a Fortune 500 business. Nobody is afraid of libcurl being erased from history because Google vibe-coded an alternative and BSD-licensed it.<p>So - what is the hard sell here? I'm a grown-<em>up, I</em> can understand the economics of the situation. How is my manager going to put me out of a job with Claude 7.0? What org structure <i>can</i> survive if engineers leave the company? Have you even thought this through, or are you parroting the hype machine without a causal understanding of the argument?<p>I can be convinced that AI is a bad thing. But you can't convince me to stop writing <em>Open</em> <em>Source</em> software because it endangers people's jobs, even my own. For fuck's sake, I publish this code <em>free</em> of charge for the express purpose of saving everyone the trouble of writing it themselves, as long as they follow the rules of my license. I don't owe anyone the right to be valuable to a business, no more than Pakistanis lost sleep imagining the starving residents of Redmond, Washington whose jobs they'd subsumed. Buzzards gotta eat, same as worms."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Call for blanket ban on <em>open</em> <em>source</em> contribution or publishing"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_bigyabai",
+        "story_44401909"
+      ],
+      "children": [
+        44406417
+      ],
+      "comment_text": "Destroying what? Precious value for C-suites to exploit, money to lure you into the life of luxury alongside them? I don&#x27;t care about that. To be frank with you, 99% of those seats were outsourced before the 2008 financial crisis to Pakistan and India already. Those people already lost their jobs, your coding skills are only worth whatever the market will pay you for them. Go look at the running rate for a Javascript SRE, it&#x27;s been through the floor for a decade.<p>My overall point is that I&#x27;ve already cast my die. The only thing I care about vis-a-vis the licensing of my software is protecting my users from commercial exploitation. You won&#x27;t convince me or anyone to take a stand against contribution because someone might try to vibe-code an alternative. FOSS, particularly examples like Linux and Git, aren&#x27;t just popular because they&#x27;re free. They&#x27;re popular because they&#x27;re well-supported, standardized, transparent, secure and peer-reviewed. Don&#x27;t take my word for it, ask anyone you know that works in a Fortune 500 business. Nobody is afraid of libcurl being erased from history because Google vibe-coded an alternative and BSD-licensed it.<p>So - what is the hard sell here? I&#x27;m a grown-up, I can understand the economics of the situation. How is my manager going to put me out of a job with Claude 7.0? What org structure <i>can</i> survive if engineers leave the company? Have you even thought this through, or are you parroting the hype machine without a causal understanding of the argument?<p>I can be convinced that AI is a bad thing. But you can&#x27;t convince me to stop writing Open Source software because it endangers people&#x27;s jobs, even my own. For fuck&#x27;s sake, I publish this code free of charge for the express purpose of saving everyone the trouble of writing it themselves, as long as they follow the rules of my license. I don&#x27;t owe anyone the right to be valuable to a business, no more than Pakistanis lost sleep imagining the starving residents of Redmond, Washington whose jobs they&#x27;d subsumed. Buzzards gotta eat, same as worms.",
+      "created_at": "2025-06-28T06:21:46Z",
+      "created_at_i": 1751091706,
+      "objectID": "44402649",
+      "parent_id": 44402293,
+      "story_id": 44401909,
+      "story_title": "Call for blanket ban on open source contribution or publishing",
+      "updated_at": "2025-06-28T17:23:37Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "upi",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "SEEKING WORK | <em>INDIA</em> | REMOTE | FULL-STACK<p>I am a full stack developer with 3+ years of experience developing web apps. I am passionate about <em>open</em> <em>source</em>, crypto, async work and writing quality code. Hit me <em>up, I</em> am available for part-time contract work or <em>free</em>lancing.<p>Technologies: JavaScript, React.js, Node.js, TypeScript, Python, SQL, Mongo, Redis, AWS<p>My recent public work: <a href=\"https://github.com/search?q=is%3Apr+author%3Ail3ven\" rel=\"nofollow\">https://github.com/search?q=is%3Apr+author%3Ail3ven</a><p>Resume: <a href=\"https://gist.github.com/il3ven/1e6d75f10c80fcda0b2dc354cbed33c3\" rel=\"nofollow\">https://gist.github.com/il3ven/1e6d75f10c80fcda0b2dc354cbed3...</a><p>Email: to.vc95 [at] gmail.com"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "free"
+          ],
+          "value": "Ask HN: <em>Free</em>lancer? Seeking <em>free</em>lancer? (May 2022)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_shockline",
+        "story_31235967"
+      ],
+      "comment_text": "SEEKING WORK | INDIA | REMOTE | FULL-STACK<p>I am a full stack developer with 3+ years of experience developing web apps. I am passionate about open source, crypto, async work and writing quality code. Hit me up, I am available for part-time contract work or freelancing.<p>Technologies: JavaScript, React.js, Node.js, TypeScript, Python, SQL, Mongo, Redis, AWS<p>My recent public work: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;search?q=is%3Apr+author%3Ail3ven\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;search?q=is%3Apr+author%3Ail3ven</a><p>Resume: <a href=\"https:&#x2F;&#x2F;gist.github.com&#x2F;il3ven&#x2F;1e6d75f10c80fcda0b2dc354cbed33c3\" rel=\"nofollow\">https:&#x2F;&#x2F;gist.github.com&#x2F;il3ven&#x2F;1e6d75f10c80fcda0b2dc354cbed3...</a><p>Email: to.vc95 [at] gmail.com",
+      "created_at": "2022-05-04T18:38:18Z",
+      "created_at_i": 1651689498,
+      "objectID": "31264213",
+      "parent_id": 31235967,
+      "story_id": 31235967,
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (May 2022)",
+      "updated_at": "2024-09-20T11:05:55Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "upi",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "<a href=\"https://archive.is/5llqL\" rel=\"nofollow\">https://archive.is/5llqL</a><p>Developers in <em>India</em> are fighting back against a new set of rules that they say will hinder the country's fast-growing <em>open</em> <em>source</em> industry.\nThe government launched the new regulations in February to target major social media apps like Facebook, Twitter, and WhatsApp, but critics say that their broadness will add an &quot;undue burden&quot; that could threaten the very existence of some <em>open</em> <em>source</em> projects.\nIn 2019, <em>India</em> was the third-largest hub for <em>open</em> <em>source</em> work, following only the US and China, according to GitHub. But the new rules place &quot;unreasonable&quot; compliance standard's on the country's independent projects, an advisory board member of the Software <em>Free</em>dom Law Center in <em>India</em>, Anivar Aravind, told Insider. \nHere's why he and others are fighting against the new regulations:<p>The <em>India</em> government introduced the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules in February to supersede a similar set of rules released in 2011.\nAmong other things, the rules require content moderation, a tracing requirement that says platforms must identify the originator of a message if they're ordered to, and that platforms appoint three officers: one to handle compliance, one for grievances, and one to work with law enforcement. \nOver 400 million people in <em>India</em> — of an estimated 450 million smartphone owners total — use WhatsApp, according to research firm Counterpoint. But misinformation on the app has had some deadly consequences. For example, dozens of people in <em>India</em> were killed by mobs in 2018 after rumors and edited videos circulated on WhatsApp about &quot;child-lifters&quot; kidnapping kids across the country. \nHowever, this new approach for curbing misinformation misses the mark and threatens other, unrelated projects and companies, legal director of the Software <em>Free</em>dom Law Center in New York, Mishi Choudhary, told Insider. Additionally, she argues that it violates <em>India</em>'s constitutional rights, like the right to <em>free</em> speech, expression, and privacy.\n&quot;My view right now is the government is trying to solve a problem of misinformation and disinformation and a general reigning-in of large American platform companies with very broad tools for which it doesn't even have jurisdiction,&quot; Choudhary said.\nThe traceability and content moderation requirements could also threaten encryption: Messaging apps like Signal and WhatsApp are protected by end-to-end encryption, which means that they can't parse the content of users' messages. Critics of the ruling say that if those companies are forced to comply with these standards, it could require breaking encryption.\n<em>Open</em> <em>source</em> developer Praveen Arimbrathodiyil, with support of the Software <em>Free</em>dom Law Center, filed a petition with the government to overturn the regulations, saying that they impose &quot;unreasonable restrictions on the exercise of <em>free</em>dom of speech and expression and on the <em>free</em>dom to carry out an online business,&quot; as the Register's Simon Sharwood first reported.\nArimbrathodiyil himself runs Poddery, an <em>open</em> <em>source</em> alternative to social media platforms like Twitter, Facebook, and WhatsApp, and told Insider that these rules could burden the community with huge financial costs.\n&quot;We talked and decided to challenge these rules as we are directly affected,&quot; Arimbrathodiyil said. \nRight now, multiple other groups are also challenging these rules in court. Arimbrathodiyil's case is currently pending and no date is set for the hearing yet. The courts will likely hear the case some time after the courts reopen in mid-May, Choudhary said.<p>Many <em>free</em> and <em>open</em> <em>source</em> projects do not have the financial resources to comply with these new regulations, which could threaten their very existence and their ability to stay running, <em>open</em> <em>source</em> software developers and activists say.\n&quot;The decision of this Court in the present case will have a significant effect on the rights and activities of the developers and users who make <em>up</em> the <em>Free</em> and <em>Open</em> <em>Source</em> movement as it poses an undue burden of compliance on volunteer communities,&quot; Arimbrathodiyil's petition reads. &quot;Such compliance burdens the community with huge financial costs and the community does not have the financial wherewithal to comply with the impugned Rules.&quot;\nThat financial burden could limit people's choices in <em>India</em>, Aravind said.  \n&quot;Who will comply with the law? People who can pay,&quot; Aravind said.\nChoudhary agreed: Some <em>open</em> <em>source</em>-based firms &quot;would have no choice but to shut down the services,&quot; she said. \nIt could also hamstring encrypted messaging apps like Signal, which is just starting to become popular in <em>India</em>. After WhatsApp announced in January that it would start sharing personal data with its parent company Facebook, Signal saw 7.5 million downloads, a 4,200% increase on the previous week, with <em>India</em> being the biggest <em>source</em> of downloads (2.3 million installs — more than 30% — came from <em>India</em>). \n&quot;If you value privacy more than private expansion, you'll never implement traceability,&quot; Aravind told Insider. &quot;Traceability is primarily against privacy rights.&quot;\nSome signers of the petition also fear that if <em>India</em> enacts these laws, it could set a precedent for similar regulations across the rest of the world.\nMany countries in Africa, Southeast Asia, and Latin America will be watching which direction <em>India</em> takes with this, Choudhary says. It will also impact the markets certain companies choose to operate in, if they have to deal with complying with complex regulations.\n&quot;The developers are rightly concerned that it may have an impact on how they participate and what kind of projects they are able to do,&quot; Choudhary said. &quot;That's why they would like to challenge this and clarity around this.&quot;"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "india",
+            "open",
+            "source"
+          ],
+          "value": "Developers in <em>India</em> say regulations hamstring the country's <em>open</em> <em>source</em> industry"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "https://www.businessinsider.com/indian-developers-new-rules-threaten-<em>open</em>-<em>source</em>-2021-4"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ffpip",
+        "story_26939552"
+      ],
+      "comment_text": "<a href=\"https:&#x2F;&#x2F;archive.is&#x2F;5llqL\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.is&#x2F;5llqL</a><p>Developers in India are fighting back against a new set of rules that they say will hinder the country&#x27;s fast-growing open source industry.\nThe government launched the new regulations in February to target major social media apps like Facebook, Twitter, and WhatsApp, but critics say that their broadness will add an &quot;undue burden&quot; that could threaten the very existence of some open source projects.\nIn 2019, India was the third-largest hub for open source work, following only the US and China, according to GitHub. But the new rules place &quot;unreasonable&quot; compliance standard&#x27;s on the country&#x27;s independent projects, an advisory board member of the Software Freedom Law Center in India, Anivar Aravind, told Insider. \nHere&#x27;s why he and others are fighting against the new regulations:<p>The India government introduced the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules in February to supersede a similar set of rules released in 2011.\nAmong other things, the rules require content moderation, a tracing requirement that says platforms must identify the originator of a message if they&#x27;re ordered to, and that platforms appoint three officers: one to handle compliance, one for grievances, and one to work with law enforcement. \nOver 400 million people in India — of an estimated 450 million smartphone owners total — use WhatsApp, according to research firm Counterpoint. But misinformation on the app has had some deadly consequences. For example, dozens of people in India were killed by mobs in 2018 after rumors and edited videos circulated on WhatsApp about &quot;child-lifters&quot; kidnapping kids across the country. \nHowever, this new approach for curbing misinformation misses the mark and threatens other, unrelated projects and companies, legal director of the Software Freedom Law Center in New York, Mishi Choudhary, told Insider. Additionally, she argues that it violates India&#x27;s constitutional rights, like the right to free speech, expression, and privacy.\n&quot;My view right now is the government is trying to solve a problem of misinformation and disinformation and a general reigning-in of large American platform companies with very broad tools for which it doesn&#x27;t even have jurisdiction,&quot; Choudhary said.\nThe traceability and content moderation requirements could also threaten encryption: Messaging apps like Signal and WhatsApp are protected by end-to-end encryption, which means that they can&#x27;t parse the content of users&#x27; messages. Critics of the ruling say that if those companies are forced to comply with these standards, it could require breaking encryption.\nOpen source developer Praveen Arimbrathodiyil, with support of the Software Freedom Law Center, filed a petition with the government to overturn the regulations, saying that they impose &quot;unreasonable restrictions on the exercise of freedom of speech and expression and on the freedom to carry out an online business,&quot; as the Register&#x27;s Simon Sharwood first reported.\nArimbrathodiyil himself runs Poddery, an open source alternative to social media platforms like Twitter, Facebook, and WhatsApp, and told Insider that these rules could burden the community with huge financial costs.\n&quot;We talked and decided to challenge these rules as we are directly affected,&quot; Arimbrathodiyil said. \nRight now, multiple other groups are also challenging these rules in court. Arimbrathodiyil&#x27;s case is currently pending and no date is set for the hearing yet. The courts will likely hear the case some time after the courts reopen in mid-May, Choudhary said.<p>Many free and open source projects do not have the financial resources to comply with these new regulations, which could threaten their very existence and their ability to stay running, open source software developers and activists say.\n&quot;The decision of this Court in the present case will have a significant effect on the rights and activities of the developers and users who make up the Free and Open Source movement as it poses an undue burden of compliance on volunteer communities,&quot; Arimbrathodiyil&#x27;s petition reads. &quot;Such compliance burdens the community with huge financial costs and the community does not have the financial wherewithal to comply with the impugned Rules.&quot;\nThat financial burden could limit people&#x27;s choices in India, Aravind said.  \n&quot;Who will comply with the law? People who can pay,&quot; Aravind said.\nChoudhary agreed: Some open source-based firms &quot;would have no choice but to shut down the services,&quot; she said. \nIt could also hamstring encrypted messaging apps like Signal, which is just starting to become popular in India. After WhatsApp announced in January that it would start sharing personal data with its parent company Facebook, Signal saw 7.5 million downloads, a 4,200% increase on the previous week, with India being the biggest source of downloads (2.3 million installs — more than 30% — came from India). \n&quot;If you value privacy more than private expansion, you&#x27;ll never implement traceability,&quot; Aravind told Insider. &quot;Traceability is primarily against privacy rights.&quot;\nSome signers of the petition also fear that if India enacts these laws, it could set a precedent for similar regulations across the rest of the world.\nMany countries in Africa, Southeast Asia, and Latin America will be watching which direction India takes with this, Choudhary says. It will also impact the markets certain companies choose to operate in, if they have to deal with complying with complex regulations.\n&quot;The developers are rightly concerned that it may have an impact on how they participate and what kind of projects they are able to do,&quot; Choudhary said. &quot;That&#x27;s why they would like to challenge this and clarity around this.&quot;",
+      "created_at": "2021-04-26T10:49:14Z",
+      "created_at_i": 1619434154,
+      "objectID": "26941178",
+      "parent_id": 26939552,
+      "story_id": 26939552,
+      "story_title": "Developers in India say regulations hamstring the country's open source industry",
+      "story_url": "https://www.businessinsider.com/indian-developers-new-rules-threaten-open-source-2021-4",
+      "updated_at": "2024-09-20T08:25:50Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "upi",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Seems fine. The fund is Indian and is set <em>up</em> for <em>open</em>-<em>source</em> software. The money is going to come from <em>India</em>. If you're not in <em>India</em> you have to file paperwork. This is pretty normal stuff. If you don't want to file paperwork you can choose not to take money from the fund. Everything here is fine except this guy applied and only then realized the requirements. That's a mistake (because they'll now have to reallocate to someone they had to decline) but a very minor one.<p>The whole thing just seems in the realm of &quot;I was going to pay for a car but then it cost too much&quot; i.e. it's just stuff that you'd like to have but then you didn't want to do what it cost so you opted out. Quite a mundane thing.<p>Seems unnecessary to post about all this personal data this and stuff like that but in <em>open</em>-<em>source</em> software what you get in <em>free</em>dom you pay for in drama."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Pocketbase lost its funding from FLOSS fund"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/pocketbase/pocketbase/discussions/7287"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_arjie",
+        "story_47062561"
+      ],
+      "comment_text": "Seems fine. The fund is Indian and is set up for open-source software. The money is going to come from India. If you&#x27;re not in India you have to file paperwork. This is pretty normal stuff. If you don&#x27;t want to file paperwork you can choose not to take money from the fund. Everything here is fine except this guy applied and only then realized the requirements. That&#x27;s a mistake (because they&#x27;ll now have to reallocate to someone they had to decline) but a very minor one.<p>The whole thing just seems in the realm of &quot;I was going to pay for a car but then it cost too much&quot; i.e. it&#x27;s just stuff that you&#x27;d like to have but then you didn&#x27;t want to do what it cost so you opted out. Quite a mundane thing.<p>Seems unnecessary to post about all this personal data this and stuff like that but in open-source software what you get in freedom you pay for in drama.",
+      "created_at": "2026-02-18T23:10:49Z",
+      "created_at_i": 1771456249,
+      "objectID": "47067691",
+      "parent_id": 47062561,
+      "story_id": 47062561,
+      "story_title": "Pocketbase lost its funding from FLOSS fund",
+      "story_url": "https://github.com/pocketbase/pocketbase/discussions/7287",
+      "updated_at": "2026-03-05T23:35:25Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 69,
+  "nbPages": 18,
+  "page": 0,
+  "params": "query=India+Upi+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 40,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 101,
+      "roundTrip": 17
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 5
+      },
+      "total": 5
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 23,
+      "total": 34
+    },
+    "total": 40
+  },
+  "query": "India Upi open source free",
+  "serverTimeMS": 142
+}

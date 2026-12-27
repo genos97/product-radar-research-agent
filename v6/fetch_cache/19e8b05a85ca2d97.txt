@@ -1,0 +1,97 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "travel",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Bengaluru / Delhi NCR, <em>India</em><p>Remote: Yes<p>Willing to relocate: Willing to <em>travel</em> quarterly outside <em>India</em>. <em>Open</em> to relocate in <em>India</em> or similar time zone.<p>Technologies<p><pre><code>   Programming: Java, Python, Go, SQL    \n\n   Frameworks: Spring Boot\n\n   Databases:  MySQL, Clickhouse, Cassandra\n\n   Misc: Docker, Kafka, Microservices, OOPS, REST, Redis\n</code></pre>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (March 2025)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_beAroundHere",
+        "story_43243022"
+      ],
+      "comment_text": "Location: Bengaluru &#x2F; Delhi NCR, India<p>Remote: Yes<p>Willing to relocate: Willing to travel quarterly outside India. Open to relocate in India or similar time zone.<p>Technologies<p><pre><code>   Programming: Java, Python, Go, SQL    \n\n   Frameworks: Spring Boot\n\n   Databases:  MySQL, Clickhouse, Cassandra\n\n   Misc: Docker, Kafka, Microservices, OOPS, REST, Redis\n</code></pre>",
+      "created_at": "2025-03-04T03:13:17Z",
+      "created_at_i": 1741057997,
+      "objectID": "43249853",
+      "parent_id": 43243022,
+      "story_id": 43243022,
+      "story_title": "Ask HN: Who wants to be hired? (March 2025)",
+      "updated_at": "2025-03-04T05:44:43Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "travel",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Bengaluru / Delhi NCR, <em>India</em><p>Remote: Yes<p>Willing to relocate: Willing to <em>travel</em> quarterly outside <em>India</em>. <em>Open</em> to relocate in <em>India</em> or similar time zone.<p>Technologies<p><pre><code>   Programming: Java, Python, Go, SQL    \n\n   Frameworks: Spring Boot\n\n   Databases:  MySQL, Clickhouse, Cassandra\n\n   Misc: Docker, Kafka, Microservices, OOPS, REST, Redis\n</code></pre>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (February 2025)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_beAroundHere",
+        "story_42919500"
+      ],
+      "comment_text": "Location: Bengaluru &#x2F; Delhi NCR, India<p>Remote: Yes<p>Willing to relocate: Willing to travel quarterly outside India. Open to relocate in India or similar time zone.<p>Technologies<p><pre><code>   Programming: Java, Python, Go, SQL    \n\n   Frameworks: Spring Boot\n\n   Databases:  MySQL, Clickhouse, Cassandra\n\n   Misc: Docker, Kafka, Microservices, OOPS, REST, Redis\n</code></pre>",
+      "created_at": "2025-02-03T17:23:23Z",
+      "created_at_i": 1738603403,
+      "objectID": "42920532",
+      "parent_id": 42919500,
+      "story_id": 42919500,
+      "story_title": "Ask HN: Who wants to be hired? (February 2025)",
+      "updated_at": "2025-02-04T03:24:40Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=India+Travel+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 58,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 46,
+      "scanning": 10,
+      "total": 57
+    },
+    "total": 58
+  },
+  "query": "India Travel open source free",
+  "serverTimeMS": 59
+}

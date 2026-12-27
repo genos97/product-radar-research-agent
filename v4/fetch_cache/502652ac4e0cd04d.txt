@@ -1,0 +1,122 @@
+{
+  "items": [
+    {
+      "tags": [
+        "unit-testing",
+        "tfs"
+      ],
+      "question_score": -3,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 40118641,
+      "item_type": "question",
+      "score": -3,
+      "last_activity_date": 1476847009,
+      "creation_date": 1476827195,
+      "body": "What is alternative to TFS-server with good integration to Visual Studio and uploading test results from Nunit to that system?  I need tracking unit test result, reporting unit track result, but TFS-server is expensive. Maybe exist OpenSource software for this goals?",
+      "excerpt": "What is <span class=\"highlight\">alternative</span> to TFS-server with good integration to Visual Studio and uploading test results from Nunit to that system? &hellip; I need tracking unit test result, reporting unit track result, but TFS-server is <span class=\"highlight\">expensive</span>. Maybe exist OpenSource <span class=\"highlight\">software</span> for this goals? &hellip; ",
+      "title": "TFS alternative"
+    },
+    {
+      "tags": [
+        "javascript",
+        "flowchart"
+      ],
+      "question_score": 9,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 10396044,
+      "item_type": "question",
+      "score": 9,
+      "last_activity_date": 1415182456,
+      "creation_date": 1335865725,
+      "body": "Basically, I need to convert existing JavaScript code to flowcharts, I&#39;ve tried using Code Visual to Flowchart but it doesnt produce the flow charts how I would like them to (just shows links to the different functions...\n\nWhereas Visustin actually separates each function automatically.\n\nIs there any free alternative or even a lesser expensive software?",
+      "excerpt": "Is there any free <span class=\"highlight\">alternative</span> or even a lesser <span class=\"highlight\">expensive</span> <span class=\"highlight\">software</span>? &hellip; ",
+      "title": "Is there any (free) alternative to Visustin, I need to create flowcharts from existing JavaScript code"
+    },
+    {
+      "tags": [
+        "rest",
+        "webhooks",
+        "zapier"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": false,
+      "question_id": 59153077,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1687768049,
+      "creation_date": 1575362453,
+      "body": "I&#39;m using a 3rd party software and the only way to get data out is by using a webhook.  I have created the webhook using zapier and after retrieving the data, zapier creates a new spreadsheet row.  After which my developers get that data and using an api send into my software.  Wondering if it&#39;s possible to eliminate zapier alltogether (very expensive when doing 100&#39;s of thousands of task per month).  Essentially would like to go from\n\n\n  3rd Party Software -&gt; Webhook (using zapier) -&gt; Google Sheet (using\n  Zapier) -&gt; My software (using API)\n\n\nTo\n\n\n  3rd Party Software -&gt; Webhook (using zapier alternative) -&gt; My\n  software (using API)\n",
+      "excerpt": "Wondering if it&#39;s possible to eliminate zapier alltogether (very <span class=\"highlight\">expensive</span> when doing 100&#39;s of thousands of task per month). &hellip; Essentially would like to go from\n\n\n  3rd Party <span class=\"highlight\">Software</span> -&gt; Webhook (using zapier) -&gt; Google Sheet (using\n  Zapier) -&gt; My <span class=\"highlight\">software</span> (using API)\n\n\nTo\n\n\n  3rd Party <span class=\"highlight\">Software</span> -&gt; Webhook (using zapier <span class=\"highlight\">alternative</span> &hellip; ",
+      "title": "Can I replace zapier with something else that creates a webhook to catch a hook"
+    },
+    {
+      "tags": [
+        "video",
+        "streaming",
+        "video-streaming",
+        "live-streaming"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "answer_id": 21256023,
+      "is_answered": false,
+      "question_id": 21246651,
+      "item_type": "answer",
+      "score": 0,
+      "last_activity_date": 1390301588,
+      "creation_date": 1390301588,
+      "body": "If you dont want to spend on a hardware switcher, which will be expensive, you can try the software alternatives.\n\nhttp://www.telestream.net/wirecast/\n\nhttp://www.dvmixer.com/\n\nhttp://www.avtake.com/cutfour.asp",
+      "excerpt": "If you dont want to spend on a hardware switcher, which will be <span class=\"highlight\">expensive</span>, you can try the <span class=\"highlight\">software</span> alternatives. &hellip; ",
+      "title": "Video Livestream Editor"
+    },
+    {
+      "tags": [
+        "project-management",
+        "ms-project"
+      ],
+      "question_score": 7,
+      "is_accepted": false,
+      "answer_id": 4913573,
+      "is_answered": false,
+      "question_id": 278017,
+      "item_type": "answer",
+      "score": 0,
+      "last_activity_date": 1296998849,
+      "creation_date": 1296998849,
+      "body": "Try InTask Professional (www.intaskrnd.com) - fast, cheap, tons of features, multi-user multi project, frequent updates. really good piece of software. alternatively you can try basecamp but it&#39;s much more expensive...",
+      "excerpt": "Try InTask Professional (www.intaskrnd.com) - fast, cheap, tons of features, multi-user multi project, frequent updates. really good piece of <span class=\"highlight\">software</span>. alternatively you can try basecamp but it&#39;s much &hellip; more <span class=\"highlight\">expensive</span>... &hellip; ",
+      "title": "Alternatives to MS project server"
+    },
+    {
+      "tags": [
+        "version-control",
+        "open-source"
+      ],
+      "question_score": 5,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 18,
+      "is_answered": true,
+      "question_id": 444606,
+      "item_type": "question",
+      "score": 5,
+      "last_activity_date": 1420012137,
+      "creation_date": 1231966251,
+      "body": "I&#39;m currently a developer at my first job right out of college.  I work for a large company, and the trend I notice with them is that they tend to go with more expensive, closed source software about 99% of the time, while there are perfectly good open source alternatives that are available, most of which are vastly superior to their closed-source counterparts.  For example, we use this absolutely awful source control software that cost a ton of money, while there are quite a few open source and/or free options that in my experience, albiet limited, are much better and offer basically the exact same functionality.  \n\nI guess my question is:  How would an experienced developer approach management about using more free software?\n\nIt appears there is another question very similar to this that did not show up when I made this one: How can I convince IT that F/OSS software isn&#39;t evil?\n\n\n\nEDIT:  Just come clarification.  I&#39;m not necessarily trying to change the company&#39;s procedure, I&#39;m looking for advice on how to approach management about the subject.",
+      "excerpt": "I work for a large company, and the trend I notice with them is that they tend to go with more <span class=\"highlight\">expensive</span>, closed source <span class=\"highlight\">software</span> about 99% of the time, while there are perfectly good open source alternatives &hellip; I guess my question is:  How would an experienced developer approach management about using more free <span class=\"highlight\">software</span>? &hellip; ",
+      "title": "Convincing a large company to use free software?"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 143
+}

@@ -1,0 +1,150 @@
+{
+  "query": "A2X Jira Service Management",
+  "count": 13,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "A2X Jira Service Management",
+      "target_product": "Extension for Jira Service Management",
+      "url": "https://marketplace.atlassian.com/apps/1212161/com.intenso.jira.plugins.jsd-extender?tab=reviews",
+      "date": "2026-07-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Good app with room for improvements. Adding fields in customer portal still include advertisement like Apps Extension for Jira Service Management ....and then the field shows which have been added - would like to keep it as simple as possible with the field added and not include \"Apps Extension for "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "A2X Jira Service Management",
+      "target_product": "Chat for Jira Service Management",
+      "url": "https://marketplace.atlassian.com/apps/1218891/com.spartez.jira.plugins.support-chat?tab=reviews",
+      "date": "2026-06-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Using the chat widget only results in 400 Bad Request errors for me. I do not want to use it anymore."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "A2X Jira Service Management",
+      "target_product": "Advanced Portal Reports for Jira Service Management",
+      "url": "https://marketplace.atlassian.com/apps/1219230/bg.nemetschek.jsd.advance-customer-reports?tab=reviews",
+      "date": "2025-10-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We\u2019ve been using Advanced Portal Reports for several years to give our customers greater visibility into their support requests, and it\u2019s become a key part of our overall service offering. The app is simple to configure and intuitive to use, and the ability for customers to download issue lists to a"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "A2X Jira Service Management",
+      "target_product": "Theme Extension for Jira Service Management",
+      "url": "https://marketplace.atlassian.com/apps/1220300/com.deviniti.atlassian.apps.extension-theme?tab=reviews",
+      "date": "2026-10-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Lots of potential but this App seems an half-baked project. Default icons are not displaying. Awkward way to set icons \"to all service requests or to nothing\". Even small boxes are way too big . . . pitty"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Cloud by Atlassian (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core",
+      "date": "2026-12-23",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "difficult to navigate on the app. much better online."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Cloud by Atlassian (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core",
+      "date": "2026-12-23",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Sound goes to maximum despite having it configured otherwise"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Cloud by Atlassian (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core",
+      "date": "2026-12-22",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Android app not well designed and doesn't refresh properly."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Data Center (100,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.jira.server",
+      "date": "2026-05-03",
+      "installs_or_engagement": "100,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Not fun, not intuitive. A very good example for a very bad UX."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Data Center (100,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.jira.server",
+      "date": "2025-11-25",
+      "installs_or_engagement": "100,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Notifications say '1 new notification' instead of the actual notification content. Clicking on the notification takes us nowhere."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Jira Data Center (100,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.atlassian.jira.server",
+      "date": "2025-10-17",
+      "installs_or_engagement": "100,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "lack of many features, and some basic ones, like search, are broken. Probably no one from Atlassian uses it on a daily basis or even tests it properly. or they just want us to move to the cloud version by not maintaining this app"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Asana: Work Management (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.asana.app",
+      "date": "2026-12-19",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "* can't find saved searches from desktop * can't set many fields when creating tasks on mobile * filtering options are pretty limited (even on desktop) e.g. can't find tasks due today or overdue combined, or starting today or lacking start date combined, can't have start date without due date * lite"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Asana: Work Management (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.asana.app",
+      "date": "2026-12-08",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "2\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "This is a pretty good app, one thing that is missing is reminders on free account so I will have to use another app."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "A2X Jira Service Management",
+      "target_product": "Asana: Work Management (5,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.asana.app",
+      "date": "2026-12-07",
+      "installs_or_engagement": "5,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "[High Priority] Asana is keeping me logged out after inactivity of even 2 minutes on the app. the app is now crashing so much as Android experience."
+    }
+  ]
+}

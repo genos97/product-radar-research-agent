@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Shopify+Supplier+%26+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 179,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 52,
+      "roundTrip": 25
+    },
+    "fetch": {
+      "query": 178,
+      "total": 178
+    },
+    "total": 179
+  },
+  "query": "Shopify Supplier & pricing OR manual",
+  "serverTimeMS": 231
+}

@@ -1,0 +1,131 @@
+{
+  "query": "eazyBI Table Filter Gliffy Deep Clone",
+  "count": 11,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Table Filter, Charts & Spreadsheets for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/27447/com.stiltsoft.confluence.plugin.tablefilter.tablefilter?tab=reviews",
+      "date": "2026-02-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "the cloud version is more or less always stuck - pages need multiple refreshes so that the add on works"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Gliffy Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/254/com.gliffy.integration.confluence?tab=reviews",
+      "date": "2026-12-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "In the world of overcomplicating things, Gliffy used to be amazing as it was so easy to use and just worked. Since Atlassian took over they have ceremonially screwed it. Is easy to just use AI"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Gliffy Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/254/com.gliffy.integration.confluence?tab=reviews",
+      "date": "2026-05-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Gliffy used to be a brilliantly integrated tool in Confluence that I really enjoyed using. Unfortunately, it\u2019s now completely unusable, and I\u2019d like to spare other users from having the same experience. Things haven\u2019t improved recently; in fact, they\u2019ve got even worse. The tool is so buggy that..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Gliffy Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/254/com.gliffy.integration.confluence?tab=reviews",
+      "date": "2025-12-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "EDIT: 2026-02 from 2 stars to 1 = still no update, no support. Apparently no body is working on this fix.. Leaving us in the dark for three months. We\u2019ve been using this application for years, but unfortunately, we\u2019ve experienced two major downtime incidents due to its incompatibility with the..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Gliffy Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/254/com.gliffy.integration.confluence?tab=reviews",
+      "date": "2025-11-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It is unbelievable how mush this application has got worse in the last year. there are a tone of bugs related to arrows management, text editing, moving objects, flows diplay in confluence... it takes me double time to do anything constantly fighting the applications and closing it and reopening..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Clone Plus for Jira",
+      "url": "https://marketplace.atlassian.com/apps/44043/org.swift.jira.clone-plus?tab=reviews",
+      "date": "2026-04-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Difficult to work how this app is meant to work. Appeared buggy and limited in function. Support was available and tried to help, but ultimately I went with a different solution that just worked"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Rich Filters for Jira Dashboards",
+      "url": "https://marketplace.atlassian.com/apps/1214789/com.qotilabs.jira.rich-filters-plugin?tab=reviews",
+      "date": "2026-04-14",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "5 Months jira 11 and no update for this plugin :-( We need this app! We cant update all our instances cause of missing compatibility"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Rich Filters for Jira Dashboards",
+      "url": "https://marketplace.atlassian.com/apps/1214789/com.qotilabs.jira.rich-filters-plugin?tab=reviews",
+      "date": "2026-03-06",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I see several posts online where this app has not been updated for Jira 11.3. It's been months since Jira 11.3, and this app is core for our setup. Without it, we would have to get different addons to create queues, or rely on the garbage native Jira dashboards. Really hope they publish some..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Rich Filters for Jira Dashboards",
+      "url": "https://marketplace.atlassian.com/apps/1214789/com.qotilabs.jira.rich-filters-plugin?tab=reviews",
+      "date": "2026-03-06",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We've been using Rich Filter since before it was bought by AppFire. In January we've updated our JIRA instance to 11.3.1 and its March and they still don't have a release \"because of wider version adoption\". We are facing huge disruptions in reporting because of this and they are not even..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Advanced Tables for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/197/org.swift.confluence.table?tab=reviews",
+      "date": "2026-04-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'm sorry to have to rate your app negatively - we used to love this app for its enhanced functionality over the built-in tables. Unfortunately, this function no longer exists. For example, both the jira-legacy and a new Jira macro are no longer working properly. The ability to embed macros into..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "eazyBI Table Filter Gliffy Deep Clone",
+      "target_product": "Advanced Tables for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/197/org.swift.confluence.table?tab=reviews",
+      "date": "2026-01-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Instructions most useless. No starter examples. I have a confluence table that has a column of numbers. How do I add them up? Show me an example. Show any example!"
+    }
+  ]
+}

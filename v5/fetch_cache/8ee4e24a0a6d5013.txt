@@ -1,0 +1,129 @@
+{
+  "items": [
+    {
+      "tags": [
+        "ruby-on-rails",
+        "ruby",
+        "stripe-payments",
+        "webhooks"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 67994435,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1624350670,
+      "creation_date": 1623798129,
+      "body": "how&#39;s it going? I need a bit of help please.\n\nI&#39;m working on an application that allows a user to buy credits which can be used to book \nThe credits are stored inside the user&#39;s  and they are added to it through polymorphic  (these  are connected to the  table as well, when the user books an activity, the credits get deducted)\nI&#39;m using Stripe to handle the . When a user wants to purchase credits, an  gets created, it contains the  id as well as a &quot;state&quot; attribute set to pending.\nI managed to set up Stripe Checkout and configure a webhook that updates the  state from pending to paid when the payment is successful\nMy goal is to create a  the moment Stripe&#39;s Webhook updates the  state. Said  contains info such as the  and a  reference in order to update the user&#39;s  balance with the correct \nI tried doing it inside the controller that handles the Stripe Events, I wrapped it inside an atomic transaction to make sure that the credits get added to the  only if the  state gets updated to paid\nThe webhook is updating the  state successfully but breaks if I add more lines, this is the error I am getting on the Stripe Webhooks log:\n. My guess is that this logic should be handled elsewhere.\nHere are my files:\n\nStripe Initializer\n\nStripe Checkout Session Service\n\nPayments Controller\n\nOrders Controller\n\nRoutes\n\n\nAny advice on how to proceed? I am open to changing the approach completely, even the payment gateway architecture. Thanks\n",
+      "excerpt": "When a user wants to purchase credits, an <span class=\"highlight\">order</span> gets created, it contains the credit_package id as well as a &quot;state&quot; attribute set to <span class=\"highlight\">pending</span>. &hellip; I managed to set up <span class=\"highlight\">Stripe</span> Checkout and configure a <span class=\"highlight\">webhook</span> that updates the order&#39;s state from <span class=\"highlight\">pending</span> to paid when the payment is successful\nMy goal is to create a wallet_entry the moment Stripe&#39;s <span class=\"highlight\">Webhook</span> &hellip; ",
+      "title": "Rails Stripe webhook to update wallet balance"
+    },
+    {
+      "tags": [
+        "node.js",
+        "stripe-payments",
+        "webhooks",
+        "hapi"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 57808146,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1568061595,
+      "creation_date": 1567695363,
+      "body": "This is in danger of being TLDR - so my question is: On successful payment - stripes sends a &quot;success&quot; payload to my success webhook. Looking through the payload, I am unable to see anything which I can use to find which payment was successful. Should I be saving something from my stripe session to my pending payment?\n\nGreater detail:\n\nTo comply with PSD2, I&#39;ve had to rejig our stripe payments. We support a few different payment options, which has affected how I go about the process.\n\nBefore, with stripe, we&#39;d get a token - send it client side... payment made - order saved to DB.. job done.\n\nNow, the flow is reversed...\n\nI have a &quot;Stripe&quot; button - customer clicks on it. A POST is made to the server. On the server I grab the customers cart and create an order with a payment status of pending.\n\nI then create a stripe session - and return the stripe session ID to the client (code is abridged)\n\n\n\nand on my client I have this method method to post to the server and automatically redirect to external stripe checkout page:\n\n\n\nUpon succesful payment, stripe sends a &quot;success&quot; payload to my success webhook. I check the stripe signature - and receive the message... this all works... however, I can&#39;t see any data in the payload that I can use to match the payment with the order (in order to update the orders payment status).\n\nWhen I create my stripe session is there anything from it that I can use?\n\n** Edit ** - \n\n\nWhen creating a stripe session, one can pass  into the create session method as a unique key. However, stripes success webhook does NOT return this key in its payload - so this cannot be used to reconcile a successful payment with an order.\nWe have our own customer accounts system. Under the old API we could set up a charge thus:\n\n\n\n\nAnd the description would appear in stripes dashboard making it easy to find a payment (to make a refund or whatever). We don&#39;t use Stripes &#39;customers&#39;. We store orders, and customers in our system (stripe is not a customer management system). If the customer is logged in when they check out, we link them to their order. Guest orders aren&#39;t linked to anyone.\n\nHowever, under the new api where you have to create a  every session creates a customer in stripes dashboard. Can we prevent this?\n\nAlso, there is no way to add a description to the overall session / charge like you could with the old charge api - so in Stripes Payments dashboard, we end up with unusable junk for each payment description...\n\nDoes anyone know how to fix this? I hope stripe aren&#39;t having to sacrifice their wonderful developer experince to comply with PDS2",
+      "excerpt": "On the server I grab the customers cart and create an <span class=\"highlight\">order</span> with a payment status of <span class=\"highlight\">pending</span>. &hellip; Upon succesful payment, <span class=\"highlight\">stripe</span> sends a &quot;success&quot; payload to my success <span class=\"highlight\">webhook</span>. &hellip; ",
+      "title": "PDS2 Stripe Success Webhook and other issues"
+    },
+    {
+      "tags": [
+        "php",
+        "stripe-payments"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 77060103,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1696259063,
+      "creation_date": 1694093768,
+      "body": "I&#39;m creating a my stripe Payment Intent as follows using PHP.\n\nI&#39;m new to working with stripe and not sure how I need to handle the failed payments.\nSome payments are failed and some stays in pending state when either the card is declined or due to network issues.\nWhat I wanna do is\n1: Add all these orders in a queue with payment status as failed or pending that are older than 5 mins(indicating stripe didn&#39;t called my webhook where I added the logic to mark the order as completed)\n2: From the queue, create new payment intent for these orders, or maybe perform another transaction or something so that customer doesn&#39;t has to do anything on their own and if its successfull then fine, otherwise send an email to the customer that it was failed and try another card.\nI&#39;m not sure if its possible to perform the transaction again or creating a new payment intent is the right way.\nNeed suggestions on how to handle these cases efficiently.\nThank you.",
+      "excerpt": "Some payments are failed and some stays in <span class=\"highlight\">pending</span> state when either the card is declined or due to network issues. &hellip; What I wanna do is\n1: Add all these orders in a queue with payment status as failed or <span class=\"highlight\">pending</span> that are older than 5 mins(indicating <span class=\"highlight\">stripe</span> didn&#39;t called my <span class=\"highlight\">webhook</span> where I added the logic to mark the &hellip; ",
+      "title": "Retry Stripe transaction for Pending or Failed Payments"
+    },
+    {
+      "tags": [
+        "javascript",
+        "php",
+        "laravel",
+        "vue.js"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 63343388,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1597074638,
+      "creation_date": 1597073900,
+      "body": "I&#39;m working on a website with Stripe payments, it&#39;s europe based so I&#39;ll have to deal with SCA 3D Secure auth, stripe docs recommend me to deal with payment fulfillment asynchronously instead of waiting for confirmCardPayment promise to resolve, to accomplish this you have to use webhooks.\nFrom the docs:\n\nNotice the comment that says:\n\nBecause of that warning I&#39;m confused about how to deal with confirmCardPayment promise.\nShould I just take the user to another page after I call confirmCardPayment from client and show the order in that new page with status: PENDING or PROCCESING.\nShould I do this a few seconds after calling confirmCardPayment with a timer or check there is no error in callback, inside the else brackets of the promise callback and use location.href there to move user to see the order?\nAfter that I would deal with order fulfillment in backend with webhooks (listen to payment_intent.succeded event, remove from stock, send order email and do remaining database operations)\nIf I do this would the SCA modal still show up? Stripe says Stripe.js deals with SCA and showing modal but if I redirect user to pending orde page with no stripe.js how would SCA modal action complete?\nThis is pretty confusing.",
+      "excerpt": "Should I just take the user to another page after I call confirmCardPayment from client and show the <span class=\"highlight\">order</span> in that new page with status: <span class=\"highlight\">PENDING</span> or PROCCESING. &hellip; <span class=\"highlight\">Stripe</span> says Stripe.js deals with SCA and showing modal but if I redirect user to <span class=\"highlight\">pending</span> orde page with no stripe.js how would SCA modal action complete?\nThis is pretty confusing. &hellip; ",
+      "title": "Stripe, webhooks and SCA European law checkout flow"
+    },
+    {
+      "tags": [
+        "javascript",
+        "node.js",
+        "express",
+        "stripe-payments",
+        "express-router"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 69195499,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1713901461,
+      "creation_date": 1631717956,
+      "body": "I have a Vue app on the frontend and a seperate express server with only a few routes. In app.js, I registered my routes as follows:\n\nIn /routes/orders.js\n\n/routes/webhooks\n\nOn the frontend, I can post my orders, hit admin route, the create-payment-intent route on the server is reached and responds 200, yet when I see if the webhook was reached on the stripe dashboard says pending and on the server 404 not found:\n[![enter image description here][1]][1]\nThis is an express routing issue and I am uncertain if I in fact set my routes properly. How do I fix this? Also on the localhost port for the server I get cannot get for /create-payment-intent and for /webhook, /admin is fine.\n[1]: https://i.sstatic.net/qoojq.png",
+      "excerpt": "my orders, hit admin route, the create-payment-intent route on the server is reached and responds 200, yet when I see if the <span class=\"highlight\">webhook</span> was reached on the <span class=\"highlight\">stripe</span> dashboard says <span class=\"highlight\">pending</span> and on the server 404 &hellip; Also on the localhost port for the server I get cannot get for /create-payment-intent and for /<span class=\"highlight\">webhook</span>, /admin is fine.\n[1]: https://i.sstatic.net/qoojq.png &hellip; ",
+      "title": "How do I fix an express route with Stripe webhook that receives 404 and cannot GET"
+    },
+    {
+      "tags": [
+        "stripe-payments"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 76383032,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1685633055,
+      "creation_date": 1685630141,
+      "body": "This is a secondary question as I thought my previously answered question was resolved.\nHere is my use case:\n\nCustomer (office) buys physical products.  We collect the\ninformation on the mobile app and then the server creates a Stripe\nCustomer and a PaymentIntent.  This succeeds, as evidenced by\nStripe portal\nWhen the payment is finalized, my web hook event captures the “charge.succeeded”\nevent and it is my understanding that now that I have a\npaymentMethod I can set it up pay automatically with the confirm and\nredirect-url.  However, no attempt by me has been successful.\nI then create a subscriber, and I want to use the above customer payment\nmethod to manage the subscription payment.  The payment for this\nshows as incomplete, and I have to manually confirm it.\n\nHere is how I am handling the server side:\n\nCreate payment Intent:\n\n\nThis all appears to be correct.  I use the paymentIntento with the Stripe Elements to complete the order.  I I cannot set the confirm or auto payment because I don’t have the payment method at this point.\n\nWebhook event - this throws an exception: java.lang.RuntimeException: com.stripe.exception.InvalidRequestException: Received unknown parameters: enabled, returnUrl, confirm; code: parameter_unknown; request-id: req_My6nCQVFVNbsSgtry\n\n\nSo where I appear to be stuck is how do I set the customer paymentMethod to be applied as confirm automatically since the subscriber will not have the ability to confirm the payment.  I also was uncertain about a custom URL scheme or an universal link, despite the links you provided.\nUpdate to answer responses:\nWebhook does this when customer payment is received:\n(I am no longer trying to set the automaticPaymentMethods)\n",
+      "excerpt": "We collect the\ninformation on the mobile app and then the server creates a <span class=\"highlight\">Stripe</span>\nCustomer and a PaymentIntent. &hellip; I use the paymentIntento with the <span class=\"highlight\">Stripe</span> Elements to complete the <span class=\"highlight\">order</span>.  I I cannot set the confirm or auto payment because I don’t have the payment method at this point. &hellip; ",
+      "title": "Stripe Customer paymentMethod applied to its subscribers"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 113
+}

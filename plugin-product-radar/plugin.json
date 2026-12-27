@@ -1,0 +1,14 @@
+{
+  "name": "product-radar",
+  "displayName": "Product Radar v7",
+  "version": "7.0.0",
+  "description": "Multi-ecosystem commercial-spend startup opportunity discovery (v7) with 6 code-enforced V6 leak fixes, Google Harness² sequential k=2, F0b auto-reaudit, F10b MVP specs, and Phase 7 20-Point Validation Playbooks.",
+  "author": {
+    "name": "Local"
+  },
+  "suggestedPrompts": [
+    "Run a full Product Radar v7 discovery cycle (tools/v7/orchestrator.py)",
+    "Run the v7 weekly slow loop (tools/v7/weekly.py) and inspect v7_phase7_validation_master_report.md",
+    "Verify v4/v5/v6/v7 hash-locks, PII scan, and customizations"
+  ]
+}

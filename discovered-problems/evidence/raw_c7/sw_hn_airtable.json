@@ -1,0 +1,16 @@
+{
+  "topic": "airtable csv",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "airtable csv switched from",
+      "date": "2025-02-19",
+      "engagement": 4,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=43108868",
+      "snippet": "I'm not here solely to shit all over someone's hard work, but I hope that this shows up on Google somewhere when searching for open source Airtable alternatives. Currently, every reference to NoCoDB I can find is positive, and that did not match my experience. For context, Airtable won't sign a BAA,"
+    }
+  ]
+}

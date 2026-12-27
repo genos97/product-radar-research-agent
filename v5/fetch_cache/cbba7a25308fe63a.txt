@@ -1,0 +1,167 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "pricing",
+            "or",
+            "tempo"
+          ],
+          "value": "The root issue is the superior not having a clue. Sonar in this case, is sadly enabling this type of superior to be even more harmful, not to the developers only, but to the actual business of the company.<p>And Sonar is far from being alone in this. <em>JIRA</em> is the most glaring example I can think of. Growing companies implement cargo-culted tools without understanding the needs and requirements, and let themselves drift into <em>temp</em>lates <em>or</em> &quot;best practices&quot; that are not relevant <em>or</em> beneficial to their own operations as-is, resulting in a sum of frustrations, whose impact on the work and the teams they acknowledge only way too late.<p>The care you need to inject not only in your tools, but how they are apprehended by both your customers and their primary users (which may have very different, if not opposed, perspectives on how/why to use it), from <em>pricing</em>, to documentation, to use-cases...<p>This is especially very complex when your tool answers to a regulation requirement, because it's very often received as a constraining/oppressing &quot;solution&quot;, rather than an enabling one: it may be confortable to you as a seller, and confortable to your customer, but it may also be a counter-sale point to your (customer's) users that will impact future consideration when they become purchasing agents themselves."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Sonar is destroying my job and it's driving me to despair"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://community.sonarsource.com/t/sonar-is-destroying-my-job-and-its-driving-me-to-despair/92438"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Juliate",
+        "story_40859937"
+      ],
+      "children": [
+        40860740,
+        40861108
+      ],
+      "comment_text": "The root issue is the superior not having a clue. Sonar in this case, is sadly enabling this type of superior to be even more harmful, not to the developers only, but to the actual business of the company.<p>And Sonar is far from being alone in this. JIRA is the most glaring example I can think of. Growing companies implement cargo-culted tools without understanding the needs and requirements, and let themselves drift into templates or &quot;best practices&quot; that are not relevant or beneficial to their own operations as-is, resulting in a sum of frustrations, whose impact on the work and the teams they acknowledge only way too late.<p>The care you need to inject not only in your tools, but how they are apprehended by both your customers and their primary users (which may have very different, if not opposed, perspectives on how&#x2F;why to use it), from pricing, to documentation, to use-cases...<p>This is especially very complex when your tool answers to a regulation requirement, because it&#x27;s very often received as a constraining&#x2F;oppressing &quot;solution&quot;, rather than an enabling one: it may be confortable to you as a seller, and confortable to your customer, but it may also be a counter-sale point to your (customer&#x27;s) users that will impact future consideration when they become purchasing agents themselves.",
+      "created_at": "2024-07-02T20:23:24Z",
+      "created_at_i": 1719951804,
+      "objectID": "40860110",
+      "parent_id": 40859937,
+      "story_id": 40859937,
+      "story_title": "Sonar is destroying my job and it's driving me to despair",
+      "story_url": "https://community.sonarsource.com/t/sonar-is-destroying-my-job-and-its-driving-me-to-despair/92438",
+      "updated_at": "2024-09-20T17:24:25Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "pricing",
+            "or",
+            "tempo"
+          ],
+          "value": "“do one thing and do it well” - I've liked that approach, but being on the buying side and as the number of solutions needed keeps on increasing, I'm getting second thoughts.<p>Like what you might end up with with this approach and selecting best of breed: Dropbox, Slack, Zoom, Office 365 desktop, Google Apps (email), Some CRM solution, Github, client security solution, VPN solution, <em>Jira</em>, Confluence (wiki), Zendesk (helpdesk).<p>If you want things like single-sign-on and some additional security and management capabilities then you typically need to pick some higher <em>pricing</em> tier for each service. The price per user per month adds up. And as a added bonus, you also need to spend time managing all these and handle the monthly invoices/receipts.<p>What Dropbox is now doing is of course not solution to my problem. The only solution to the issue I'm having is consolidation of the services <em>or</em> smaller players teaming up and giving me unified package (like Dropbox+Slack+Zoom). Fully integrated packages like Microsoft 365 are quite <em>temp</em>ting, even though I know the individual pieces are not &quot;best of breed&quot;."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The new Dropbox"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://blog.dropbox.com/topics/product-tips/new-dropbox"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jpalomaki",
+        "story_20163389"
+      ],
+      "comment_text": "“do one thing and do it well” - I&#x27;ve liked that approach, but being on the buying side and as the number of solutions needed keeps on increasing, I&#x27;m getting second thoughts.<p>Like what you might end up with with this approach and selecting best of breed: Dropbox, Slack, Zoom, Office 365 desktop, Google Apps (email), Some CRM solution, Github, client security solution, VPN solution, Jira, Confluence (wiki), Zendesk (helpdesk).<p>If you want things like single-sign-on and some additional security and management capabilities then you typically need to pick some higher pricing tier for each service. The price per user per month adds up. And as a added bonus, you also need to spend time managing all these and handle the monthly invoices&#x2F;receipts.<p>What Dropbox is now doing is of course not solution to my problem. The only solution to the issue I&#x27;m having is consolidation of the services or smaller players teaming up and giving me unified package (like Dropbox+Slack+Zoom). Fully integrated packages like Microsoft 365 are quite tempting, even though I know the individual pieces are not &quot;best of breed&quot;.",
+      "created_at": "2019-06-12T15:35:44Z",
+      "created_at_i": 1560353744,
+      "objectID": "20165693",
+      "parent_id": 20164556,
+      "story_id": 20163389,
+      "story_title": "The new Dropbox",
+      "story_url": "https://blog.dropbox.com/topics/product-tips/new-dropbox",
+      "updated_at": "2024-09-20T04:27:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "pricing",
+            "or",
+            "tempo"
+          ],
+          "value": "I've been building a software &quot;factory&quot; for my company - a mature infrastructure SaaS - since early October. We wanted to quickly code up over 100 external integrations for our service and I was finding that effort got quickly out of hand when it was managed from a desktop meta-harness like T3 Code.<p>My main goal was to <em>empo</em>wer our developers to provide decent instructions to the system in the form of a &quot;ticket&quot; (as we would with Linear <em>or</em> <em>Jira</em>) and then have the system carry out the design and implementation all the way to landing a set of pull requests against whichever number of repositories were required to implement the ticket's intentions. Along the way, there would be security reviews, code quality reviews, and verification in realistic integration environments.<p>The reality was that I spend most of my time battling a billion edge cases that kept stopping production along the way. It turns out that one of the key things developers do all day is deal with tiny edge cases, one iteration at a time. It could be a misunderstanding about the shape of an external API <em>or</em> service <em>or</em> the lack of a certain authentication key. <em>Or</em> maybe the agent just needs to know whether we want flavour A, B, <em>or</em> C. Regardless, even controlling for bugs (and there were many), the system was extremely frustrating to use for a very long time before it gradually began to take shape as something distinctly not unpleasant to interact with.<p>And then the frontier model providers began to complain about how we were using our tokens. It turns out that terms of service for the subsidized developer plans aren't intended to be used in a &quot;factory&quot;. Indeed, many labs outright ban that kind of use. If the crackdowns continue, software factories may become the purview of the labs only, locking out third parties that can't possibly afford the API token <em>pricing</em> (my software factory would cost &gt;$100,000/mo on API <em>pricing</em>).<p>I'm still working on this thing because I'm committed to making it work. But it is by no means easy to get this right."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Principles of Loop Engineering"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://jonathannen.com/principles-of-loop-engineering/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ttul",
+        "story_50903585"
+      ],
+      "children": [
+        50907044,
+        50907063,
+        50907378,
+        50907790,
+        50908092,
+        50908889,
+        50909637,
+        50909808,
+        50910214,
+        50910885,
+        50911109,
+        50912100,
+        50912329,
+        50971354
+      ],
+      "comment_text": "I&#x27;ve been building a software &quot;factory&quot; for my company - a mature infrastructure SaaS - since early October. We wanted to quickly code up over 100 external integrations for our service and I was finding that effort got quickly out of hand when it was managed from a desktop meta-harness like T3 Code.<p>My main goal was to empower our developers to provide decent instructions to the system in the form of a &quot;ticket&quot; (as we would with Linear or Jira) and then have the system carry out the design and implementation all the way to landing a set of pull requests against whichever number of repositories were required to implement the ticket&#x27;s intentions. Along the way, there would be security reviews, code quality reviews, and verification in realistic integration environments.<p>The reality was that I spend most of my time battling a billion edge cases that kept stopping production along the way. It turns out that one of the key things developers do all day is deal with tiny edge cases, one iteration at a time. It could be a misunderstanding about the shape of an external API or service or the lack of a certain authentication key. Or maybe the agent just needs to know whether we want flavour A, B, or C. Regardless, even controlling for bugs (and there were many), the system was extremely frustrating to use for a very long time before it gradually began to take shape as something distinctly not unpleasant to interact with.<p>And then the frontier model providers began to complain about how we were using our tokens. It turns out that terms of service for the subsidized developer plans aren&#x27;t intended to be used in a &quot;factory&quot;. Indeed, many labs outright ban that kind of use. If the crackdowns continue, software factories may become the purview of the labs only, locking out third parties that can&#x27;t possibly afford the API token pricing (my software factory would cost &gt;$100,000&#x2F;mo on API pricing).<p>I&#x27;m still working on this thing because I&#x27;m committed to making it work. But it is by no means easy to get this right.",
+      "created_at": "2026-12-15T16:28:43Z",
+      "created_at_i": 1797352123,
+      "objectID": "50906903",
+      "parent_id": 50903585,
+      "story_id": 50903585,
+      "story_title": "Principles of Loop Engineering",
+      "story_url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "updated_at": "2026-12-26T18:20:35Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 3,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=jira+pricing+OR+tempo&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 125,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 222,
+      "roundTrip": 21
+    },
+    "fetch": {
+      "query": 98,
+      "scanning": 26,
+      "total": 125
+    },
+    "total": 125
+  },
+  "query": "jira pricing OR tempo",
+  "serverTimeMS": 348
+}

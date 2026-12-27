@@ -1,0 +1,43 @@
+{
+  "query": "forge checklist",
+  "count": 3,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "forge checklist",
+      "target_product": "Smart Checklists for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1216451/rw-smart-checklist-biz?tab=reviews",
+      "date": "2025-08-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "App isn't working for me. Initializes and never starts."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "forge checklist",
+      "target_product": "Advanced JQL Keywords (Forge)",
+      "url": "https://marketplace.atlassian.com/apps/1235381/werare-jql-search-extension?tab=reviews",
+      "date": "2026-01-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The functionality mentioned on the description is just not there....check the documentation first."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "forge checklist",
+      "target_product": "Advanced JQL Keywords (Forge)",
+      "url": "https://marketplace.atlassian.com/apps/1235381/werare-jql-search-extension?tab=reviews",
+      "date": "2025-10-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I\u2019ve just installed Filters Manager Pro for Jira Cloud. The filters are recognized by Jira (e.g. commentLastCreatedBy), but when I run them, they return no results \u2014 even though matching issues exist. Could you please check if there\u2019s an additional setup or permission step required to make these..."
+    }
+  ]
+}

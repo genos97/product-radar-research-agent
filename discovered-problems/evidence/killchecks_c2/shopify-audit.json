@@ -1,0 +1,48 @@
+{
+  "topic": "shopify apps",
+  "checked_at_utc": "2026-12-25T19:58:14Z",
+  "autocomplete": {
+    "shopify apps alternative": {
+      "suggestions": [
+        "shopify vitals app alternative",
+        "shopify app store alternatives",
+        "must have apps for shopify store",
+        "what is the best subscription app for shopify"
+      ]
+    },
+    "shopify apps pricing": {
+      "suggestions": [
+        "shopify apps pricing",
+        "shopify app pricing plans",
+        "shopify app pricing api",
+        "shopify app pricing page",
+        "shopify app pricing and billing-api",
+        "shopify app pricing migration",
+        "shopify app store pricing",
+        "shopify mobile app pricing"
+      ]
+    },
+    "best shopify apps tool": {
+      "suggestions": []
+    },
+    "how to automate shopify apps": {
+      "suggestions": []
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 867,
+    "prior_12m_hits": 805,
+    "yoy_ratio": 1.08,
+    "direction": "stable",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://apps.shopify.com/",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Shopify App Store Shopify App Store Search Browse apps Apps by category Sales channels Sync products with marketplaces, product feeds, data backup, point of sale, retail Finding products Source products with dropshipping, print on demand, wholesale, suppliers Selling products Sell more with subscriptions, digital downloads, payments, COD, product options Orders and shipping Handle fulfillment with order tracking, invoices, order printers, shipping labels Store design Customize storefronts with SEO, translation, currency converters, trust badges Marketing and conversion Get customers with revie"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22per+month%22+klaviyo+OR+recharge+OR+shipstation&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 20,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 24
+    },
+    "fetch": {
+      "query": 18,
+      "total": 19
+    },
+    "total": 20
+  },
+  "query": "\"per month\" klaviyo OR recharge OR shipstation",
+  "serverTimeMS": 20
+}

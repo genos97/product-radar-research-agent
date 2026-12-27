@@ -1,0 +1,65 @@
+{
+  "query": "Jira Automation Confluence guest Jira Product Discovery",
+  "count": 5,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Jira Automation Confluence guest Jira Product Discovery",
+      "target_product": "JSU Automation Suite for Jira Workflows",
+      "url": "https://marketplace.atlassian.com/apps/5048/com.googlecode.jira-suite-utilities?tab=reviews",
+      "date": "2025-12-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Since noon today, my workflows have been failing. Is anyone else experiencing this issue?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Jira Automation Confluence guest Jira Product Discovery",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-12-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The Test Cycle Library --> Test Cases tab does NOT allow you to RESIZE a column and show it. Sorry for the uppercase, but I lost 1 hour of my life solving this to get the screenshot I needed. Sad."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Jira Automation Confluence guest Jira Product Discovery",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-04-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Review: Migration and Data Export Experience with Zephyr In April 2025, we used Zephyr\u2019s official migration tool to migrate from Zephyr Squad to Zephyr Scale. At the time, the migration result page did not display any migration statistics. It did not indicate how many Test Cases were migrated or..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Jira Automation Confluence guest Jira Product Discovery",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2025-10-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We used this mostly on data center then migrated to cloud. The migration aspect has been terrible and the reason why we are now exploring other options for our test case management system. Issues include: 1) Their support team is incompetent, lacks comprehension, lacks communication skills, or..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Jira Automation Confluence guest Jira Product Discovery",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2025-07-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Was unable to signup for Zephyr despite multiple attempts. Seems like I'm in an infinite loop of \"Try for free\" and then back to the start again. Not very good"
+    }
+  ]
+}

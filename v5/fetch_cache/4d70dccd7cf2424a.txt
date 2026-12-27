@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [GST Invoice for WooCommerce] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/woo-gst/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woo-gst/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:23:37 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/checkout-page-fatal-error-with-gst-invoice-for-woocommerce-2/</guid>
+					<title>[GST Invoice for WooCommerce] Checkout Page Fatal Error with GST Invoice for WooCommerce</title>
+					<link>https://wordpress.org/support/topic/checkout-page-fatal-error-with-gst-invoice-for-woocommerce-2/</link>
+					<pubDate>Sun, 07 Jun 2026 02:54:24 +0000</pubDate>
+					<dc:creator>Kunjan Gohel</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are experiencing a fatal error on the WooCommerce checkout page related to the GST Invoice for WooCommerce plugin.</p>
+
+
+
+<p class="wp-block-paragraph">Error Message:</p>
+
+
+
+<p class="wp-block-paragraph">Uncaught ArgumentCountError: Too few arguments to function WC_GST_Settings::fn_save_checkout_gstin_field(), 1 passed in wp-includes/class-wp-hook.php on line 343 and exactly 2 expected.</p>
+
+
+
+<p class="wp-block-paragraph">The issue appears to be caused by the callback function <code>fn_save_checkout_gstin_field()</code> expecting two parameters, while the <code>woocommerce_checkout_update_order_meta</code> hook passes only one parameter (<code>$order_id</code>).</p>
+
+
+
+<p class="wp-block-paragraph">Could you please review this issue and provide an official fix or confirm if it has been resolved in a newer version of the plugin?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/checkout-page-fatal-error-with-gst-invoice-for-woocommerce/</guid>
+					<title>[GST Invoice for WooCommerce] Checkout Page Fatal Error with GST Invoice for WooCommerce</title>
+					<link>https://wordpress.org/support/topic/checkout-page-fatal-error-with-gst-invoice-for-woocommerce/</link>
+					<pubDate>Sun, 07 Jun 2026 02:50:34 +0000</pubDate>
+					<dc:creator>Kunjan Gohel</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are experiencing a fatal error with the GST Invoice for WooCommerce plugin after updating PHP/WooCommerce.</p>
+
+
+
+<p class="wp-block-paragraph">Error:</p>
+
+
+
+<p class="wp-block-paragraph">Uncaught ArgumentCountError: Too few arguments to function WC_GST_Settings::fn_save_checkout_gstin_field(), 1 passed in wp-includes/class-wp-hook.php on line 343 and exactly 2 expected.</p>
+
+
+
+<p class="wp-block-paragraph">The plugin registers the following hook:</p>
+
+
+
+<pre class="wp-block-code"><code>add_action( 'woocommerce_checkout_update_order_meta', array( $this, 'fn_save_checkout_gstin_field' ) );
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">However, the callback function is defined as:</p>
+
+
+
+<pre class="wp-block-code"><code>public function fn_save_checkout_gstin_field( $order_id, $data ) {
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">The <code>woocommerce_checkout_update_order_meta</code> hook passes only one argument (<code>$order_id</code>), causing a fatal error on newer PHP versions.</p>
+
+
+
+<p class="wp-block-paragraph">As a workaround, we changed the function signature to:</p>
+
+
+
+<pre class="wp-block-code"><code>public function fn_save_checkout_gstin_field( $order_id, $data = array() ) {
+</code></pre>
+
+
+
+<p class="wp-block-paragraph">and the checkout process works correctly.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please confirm whether this issue has already been addressed in a newer version of the plugin or provide an official fix?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-bootstrap-file-causes-wsod/</guid>
+					<title>[GST Invoice for WooCommerce] Plugin Bootstrap File causes WSOD</title>
+					<link>https://wordpress.org/support/topic/plugin-bootstrap-file-causes-wsod/</link>
+					<pubDate>Thu, 21 May 2026 13:07:56 +0000</pubDate>
+					<dc:creator>thehowarde</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">In <code>class-gst-woocommerce-addon.php</code>, there is a blank line before the opening &lt;?php tag. This outputs whitespace before WordPress can send headers and causes errors like:</p>
+
+
+
+<p class="wp-block-paragraph">Cannot modify header information &#8211; headers already sent by (output started at …/wp-content/plugins/woo-gst/class-gst-woocommerce-addon.php:1)</p>
+
+
+
+<p class="wp-block-paragraph">On a client site this caused a blank white page, prevented admin/login from working properly, and also interfered with WooCommerce cart/session behavior.</p>
+
+
+
+<p class="wp-block-paragraph">I found this was already reported here about 6 months ago, and the reply said it would be removed in the next update:<br /><a href="https://wordpress.org/support/topic/issue-with-product-export-caused-by-blank-line-in-one-of-the-file/" rel="ugc">https://wordpress.org/support/topic/issue-with-product-export-caused-by-blank-line-in-one-of-the-file/</a></p>
+
+
+
+<p class="wp-block-paragraph">For now, I patched the file manually by removing the blank line before <code>&lt;?php</code>, and the site started working again immediately.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please release an update that removes the leading whitespace before the opening PHP tag in class-gst-woocommerce-addon.php?</p>
+
+
+<ul id="bbp-topic-revision-log-18914744" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18914744-item-18914747" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-able-to-add-store-location-state-code/</guid>
+					<title>[GST Invoice for WooCommerce] Not able to add Store location state code</title>
+					<link>https://wordpress.org/support/topic/not-able-to-add-store-location-state-code/</link>
+					<pubDate>Mon, 30 Mar 2026 12:46:24 +0000</pubDate>
+					<dc:creator>Rajath Ballal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Hi, <br />There is a issue while adding store location State. We are not able to add store location state, when we type nothing happens on the field. Below is the screenshot of the same.<br /><br />Please help me out.</p>
+
+
+
+<p class="wp-block-paragraph"><img src="image/png;base64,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QAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAXLg660AACAASURBVAQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICAywUIrS4fADQfAQQQQAABBBBAAAEEELCzAKHVzr1DbQgggAACCCCAAAIIIICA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" alt="" /></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/issue-with-product-export-caused-by-blank-line-in-one-of-the-file/</guid>
+					<title>[GST Invoice for WooCommerce] Issue with product export caused by blank line in one of the file</title>
+					<link>https://wordpress.org/support/topic/issue-with-product-export-caused-by-blank-line-in-one-of-the-file/</link>
+					<pubDate>Tue, 28 Oct 2025 13:26:48 +0000</pubDate>
+					<dc:creator>Hronak Nahar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">In the version 1.7 of the plugin, a blank line was left at the top of <code>class-gst-woocommerce-addon.php</code> (<a href="https://plugins.trac.wordpress.org/browser/woo-gst/trunk/class-gst-woocommerce-addon.php#L1" rel="ugc">https://plugins.trac.wordpress.org/browser/woo-gst/trunk/class-gst-woocommerce-addon.php#L1</a>) which is causing blank line when exporting products CSV. Also, the closing PHP tag <code>?&gt;</code> is not required in <code>inc/functions.php</code> file (<a href="https://plugins.trac.wordpress.org/browser/woo-gst/trunk/inc/functions.php#L49" rel="ugc">https://plugins.trac.wordpress.org/browser/woo-gst/trunk/inc/functions.php#L49</a>)</p>
+
+
+
+<p class="wp-block-paragraph">Request you to please check and fix it.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/hsn-code-2/</guid>
+					<title>[GST Invoice for WooCommerce] HSN Code</title>
+					<link>https://wordpress.org/support/topic/hsn-code-2/</link>
+					<pubDate>Tue, 28 Oct 2025 08:06:43 +0000</pubDate>
+					<dc:creator>ashishmohta</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I have this questions</p>
+
+
+
+<ol>
+<li>What is Allow you to add HSN code for the product in the Pro version? Can you share screenshot?</li>
+
+
+
+<li>I have few products that cant have HSN code. Like a combo product. They cant have SKU as well. But with your plugin it is compulsory.</li>
+
+
+
+<li>Your number displayed on the website and the form are not working. <br /><br /></li>
+</ol>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/tax-is-not-showing-in-checkout-page/</guid>
+					<title>[GST Invoice for WooCommerce] Tax is not showing in checkout page</title>
+					<link>https://wordpress.org/support/topic/tax-is-not-showing-in-checkout-page/</link>
+					<pubDate>Mon, 26 May 2025 19:27:55 +0000</pubDate>
+					<dc:creator>Manasi Dutta</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I have configured the Standard Tax correctly. also tested for plugin and theme conflict. Still the issue persists. please help me to resolve</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woocommerce-gst-pro-plugin/</guid>
+					<title>[GST Invoice for WooCommerce] WooCommerce GST Pro Plugin</title>
+					<link>https://wordpress.org/support/topic/woocommerce-gst-pro-plugin/</link>
+					<pubDate>Thu, 22 May 2025 09:08:21 +0000</pubDate>
+					<dc:creator>sandip06</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Where Can I Buy this plugin, Official Page of this Plugin is showing error while adding this Plugin Product to Cart</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/incompatiblity-with-high-performance-order-storage-hpos/</guid>
+					<title>[GST Invoice for WooCommerce] Incompatiblity with High-Performance Order Storage (HPOS)</title>
+					<link>https://wordpress.org/support/topic/incompatiblity-with-high-performance-order-storage-hpos/</link>
+					<pubDate>Thu, 20 Jul 2023 11:57:39 +0000</pubDate>
+					<dc:creator>Hronak Nahar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Any plans on adding compatibility for High-Performance Order Storage (HPOS) that&#8217;s introduced by WooCommerce?<br /><br /><a href="https://woocommerce.com/document/high-performance-order-storage/" rel="nofollow ugc">https://woocommerce.com/document/high-performance-order-storage/</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woocommerce-gst-plugin-not-showing-gst-no-hsn-codes-on-invoice/</guid>
+					<title>[GST Invoice for WooCommerce] Woocommerce GST plugin not showing GST no &#038; HSN codes on invoice</title>
+					<link>https://wordpress.org/support/topic/woocommerce-gst-plugin-not-showing-gst-no-hsn-codes-on-invoice/</link>
+					<pubDate>Mon, 22 May 2023 11:44:40 +0000</pubDate>
+					<dc:creator>katsindia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">We have integrated woocommerce GST with our website <a href="https://koshur-dukaan.com" rel="ugc">http://www.koshur-Dukaan.com</a>. ON generating the invoice neither GST ID is displayed  nor HSn code</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-issue/</guid>
+					<title>[GST Invoice for WooCommerce] GST Issue</title>
+					<link>https://wordpress.org/support/topic/gst-issue/</link>
+					<pubDate>Thu, 28 Jul 2022 06:05:03 +0000</pubDate>
+					<dc:creator>rohit58</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>GST is added to the product but on some orders GST is not applied</p>
+
+
+<ul id="bbp-topic-revision-log-15866071" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-15866071-item-15866172" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-not-calculating-properly/</guid>
+					<title>[GST Invoice for WooCommerce] GST Not calculating properly</title>
+					<link>https://wordpress.org/support/topic/gst-not-calculating-properly/</link>
+					<pubDate>Fri, 21 Jan 2022 07:48:20 +0000</pubDate>
+					<dc:creator>ambrishdaisy</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>My tax rate is flat 12% <a href="https://prnt.sc/26grmio" rel="nofollow ugc">https://prnt.sc/26grmio</a> is the screenshot but while putting order out of haryana its not calculating igst <a href="https://prnt.sc/26grotz" rel="nofollow ugc">https://prnt.sc/26grotz</a>. Please helpin solving this issue</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-plugin-slow-down-the-checkout-process/</guid>
+					<title>[GST Invoice for WooCommerce] GST plugin Slow down the checkout process</title>
+					<link>https://wordpress.org/support/topic/gst-plugin-slow-down-the-checkout-process/</link>
+					<pubDate>Wed, 22 Dec 2021 11:12:03 +0000</pubDate>
+					<dc:creator>garimagarg</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>hello,<br />
+I am using GST pro and GST wcfm plugin. By activating these plugins checkout process taking too much time and timout occurs.<br />
+I tried by deactivating both plugins and then checkout working properly. Can you suggest something to rsolve the timeout error due to this plugin?</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/all-cgst-igst-scgt-visible/</guid>
+					<title>[GST Invoice for WooCommerce] all cgst, igst, scgt visible</title>
+					<link>https://wordpress.org/support/topic/all-cgst-igst-scgt-visible/</link>
+					<pubDate>Fri, 17 Sep 2021 05:00:18 +0000</pubDate>
+					<dc:creator>webicent</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p>Kindly find the below link of my settings </p>
+<p><a href="https://prnt.sc/1sirp29" rel="nofollow ugc">https://prnt.sc/1sirp29</a></p>
+<p>it shows CGST, SGST , if i select other state also.<br />
+Kindly reply</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-fields-on-invoice/</guid>
+					<title>[GST Invoice for WooCommerce] GST Fields on Invoice</title>
+					<link>https://wordpress.org/support/topic/gst-fields-on-invoice/</link>
+					<pubDate>Thu, 08 Jul 2021 10:50:47 +0000</pubDate>
+					<dc:creator>vishalgaurav</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>How can we Add Product CGST and SGST Rate &amp; Amount on Invoice can you please guide for Adding product tax details </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/customization-134/</guid>
+					<title>[GST Invoice for WooCommerce] Customization</title>
+					<link>https://wordpress.org/support/topic/customization-134/</link>
+					<pubDate>Thu, 10 Jun 2021 10:26:50 +0000</pubDate>
+					<dc:creator>garimagarg</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Hello,</p>
+<p>I have a multivendor store. I want to use GST functionality at vendor level. But your plugin provide only for admin.<br />
+Can you do customization for multivendors?. I am using WCFM Multivendor plugin. If you can do this then we can discuss the cost and time for the same.</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/home-page-products-showing-price-excluding-gst/</guid>
+					<title>[GST Invoice for WooCommerce] Home Page Products showing Price Excluding GST</title>
+					<link>https://wordpress.org/support/topic/home-page-products-showing-price-excluding-gst/</link>
+					<pubDate>Mon, 07 Jun 2021 10:15:13 +0000</pubDate>
+					<dc:creator>Chandra Shekar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Issue: The products are showing EXCLUDING tax on the HOME Page.. And INCLUDING tax on the SHOP Page..</p>
+<p>The desired setting that we are looking for is for the products to show including taxes in all the pages..</p>
+<p>I have enabled the settings as shown below:<br />
+Prices entered with tax- <strong>Yes, I will enter prices inclusive of tax</strong><br />
+Display prices in the shop- <strong>Including Tax</strong><br />
+Display prices during cart and checkout- <strong>Including Tax</strong></p>
+<p>Please suggest</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-use-this-plugin-71/</guid>
+					<title>[GST Invoice for WooCommerce] How to use this plugin</title>
+					<link>https://wordpress.org/support/topic/how-to-use-this-plugin-71/</link>
+					<pubDate>Wed, 02 Jun 2021 09:29:31 +0000</pubDate>
+					<dc:creator>sonia8606</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>How to use this plugin</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/dokan-compatibility-progress/</guid>
+					<title>[GST Invoice for WooCommerce] Dokan Compatibility Progress</title>
+					<link>https://wordpress.org/support/topic/dokan-compatibility-progress/</link>
+					<pubDate>Thu, 11 Feb 2021 10:41:17 +0000</pubDate>
+					<dc:creator>nathaniel7sg</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Is there any update on the Dokan GST integration? We wanted it badly!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-settings/</guid>
+					<title>[GST Invoice for WooCommerce] GST Settings</title>
+					<link>https://wordpress.org/support/topic/gst-settings/</link>
+					<pubDate>Thu, 28 Jan 2021 13:33:25 +0000</pubDate>
+					<dc:creator>nageshwar365</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Dear Sir/Mam,<br />
+          GST Settings India in wordpress.<br />
+ex- I need to buy this file State: Gujarat in Gandhinagar – 382002.<br />
+Only Maharashtra is getting SGST and CGST but here all the states have taken CGST and SGST Other states are not getting IGST.<br />
+  Why this problem occur.<br />
+Country code 	State code 	Postcode / ZIP 	City 	Rate % 	Tax name 	Priority 	IN                 MH                 *           *       9      9%CGST              1<br />
+IN                 MH                 *           *       9      9%SGST              2<br />
+IN                 AN                 *           *       18     18%IGST             3<br />
+IN                 AP                 *           *       18     18%IGST             3<br />
+Please call me&#8230;<br />
+Thanks &amp; Regards<br />
+(Shivshankar N. Nageshwar)<br />
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/refuned-pdf-invoices/</guid>
+					<title>[GST Invoice for WooCommerce] Refuned PDF invoices</title>
+					<link>https://wordpress.org/support/topic/refuned-pdf-invoices/</link>
+					<pubDate>Mon, 25 Jan 2021 08:14:29 +0000</pubDate>
+					<dc:creator>natpereira211</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Refunded products pdf invoice automatically disappears on status change. How do I stop this from happening as I want a pdf invoice to show up for refunded orders too. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/variable-product-issue-7/</guid>
+					<title>[GST Invoice for WooCommerce] Variable Product Issue</title>
+					<link>https://wordpress.org/support/topic/variable-product-issue-7/</link>
+					<pubDate>Mon, 14 Dec 2020 10:14:43 +0000</pubDate>
+					<dc:creator>brainoidtech</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>The HSN number field is not displayed in the variable product. When I try to save the product, the validation for HSN number does not allow me to save it, but there is no option to add the HSN number for variable products, can you please help?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-get-tax-slabs/</guid>
+					<title>[GST Invoice for WooCommerce] How to get tax slabs?</title>
+					<link>https://wordpress.org/support/topic/how-to-get-tax-slabs/</link>
+					<pubDate>Wed, 26 Aug 2020 16:32:58 +0000</pubDate>
+					<dc:creator>abhishekkjain</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Free version says: Generates tax slabs with CGST, SGST and IGST automatically.</p>
+<p>I would like to know how to setup this plugin. I initially set it up and it was working fine, then I uninstalled it. Reinstalled it. This time I configured with proper GST details, selected multiple and then chose 5, 12, 18 and pressed save icon. Now I went to product page it already had HSN code I entered before uninstalling the plugin.</p>
+<p>I don&#8217;t see any taxation related data, just says VAT: 0.</p>
+<p>Shouldn&#8217;t I be getting Tax classes?<br />
+I see standard, reduced rate and zero rate.</p>
+<p>GST is based on shipping address and shipper address, so does that plugin handles the % of tax on basis of HSN?</p>
+<p>NOTE: I am using latest WP and latest WooCommerce verion.</p>
+
+
+<ul id="bbp-topic-revision-log-13318120" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-13318120-item-13318135" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-13318120-item-13318180" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/hsn-code-gets-stored-in-which-table/</guid>
+					<title>[GST Invoice for WooCommerce] HSN code gets stored in which table ?</title>
+					<link>https://wordpress.org/support/topic/hsn-code-gets-stored-in-which-table/</link>
+					<pubDate>Tue, 18 Aug 2020 17:29:07 +0000</pubDate>
+					<dc:creator>nehadaga3</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hi, the meta field HSN code gets stored in which table in the database. I couldn&#8217;t find it in any of the tables in my database ? </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-gst-for-international-orders/</guid>
+					<title>[GST Invoice for WooCommerce] No GST for International orders</title>
+					<link>https://wordpress.org/support/topic/no-gst-for-international-orders/</link>
+					<pubDate>Tue, 18 Aug 2020 14:03:24 +0000</pubDate>
+					<dc:creator>abhishekkjain</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Hi,</p>
+<p>We have a case where in we want to apply GST only to Indian shipping addresses. Do this plugin let me only apply GST on Indian shipments? If yes, how to do so?</p>
+<p>Product with HSN.<br />
+Indian address ~ GST as normal.<br />
+Non Indian address ~ No GST.</p>
+<p>I am using <a href="https://wordpress.org/plugins/woocommerce-product-price-based-on-countries/" rel="ugc">https://wordpress.org/plugins/woocommerce-product-price-based-on-countries/</a> to control pricing and it was working fine until I enabled this GST plugin.</p>
+<p>Thanks.</p>
+
+
+<ul id="bbp-topic-revision-log-13275330" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-13275330-item-13275348" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fetch-hsn-code-and-custom-field/</guid>
+					<title>[GST Invoice for WooCommerce] FETCH HSN CODE AND CUSTOM FIELD</title>
+					<link>https://wordpress.org/support/topic/fetch-hsn-code-and-custom-field/</link>
+					<pubDate>Wed, 05 Aug 2020 19:52:05 +0000</pubDate>
+					<dc:creator>akshaynathani</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi, I have installed WOO-GST plugin by starkinfo. i want to know how we can add hsn code to pdf invoice and also in order management.<br />
+i also want to know how we can add a custom field to woocommerce and access it any time.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-not-creating-automatic-class/</guid>
+					<title>[GST Invoice for WooCommerce] Plugin not creating Automatic Class</title>
+					<link>https://wordpress.org/support/topic/plugin-not-creating-automatic-class/</link>
+					<pubDate>Thu, 30 Jul 2020 08:22:33 +0000</pubDate>
+					<dc:creator>prashantrulz</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Hi,</p>
+<p>I am activating the plugin but it is not creating automatic class of 18%, 12% or 5%. Can I do it manually?</p>
+<p>Further, I have tried deactivating all other plugins except woo and woo-gst. It is still not working. I have also tried reinstalling the plugin but it automatically picks up the data n does not create class. </p>
+<p>Please help</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/disappointed-with-plugin-bought-pro-account-no-reply-to-any-of-email/</guid>
+					<title>[GST Invoice for WooCommerce] Disappointed With Plugin, Bought Paid Version, No Reply To Any Of Email</title>
+					<link>https://wordpress.org/support/topic/disappointed-with-plugin-bought-pro-account-no-reply-to-any-of-email/</link>
+					<pubDate>Wed, 08 Jul 2020 18:41:21 +0000</pubDate>
+					<dc:creator>lassopic</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Hsn Code Is Not Available For Variable Product, Which Is A Huge Drawback, If It is possible to set it up, please send or refund</p>
+
+
+<ul id="bbp-topic-revision-log-13096946" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-13096946-item-13096947" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gst-for-dokan-plugin-with-multivendor/</guid>
+					<title>[GST Invoice for WooCommerce] GST for Dokan Plugin with Multivendor</title>
+					<link>https://wordpress.org/support/topic/gst-for-dokan-plugin-with-multivendor/</link>
+					<pubDate>Sat, 04 Jul 2020 08:59:09 +0000</pubDate>
+					<dc:creator>salesfunnelguy</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hey,<br />
+I have a multivendor shop, From India (Even the vendors are from india)<br />
+Is there any way to apply GST to the products?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/additional-tax-classes/</guid>
+					<title>[GST Invoice for WooCommerce] Additional tax classes</title>
+					<link>https://wordpress.org/support/topic/additional-tax-classes/</link>
+					<pubDate>Tue, 12 May 2020 15:27:18 +0000</pubDate>
+					<dc:creator>imanuelrajan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 9						</p>
+						<p>Is Plugin automatically generate additional tax classes?</p>
+<p>Or </p>
+<p>We need to create additional tax classes like 5%, 12%, etc.?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

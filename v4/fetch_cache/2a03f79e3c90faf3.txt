@@ -1,0 +1,358 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "Answering your factual question: Yes, of course, software is cheaper in real terms now, even despite high inflation! See e.g.<p><a href=\"https://www.accelerance.com/blog/2026-outsourcing-rate-trends-asia-europe-latam\" rel=\"nofollow\">https://www.accelerance.com/blog/2026-outsourcing-rate-trend...</a><p><a href=\"https://www.reuters.com/world/india/ai-reshapes-indias-it-services-sector-contracts-clients-demand-more-less-2026-08-20/\" rel=\"nofollow\">https://www.reuters.com/world/india/ai-reshapes-indias-it-se...</a><p>&gt; The only way more efficient operations doesn't make margins go up is if <em>prices</em> go down.<p>But in general, it is not true that more efficient operations + unchanged margins = observable lower <em>prices</em>. Especially when the mere existence of a technology can make non-adopters' processes overall less efficient. For example, if there is a RAM shortage, and storage becomes more expensive, then <em>SaaS</em> <em>subscription</em> <em>prices</em> will <em>increase</em>, even if all vendors adopt AI to make their operations more efficient."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Apollo says AI has delivered 'zero financial payoff' outside the tech industry"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.businessinsider.com/apollo-ai-zero-financial-payoff-corporate-america-economic-analysis-2026-10"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_saithound",
+        "story_50236828"
+      ],
+      "children": [
+        50254705
+      ],
+      "comment_text": "Answering your factual question: Yes, of course, software is cheaper in real terms now, even despite high inflation! See e.g.<p><a href=\"https:&#x2F;&#x2F;www.accelerance.com&#x2F;blog&#x2F;2026-outsourcing-rate-trends-asia-europe-latam\" rel=\"nofollow\">https:&#x2F;&#x2F;www.accelerance.com&#x2F;blog&#x2F;2026-outsourcing-rate-trend...</a><p><a href=\"https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;india&#x2F;ai-reshapes-indias-it-services-sector-contracts-clients-demand-more-less-2026-08-20&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reuters.com&#x2F;world&#x2F;india&#x2F;ai-reshapes-indias-it-se...</a><p>&gt; The only way more efficient operations doesn&#x27;t make margins go up is if prices go down.<p>But in general, it is not true that more efficient operations + unchanged margins = observable lower prices. Especially when the mere existence of a technology can make non-adopters&#x27; processes overall less efficient. For example, if there is a RAM shortage, and storage becomes more expensive, then SaaS subscription prices will increase, even if all vendors adopt AI to make their operations more efficient.",
+      "created_at": "2026-10-26T04:38:17Z",
+      "created_at_i": 1792989497,
+      "objectID": "50239190",
+      "parent_id": 50238258,
+      "story_id": 50236828,
+      "story_title": "Apollo says AI has delivered 'zero financial payoff' outside the tech industry",
+      "story_url": "https://www.businessinsider.com/apollo-ai-zero-financial-payoff-corporate-america-economic-analysis-2026-10",
+      "updated_at": "2026-10-27T04:28:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "Chrischen is right. Maybe I'm not using the term correctly, but I think of &quot;plans&quot; as meaning multiple different tiers that a user can choose from. Mailgun previously had plans (i.e. you had to pick which tier you wanted) and now they don't (i.e. there is just one tier that applies to everyone).<p>Some characteristics of plans that I don't like:<p>* Passing some arbitrary limit (# of contacts, # of users, # of files, etc)  triggers a steep <em>increase</em> in <em>price</em>, rather than having the <em>price</em> gradually <em>increase</em> as usage <em>increase</em>. For Mailgun, usage is the number of emails sent. For us, it's the number of users on the account.<p>* Because of the steep <em>price</em> increases at arbitrary points, some users get a lot more value out of the software than others. With Highrise (another CRM) an account with 5,000 contacts pays $24, while an account with 5,001 users pays $49/month. Both accounts are getting roughly the same value, but one is paying twice as much as the other.<p>* Most <em>SaaS</em> companies with plans force users to choose which plan (or tier) they want when they sign up. How would a user know what features are worth paying for when they haven't even tried the software yet?<p>* Plans are often used to upsell existing customers after they're locked into your service. Salesforce has a plan that is cheaper than my company's <em>price</em> ($5/user/month vs. $10/user/month) but it is limited to the point of being almost useless. I've talked to many people who got suckered into a 1+ year commitment with them only to realize they'd have to pay $65-$250/user/month to get the functionality they needed.<p>* Customers have to monitor their usage to make sure they don't trigger the next tier. It's just one extra thing to worry about every day, and businesses have enough on their minds without worrying about unexpected <em>price</em> increases.<p>Having said all of that, I'm currently struggling with how I might go about offering more products than just a CRM without making it look like a tiered system. I don't consider it to be the same thing because they really will be additional products (project management, invoicing, etc.) which are generally completely separate <em>subscriptions</em> if you use a different company's products, but I want them to be integrated/bundled directly with the CRM to make the user experience as simple as possible. Still not quite sure how to pull this off. Pricing sure is tricky."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Mailgun: new pricing without plans and limits "
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://blog.mailgun.com/post/new-mailgun-pricing-no-more-minimums-features-for-all/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_the_bear",
+        "story_6226964"
+      ],
+      "children": [
+        6229979
+      ],
+      "comment_text": "Chrischen is right. Maybe I&#x27;m not using the term correctly, but I think of &quot;plans&quot; as meaning multiple different tiers that a user can choose from. Mailgun previously had plans (i.e. you had to pick which tier you wanted) and now they don&#x27;t (i.e. there is just one tier that applies to everyone).<p>Some characteristics of plans that I don&#x27;t like:<p>* Passing some arbitrary limit (# of contacts, # of users, # of files, etc)  triggers a steep increase in price, rather than having the price gradually increase as usage increase. For Mailgun, usage is the number of emails sent. For us, it&#x27;s the number of users on the account.<p>* Because of the steep price increases at arbitrary points, some users get a lot more value out of the software than others. With Highrise (another CRM) an account with 5,000 contacts pays $24, while an account with 5,001 users pays $49&#x2F;month. Both accounts are getting roughly the same value, but one is paying twice as much as the other.<p>* Most SaaS companies with plans force users to choose which plan (or tier) they want when they sign up. How would a user know what features are worth paying for when they haven&#x27;t even tried the software yet?<p>* Plans are often used to upsell existing customers after they&#x27;re locked into your service. Salesforce has a plan that is cheaper than my company&#x27;s price ($5&#x2F;user&#x2F;month vs. $10&#x2F;user&#x2F;month) but it is limited to the point of being almost useless. I&#x27;ve talked to many people who got suckered into a 1+ year commitment with them only to realize they&#x27;d have to pay $65-$250&#x2F;user&#x2F;month to get the functionality they needed.<p>* Customers have to monitor their usage to make sure they don&#x27;t trigger the next tier. It&#x27;s just one extra thing to worry about every day, and businesses have enough on their minds without worrying about unexpected price increases.<p>Having said all of that, I&#x27;m currently struggling with how I might go about offering more products than just a CRM without making it look like a tiered system. I don&#x27;t consider it to be the same thing because they really will be additional products (project management, invoicing, etc.) which are generally completely separate subscriptions if you use a different company&#x27;s products, but I want them to be integrated&#x2F;bundled directly with the CRM to make the user experience as simple as possible. Still not quite sure how to pull this off. Pricing sure is tricky.",
+      "created_at": "2013-08-17T14:32:27Z",
+      "created_at_i": 1376749947,
+      "objectID": "6229177",
+      "parent_id": 6228806,
+      "story_id": 6226964,
+      "story_title": "Mailgun: new pricing without plans and limits ",
+      "story_url": "http://blog.mailgun.com/post/new-mailgun-pricing-no-more-minimums-features-for-all/",
+      "updated_at": "2024-09-19T19:50:19Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "- A record-breaking number of hacks will occur. Everyone will either get hacked directly or have data about them leaked from a hack. Insurance companies will start to refuse to cover cyber losses.<p>- Due to increasing impersonation, government portals, banking, social media and dating sites will require more onerous forms of identity verification<p>- Social media will see user attrition as people’s feeds get overtaken with AI slop. New social media sites will appear, promising to bring back the “old” feel of Facebook from 15 years ago<p>- Citing national security, the US will pass a law symbolically banning the use of Chinese AI models, which it is unable to actually enforce<p>- A catastrophe occurs due to increased use of AI at the FAA<p>- The number of people employed as software engineers goes down, but the number of new tech businesses goes up<p>- The major AI inference providers drastically <em>increase</em> <em>prices</em> and/or downgrade capabilities<p>- The reading comprehension level of an average child in the US reaches an all-time low<p>- <em>SaaS</em> <em>subscriptions</em> actually go up as people start to realize the downsides of self-hosting in a world where everything’s getting hacked and patches have to be applied on an hourly basis<p>- A widespread measles outbreak occurs in the US<p>- A town or city experiments running itself with AI<p>- A rise in people trading in their smartphones for “dumb phones” only capable of making calls<p>- A repressive regime such as China or Russia announces a “pre-crime” system that ingests vast amounts of data and uses AI to predict who is likely to commit a crime before they do it. Naturally this gets abused to point the finger at people the state doesn’t like<p>- Someone does something terrible (e.g. terrorist attack, mass shooting) with AI as a full accomplice<p>- An AI assistant with the realism and abilities of the AI in the movie Her will be released<p>- The first fully automated military battle will occur (most likely in Ukraine)<p>- Animal testing of cosmetics, medicines, etc, starts to be phased out as human models improve<p>- 24-hour automated brick-and-mortar businesses open. I would guess this to be something relatively straightforward to run like a coffee shop with a simple menu<p>- A small country will nationalize AI and give its population a moderate cut of the profits it generates<p>- An AI model generates headlines by solving a cold-case murder<p>- The first programming language that humans can’t read launches<p>- A video game is announced that is 100% open - you can do literally anything and the game will adapt to you on-the-fly and generate new content as-needed<p>- Flights in the US or Europe get grounded multiple times<p>- More closed invite-only communities (social media, gaming, dating, etc) will emerge as people trust strangers less<p>- AI posts and comments will start to overwhelm HN, leading to much stricter moderation<p>- A two-tier AI economy will start to emerge: those granted access to powerful models and those stuck with increasingly nerfed models. This will allow the wealthy to maintain power"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: What are your predictions for 2027?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dabinat",
+        "story_50977627"
+      ],
+      "comment_text": "- A record-breaking number of hacks will occur. Everyone will either get hacked directly or have data about them leaked from a hack. Insurance companies will start to refuse to cover cyber losses.<p>- Due to increasing impersonation, government portals, banking, social media and dating sites will require more onerous forms of identity verification<p>- Social media will see user attrition as people’s feeds get overtaken with AI slop. New social media sites will appear, promising to bring back the “old” feel of Facebook from 15 years ago<p>- Citing national security, the US will pass a law symbolically banning the use of Chinese AI models, which it is unable to actually enforce<p>- A catastrophe occurs due to increased use of AI at the FAA<p>- The number of people employed as software engineers goes down, but the number of new tech businesses goes up<p>- The major AI inference providers drastically increase prices and&#x2F;or downgrade capabilities<p>- The reading comprehension level of an average child in the US reaches an all-time low<p>- SaaS subscriptions actually go up as people start to realize the downsides of self-hosting in a world where everything’s getting hacked and patches have to be applied on an hourly basis<p>- A widespread measles outbreak occurs in the US<p>- A town or city experiments running itself with AI<p>- A rise in people trading in their smartphones for “dumb phones” only capable of making calls<p>- A repressive regime such as China or Russia announces a “pre-crime” system that ingests vast amounts of data and uses AI to predict who is likely to commit a crime before they do it. Naturally this gets abused to point the finger at people the state doesn’t like<p>- Someone does something terrible (e.g. terrorist attack, mass shooting) with AI as a full accomplice<p>- An AI assistant with the realism and abilities of the AI in the movie Her will be released<p>- The first fully automated military battle will occur (most likely in Ukraine)<p>- Animal testing of cosmetics, medicines, etc, starts to be phased out as human models improve<p>- 24-hour automated brick-and-mortar businesses open. I would guess this to be something relatively straightforward to run like a coffee shop with a simple menu<p>- A small country will nationalize AI and give its population a moderate cut of the profits it generates<p>- An AI model generates headlines by solving a cold-case murder<p>- The first programming language that humans can’t read launches<p>- A video game is announced that is 100% open - you can do literally anything and the game will adapt to you on-the-fly and generate new content as-needed<p>- Flights in the US or Europe get grounded multiple times<p>- More closed invite-only communities (social media, gaming, dating, etc) will emerge as people trust strangers less<p>- AI posts and comments will start to overwhelm HN, leading to much stricter moderation<p>- A two-tier AI economy will start to emerge: those granted access to powerful models and those stuck with increasingly nerfed models. This will allow the wealthy to maintain power",
+      "created_at": "2026-12-21T10:30:57Z",
+      "created_at_i": 1797849057,
+      "objectID": "50988555",
+      "parent_id": 50977627,
+      "story_id": 50977627,
+      "story_title": "Ask HN: What are your predictions for 2027?",
+      "updated_at": "2026-12-21T10:32:15Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "Given that the main players here are extremely few and they're trying to lock up most of the computing power in the world the likelihood that there is a second-cheapest acceptable model when we get to the point of LLMs being able to independently create and maintain enterprise SAASs is low.<p>OTOH I think the gap to getting there is still quite large, and we're more likely to see <em>prices</em> <em>increase</em> as the big AI companies spin off their own versions of all the usual <em>SAAS</em> projects a smaller company uses to bundle into one <em>subscription</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://twitter.com/refsrc/status/2127426272737612080"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_threetonesun",
+        "story_50701168"
+      ],
+      "comment_text": "Given that the main players here are extremely few and they&#x27;re trying to lock up most of the computing power in the world the likelihood that there is a second-cheapest acceptable model when we get to the point of LLMs being able to independently create and maintain enterprise SAASs is low.<p>OTOH I think the gap to getting there is still quite large, and we&#x27;re more likely to see prices increase as the big AI companies spin off their own versions of all the usual SAAS projects a smaller company uses to bundle into one subscription.",
+      "created_at": "2026-11-30T21:40:49Z",
+      "created_at_i": 1796074849,
+      "objectID": "50706844",
+      "parent_id": 50702670,
+      "story_id": 50701168,
+      "story_title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
+      "story_url": "https://twitter.com/refsrc/status/2127426272737612080",
+      "updated_at": "2026-11-30T21:46:00Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "I went from TUI and tested several GUIs that can also support a &quot;TUI&quot; view.<p>After testing several options at the moment I'm using Orca IDE as my daily driver - effectively as a layer on top anthropic / openai<p>- Supports both anthropic and openai with <em>subscriptions</em> and can you swithc easily between those two + other LLms<p>- Its a bit hidden / non intuitive to setup but it does support running everything on  remove host -&gt; I run (95%) of my jobs on remote hosts that I can both access from my laptop + their native app via a wirguard vpn<p>- You can switch between chatview + TUI on the same conversation - very useful if you move e.g. from desktop session to mobile view.<p>- For repeating LLM tasks Orca also suports a kind of scheduler - but I prefer currently to have the agent set things up via chronjobs on the remote machine (not super happy with this ...)<p>Key reason I dont want to go fully ChatGPT/Claude is also I dont want to build a super strong dependency on those mega players and remain the ability to switch to other interefernce providers / models.<p>As LLM usage is already a core workflow in our company - a sudden unavailability of one or a massive <em>price</em> <em>increase</em> - makes it absolutely necessary to build out alternatives.<p>We all know the downsides of <em>SAAS</em> Lock in too well from the 2010s. In that sense Fool me once, fool me twice.."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Goodbye Claude, hello Pi"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://caleb.software/posts/claude-to-pi.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jnordt",
+        "story_50410107"
+      ],
+      "children": [
+        50412665,
+        50412843,
+        50417297,
+        50418244,
+        50420422,
+        50422213
+      ],
+      "comment_text": "I went from TUI and tested several GUIs that can also support a &quot;TUI&quot; view.<p>After testing several options at the moment I&#x27;m using Orca IDE as my daily driver - effectively as a layer on top anthropic &#x2F; openai<p>- Supports both anthropic and openai with subscriptions and can you swithc easily between those two + other LLms<p>- Its a bit hidden &#x2F; non intuitive to setup but it does support running everything on  remove host -&gt; I run (95%) of my jobs on remote hosts that I can both access from my laptop + their native app via a wirguard vpn<p>- You can switch between chatview + TUI on the same conversation - very useful if you move e.g. from desktop session to mobile view.<p>- For repeating LLM tasks Orca also suports a kind of scheduler - but I prefer currently to have the agent set things up via chronjobs on the remote machine (not super happy with this ...)<p>Key reason I dont want to go fully ChatGPT&#x2F;Claude is also I dont want to build a super strong dependency on those mega players and remain the ability to switch to other interefernce providers &#x2F; models.<p>As LLM usage is already a core workflow in our company - a sudden unavailability of one or a massive price increase - makes it absolutely necessary to build out alternatives.<p>We all know the downsides of SAAS Lock in too well from the 2010s. In that sense Fool me once, fool me twice..",
+      "created_at": "2026-11-08T09:30:35Z",
+      "created_at_i": 1794130235,
+      "objectID": "50411694",
+      "parent_id": 50410853,
+      "story_id": 50410107,
+      "story_title": "Goodbye Claude, hello Pi",
+      "story_url": "https://caleb.software/posts/claude-to-pi.html",
+      "updated_at": "2026-11-14T22:02:26Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "This is the problem with <em>subscription</em> based software.  In the days when people owned the software they used, a <em>price</em> <em>increase</em> like this would simply not be possible.  People would be able to upgrade their own software on their own timeline.<p>Since Windows, despite its many faults, has a rock solid ABI (application binary interface), that piece of proprietary software from 2006 I use today still runs fine, as does that open source game from 2005 which I don’t need to figure out how to recompile.<p>So, yes, if these companies were able to buy the software instead of renting a <em>SAAS</em> (software as a service), they wouldn’t be subject to a huge bill to continue using what they have been using.  And they would be able to still use that software for the foreseeable future."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Harvest hikes bills by 1500% after purchased by Bending Spoons"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.bbc.com/news/articles/clyq011414eo"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_strenholme",
+        "story_49374920"
+      ],
+      "children": [
+        49375735,
+        49375787
+      ],
+      "comment_text": "This is the problem with subscription based software.  In the days when people owned the software they used, a price increase like this would simply not be possible.  People would be able to upgrade their own software on their own timeline.<p>Since Windows, despite its many faults, has a rock solid ABI (application binary interface), that piece of proprietary software from 2006 I use today still runs fine, as does that open source game from 2005 which I don’t need to figure out how to recompile.<p>So, yes, if these companies were able to buy the software instead of renting a SAAS (software as a service), they wouldn’t be subject to a huge bill to continue using what they have been using.  And they would be able to still use that software for the foreseeable future.",
+      "created_at": "2026-08-20T14:56:46Z",
+      "created_at_i": 1787237806,
+      "objectID": "49375537",
+      "parent_id": 49374920,
+      "story_id": 49374920,
+      "story_title": "Harvest hikes bills by 1500% after purchased by Bending Spoons",
+      "story_url": "https://www.bbc.com/news/articles/clyq011414eo",
+      "updated_at": "2026-08-22T09:44:20Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "Pointing at their terms of service will definitely be the instantly summoned defense (as would most modern companies) but the fact that <em>SaaS</em> can so suddenly shift the quality of product being delivered for their <em>subscription</em> without clear notification or explicitly re-enrollment is definitely a legal oversight right now and Italy actually did recently clamp down on Netflix doing this[1].  It's hard to define what user expectations of a continuous product are and how companies may have violated it - and for a long time social constructs kept this pretty in check.  As obviously inactive and forgotten about subscriptions have become a more significant revenue source for services that agreement has been eroded, though, and the legal system has yet to catch up.<p>1. Specifically, this suite was about <em>price</em> <em>increases</em> without clear consideration for both parties - but the same justifications apply to service restrictions without corresponding <em>price</em> decreases.<p><a href=\"https://fortune.com/2026/04/20/italian-court-netflix-refunds-price-hikes-illegal/\" rel=\"nofollow\">https://fortune.com/2026/04/20/italian-court-netflix-refunds...</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "An update on recent Claude Code quality reports"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.anthropic.com/engineering/april-23-postmortem"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_munk-a",
+        "story_47878905"
+      ],
+      "comment_text": "Pointing at their terms of service will definitely be the instantly summoned defense (as would most modern companies) but the fact that SaaS can so suddenly shift the quality of product being delivered for their subscription without clear notification or explicitly re-enrollment is definitely a legal oversight right now and Italy actually did recently clamp down on Netflix doing this[1].  It&#x27;s hard to define what user expectations of a continuous product are and how companies may have violated it - and for a long time social constructs kept this pretty in check.  As obviously inactive and forgotten about subscriptions have become a more significant revenue source for services that agreement has been eroded, though, and the legal system has yet to catch up.<p>1. Specifically, this suite was about price increases without clear consideration for both parties - but the same justifications apply to service restrictions without corresponding price decreases.<p><a href=\"https:&#x2F;&#x2F;fortune.com&#x2F;2026&#x2F;04&#x2F;20&#x2F;italian-court-netflix-refunds-price-hikes-illegal&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fortune.com&#x2F;2026&#x2F;04&#x2F;20&#x2F;italian-court-netflix-refunds...</a>",
+      "created_at": "2026-04-23T20:01:53Z",
+      "created_at_i": 1776974513,
+      "objectID": "47880991",
+      "parent_id": 47880732,
+      "story_id": 47878905,
+      "story_title": "An update on recent Claude Code quality reports",
+      "story_url": "https://www.anthropic.com/engineering/april-23-postmortem",
+      "updated_at": "2026-04-25T03:12:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "price",
+            "increase",
+            "subscription"
+          ],
+          "value": "I agree about Obsidian Sync, I'm a happy user.<p>A distinction worth making is between &quot;self-hosting&quot; (running docker-compose, Proxmox, etc.) and &quot;local-first software&quot; (applications that store data on your own machine with no cloud infrastructure required). The former is hard, the latter is just how desktop software worked before <em>SaaS</em> took over.<p>In small business software the shift has been nearly total. Tools aimed at craft makers, small food producers, etc. have almost universally migrated to monthly <em>subscriptions</em>. The practical result: you're paying $tens-$hundreds/month to track whether you have enough beeswax for your next candle batch, the <em>price</em> <em>increases</em> annually, and if the vendor folds you get 90 days to export your data (if you're lucky).<p>These users won't set up a homelab, but a desktop app that installs normally, stores data locally, works offline, and has a one-time <em>price</em> is achievable - I've been building one [1] and it's a reasonable middle ground between &quot;trust us with your data forever&quot; and &quot;configure your own NAS.&quot;<p>[1] <a href=\"https://kitted.site\" rel=\"nofollow\">https://kitted.site</a> (inventory and production management for small manufacturers)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Fuck the cloud (2009)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://ascii.textfiles.com/archives/1717"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ed_",
+        "story_47772048"
+      ],
+      "comment_text": "I agree about Obsidian Sync, I&#x27;m a happy user.<p>A distinction worth making is between &quot;self-hosting&quot; (running docker-compose, Proxmox, etc.) and &quot;local-first software&quot; (applications that store data on your own machine with no cloud infrastructure required). The former is hard, the latter is just how desktop software worked before SaaS took over.<p>In small business software the shift has been nearly total. Tools aimed at craft makers, small food producers, etc. have almost universally migrated to monthly subscriptions. The practical result: you&#x27;re paying $tens-$hundreds&#x2F;month to track whether you have enough beeswax for your next candle batch, the price increases annually, and if the vendor folds you get 90 days to export your data (if you&#x27;re lucky).<p>These users won&#x27;t set up a homelab, but a desktop app that installs normally, stores data locally, works offline, and has a one-time price is achievable - I&#x27;ve been building one [1] and it&#x27;s a reasonable middle ground between &quot;trust us with your data forever&quot; and &quot;configure your own NAS.&quot;<p>[1] <a href=\"https:&#x2F;&#x2F;kitted.site\" rel=\"nofollow\">https:&#x2F;&#x2F;kitted.site</a> (inventory and production management for small manufacturers)",
+      "created_at": "2026-04-15T03:25:16Z",
+      "created_at_i": 1776223516,
+      "objectID": "47774338",
+      "parent_id": 47773794,
+      "story_id": 47772048,
+      "story_title": "Fuck the cloud (2009)",
+      "story_url": "https://ascii.textfiles.com/archives/1717",
+      "updated_at": "2026-04-15T10:45:55Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 68,
+  "nbPages": 9,
+  "page": 0,
+  "params": "query=saas+price+increase+subscription&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 49,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 16,
+      "scanning": 31,
+      "total": 48
+    },
+    "total": 49
+  },
+  "query": "saas price increase subscription",
+  "serverTimeMS": 50
+}

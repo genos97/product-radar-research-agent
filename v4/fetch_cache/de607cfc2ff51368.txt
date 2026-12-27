@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=MailPatch+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 14,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 6,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 13,
+      "total": 14
+    },
+    "total": 14
+  },
+  "query": "MailPatch pricing OR manual",
+  "serverTimeMS": 21
+}

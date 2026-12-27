@@ -1,0 +1,1607 @@
+{
+  "schema_version": "1.0",
+  "beliefs": {
+    "CAND-101-04-B1": {
+      "belief_id": "CAND-101-04-B1",
+      "cand_id": "CAND-101-04",
+      "statement": "Indian consumers & small merchants repeatedly lose time/money on upi refund payment",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-002",
+        "EV-run_101-HN1-003",
+        "EV-run_101-HN1-004",
+        "EV-run_101-SE1-001",
+        "EV-run_101-SE1-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:47.179690+00:00",
+      "history": []
+    },
+    "CAND-101-04-B2": {
+      "belief_id": "CAND-101-04-B2",
+      "cand_id": "CAND-101-04",
+      "statement": "Indian consumers & small merchants already pay or lose money over upi refund payment",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:47.179690+00:00",
+      "history": []
+    },
+    "CAND-101-04-B3": {
+      "belief_id": "CAND-101-04-B3",
+      "cand_id": "CAND-101-04",
+      "statement": "Indian consumers & small merchants can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:47.179690+00:00",
+      "history": []
+    },
+    "V3-C2-CAND-07-B1": {
+      "belief_id": "V3-C2-CAND-07-B1",
+      "cand_id": "V3-C2-CAND-07",
+      "statement": "Users suffer pain: MailPatch",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:05.704230+00:00",
+      "history": []
+    },
+    "V3-C2-CAND-07-B2": {
+      "belief_id": "V3-C2-CAND-07-B2",
+      "cand_id": "V3-C2-CAND-07",
+      "statement": "Buyers pay: Paddle / Polar.sh ($29-$49/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:05.704230+00:00",
+      "history": []
+    },
+    "V3-C2-CAND-07-B3": {
+      "belief_id": "V3-C2-CAND-07-B3",
+      "cand_id": "V3-C2-CAND-07",
+      "statement": "Reachable: Email Developers, Lifecycle Marketers & CRM Agencies",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:05.704230+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-01-B1": {
+      "belief_id": "V3-C3-CAND-01-B1",
+      "cand_id": "V3-C3-CAND-01",
+      "statement": "Users suffer pain: Jira QA-Seat-Only Test Management",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:13.176033+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-01-B2": {
+      "belief_id": "V3-C3-CAND-01-B2",
+      "cand_id": "V3-C3-CAND-01",
+      "statement": "Buyers pay: Paddle / Polar.sh ($49-$129/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:13.176033+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-01-B3": {
+      "belief_id": "V3-C3-CAND-01-B3",
+      "cand_id": "V3-C3-CAND-01",
+      "statement": "Reachable: QA Leads, Engineering Managers & Agencies on Jira Cloud",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:13.176033+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-03-B1": {
+      "belief_id": "V3-C3-CAND-03-B1",
+      "cand_id": "V3-C3-CAND-03",
+      "statement": "Users suffer pain: Jira Active-Tracker Timesheets & Export",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:20.464530+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-03-B2": {
+      "belief_id": "V3-C3-CAND-03-B2",
+      "cand_id": "V3-C3-CAND-03",
+      "statement": "Buyers pay: Paddle ($49-$129/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:20.464530+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-03-B3": {
+      "belief_id": "V3-C3-CAND-03-B3",
+      "cand_id": "V3-C3-CAND-03",
+      "statement": "Reachable: Engineering Ops, Agencies & R&D Finance Teams on Jira",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:20.464530+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-07-B1": {
+      "belief_id": "V3-C3-CAND-07-B1",
+      "cand_id": "V3-C3-CAND-07",
+      "statement": "Users suffer pain: WooStripe Watchdog & Dispute Layer",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:28.036805+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-07-B2": {
+      "belief_id": "V3-C3-CAND-07-B2",
+      "cand_id": "V3-C3-CAND-07",
+      "statement": "Buyers pay: Paddle / Dodo Payments ($29-$79/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:28.036805+00:00",
+      "history": []
+    },
+    "V3-C3-CAND-07-B3": {
+      "belief_id": "V3-C3-CAND-07-B3",
+      "cand_id": "V3-C3-CAND-07",
+      "statement": "Reachable: WooCommerce Store Owners (>$10k/mo GMV) & WP Agencies",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:28.036805+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-02-B1": {
+      "belief_id": "V3-C4-CAND-02-B1",
+      "cand_id": "V3-C4-CAND-02",
+      "statement": "Users suffer pain: GitHub Actions macOS Runner & Xcode Cache Optimizer",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:33.581996+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-02-B2": {
+      "belief_id": "V3-C4-CAND-02-B2",
+      "cand_id": "V3-C4-CAND-02",
+      "statement": "Buyers pay: Paddle / Polar.sh ($29-$99/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:33.581996+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-02-B3": {
+      "belief_id": "V3-C4-CAND-02-B3",
+      "cand_id": "V3-C4-CAND-02",
+      "statement": "Reachable: iOS/macOS Mobile CI & Platform Engineering Teams",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:33.581996+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-09-B1": {
+      "belief_id": "V3-C4-CAND-09-B1",
+      "cand_id": "V3-C4-CAND-09",
+      "statement": "Users suffer pain: Shopify Deterministic Human-First Storefront Chat & FAQ Widget",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:39.002326+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-09-B2": {
+      "belief_id": "V3-C4-CAND-09-B2",
+      "cand_id": "V3-C4-CAND-09",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $19-$79/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:39.002326+00:00",
+      "history": []
+    },
+    "V3-C4-CAND-09-B3": {
+      "belief_id": "V3-C4-CAND-09-B3",
+      "cand_id": "V3-C4-CAND-09",
+      "statement": "Reachable: Shopify Merchants (>$10k/mo GMV) fleeing AI helpdesk overages",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:39.002326+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-01-B1": {
+      "belief_id": "V3-C5-CAND-01-B1",
+      "cand_id": "V3-C5-CAND-01",
+      "statement": "Users suffer pain: Shopify Returns & RMA Flat-Rate BYO-Carrier Portal",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:44.970650+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-01-B2": {
+      "belief_id": "V3-C5-CAND-01-B2",
+      "cand_id": "V3-C5-CAND-01",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $49-$99/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:44.970650+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-01-B3": {
+      "belief_id": "V3-C5-CAND-01-B3",
+      "cand_id": "V3-C5-CAND-01",
+      "statement": "Reachable: Scaling Shopify Brands (>100 orders/mo) fleeing Loop fees & carrier lock-in",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:44.970650+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-07-B1": {
+      "belief_id": "V3-C5-CAND-07-B1",
+      "cand_id": "V3-C5-CAND-07",
+      "statement": "Users suffer pain: Shopify-to-QBO/Xero Deterministic Zero-Drop Sync",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:50.492487+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-07-B2": {
+      "belief_id": "V3-C5-CAND-07-B2",
+      "cand_id": "V3-C5-CAND-07",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M) / Paddle ($39-$89/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:50.492487+00:00",
+      "history": []
+    },
+    "V3-C5-CAND-07-B3": {
+      "belief_id": "V3-C5-CAND-07-B3",
+      "cand_id": "V3-C5-CAND-07",
+      "statement": "Reachable: Shopify Merchants (300-10k orders/mo) & Ecommerce Bookkeepers/CPAs",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:50.492487+00:00",
+      "history": []
+    },
+    "V3-C6-CAND-01-B1": {
+      "belief_id": "V3-C6-CAND-01-B1",
+      "cand_id": "V3-C6-CAND-01",
+      "statement": "Users suffer pain: Vimeo Studio Refugee Flat-Rate B2B Video Hosting",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:55.764433+00:00",
+      "history": []
+    },
+    "V3-C6-CAND-01-B2": {
+      "belief_id": "V3-C6-CAND-01-B2",
+      "cand_id": "V3-C6-CAND-01",
+      "statement": "Buyers pay: Paddle / Polar.sh ($29-$79/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:55.764433+00:00",
+      "history": []
+    },
+    "V3-C6-CAND-01-B3": {
+      "belief_id": "V3-C6-CAND-01-B3",
+      "cand_id": "V3-C6-CAND-01",
+      "statement": "Reachable: Agencies, Course Creators & SMBs fleeing Bending Spoons' $4,800/yr Vimeo Studio renewal",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:08:55.764433+00:00",
+      "history": []
+    },
+    "V3-C7-CAND-02-B1": {
+      "belief_id": "V3-C7-CAND-02-B1",
+      "cand_id": "V3-C7-CAND-02",
+      "statement": "Users suffer pain: Shopify Supplier & POS Inventory Sync",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:01.841439+00:00",
+      "history": []
+    },
+    "V3-C7-CAND-02-B2": {
+      "belief_id": "V3-C7-CAND-02-B2",
+      "cand_id": "V3-C7-CAND-02",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $25-$59/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:01.841439+00:00",
+      "history": []
+    },
+    "V3-C7-CAND-02-B3": {
+      "belief_id": "V3-C7-CAND-02-B3",
+      "cand_id": "V3-C7-CAND-02",
+      "statement": "Reachable: Shopify Merchants with Square POS & multi-supplier feeds",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:01.841439+00:00",
+      "history": []
+    },
+    "V3-C8-CAND-05-B1": {
+      "belief_id": "V3-C8-CAND-05-B1",
+      "cand_id": "V3-C8-CAND-05",
+      "statement": "Users suffer pain: Post-Sage Inventory Forecasting & Stocky Sunset Replacement",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:08.565253+00:00",
+      "history": []
+    },
+    "V3-C8-CAND-05-B2": {
+      "belief_id": "V3-C8-CAND-05-B2",
+      "cand_id": "V3-C8-CAND-05",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $49-$99/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:08.565253+00:00",
+      "history": []
+    },
+    "V3-C8-CAND-05-B3": {
+      "belief_id": "V3-C8-CAND-05-B3",
+      "cand_id": "V3-C8-CAND-05",
+      "statement": "Reachable: <$5M GMV Shopify & POS Merchants fleeing Stocky sunset & Sage hikes",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:08.565253+00:00",
+      "history": []
+    },
+    "V3-C9-CAND-07-B1": {
+      "belief_id": "V3-C9-CAND-07-B1",
+      "cand_id": "V3-C9-CAND-07",
+      "statement": "Users suffer pain: Shopify B2B Wholesale Pricing & Checkout Breakage",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:15.646268+00:00",
+      "history": []
+    },
+    "V3-C9-CAND-07-B2": {
+      "belief_id": "V3-C9-CAND-07-B2",
+      "cand_id": "V3-C9-CAND-07",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $29-$59/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:15.646268+00:00",
+      "history": []
+    },
+    "V3-C9-CAND-07-B3": {
+      "belief_id": "V3-C9-CAND-07-B3",
+      "cand_id": "V3-C9-CAND-07",
+      "statement": "Reachable: Non-Plus Shopify Brands running hybrid DTC+B2B wholesale (>3 tiers)",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:15.646268+00:00",
+      "history": []
+    },
+    "V3-C10-CAND-09-B1": {
+      "belief_id": "V3-C10-CAND-09-B1",
+      "cand_id": "V3-C10-CAND-09",
+      "statement": "Users suffer pain: Shopify High-Volume Shipping Rules & GMC Parity Engine",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:21.728391+00:00",
+      "history": []
+    },
+    "V3-C10-CAND-09-B2": {
+      "belief_id": "V3-C10-CAND-09-B2",
+      "cand_id": "V3-C10-CAND-09",
+      "statement": "Buyers pay: Shopify App Store (0% <$1M, $39-$89/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:21.728391+00:00",
+      "history": []
+    },
+    "V3-C10-CAND-09-B3": {
+      "belief_id": "V3-C10-CAND-09-B3",
+      "cand_id": "V3-C10-CAND-09",
+      "statement": "Reachable: High-Volume Shopify Merchants (>500 orders/mo, CCS-enabled) & PPC/Plus Agencies",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:21.728391+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-11-B1": {
+      "belief_id": "V3-C11-CAND-11-B1",
+      "cand_id": "V3-C11-CAND-11",
+      "statement": "Users suffer pain: EU CRA SBOM/VEX & ENISA Article 14 Pipeline",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:28.262018+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-11-B2": {
+      "belief_id": "V3-C11-CAND-11-B2",
+      "cand_id": "V3-C11-CAND-11",
+      "statement": "Buyers pay: Paddle ($49-$199/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:28.262018+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-11-B3": {
+      "belief_id": "V3-C11-CAND-11-B3",
+      "cand_id": "V3-C11-CAND-11",
+      "statement": "Reachable: EU-selling Software/IoT SMEs & Release/AppSec Engineers",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:28.262018+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-10-B1": {
+      "belief_id": "V3-C11-CAND-10-B1",
+      "cand_id": "V3-C11-CAND-10",
+      "statement": "Users suffer pain: Jira Deterministic Epic/Issue Templates Forge App",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:34.136261+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-10-B2": {
+      "belief_id": "V3-C11-CAND-10-B2",
+      "cand_id": "V3-C11-CAND-10",
+      "statement": "Buyers pay: Atlassian Marketplace (Forge 0% <$1M)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:34.136261+00:00",
+      "history": []
+    },
+    "V3-C11-CAND-10-B3": {
+      "belief_id": "V3-C11-CAND-10-B3",
+      "cand_id": "V3-C11-CAND-10",
+      "statement": "Reachable: Jira Cloud Scrum Masters, PMO Leads & Admins",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:34.136261+00:00",
+      "history": []
+    },
+    "V3-C13-CAND-09-B1": {
+      "belief_id": "V3-C13-CAND-09-B1",
+      "cand_id": "V3-C13-CAND-09",
+      "statement": "Users suffer pain: Jira Standard Visual Rollup Hierarchy & Gantt (Forge)",
+      "p": 0.6,
+      "falsifiers": [
+        "Built-in default"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:39.403957+00:00",
+      "history": []
+    },
+    "V3-C13-CAND-09-B2": {
+      "belief_id": "V3-C13-CAND-09-B2",
+      "cand_id": "V3-C13-CAND-09",
+      "statement": "Buyers pay: Atlassian Marketplace (Forge 0% <$1M, $2.40/user/mo)",
+      "p": 0.5,
+      "falsifiers": [
+        "No paid demand"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:39.403957+00:00",
+      "history": []
+    },
+    "V3-C13-CAND-09-B3": {
+      "belief_id": "V3-C13-CAND-09-B3",
+      "cand_id": "V3-C13-CAND-09",
+      "statement": "Reachable: VP Engineering, PMO Leads & Jira Admins on Jira Standard",
+      "p": 0.5,
+      "falsifiers": [
+        "Enterprise only"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:09:39.403957+00:00",
+      "history": []
+    },
+    "CAND-103-02-B1": {
+      "belief_id": "CAND-103-02-B1",
+      "cand_id": "CAND-103-02",
+      "statement": "Small businesses & prosumers repeatedly lose time/money on general github issues",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-RT-run_102-CAND-101-04-GH-003",
+        "EV-RT-backfill_v3-V3-C3-CAND-03-GH-001",
+        "EV-RT-backfill_v3-V3-C6-CAND-01-GH-001",
+        "EV-RT-backfill_v3-V3-C6-CAND-01-GH-002",
+        "EV-RT-backfill_v3-V3-C7-CAND-02-GH-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:16.580312+00:00",
+      "history": []
+    },
+    "CAND-103-02-B2": {
+      "belief_id": "CAND-103-02-B2",
+      "cand_id": "CAND-103-02",
+      "statement": "Small businesses & prosumers already pay or lose money over general github issues",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:16.580312+00:00",
+      "history": []
+    },
+    "CAND-103-02-B3": {
+      "belief_id": "CAND-103-02-B3",
+      "cand_id": "CAND-103-02",
+      "statement": "Small businesses & prosumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:16.580312+00:00",
+      "history": []
+    },
+    "CAND-103-03-B1": {
+      "belief_id": "CAND-103-03-B1",
+      "cand_id": "CAND-103-03",
+      "statement": "Small businesses & prosumers repeatedly lose time/money on general hn algolia",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-007",
+        "EV-run_102-CAND-101-04-HN-001",
+        "EV-RT-run_102-CAND-101-04-HN-001",
+        "EV-RT-run_102-CAND-101-04-HN-003",
+        "EV-RT-backfill_v3-V3-C4-CAND-02-HN-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:22.726430+00:00",
+      "history": []
+    },
+    "CAND-103-03-B2": {
+      "belief_id": "CAND-103-03-B2",
+      "cand_id": "CAND-103-03",
+      "statement": "Small businesses & prosumers already pay or lose money over general hn algolia",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:22.726430+00:00",
+      "history": []
+    },
+    "CAND-103-03-B3": {
+      "belief_id": "CAND-103-03-B3",
+      "cand_id": "CAND-103-03",
+      "statement": "Small businesses & prosumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:22.726430+00:00",
+      "history": []
+    },
+    "CAND-103-04-B1": {
+      "belief_id": "CAND-103-04-B1",
+      "cand_id": "CAND-103-04",
+      "statement": "Small businesses & prosumers repeatedly lose time/money on general mozilla amo",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-AMO1-002",
+        "EV-run_101-AMO1-003",
+        "EV-run_101-AMO1-006",
+        "EV-run_103-AMO1-003",
+        "EV-run_103-AMO1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:13:53.471029+00:00",
+      "history": []
+    },
+    "CAND-103-04-B2": {
+      "belief_id": "CAND-103-04-B2",
+      "cand_id": "CAND-103-04",
+      "statement": "Small businesses & prosumers already pay or lose money over general mozilla amo",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:13:53.471029+00:00",
+      "history": []
+    },
+    "CAND-103-04-B3": {
+      "belief_id": "CAND-103-04-B3",
+      "cand_id": "CAND-103-04",
+      "statement": "Small businesses & prosumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:13:53.471029+00:00",
+      "history": []
+    },
+    "CAND-103-06-B1": {
+      "belief_id": "CAND-103-06-B1",
+      "cand_id": "CAND-103-06",
+      "statement": "Small businesses & accountants repeatedly lose time/money on invoice gst tax",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-001",
+        "EV-run_101-HN1-005",
+        "EV-run_101-HN1-006",
+        "EV-run_101-HN1-008",
+        "EV-run_103-HN1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:54.794590+00:00",
+      "history": []
+    },
+    "CAND-103-06-B2": {
+      "belief_id": "CAND-103-06-B2",
+      "cand_id": "CAND-103-06",
+      "statement": "Small businesses & accountants already pay or lose money over invoice gst tax",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:54.794590+00:00",
+      "history": []
+    },
+    "CAND-103-06-B3": {
+      "belief_id": "CAND-103-06-B3",
+      "cand_id": "CAND-103-06",
+      "statement": "Small businesses & accountants can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:54.794590+00:00",
+      "history": []
+    },
+    "CAND-103-07-B1": {
+      "belief_id": "CAND-103-07-B1",
+      "cand_id": "CAND-103-07",
+      "statement": "Engineering & QA teams repeatedly lose time/money on jira project ops",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_103-SE1-001",
+        "EV-run_103-SE1-002",
+        "EV-run_103-SE1-003",
+        "EV-run_103-SE1-004",
+        "EV-run_103-SE1-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:58.840620+00:00",
+      "history": []
+    },
+    "CAND-103-07-B2": {
+      "belief_id": "CAND-103-07-B2",
+      "cand_id": "CAND-103-07",
+      "statement": "Engineering & QA teams already pay or lose money over jira project ops",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:58.840620+00:00",
+      "history": []
+    },
+    "CAND-103-07-B3": {
+      "belief_id": "CAND-103-07-B3",
+      "cand_id": "CAND-103-07",
+      "statement": "Engineering & QA teams can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:14:58.840620+00:00",
+      "history": []
+    },
+    "CAND-103-09-B1": {
+      "belief_id": "CAND-103-09-B1",
+      "cand_id": "CAND-103-09",
+      "statement": "WooCommerce & WordPress store owners repeatedly lose time/money on wp ecommerce store",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-WPR1-001",
+        "EV-run_101-WPR1-002",
+        "EV-run_101-WPR1-003",
+        "EV-run_101-SE1-003",
+        "EV-RT-backfill_v3-V3-C4-CAND-09-GH-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:02.732144+00:00",
+      "history": []
+    },
+    "CAND-103-09-B2": {
+      "belief_id": "CAND-103-09-B2",
+      "cand_id": "CAND-103-09",
+      "statement": "WooCommerce & WordPress store owners already pay or lose money over wp ecommerce store",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:02.732144+00:00",
+      "history": []
+    },
+    "CAND-103-09-B3": {
+      "belief_id": "CAND-103-09-B3",
+      "cand_id": "CAND-103-09",
+      "statement": "WooCommerce & WordPress store owners can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:02.732144+00:00",
+      "history": []
+    },
+    "CAND-104-01-B1": {
+      "belief_id": "CAND-104-01-B1",
+      "cand_id": "CAND-104-01",
+      "statement": "Developers & power users repeatedly lose time/money on browser dev tooling",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-backfill_v3-V3-C5-CAND-01-HN-001",
+        "EV-run_103-CAND-103-02-SE-001",
+        "EV-run_103-CAND-103-04-GH-004",
+        "EV-RT-run_103-CAND-103-04-HN-003",
+        "EV-RT-run_103-CAND-103-09-HN-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:38.651943+00:00",
+      "history": []
+    },
+    "CAND-104-01-B2": {
+      "belief_id": "CAND-104-01-B2",
+      "cand_id": "CAND-104-01",
+      "statement": "Developers & power users already pay or lose money over browser dev tooling",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:38.651943+00:00",
+      "history": []
+    },
+    "CAND-104-01-B3": {
+      "belief_id": "CAND-104-01-B3",
+      "cand_id": "CAND-104-01",
+      "statement": "Developers & power users can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:38.651943+00:00",
+      "history": []
+    },
+    "CAND-104-07-B1": {
+      "belief_id": "CAND-104-07-B1",
+      "cand_id": "CAND-104-07",
+      "statement": "Small businesses & prosumers repeatedly lose time/money on general wp reviews rss",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_103-WPR1-001",
+        "EV-run_103-WPR1-002",
+        "EV-run_103-WPR1-003",
+        "EV-run_104-WPR2-001",
+        "EV-run_104-WPR2-006"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:43.059309+00:00",
+      "history": []
+    },
+    "CAND-104-07-B2": {
+      "belief_id": "CAND-104-07-B2",
+      "cand_id": "CAND-104-07",
+      "statement": "Small businesses & prosumers already pay or lose money over general wp reviews rss",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:43.059309+00:00",
+      "history": []
+    },
+    "CAND-104-07-B3": {
+      "belief_id": "CAND-104-07-B3",
+      "cand_id": "CAND-104-07",
+      "statement": "Small businesses & prosumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:15:43.059309+00:00",
+      "history": []
+    },
+    "CAND-105-05-B1": {
+      "belief_id": "CAND-105-05-B1",
+      "cand_id": "CAND-105-05",
+      "statement": "Engineering & QA teams on Jira repeatedly lose time/money on jira devops seat export",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_103-SE1-001",
+        "EV-run_103-SE1-002",
+        "EV-run_103-SE1-003",
+        "EV-run_103-SE1-004",
+        "EV-run_103-SE1-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:08.765747+00:00",
+      "history": []
+    },
+    "CAND-105-05-B2": {
+      "belief_id": "CAND-105-05-B2",
+      "cand_id": "CAND-105-05",
+      "statement": "Engineering & QA teams on Jira already pay or lose money over jira devops seat export",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:08.765747+00:00",
+      "history": []
+    },
+    "CAND-105-05-B3": {
+      "belief_id": "CAND-105-05-B3",
+      "cand_id": "CAND-105-05",
+      "statement": "Engineering & QA teams on Jira can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:08.765747+00:00",
+      "history": []
+    },
+    "CAND-105-06-B1": {
+      "belief_id": "CAND-105-06-B1",
+      "cand_id": "CAND-105-06",
+      "statement": "SMBs & prosumers paying SaaS repeatedly lose time/money on saas subscription price shock",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_104-AMO1-003",
+        "EV-run_105-HN1-002",
+        "EV-run_105-HN1-003",
+        "EV-run_105-HN2-001",
+        "EV-run_105-HN2-006"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:15.175212+00:00",
+      "history": []
+    },
+    "CAND-105-06-B2": {
+      "belief_id": "CAND-105-06-B2",
+      "cand_id": "CAND-105-06",
+      "statement": "SMBs & prosumers paying SaaS already pay or lose money over saas subscription price shock",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-run_105-HN1-002",
+        "EV-run_105-HN1-003",
+        "EV-run_105-HN2-001",
+        "EV-run_105-HN2-006"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:15.175212+00:00",
+      "history": []
+    },
+    "CAND-105-06-B3": {
+      "belief_id": "CAND-105-06-B3",
+      "cand_id": "CAND-105-06",
+      "statement": "SMBs & prosumers paying SaaS can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:15.175212+00:00",
+      "history": []
+    },
+    "CAND-105-07-B1": {
+      "belief_id": "CAND-105-07-B1",
+      "cand_id": "CAND-105-07",
+      "statement": "Small businesses & consumers repeatedly lose time/money on saas workflow general",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-007",
+        "EV-run_101-AMO1-002",
+        "EV-run_101-AMO1-003",
+        "EV-run_101-AMO1-006",
+        "EV-run_102-CAND-101-04-HN-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:22.123865+00:00",
+      "history": []
+    },
+    "CAND-105-07-B2": {
+      "belief_id": "CAND-105-07-B2",
+      "cand_id": "CAND-105-07",
+      "statement": "Small businesses & consumers already pay or lose money over saas workflow general",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-run_105-HN2-002",
+        "EV-run_105-HN2-003",
+        "EV-run_105-HN2-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:22.123865+00:00",
+      "history": []
+    },
+    "CAND-105-07-B3": {
+      "belief_id": "CAND-105-07-B3",
+      "cand_id": "CAND-105-07",
+      "statement": "Small businesses & consumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:39:22.123865+00:00",
+      "history": []
+    },
+    "CAND-105-08-B1": {
+      "belief_id": "CAND-105-08-B1",
+      "cand_id": "CAND-105-08",
+      "statement": "WooCommerce & Shopify store owners repeatedly lose time/money on stripe woo order reconcile",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-002",
+        "EV-run_101-HN1-003",
+        "EV-run_101-HN1-004",
+        "EV-run_101-WPR1-001",
+        "EV-run_101-WPR1-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:29.418033+00:00",
+      "history": []
+    },
+    "CAND-105-08-B2": {
+      "belief_id": "CAND-105-08-B2",
+      "cand_id": "CAND-105-08",
+      "statement": "WooCommerce & Shopify store owners already pay or lose money over stripe woo order reconcile",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-run_105-SE2-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:29.418033+00:00",
+      "history": []
+    },
+    "CAND-105-08-B3": {
+      "belief_id": "CAND-105-08-B3",
+      "cand_id": "CAND-105-08",
+      "statement": "WooCommerce & Shopify store owners can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:29.418033+00:00",
+      "history": []
+    },
+    "CAND-105-09-B1": {
+      "belief_id": "CAND-105-09-B1",
+      "cand_id": "CAND-105-09",
+      "statement": "WordPress agencies & site owners repeatedly lose time/money on wp plugin billing breakage",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_103-WPR1-001",
+        "EV-run_103-WPR1-002",
+        "EV-run_103-WPR1-003",
+        "EV-run_104-WPR2-001",
+        "EV-run_104-WPR2-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:40.693075+00:00",
+      "history": []
+    },
+    "CAND-105-09-B2": {
+      "belief_id": "CAND-105-09-B2",
+      "cand_id": "CAND-105-09",
+      "statement": "WordPress agencies & site owners already pay or lose money over wp plugin billing breakage",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:40.693075+00:00",
+      "history": []
+    },
+    "CAND-105-09-B3": {
+      "belief_id": "CAND-105-09-B3",
+      "cand_id": "CAND-105-09",
+      "statement": "WordPress agencies & site owners can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:40.693075+00:00",
+      "history": []
+    },
+    "CAND-106-05-B1": {
+      "belief_id": "CAND-106-05-B1",
+      "cand_id": "CAND-106-05",
+      "statement": "Small businesses & bookkeepers repeatedly lose time/money on invoice ap ar reconcile",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_101-HN1-001",
+        "EV-run_101-HN1-005",
+        "EV-run_101-HN1-006",
+        "EV-run_101-HN1-008",
+        "EV-run_106-SE1-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:48.391040+00:00",
+      "history": []
+    },
+    "CAND-106-05-B2": {
+      "belief_id": "CAND-106-05-B2",
+      "cand_id": "CAND-106-05",
+      "statement": "Small businesses & bookkeepers already pay or lose money over invoice ap ar reconcile",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-run_106-AMO1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:48.391040+00:00",
+      "history": []
+    },
+    "CAND-106-05-B3": {
+      "belief_id": "CAND-106-05-B3",
+      "cand_id": "CAND-106-05",
+      "statement": "Small businesses & bookkeepers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:40:48.391040+00:00",
+      "history": []
+    },
+    "CAND-106-11-B1": {
+      "belief_id": "CAND-106-11-B1",
+      "cand_id": "CAND-106-11",
+      "statement": "Small businesses & consumers repeatedly lose time/money on india consumer general",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_106-IOS1-001",
+        "EV-run_106-IOS1-002",
+        "EV-run_106-IOS1-003",
+        "EV-run_106-IOS2-001",
+        "EV-run_106-IOS2-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:04.109802+00:00",
+      "history": []
+    },
+    "CAND-106-11-B2": {
+      "belief_id": "CAND-106-11-B2",
+      "cand_id": "CAND-106-11",
+      "statement": "Small businesses & consumers already pay or lose money over india consumer general",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:04.109802+00:00",
+      "history": []
+    },
+    "CAND-106-11-B3": {
+      "belief_id": "CAND-106-11-B3",
+      "cand_id": "CAND-106-11",
+      "statement": "Small businesses & consumers can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:04.109802+00:00",
+      "history": []
+    },
+    "CAND-107-02-B1": {
+      "belief_id": "CAND-107-02-B1",
+      "cand_id": "CAND-107-02",
+      "statement": "Prosumers & browser power users repeatedly lose time/money on browser extension privacy paywall",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_103-CAND-103-04-GH-004",
+        "EV-RT-run_103-CAND-103-04-HN-003",
+        "EV-run_104-AMO1-006",
+        "EV-run_107-SE2-002",
+        "EV-run_107-AMO1-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:12.317537+00:00",
+      "history": []
+    },
+    "CAND-107-02-B2": {
+      "belief_id": "CAND-107-02-B2",
+      "cand_id": "CAND-107-02",
+      "statement": "Prosumers & browser power users already pay or lose money over browser extension privacy paywall",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:12.317537+00:00",
+      "history": []
+    },
+    "CAND-107-02-B3": {
+      "belief_id": "CAND-107-02-B3",
+      "cand_id": "CAND-107-02",
+      "statement": "Prosumers & browser power users can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:12.317537+00:00",
+      "history": []
+    },
+    "CAND-107-04-B1": {
+      "belief_id": "CAND-107-04-B1",
+      "cand_id": "CAND-107-04",
+      "statement": "Email developers & CRM agencies repeatedly lose time/money on email html deliverability qa",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-run_104-HN2-002",
+        "EV-run_107-HN1-002",
+        "EV-run_107-SE1-002",
+        "EV-run_107-SE1-003",
+        "EV-run_107-SE1-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:18.453494+00:00",
+      "history": []
+    },
+    "CAND-107-04-B2": {
+      "belief_id": "CAND-107-04-B2",
+      "cand_id": "CAND-107-04",
+      "statement": "Email developers & CRM agencies already pay or lose money over email html deliverability qa",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:18.453494+00:00",
+      "history": []
+    },
+    "CAND-107-04-B3": {
+      "belief_id": "CAND-107-04-B3",
+      "cand_id": "CAND-107-04",
+      "statement": "Email developers & CRM agencies can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:42:18.453494+00:00",
+      "history": []
+    },
+    "CAND-107-16-B1": {
+      "belief_id": "CAND-107-16-B1",
+      "cand_id": "CAND-107-16",
+      "statement": "AI builders & small product teams repeatedly lose time/money on ai agent cost eval ops",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in OS/platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-RT-backfill_v3-V3-C13-CAND-09-HN-002",
+        "EV-backfill_v3-V3-C3-CAND-03-GH-002",
+        "EV-run_103-HN1-003",
+        "EV-run_105-HN2-005",
+        "EV-run_107-HN2-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:10.155742+00:00",
+      "history": []
+    },
+    "CAND-107-16-B2": {
+      "belief_id": "CAND-107-16-B2",
+      "cand_id": "CAND-107-16",
+      "statement": "AI builders & small product teams already pay or lose money over ai agent cost eval ops",
+      "p": 0.65,
+      "falsifiers": [
+        "Nobody pays; only free workarounds used"
+      ],
+      "support_ids": [
+        "EV-run_105-HN2-005",
+        "EV-run_107-HN2-001",
+        "EV-run_107-HN2-002",
+        "EV-run_107-HN2-006"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:10.155742+00:00",
+      "history": []
+    },
+    "CAND-107-16-B3": {
+      "belief_id": "CAND-107-16-B3",
+      "cand_id": "CAND-107-16",
+      "statement": "AI builders & small product teams can be reached cheaply via communities/SEO",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-26T09:43:10.155742+00:00",
+      "history": []
+    }
+  }
+}

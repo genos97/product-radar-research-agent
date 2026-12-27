@@ -1,0 +1,258 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "&gt; Fair enough. I was providing alternatives, not prescribing a single solution.<p>Yes, I agree completely. Sorry that I gave a different impression.<p>&gt; Xournalpp, is <em>free</em> and <em>open</em> <em>source</em>. It is actually a fork of an older software called Xournal. If it stops being developed, C++ compilers aren't going anywhere, I'll compile it myself -- beyond that it's just pedantic to discuss what and what won't be possible in decades.<p>Few users will compile anything, and eventually incompatibilities arise between the application and the latest platform. My PDF reader functions fine with documents that are decades old - that is part of the PDF specification; it's not pedantic, it's deliberately and successfully engineered.<p>&gt; PDF readers on the other hand, especially proprietary ones have a bad habit of, for lack of a better word, enshitifying (cloud, <em>saas</em>, <em>subscription</em>, etc). I've had PDF editors corrupt my PDF as well, my fault for not having backups I suppose, but I've avoided them since.<p>There are many, many PDF readers. I have no problem finding a good one (I agree, stay away from Adobe, which you seem to describe). Yes, I'd be careful with PDF <i>editors</i> - that's not really what PDFs are designed for afaik."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Book list for streetfighting computer scientists (2022)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://nick-black.com/dankwiki/index.php/Book_list_for_streetfighting_computer_scientists"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_wolverine876",
+        "story_38789332"
+      ],
+      "children": [
+        38798042
+      ],
+      "comment_text": "&gt; Fair enough. I was providing alternatives, not prescribing a single solution.<p>Yes, I agree completely. Sorry that I gave a different impression.<p>&gt; Xournalpp, is free and open source. It is actually a fork of an older software called Xournal. If it stops being developed, C++ compilers aren&#x27;t going anywhere, I&#x27;ll compile it myself -- beyond that it&#x27;s just pedantic to discuss what and what won&#x27;t be possible in decades.<p>Few users will compile anything, and eventually incompatibilities arise between the application and the latest platform. My PDF reader functions fine with documents that are decades old - that is part of the PDF specification; it&#x27;s not pedantic, it&#x27;s deliberately and successfully engineered.<p>&gt; PDF readers on the other hand, especially proprietary ones have a bad habit of, for lack of a better word, enshitifying (cloud, saas, subscription, etc). I&#x27;ve had PDF editors corrupt my PDF as well, my fault for not having backups I suppose, but I&#x27;ve avoided them since.<p>There are many, many PDF readers. I have no problem finding a good one (I agree, stay away from Adobe, which you seem to describe). Yes, I&#x27;d be careful with PDF <i>editors</i> - that&#x27;s not really what PDFs are designed for afaik.",
+      "created_at": "2023-12-28T20:05:10Z",
+      "created_at_i": 1703793910,
+      "objectID": "38797955",
+      "parent_id": 38797879,
+      "story_id": 38789332,
+      "story_title": "Book list for streetfighting computer scientists (2022)",
+      "story_url": "https://nick-black.com/dankwiki/index.php/Book_list_for_streetfighting_computer_scientists",
+      "updated_at": "2024-09-20T16:06:12Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Fair enough. I was providing alternatives, not prescribing a single solution. You'll notice I said what I use and also provided suggestions that I don't use.<p>Xournalpp uses layers as well, hiding annotations is also possible there.<p>Just a different solution to the same problem.<p>Xournalpp, is <em>free</em> and <em>open</em> <em>source</em>. It is actually a fork of an older software called Xournal. If it stops being developed, C++ compilers aren't going anywhere, I'll compile it myself -- beyond that it's just pedantic to discuss what and what won't be possible in decades.<p>PDF readers on the other hand, especially proprietary ones have a bad habit of, for lack of a better word, enshitifying (cloud, <em>saas</em>, <em>subscription</em>, etc). I've had PDF a editor corrupt my PDF as well (sample size 1, so not indicative of all PDF editors), my fault for not having backups I suppose, but I've avoided them since.<p>But whatever works for you, I'm not here to dictate what you can or should use. Just providing ideas as the OP originally asked in the root comment.<p>Anyhow, the only solution that will survive ultimately is plain text. All others rely on abstractions upon abstraction (C++, compilers, libraries, etc). Plaintext is bits and bytes you can decode by hand if you wanted."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Book list for streetfighting computer scientists (2022)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://nick-black.com/dankwiki/index.php/Book_list_for_streetfighting_computer_scientists"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_frfl",
+        "story_38789332"
+      ],
+      "children": [
+        38797955
+      ],
+      "comment_text": "Fair enough. I was providing alternatives, not prescribing a single solution. You&#x27;ll notice I said what I use and also provided suggestions that I don&#x27;t use.<p>Xournalpp uses layers as well, hiding annotations is also possible there.<p>Just a different solution to the same problem.<p>Xournalpp, is free and open source. It is actually a fork of an older software called Xournal. If it stops being developed, C++ compilers aren&#x27;t going anywhere, I&#x27;ll compile it myself -- beyond that it&#x27;s just pedantic to discuss what and what won&#x27;t be possible in decades.<p>PDF readers on the other hand, especially proprietary ones have a bad habit of, for lack of a better word, enshitifying (cloud, saas, subscription, etc). I&#x27;ve had PDF a editor corrupt my PDF as well (sample size 1, so not indicative of all PDF editors), my fault for not having backups I suppose, but I&#x27;ve avoided them since.<p>But whatever works for you, I&#x27;m not here to dictate what you can or should use. Just providing ideas as the OP originally asked in the root comment.<p>Anyhow, the only solution that will survive ultimately is plain text. All others rely on abstractions upon abstraction (C++, compilers, libraries, etc). Plaintext is bits and bytes you can decode by hand if you wanted.",
+      "created_at": "2023-12-28T19:58:51Z",
+      "created_at_i": 1703793531,
+      "objectID": "38797879",
+      "parent_id": 38797715,
+      "story_id": 38789332,
+      "story_title": "Book list for streetfighting computer scientists (2022)",
+      "story_url": "https://nick-black.com/dankwiki/index.php/Book_list_for_streetfighting_computer_scientists",
+      "updated_at": "2024-09-20T16:06:12Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "There are VB like tools. These days they're all <em>SaaS</em> though. Oracle APEX is one well known one, there are plenty of others out there.<p>There are at least three massive problems faced by anyone who wants to hew closer to the VB6 model:<p>1. Deployment tech.<p>2. Getting people to pay for it.<p>3. Developer culture.<p>In order:<p><i>Deployment.</i> There are tools and UI toolkits today that support VB6/Delphi-like development, but they aren't web based. For example, you can also do VB6 like development using Java or Kotlin + JavaFX + Scene Builder (or Swing and one of the visual form designers for it). This leads to the question of how to deploy the result. Unfortunately, for the past 15 years or so the answer has been pretty much &quot;you can't&quot;.<p>In the VB6/Delphi era the answer to deployment was &quot;take your EXE and stick it on a shared Windows network drive&quot;. For internal business distribution this worked fine. Java had JRE+Java Web Start, which also worked fine inside businesses. Unfortunately neither approach works anymore: Windows is no longer ubiquitous, tools don't produce standalone EXEs anymore, users don't know how to handle zips and folders (these skills have atrophied). Also security has got tighter so throwing EXEs around is harder, and people expect software updates to work smoothly. Java dropped WebStart and never replaced it with anything good enough, so the tooling actually regressed with time too.<p>This isn't fundamental and is fixable. I spent the last couple of years fixing the tooling situation [1]. You can now deploy desktop apps as easily as you do for a web app. Conveyor does signing, packaging for Win/Mac/Linux, and integrates auto-update as part of the packaging process. It will even generate icons and a download page for you and then upload the results. You do still need code signing certificates, however, and getting those isn't as easy or cheap as it is for SSL certs with LetsEncrypt.<p>A related issue is database and server side logic hosting. VB6 development assumed it was OK to just connect directly to a database using its native protocol and that e.g. every employee would have a DB user. People are more protective of their databases these days and would find this level of simplicity to be radical. I've experimented with that too and given a talk on it at KotlinConf [2]<p><i>Payment.</i> VB6/Delphi were developed in an era when people expected to pay hundreds or even thousands of dollars for each version of their IDE/compiler. There were no <em>subscriptions</em> but in practice new versions would come out every couple of years or so, so if you wanted to keep up you'd need to budget a few hundred dollars a year. Skipping versions was common.<p>Nowadays, people's payment expectations are different. They expect programming languages and platforms to be <em>free</em> and <em>open</em> <em>source</em>. They take absolutist positions on it, saying things like, &quot;it's not <em>open</em> <em>source</em> so I can't ever use this&quot;. This rule vanishes if something is a proprietary <em>SaaS</em> however. This kills the incentives to develop better tools for standalone &quot;business crapware&quot; development as mentioned elsewhere in the thread - apps have to be tied to a <em>subscription</em> <em>SaaS</em> or else you can't get paid to work on it. In turn that makes it hard for people to learn by just experimenting locally. For programming languages, every new language that comes along in the past 15 years or so is essentially either a hobby project of celebrity employees (e.g. Go), or a way for rich tech firms to solve tech debt and productivity issues (e.g. Kotlin, Rust, TypeScript), or commercialized by selling long term support (Java). The closest to a real commercial language is Kotlin and that's very indirect, it incentivizes IDE sales, as IDEs are still something people are <i>sometimes</i> willing to pay for (but most use whatever's <em>free</em>).<p>It's possible that the pendulum will swing back here.<p><i>Developer culture.</i> Part of why devs are so hardline on stuff being <em>free</em> is that they want to add it to their CV and learn tech that they can take with them to their next job. This means going where the crowd is. If you wanted to do something VB6 like you'd have to do things very differently to how they are done today (e.g. probably not web based) and that would mean people would stay away just out of fear that they'd stray too far from the herd.<p>Still, despite these problems, there are ways you can do that. Like I said, take Java/Kotlin+JavaFX+Scene Builder+Conveyor and you have something similar to the highly productive 90s era platforms. You do of course need the confidence to learn tech that some consider old fashioned, and which isn't as widely used as React or whatever.<p>You could even just go all-in on the Apple platform! Swift+Xcode+their Interface Builder still works.<p>[1] <a href=\"https://conveyor.hydraulic.dev/\" rel=\"nofollow noreferrer\">https://conveyor.hydraulic.dev/</a><p>[2] <a href=\"https://www.youtube.com/watch?v=jKeHKe9ttas\">https://www.youtube.com/watch?v=jKeHKe9ttas</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Why did Visual Basic die?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mike_hearn",
+        "story_37470318"
+      ],
+      "children": [
+        37480064,
+        37482732
+      ],
+      "comment_text": "There are VB like tools. These days they&#x27;re all SaaS though. Oracle APEX is one well known one, there are plenty of others out there.<p>There are at least three massive problems faced by anyone who wants to hew closer to the VB6 model:<p>1. Deployment tech.<p>2. Getting people to pay for it.<p>3. Developer culture.<p>In order:<p><i>Deployment.</i> There are tools and UI toolkits today that support VB6&#x2F;Delphi-like development, but they aren&#x27;t web based. For example, you can also do VB6 like development using Java or Kotlin + JavaFX + Scene Builder (or Swing and one of the visual form designers for it). This leads to the question of how to deploy the result. Unfortunately, for the past 15 years or so the answer has been pretty much &quot;you can&#x27;t&quot;.<p>In the VB6&#x2F;Delphi era the answer to deployment was &quot;take your EXE and stick it on a shared Windows network drive&quot;. For internal business distribution this worked fine. Java had JRE+Java Web Start, which also worked fine inside businesses. Unfortunately neither approach works anymore: Windows is no longer ubiquitous, tools don&#x27;t produce standalone EXEs anymore, users don&#x27;t know how to handle zips and folders (these skills have atrophied). Also security has got tighter so throwing EXEs around is harder, and people expect software updates to work smoothly. Java dropped WebStart and never replaced it with anything good enough, so the tooling actually regressed with time too.<p>This isn&#x27;t fundamental and is fixable. I spent the last couple of years fixing the tooling situation [1]. You can now deploy desktop apps as easily as you do for a web app. Conveyor does signing, packaging for Win&#x2F;Mac&#x2F;Linux, and integrates auto-update as part of the packaging process. It will even generate icons and a download page for you and then upload the results. You do still need code signing certificates, however, and getting those isn&#x27;t as easy or cheap as it is for SSL certs with LetsEncrypt.<p>A related issue is database and server side logic hosting. VB6 development assumed it was OK to just connect directly to a database using its native protocol and that e.g. every employee would have a DB user. People are more protective of their databases these days and would find this level of simplicity to be radical. I&#x27;ve experimented with that too and given a talk on it at KotlinConf [2]<p><i>Payment.</i> VB6&#x2F;Delphi were developed in an era when people expected to pay hundreds or even thousands of dollars for each version of their IDE&#x2F;compiler. There were no subscriptions but in practice new versions would come out every couple of years or so, so if you wanted to keep up you&#x27;d need to budget a few hundred dollars a year. Skipping versions was common.<p>Nowadays, people&#x27;s payment expectations are different. They expect programming languages and platforms to be free and open source. They take absolutist positions on it, saying things like, &quot;it&#x27;s not open source so I can&#x27;t ever use this&quot;. This rule vanishes if something is a proprietary SaaS however. This kills the incentives to develop better tools for standalone &quot;business crapware&quot; development as mentioned elsewhere in the thread - apps have to be tied to a subscription SaaS or else you can&#x27;t get paid to work on it. In turn that makes it hard for people to learn by just experimenting locally. For programming languages, every new language that comes along in the past 15 years or so is essentially either a hobby project of celebrity employees (e.g. Go), or a way for rich tech firms to solve tech debt and productivity issues (e.g. Kotlin, Rust, TypeScript), or commercialized by selling long term support (Java). The closest to a real commercial language is Kotlin and that&#x27;s very indirect, it incentivizes IDE sales, as IDEs are still something people are <i>sometimes</i> willing to pay for (but most use whatever&#x27;s free).<p>It&#x27;s possible that the pendulum will swing back here.<p><i>Developer culture.</i> Part of why devs are so hardline on stuff being free is that they want to add it to their CV and learn tech that they can take with them to their next job. This means going where the crowd is. If you wanted to do something VB6 like you&#x27;d have to do things very differently to how they are done today (e.g. probably not web based) and that would mean people would stay away just out of fear that they&#x27;d stray too far from the herd.<p>Still, despite these problems, there are ways you can do that. Like I said, take Java&#x2F;Kotlin+JavaFX+Scene Builder+Conveyor and you have something similar to the highly productive 90s era platforms. You do of course need the confidence to learn tech that some consider old fashioned, and which isn&#x27;t as widely used as React or whatever.<p>You could even just go all-in on the Apple platform! Swift+Xcode+their Interface Builder still works.<p>[1] <a href=\"https:&#x2F;&#x2F;conveyor.hydraulic.dev&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;conveyor.hydraulic.dev&#x2F;</a><p>[2] <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=jKeHKe9ttas\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=jKeHKe9ttas</a>",
+      "created_at": "2023-09-12T08:52:30Z",
+      "created_at_i": 1694508750,
+      "objectID": "37478358",
+      "parent_id": 37475776,
+      "story_id": 37470318,
+      "story_title": "Ask HN: Why did Visual Basic die?",
+      "updated_at": "2024-09-20T15:06:22Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I think about it too, sometimes. You know all the jokes/anecdotes about Microsoft and Bill Gates specifically calling Linux users and <em>open</em> <em>source</em> devs &quot;communists&quot; and accusing them of destroying the software industry? To the extent they actually said this, they were absolutely right - <em>open</em> <em>source</em> culture is very much responsible for destroying the viability of a simple and honest &quot;pay money in exchange for value&quot; business model in software. This of course didn't make software <em>free</em> - the market switched to monetizing it with worse, end-user-abusing models, like <em>SaaS</em> <em>subscriptions</em> and &quot;<em>free</em>, but with ads&quot;.<p>FWIW, I'm still enjoying, using and supplying <em>open</em> <em>source</em>, especially that as a power user, I can get a better deal on the whole thing. However, I think we need to recognize the unintended consequences this has, and that in a sense, we're ourselves responsible for the shitty and abusive industry we work in and live with."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Software effort estimation is mostly fake research (2021)"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://shape-of-code.com/2021/01/17/software-effort-estimation-is-mostly-fake-research/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_TeMPOraL",
+        "story_36348007"
+      ],
+      "comment_text": "I think about it too, sometimes. You know all the jokes&#x2F;anecdotes about Microsoft and Bill Gates specifically calling Linux users and open source devs &quot;communists&quot; and accusing them of destroying the software industry? To the extent they actually said this, they were absolutely right - open source culture is very much responsible for destroying the viability of a simple and honest &quot;pay money in exchange for value&quot; business model in software. This of course didn&#x27;t make software free - the market switched to monetizing it with worse, end-user-abusing models, like SaaS subscriptions and &quot;free, but with ads&quot;.<p>FWIW, I&#x27;m still enjoying, using and supplying open source, especially that as a power user, I can get a better deal on the whole thing. However, I think we need to recognize the unintended consequences this has, and that in a sense, we&#x27;re ourselves responsible for the shitty and abusive industry we work in and live with.",
+      "created_at": "2023-06-16T08:55:38Z",
+      "created_at_i": 1686905738,
+      "objectID": "36353518",
+      "parent_id": 36351229,
+      "story_id": 36348007,
+      "story_title": "Software effort estimation is mostly fake research (2021)",
+      "story_url": "https://shape-of-code.com/2021/01/17/software-effort-estimation-is-mostly-fake-research/",
+      "updated_at": "2025-09-01T00:29:52Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "subscription",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "It's not totally wrong though is it. For the most part selling shrink-wrapped software is dead (compared to the 90s), because end users expect native software to be <em>free</em> (in both senses, although the beer sense is probably the more important). The only real exception is B2B software and games. It's why the vast majority of developers younger than about 30 are either working on internal corporate software or on <em>SaaS</em> web apps.<p>Nobody will graduate from university with a CS degree in 2015 thinking that they will sell software directly to people. Those graduates will dream of creating or working for a web service supported by ads or <em>subscriptions</em>. It won't be any more '<em>free</em>', in fact it will probably be much worse than the shrink-wrapped proprietary software of the 90s (your data controlled by a 3rd party server, tracking for ads, no ability to stick with old versions, software stops working when the server goes down etc). But despite that it feels more morally acceptable to people to work on <em>SaaS</em>, and I think the way freedom is framed by the GPL is a big part of that. People who work at Facebook or AirBnB or Twitter or Google don't view themselves as evil merchants of proprietary software. They see themselves as socially aware employees of modern companies who 'get it' and support <em>open</em> <em>source</em> and <em>free</em> software - look how much <em>open</em> <em>source</em> code facebook and google gift to the world!<p>The marketing push towards <em>open</em> <em>source</em> was a mind blowing runaway success. It killed the most profitable industry ever seen in human history and replaced it with an even more profitable <em>subscription</em> service where a non trivial amount of the work is done for <em>free</em> by volunteers. This hasn't impacted developer employment because the overall industry has grown due to the huge number of <em>SaaS</em> companies springing up every day. It remains to be seen if that's sustainable. (There's enough profitable B2B <em>SaaS</em> <em>subscriptions</em> based companies to mean it probably is, overall, but the ad supported consumer sector is a bit scary, at least from an outside perspective)."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Why <em>Open</em> <em>Source</em> Misses the Point of <em>Free</em> Software"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "http://www.gnu.org/philosophy/<em>open</em>-<em>source</em>-misses-the-point.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_anon1385",
+        "story_9711346"
+      ],
+      "comment_text": "It&#x27;s not totally wrong though is it. For the most part selling shrink-wrapped software is dead (compared to the 90s), because end users expect native software to be free (in both senses, although the beer sense is probably the more important). The only real exception is B2B software and games. It&#x27;s why the vast majority of developers younger than about 30 are either working on internal corporate software or on SaaS web apps.<p>Nobody will graduate from university with a CS degree in 2015 thinking that they will sell software directly to people. Those graduates will dream of creating or working for a web service supported by ads or subscriptions. It won&#x27;t be any more &#x27;free&#x27;, in fact it will probably be much worse than the shrink-wrapped proprietary software of the 90s (your data controlled by a 3rd party server, tracking for ads, no ability to stick with old versions, software stops working when the server goes down etc). But despite that it feels more morally acceptable to people to work on SaaS, and I think the way freedom is framed by the GPL is a big part of that. People who work at Facebook or AirBnB or Twitter or Google don&#x27;t view themselves as evil merchants of proprietary software. They see themselves as socially aware employees of modern companies who &#x27;get it&#x27; and support open source and free software - look how much open source code facebook and google gift to the world!<p>The marketing push towards open source was a mind blowing runaway success. It killed the most profitable industry ever seen in human history and replaced it with an even more profitable subscription service where a non trivial amount of the work is done for free by volunteers. This hasn&#x27;t impacted developer employment because the overall industry has grown due to the huge number of SaaS companies springing up every day. It remains to be seen if that&#x27;s sustainable. (There&#x27;s enough profitable B2B SaaS subscriptions based companies to mean it probably is, overall, but the ad supported consumer sector is a bit scary, at least from an outside perspective).",
+      "created_at": "2015-06-13T20:08:45Z",
+      "created_at_i": 1434226125,
+      "objectID": "9712448",
+      "parent_id": 9712059,
+      "points": null,
+      "story_id": 9711346,
+      "story_title": "Why Open Source Misses the Point of Free Software",
+      "story_url": "http://www.gnu.org/philosophy/open-source-misses-the-point.html",
+      "updated_at": "2023-09-07T02:58:06Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 94,
+  "nbPages": 19,
+  "page": 0,
+  "params": "query=Saas+Subscription+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 53,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 9,
+      "roundTrip": 25
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 4,
+          "total": 4
+        },
+        "total": 4
+      },
+      "total": 5
+    },
+    "fetch": {
+      "query": 16,
+      "scanning": 30,
+      "total": 47
+    },
+    "total": 53
+  },
+  "query": "Saas Subscription free open source",
+  "serverTimeMS": 63
+}

@@ -1,0 +1,6 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C4-CAND-02,GitHub Actions macOS Runner & Xcode Cache Optimizer,INVESTIGATE FURTHER (Pre-Code Validation Required),77.3,High,8,7,8,7,8,9,8,7,7,8,"$174,000-$348,000","Paddle / Polar.sh ($29-$99/mo)"
+C4-CAND-09,Shopify Deterministic Human-First Storefront Chat & FAQ Widget,INVESTIGATE FURTHER (Pre-Code Validation Required),75.6,High,8,7,7,6,8,9,8,8,9,7,"$208,800-$417,600","Shopify App Store (0% <$1M, $19-$79/mo)"
+C4-CAND-10,B2B Jira & Cross-Tool Sync (Forge / External Flat-Rate),INVESTIGATE FURTHER (Pre-Code Validation Required),61.8,High,6,4,6,5,7,9,6,7,8,7,"$288,000-$576,000","Paddle ($29-$49/mo) or Atlassian Forge EAP"
+C4-CAND-05,Vibe-Coded Apps & Supabase RLS / Service-Role Secret Leaks,REJECT (P0),64.5,High,6,9,7,3,7,4,8,9,5,7,"$0","N/A (Killed P0)"
+C4-CAND-08,Vercel / Managed PaaS Bandwidth & Renewal Bill Shock,REJECT (P0),56.8,High,7,7,6,4,6,3,5,7,4,7,"$0","N/A (Killed P0)"

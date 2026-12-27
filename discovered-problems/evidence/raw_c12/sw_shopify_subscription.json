@@ -1,0 +1,79 @@
+{
+  "topic": "shopify subscription",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify subscription",
+      "date": "2015-08-25",
+      "engagement": 8,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32208808/shopify-creating-a-free-trial-product-that-becomes-a-subscription",
+      "snippet": "Shopify - creating a free trial product that becomes a subscription?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify subscription",
+      "date": "2014-08-12",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/25264371/why-use-role-attribute-in-html5",
+      "snippet": "why use role attribute in html5"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify subscription",
+      "date": "2021-05-04",
+      "engagement": 6,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/67382310/how-to-get-app-subscription-status-from-shopify-api",
+      "snippet": "How to get app subscription status from Shopify API"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify subscription still doing this in Excel",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041909",
+      "snippet": "We've seen this where there's money no matter what: music. Wind it back. It's 2000-2004. Napster. MP3s. Buffet. Download that song someone shared. Everyone shares their downloads too. Bootlegs, albums before release. Music discovery is amazing. You can listen to whatever you want. No one making any "
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify subscription would pay for",
+      "date": "2026-11-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50553160",
+      "snippet": "The current state of music streaming is great. I can sign up for whatever service I prefer (Spotify, Apple Music, Deezer, Tidal, etc.), and I get roughly the same catalog. I pay for the service that offers me the best features and compatibility. I choose Tidal because they have a robust API and exce"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify subscription would pay for",
+      "date": "2026-11-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50465777",
+      "snippet": "Building BitTorrent into the browser is a bad design. I tried and measured it. It makes the browser even more bloated and busy and less responsive and vulnerable to crashing than it currently is, which is a leap in the wrong direction. It's much better to run just one BitTorrent client as a separate"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify subscription would pay for",
+      "date": "2026-08-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49139694",
+      "snippet": "I have a feeling that it used to be much more valuable to send users to your site in the past, than today where a lot of traffic comes from search&#x2F;ads&#x2F;social media. Perhaps it is time to revisit a distribution model, where the full content of the article is available for paid users inside "
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify subscription would pay for",
+      "date": "2026-02-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47074779",
+      "snippet": "What law is actually being broken in Brazil? Are MMO\u2019s illegal in Brazil? Is PlayStation Plus illegal in Brazil? Is Spotify, Apple Music, etc etc etc also illegal in Brazil? It would be ridiculous to argue that I could pay for a subscription to World of Warcraft and make my own third party client to"
+    }
+  ]
+}

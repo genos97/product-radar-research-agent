@@ -1,0 +1,367 @@
+{
+  "topic": "calendly",
+  "count": 40,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-14",
+      "engagement": 7,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50891276",
+      "snippet": "Hi HN, for the past few months I've been working on a note-taking app and wanted to show the progress I've made up until now! Upfront: yes, I let Claude build it, but I've directed quite heavily the overall app design. I aimed for this to be an alternative to not only OneNote, but also other note-ta"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly would pay for",
+      "date": "2026-12-12",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50869183",
+      "snippet": "Hubris is a local-first native workspace built in rust that feels like an online app despite being decentralised, with live cursors, and real-time edits just like Figma or Google Docs. I'm able to offer unlimited collaboration and sharing files of any size because there is no server involved when it"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-11-27",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50664795",
+      "snippet": "Hi HN, I'm Rafael. Europe Instead is a directory of European-made software: https:&#x2F;&#x2F;europeinstead.com I built it because every time we needed a new tool at my startup, Upgrid, I ended up doing the same research again: who actually owns this company, where is the data hosted, who are the su"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly would pay for",
+      "date": "2026-11-16",
+      "engagement": 4,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50520744",
+      "snippet": "Programming used to be the fun part. Sit with a problem for a week, get it working at night, the thing is yours. The idea of bootstrapping your SaaS and breaking out in the industry used to be exciting, but now everything is a prompt and can be built by anyone, in a weekend. What nobody wants to do "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-03",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50744730",
+      "snippet": "A game theory advent calendar as an alternative to the advent of slop"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-11-30",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50704614",
+      "snippet": "Hi HN. I've been building Cubebot for the past few months and wanted to share it here. It's open source (Apache-2.0) and self-hosted. The idea is simple: instead of an AI chat that forgets everything when you close the tab, you get a team of agents that live on your own infrastructure, remember what"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-11-26",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50655660",
+      "snippet": "hi hn i made skykeep i use an iphone and switched from mac to linux.i missed how everything just synced so i built the apps myself notes reminders calendar contacts icloud drive and photos all syncing with the iphone"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-11-21",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50590756",
+      "snippet": "For those looking for a Notion Mail alternative, there seems to be one that I just recently found. I was using Notion mail just few months before they announced their shut down. I was trying to use it for my small business because a lot of the leads came through email so there was a lot of workflows"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-10",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50836504",
+      "snippet": "Hi HN. seek.rent maps what rent costs, built only from official sources: statistics offices, housing ministries and tenancy bonds. 33 countries are mapped; 24 are open to everyone and the rest are in private testing while I check each source's licence. The US is the deepest: HUD's Fair Market Rents "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51039895",
+      "snippet": "It\u2019s very on trend to shit on macOS. And I get it, Apple is doing its best to make it worse lately. But also, the foundations are still really, really good. Particularly if you want to make good, non-Electron apps. I\u2019ve been vibe-coding apps for my folks lately. I got them on Mac because it was endl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51034464",
+      "snippet": "Did you ever actually use a Palm? You could read ebooks on them (CSpotRun and others). There were great scientific &#x2F; graphic calculators (EasyCalc, but so many more). There were awesome games (Race Fever was an all-time arcade favourite, but heaps of puzzle and board games also -- Vexed, Pocket"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly would pay for",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51036800",
+      "snippet": "Games would suck batteries like crazy, but even then, I remember a pair of alkalines would last a week, at least, and usually way longer. But, then, I don\u2019t think I was too much of a power user - I used it for things like calendar, memos, and contacts, and, at some later point, email (synching with "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51023263",
+      "snippet": "AI will increasingly become the \"UX channel\" (but not the \"OS\", IMHO). The Apps on your Mobile and URLs on your desktop browser will fade into the background. You will type, and more likely increasingly speak, into your... \"AI omnibox UX\". There will be a few dominant such \"AI omniboxes\" - the one f"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51022060",
+      "snippet": "I don't think they mean OS in the sense of \"first program that boots and handles hardware IO, processes and memory\", I think they mean in the sense of \"app launcher\". So partially or fully replacing the UI layer of the OS (or supplementing it with an alternative view), but not the levels below it. S"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50952323",
+      "snippet": "I switched to Thunderbird because of the impending end of POP support in Gmail. - The filter support is so bad. It constantly just \"forgets\" to run filters on my email and I have to go to tools > run filters on folder. Also it sometimes fails to match plain text in filters sometimes for reasons I do"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50908780",
+      "snippet": "I get frustrated every time i look at my calendar. I go to add an event from iMessage and where does it go? Not my personal calendar, that's for sure. Also why can't i rename my personal calendar to separate it from my work calendar? Both were[1] called `Calendar` and i can't rename them to avoid mi"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50911095",
+      "snippet": "> many parts of societal life socializing feel increasingly high friction, expensive, and low quality; I can speak to the \"high friction\" one- I used to just be able to roll into the gym and attend a class at my convenience. Now they make you sign up the week before and if you don't show up you get "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly we pay someone",
+      "date": "2026-12-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50870245",
+      "snippet": "We stopped selling features and user seats. Our free forever app includes everything with no limits and no trial clocks. I know it sounds crazy, let me explain. This is possible due to two important details: 1. Differentiating between features and services In a world where you can ask an AI \"build m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50784168",
+      "snippet": "Never use timestamp(no tz). You servers or pg session locality should not affect the datetimes you handle or their arithmetic, that this even exist can be seen as historic legacy and anti-pattern we now know better. If you just display timestamps you can 1) store them in UTC (timestamptz) and send d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50742706",
+      "snippet": "I could go on for hours about nitty gritty stuff like real time clocks, deep sleep, accompanying servers (my e-ink projects tend to be battery powered and need all these tricks to accomplish many-month battery life). At a broader scale, these came about after some friends and I endeavored to build a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-12-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50724216",
+      "snippet": "I was actually going to start with a hosted TiddlyWiki&#x2F;FeatherWiki and&#x2F;or hosted Moodle or Trello&#x2F;other on a free tier, just to get people's attention away from email and text, at least for my discussion group. We can't keep discussions alive, and great ideas and comments are just for"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-11-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50700737",
+      "snippet": "I sometimes wonder whether we have put too much functionalities into the mobile phones. Now they are literally computers, and some people don't own any other computers except their phones, which are capable to everything they need -- making phone calls, browsing websites, doom scrolling social media"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-11-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50525490",
+      "snippet": "The one thing I don\u2019t like in most datetime libraries is that for timezone names they all just defer to IANA time zone database. This database is a wonderful compendium of all time zones historically in use, but it is absolutely programmer oriented and not user oriented. There are two main problems:"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly alternative to",
+      "date": "2026-11-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50475792",
+      "snippet": "Working in reverse-chronological order here: From the 1:06:17 AM UTC update: Current status: Our investigation has found that a process on the affected servers responsible for establishing secure connections becomes overwhelmed, causing the servers to stop processing requests. We're preparing a conf"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-11-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50411292",
+      "snippet": "In Glasgow there was a hair salon called \"Curl Up and Dye\", but until now I never realised the implication of uploading a file to a server to fab a processor. That's what Lynn Conway's students did with FTP, before curl was a thing! https:&#x2F;&#x2F;ai.eecs.umich.edu&#x2F;people&#x2F;conway&#x2F;VL"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly switched from",
+      "date": "2026-11-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50405521",
+      "snippet": "This is a fun blog idea, I'm going to steal it. I've been running a software engineering co-op for the last 5 years using only self hosted and FOSS software (outside of our email server and discord). The bulk of it is run through ERPnext, which handles timesheets, invoices (client and member side), "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-10-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50111466",
+      "snippet": "I realized this week that most health tracking is absolutely bunk. The most recent watchOS release (watchOS 27) has terminally altered my relationship with my Watch. Apple adding the non-optional Smart Stack to watchOS 10 and moving the Control Center to the side button (used to be dedicated to the "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-09-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49847783",
+      "snippet": "I'm trying to disentangle that EVs wear out from both usage as well as calendar time, you say it's usage \"primarily\" but you're assuming a certain use case there and re-entangling them. With zero driving, top of the line battery management, and doing everything right it's something like 3% capacity "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly price increase",
+      "date": "2026-09-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49662581",
+      "snippet": "I've been a programmer for over ten years, across small startups and big companies. Some had terrible benefits (no equity, no 401k match, or a match with a punishing vesting schedule); some had great ones. I've come to realize that when maximized, these benefits can dramatically increase the rate of"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly price increase",
+      "date": "2026-08-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49299476",
+      "snippet": "I put 7.3kw of panels on our roof for $0 of our money thanks to a $5k rebate and $8k interest free loan. It makes 7.2Mwh of power a calendar year, which would cost $1000 if we had to pay for it. So for 8 years we pay the loan instead of for the power, then we get -25 years of $1000 a year in our poc"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly we pay someone",
+      "date": "2026-07-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49000267",
+      "snippet": "tldr is that the game is not zero sum, it's against the waste in the current setup. Today capacity sits idle on one side while someone overpays for flexibility on the other. An opaque and fragmented market today creates a lot of dead weight loss. here' what we want to see: Providers can sell weeks f"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-06-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48635388",
+      "snippet": "That was in the first calendar quarter this year. In the second calendar quarter CEOs started saying AI is too fucking expensive and let's stop doing it."
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly we pay someone",
+      "date": "2026-06-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48512225",
+      "snippet": "Haven\u2019t we learned by now that software is a commodity, and that revenue only comes from unique products and services? On the one hand someone will subscribe $4.99 a month for TODO.app or calendar.com because they are paying for a solo dev or a small team to work on constant development and improvem"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly would pay for",
+      "date": "2026-04-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47803093",
+      "snippet": "> Now this is no longer viable and in fact it is simply helping competitors. So why do it then? > The only open source that will remain will be the real open source projects that are true to the ethos. Well, the second point seems like the answer to the previous question. The original model of monet"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-04-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47800767",
+      "snippet": "My point was ~~two~~(edit: three)-fold (which, I guess, reading again is just the same thing said three times slightly differently...sorry!), more along the lines of: - I don't think they need the extra you would offer them. I'm pretty sure they didn't add anything related to accounting. I also have"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-04-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47752004",
+      "snippet": "I'm not commenting too much on the details of the article, but the premise does resonate with me. I would argue all the engineering teams I've been on do not spend enough time thinking about how much a piece of work will cost to execute, and whether it will generate a return. I suspect this is most "
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly too expensive",
+      "date": "2026-04-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47621446",
+      "snippet": "Outlook is notoriously difficult to interface with. The only real success story I'd ever seen was some Thunderbird extension. I think it was called Owl. I had the company pay for it, but I think that it wasn't very expensive. It synced contacts and calendar too."
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly price increase",
+      "date": "2026-03-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47537205",
+      "snippet": "It has been more than one year since the last price increase. So it is inaccurate to say \u201csecond time in a year\u201d (calendar or otherwise)."
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly we pay someone",
+      "date": "2026-03-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47263940",
+      "snippet": "Look, I know everyone's freaking out about the MacBook Neo at $599. I get it. It's cheap, it's Apple, take my money. But honestly? If you spend like five minutes actually reading the specs, the MacBook Air is the obvious buy here. The Neo sounds sick until you look at what they actually shipped. It'"
+    },
+    {
+      "source": "hacker_news",
+      "query": "calendly price increase",
+      "date": "2026-01-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46539677",
+      "snippet": "> Can vibe coder gurus create operating system from scratch that competes with Linux and make it generate code that basically isn\u2019t Linux since LLM are trained on said the source code \u2026 No. Vibe-coding, in the original sense where you don't bother with code reviews, the code quality and speed are bo"
+    }
+  ]
+}

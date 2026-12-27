@@ -1,0 +1,34 @@
+{
+  "topic": "pandadoc",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "pandadoc switched from",
+      "date": "2026-09-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49686724",
+      "snippet": "I use basically every general-purpose package manager available on macOS simultaneously in a kind of tiered hierarchy of preference. Homebrew's best differentiated strength imo is the whole Cask subsystem, which basically automates GUI app installs via \"first-party\" artifacts like .dmg and .pkg file"
+    },
+    {
+      "source": "hacker_news",
+      "query": "pandadoc switched from",
+      "date": "2026-04-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47920878",
+      "snippet": "On a quick read of the docs I'm a bit worried Quarkdown doesn't have the right evaluation model for the job. Text layout typically iterates to a fixed point, because adjusting the layout of one part of the document can throw out layout at another part, require another layout pass and so on. Typst ha"
+    },
+    {
+      "source": "hacker_news",
+      "query": "pandadoc would pay for",
+      "date": "2025-07-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=44555953",
+      "snippet": "Exactly, like for instance I've been sick for 4 weeks until last week, like terribly, fever, throat pain, red eye lids, tiredness. Completely dead, just sleeping whole weekends. At some point I broke up with my gf (bit related, bit unrelated to the fact I was dead lol) and... the next day I'm runnin"
+    }
+  ]
+}

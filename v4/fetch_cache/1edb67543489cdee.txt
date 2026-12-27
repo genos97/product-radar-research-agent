@@ -1,0 +1,369 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "They propably burn something in the order of 50M-100M <em>per</em> <em>month</em> in <em>LLM</em> <em>API</em> <em>costs</em> for models like Sonnet 4.5. So the answer would be: Yes."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Cursor: Past, Present, and Future"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://cursor.com/blog/series-d"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_tuhgdetzhh",
+        "story_45915087"
+      ],
+      "comment_text": "They propably burn something in the order of 50M-100M per month in LLM API costs for models like Sonnet 4.5. So the answer would be: Yes.",
+      "created_at": "2025-11-13T18:00:57Z",
+      "created_at_i": 1763056857,
+      "objectID": "45918191",
+      "parent_id": 45917534,
+      "story_id": 45915087,
+      "story_title": "Cursor: Past, Present, and Future",
+      "story_url": "https://cursor.com/blog/series-d",
+      "updated_at": "2026-03-05T22:58:41Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "My 8 year old son has pretty poor handwriting which is affecting his exams. I bought him handwriting notebooks to practice but I could not really point where / what to improve (&quot;try harder&quot; / &quot;make it neater&quot; didn't help :) )<p>Out of curiosity, I tried using AI for help by scanning the paper and the feedback for improvement was quite good (definitely better than mine). So I created an Android app for this (no iphone for now): you write on paper, take a picture and get feedback on what to improve<p><a href=\"https://play.google.com/store/apps/details?id=com.handwritehq\">https://play.google.com/store/apps/details?id=com.handwriteh...</a> (has 5 free tries <em>per</em> <em>month</em> because the <em>LLM</em> incurs <em>API</em> <em>costs</em>)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: What are you working on? (June 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_handwriting",
+        "story_48528779"
+      ],
+      "comment_text": "My 8 year old son has pretty poor handwriting which is affecting his exams. I bought him handwriting notebooks to practice but I could not really point where &#x2F; what to improve (&quot;try harder&quot; &#x2F; &quot;make it neater&quot; didn&#x27;t help :) )<p>Out of curiosity, I tried using AI for help by scanning the paper and the feedback for improvement was quite good (definitely better than mine). So I created an Android app for this (no iphone for now): you write on paper, take a picture and get feedback on what to improve<p><a href=\"https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id=com.handwritehq\">https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id=com.handwriteh...</a> (has 5 free tries per month because the LLM incurs API costs)",
+      "created_at": "2026-06-15T11:09:22Z",
+      "created_at_i": 1781521762,
+      "objectID": "48539575",
+      "parent_id": 48528779,
+      "story_id": 48528779,
+      "story_title": "Ask HN: What are you working on? (June 2026)",
+      "updated_at": "2026-06-15T11:54:13Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "I believe you are right, but no tin foil hat theory needed just sound pricing strategy. Eg. factor in underutilization but also refunds. For a flat rate, a price point at 70% of total value of included volume still is better bottom line if you set included volume high enough that the average usage is 50%, yet it still feels more generous and less risky from customer point of view. OTOH very granular unit pricing lets everyone underestimate total <em>costs</em> and complicates comparison with competing offers, „bread and butter“ product prices mask more uncommon ones, etc. In IT underutilization is high, also on own infra, that’s something cloud vendors (and hardware and software vendors) can rely on. Paying for it at least incentivizes to improve utilization, autoscaling is better, sometimes the cloud vendor does it for you, sometimes you have to donitnyourself. In IT laziness is rampant, time is often seen as more valuable than cash out. Also someting the vendors can rely on. I‘ve seen a howto for Azure for a scalable <em>LLM</em> <em>API</em> Gateway. It <em>cost</em> me almost 2 hours to get an estimate for min <em>costs</em> - with default values it would have <em>cost</em> almost 10k <em>per</em> <em>month</em>, I could size it down to less than 1k. A simple loadbalanced reverse proxy on vms <em>cost</em> less than 400. Be especially cautious when everyone is in a hurry. The pre-made solutions may try to cash in on that. Over all: Pricing and pricing models are part of the product properties you buy, and looking for and dealing with psychological pricing strategies and tactics is part of doing business."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "I Followed the Official AWS Amplify Guide and Was Charged $1,100"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://elliott-king.github.io/2024/10/amplify-overcharge/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mitjam",
+        "story_42133700"
+      ],
+      "comment_text": "I believe you are right, but no tin foil hat theory needed just sound pricing strategy. Eg. factor in underutilization but also refunds. For a flat rate, a price point at 70% of total value of included volume still is better bottom line if you set included volume high enough that the average usage is 50%, yet it still feels more generous and less risky from customer point of view. OTOH very granular unit pricing lets everyone underestimate total costs and complicates comparison with competing offers, „bread and butter“ product prices mask more uncommon ones, etc. In IT underutilization is high, also on own infra, that’s something cloud vendors (and hardware and software vendors) can rely on. Paying for it at least incentivizes to improve utilization, autoscaling is better, sometimes the cloud vendor does it for you, sometimes you have to donitnyourself. In IT laziness is rampant, time is often seen as more valuable than cash out. Also someting the vendors can rely on. I‘ve seen a howto for Azure for a scalable LLM API Gateway. It cost me almost 2 hours to get an estimate for min costs - with default values it would have cost almost 10k per month, I could size it down to less than 1k. A simple loadbalanced reverse proxy on vms cost less than 400. Be especially cautious when everyone is in a hurry. The pre-made solutions may try to cash in on that. Over all: Pricing and pricing models are part of the product properties you buy, and looking for and dealing with psychological pricing strategies and tactics is part of doing business.",
+      "created_at": "2024-11-14T11:31:26Z",
+      "created_at_i": 1731583886,
+      "objectID": "42135196",
+      "parent_id": 42134037,
+      "story_id": 42133700,
+      "story_title": "I Followed the Official AWS Amplify Guide and Was Charged $1,100",
+      "story_url": "https://elliott-king.github.io/2024/10/amplify-overcharge/",
+      "updated_at": "2024-11-15T16:01:21Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "right now the biggest <em>cost</em> is <em>llm</em> <em>api</em> calls (currently claude haiku) for organising content and making it easily searchable - this is relatively cheap (max 50$ <em>per</em> <em>month</em>).  I use pinecone for search which so far has been very inexpensive, though admittedly traffic has been low, so I'll see how that goes.<p>on feeds - I've built a list over a number of years, a mix of tracking blogs on twitter, hacker news and a few other places. usually the feed url can be lifted quite easily from a blog's header."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Search >34k niche blogs and RSS feeds"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://getblaze.email"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_alastairr",
+        "story_40984160"
+      ],
+      "children": [
+        40984373
+      ],
+      "comment_text": "right now the biggest cost is llm api calls (currently claude haiku) for organising content and making it easily searchable - this is relatively cheap (max 50$ per month).  I use pinecone for search which so far has been very inexpensive, though admittedly traffic has been low, so I&#x27;ll see how that goes.<p>on feeds - I&#x27;ve built a list over a number of years, a mix of tracking blogs on twitter, hacker news and a few other places. usually the feed url can be lifted quite easily from a blog&#x27;s header.",
+      "created_at": "2024-07-17T10:25:02Z",
+      "created_at_i": 1721211902,
+      "objectID": "40984351",
+      "parent_id": 40984197,
+      "story_id": 40984160,
+      "story_title": "Show HN: Search >34k niche blogs and RSS feeds",
+      "story_url": "https://getblaze.email",
+      "updated_at": "2024-09-20T17:30:48Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "Ok. I think I misunderstood. So the idea is to simple set up the <em>LLM</em> service on the server and access it with an <em>API</em> like I would with any <em>LLM</em> provider? This way whatever application I want to use it for stays at home?<p>That's a bit more appealing. How much would it <em>cost</em> <em>per</em> <em>month</em> to have it continually online?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Apple discontinues the Mac Pro"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://9to5mac.com/2026/03/26/apple-discontinues-the-mac-pro/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_BeetleB",
+        "story_47535708"
+      ],
+      "children": [
+        47544714
+      ],
+      "comment_text": "Ok. I think I misunderstood. So the idea is to simple set up the LLM service on the server and access it with an API like I would with any LLM provider? This way whatever application I want to use it for stays at home?<p>That&#x27;s a bit more appealing. How much would it cost per month to have it continually online?",
+      "created_at": "2026-03-27T15:58:51Z",
+      "created_at_i": 1774627131,
+      "objectID": "47544427",
+      "parent_id": 47544222,
+      "story_id": 47535708,
+      "story_title": "Apple discontinues the Mac Pro",
+      "story_url": "https://9to5mac.com/2026/03/26/apple-discontinues-the-mac-pro/",
+      "updated_at": "2026-03-28T21:14:28Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "Pay as you go is better for all but the heaviest of users. The low <em>cost</em> <em>per</em> task and topping up a balance make it one less thing to think about, one less <em>month</em>ly fee, and will almost certainly result in cheaper <em>cost</em> <em>per</em> <em>month</em>.<p>It's the same reason why I use <em>api</em> keys from all of the <em>LLM</em> providers rather than pay <em>month</em>ly fees to any one individual company. It's $5-10/mo vs. ~$80/mo."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: EnkiTask: Lightweight Project Management for Freelancers"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://enkitask.com/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_internet101010",
+        "story_43386745"
+      ],
+      "comment_text": "Pay as you go is better for all but the heaviest of users. The low cost per task and topping up a balance make it one less thing to think about, one less monthly fee, and will almost certainly result in cheaper cost per month.<p>It&#x27;s the same reason why I use api keys from all of the LLM providers rather than pay monthly fees to any one individual company. It&#x27;s $5-10&#x2F;mo vs. ~$80&#x2F;mo.",
+      "created_at": "2025-03-17T15:14:56Z",
+      "created_at_i": 1742224496,
+      "objectID": "43389436",
+      "parent_id": 43387341,
+      "story_id": 43386745,
+      "story_title": "Show HN: EnkiTask: Lightweight Project Management for Freelancers",
+      "story_url": "https://enkitask.com/",
+      "updated_at": "2025-03-17T15:15:46Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "&gt; For one, on the margin people are willing to pay a lot for slightly better models. I know personally the value the <em>LLM</em> adds to my workflow is considerably more than the $200/m I pay the frontier labs. I have no interest in optimizing that to get it slightly lower. There are a very vocal minority that optimizes this or companies whose <em>LLM</em> expense is marginal, but I think that's the minority (correct me if I'm wrong, curious what their customer base looks like)<p>Enterprise is how Claude/OAI make their money. Enterprise companies absolutely optimize around <em>costs</em> for infra, it's like an entire job category.<p>&gt; Also the actual <em>LLM</em> is a tiny portion of the value added. Anyone that tried to build agentic solutions from <em>LLM</em> <em>apis</em> quickly realizes that a huge value is the Claude Code / Codex harness. There are open source implementations like OpenCode but they're not nearly as good.<p>Claude and OAI are not valued at $1T because of their harnesses<p>&gt; Think about it another way. Consider how much money Microsoft spends on maintaining Excel. There are open source alternatives that have &gt;90% of the functionality, they'll even work w/ Excel files and generate them. Google sheets is probably 99% and available to everyone and better in a lot of regards. But the immense value spreadsheet software produces workers above the $100 or whatever a year makes it so that there is a real moat and no one bothers exploring alternatives.<p>Enterprise excel is like $50 a <em>month</em>, the closed source labs charge orders of magnitude more than that <em>per</em> user <em>per</em> <em>month</em> for enterprise, and want to charge more if they can to maintain their valuation. I spent $20 in an afternoon yesterday using my work plan for one workflow for reference, I probably spend at least $50 a day and I don't even do that much coding anymore."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Kimi K3, Qwen 3.8, and Anthropic's (Potential) Unravelling"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.emergingtrajectories.com/lh/frontier-lab-economics/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jhonof",
+        "story_48980019"
+      ],
+      "children": [
+        48980982,
+        48981597
+      ],
+      "comment_text": "&gt; For one, on the margin people are willing to pay a lot for slightly better models. I know personally the value the LLM adds to my workflow is considerably more than the $200&#x2F;m I pay the frontier labs. I have no interest in optimizing that to get it slightly lower. There are a very vocal minority that optimizes this or companies whose LLM expense is marginal, but I think that&#x27;s the minority (correct me if I&#x27;m wrong, curious what their customer base looks like)<p>Enterprise is how Claude&#x2F;OAI make their money. Enterprise companies absolutely optimize around costs for infra, it&#x27;s like an entire job category.<p>&gt; Also the actual LLM is a tiny portion of the value added. Anyone that tried to build agentic solutions from LLM apis quickly realizes that a huge value is the Claude Code &#x2F; Codex harness. There are open source implementations like OpenCode but they&#x27;re not nearly as good.<p>Claude and OAI are not valued at $1T because of their harnesses<p>&gt; Think about it another way. Consider how much money Microsoft spends on maintaining Excel. There are open source alternatives that have &gt;90% of the functionality, they&#x27;ll even work w&#x2F; Excel files and generate them. Google sheets is probably 99% and available to everyone and better in a lot of regards. But the immense value spreadsheet software produces workers above the $100 or whatever a year makes it so that there is a real moat and no one bothers exploring alternatives.<p>Enterprise excel is like $50 a month, the closed source labs charge orders of magnitude more than that per user per month for enterprise, and want to charge more if they can to maintain their valuation. I spent $20 in an afternoon yesterday using my work plan for one workflow for reference, I probably spend at least $50 a day and I don&#x27;t even do that much coding anymore.",
+      "created_at": "2026-07-20T16:03:30Z",
+      "created_at_i": 1784563410,
+      "objectID": "48980731",
+      "parent_id": 48980545,
+      "story_id": 48980019,
+      "story_title": "Kimi K3, Qwen 3.8, and Anthropic's (Potential) Unravelling",
+      "story_url": "https://www.emergingtrajectories.com/lh/frontier-lab-economics/",
+      "updated_at": "2026-07-21T16:17:46Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "We opened the Cloud Code floodgates all at once in my org. After a few <em>months</em> we looked at stats, and asked managers for impressions on performance changes. The <em>API</em> <em>cost</em> <em>per</em> engineer doesn't correlate with the apparent increases in performance, but it sure seems that the vast majority of people that used to have good reviews got a lot better, while the bottom third just didn't, even though they use the <em>LLMs</em> about as much. It makes the performance differences in teams look like an abyss. Someone appears stuck in a task, and we see what they've been prompting, and then one of the best seniors comes in, actually asks the questions well, and the <em>LLM</em> does all the debugging and all the fixing in 20 minutes.<p>It's not that the best performers are magical prompt engineers providing detailed instructions: They ask better questions that the <em>LLM</em> knows how to try to answer, and provide the specific information that the <em>LLM</em> would take a while finding. It's as if some people just had no &quot;theory of mind&quot; of the <em>LLM</em>, and what it can know, and others just do. It's not a living thing or anything like that, but it's still so useful to predict it, put yourself in it's shoes, so to speak. Just like you'd do with a new hire, or a random junior."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "month"
+          ],
+          "value": "Uber torches 2026 AI budget on Claude Code in four <em>months</em>"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "month"
+          ],
+          "value": "https://www.briefs.co/news/uber-torches-entire-2026-ai-budget-on-claude-code-in-four-<em>months</em>/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_th0raway",
+        "story_47976415"
+      ],
+      "children": [
+        47983147
+      ],
+      "comment_text": "We opened the Cloud Code floodgates all at once in my org. After a few months we looked at stats, and asked managers for impressions on performance changes. The API cost per engineer doesn&#x27;t correlate with the apparent increases in performance, but it sure seems that the vast majority of people that used to have good reviews got a lot better, while the bottom third just didn&#x27;t, even though they use the LLMs about as much. It makes the performance differences in teams look like an abyss. Someone appears stuck in a task, and we see what they&#x27;ve been prompting, and then one of the best seniors comes in, actually asks the questions well, and the LLM does all the debugging and all the fixing in 20 minutes.<p>It&#x27;s not that the best performers are magical prompt engineers providing detailed instructions: They ask better questions that the LLM knows how to try to answer, and provide the specific information that the LLM would take a while finding. It&#x27;s as if some people just had no &quot;theory of mind&quot; of the LLM, and what it can know, and others just do. It&#x27;s not a living thing or anything like that, but it&#x27;s still so useful to predict it, put yourself in it&#x27;s shoes, so to speak. Just like you&#x27;d do with a new hire, or a random junior.",
+      "created_at": "2026-05-01T18:21:00Z",
+      "created_at_i": 1777659660,
+      "objectID": "47978161",
+      "parent_id": 47977032,
+      "story_id": 47976415,
+      "story_title": "Uber torches 2026 AI budget on Claude Code in four months",
+      "story_url": "https://www.briefs.co/news/uber-torches-entire-2026-ai-budget-on-claude-code-in-four-months/",
+      "updated_at": "2026-05-02T05:06:56Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 74,
+  "nbPages": 10,
+  "page": 0,
+  "params": "query=llm+api+cost+per+month&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 35,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 95,
+      "roundTrip": 23
+    },
+    "afterFetch": {
+      "merge": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 12,
+      "scanning": 21,
+      "total": 34
+    },
+    "total": 35
+  },
+  "query": "llm api cost per month",
+  "serverTimeMS": 132
+}

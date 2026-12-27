@@ -1,0 +1,1417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Razorpay for WooCommerce] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/woo-razorpay/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woo-razorpay/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:00:26 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/uncaught-error-call-to-undefined-method-wc_order_refundget_shipping_first_nam/</guid>
+					<title>[Razorpay for WooCommerce] Uncaught Error: Call to undefined method WC_Order_Refund::get_shipping_first_nam</title>
+					<link>https://wordpress.org/support/topic/uncaught-error-call-to-undefined-method-wc_order_refundget_shipping_first_nam/</link>
+					<pubDate>Fri, 25 Dec 2026 09:19:29 +0000</pubDate>
+					<dc:creator>katariamkk</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">woo-razorpay 4.9.2 plugin showing following PHP Fatal error</p>
+
+
+
+<p class="wp-block-paragraph">PHP Fatal error: Uncaught Error: Call to undefined method WC_Order_Refund::get_shipping_first_name() in /wp-content/plugins/woo-razorpay/includes/cron/one-click-checkout/one-cc-address-sync.php:555<br /><br />Please fix this issue</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-subscriptions-integration-signature-verification-fails/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay Subscriptions integration — signature verification fails</title>
+					<link>https://wordpress.org/support/topic/razorpay-subscriptions-integration-signature-verification-fails/</link>
+					<pubDate>Tue, 22 Dec 2026 12:43:51 +0000</pubDate>
+					<dc:creator>Flexi Support</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi Razorpay Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I’m a developer of <a href="https://wordpress.org/plugins/flexi-wc-subscriptions/" rel="ugc">Flexi Subscriptions for WooCommerce</a>. Our plugin integrates with the official Razorpay WooCommerce gateway to support automatic recurring payments through Razorpay Plans and Subscriptions.</p>
+
+
+
+<p class="wp-block-paragraph">This integration previously worked, but a customer recently reported a problem with this configuration:</p>
+
+
+
+<ul>
+<li>First month: free trial (₹0 at checkout)</li>
+
+
+
+<li>Recurring amount after trial: ₹201/month</li>
+
+
+
+<li>Payment methods: recurring Cards / UPI AutoPay</li>
+
+
+
+<li>Razorpay Subscriptions enabled on their account</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Checkout displayed:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Razorpay recurring payment could not be prepared: Razorpay Subscriptions requires a positive recurring amount.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">During investigation, we found that our integration was reading the zero-value trial checkout amount instead of preserving the positive recurring amount. After attempting to correct this, checkout reached Razorpay, but subscription signature verification started failing.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Current issue</strong></p>
+
+
+
+<p class="wp-block-paragraph">The official Razorpay PHP SDK throws:</p>
+
+
+
+<pre class="wp-block-code"><code>Razorpay\Api\Errors\SignatureVerificationError:
+Invalid signature passed</code></pre>
+
+
+
+<p class="wp-block-paragraph">Ordinary one-time product payments verify successfully. Subscription checkout has failed on both localhost and a publicly accessible staging server. Updating the official WooCommerce Razorpay plugin to <strong>4.9.2</strong> has not resolved it.</p>
+
+
+
+<p class="wp-block-paragraph">We verify subscription callbacks using:</p>
+
+
+
+<pre class="wp-block-code"><code>$api-&gt;utility-&gt;verifyPaymentSignature(&#91;
+    'razorpay_payment_id'      =&gt; $payment_id,
+    'razorpay_subscription_id' =&gt; $remote_subscription_id,
+    'razorpay_signature'       =&gt; $signature,
+]);</code></pre>
+
+
+
+<p class="wp-block-paragraph">The subscription ID is retrieved from server-side order metadata, not trusted from the browser.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Example failed verification</strong></p>
+
+
+
+<pre class="wp-block-code"><code>Mode: Test
+WooCommerce order ID: 242
+Payment ID: pay_UF5Q6mGRlDzm5i
+Stored subscription ID: sub_UF5PsSV4TfGrTO
+Timestamp: 22 December 2026, 12:06:52 UTC
+Error: Invalid signature passed</code></pre>
+
+
+
+<p class="wp-block-paragraph">The official gateway’s browser callback form submits the payment ID and signature, but does not forward <code>razorpay_subscription_id</code>. We therefore use the stored subscription ID as described above.</p>
+
+
+
+<p class="wp-block-paragraph">On another checkout, we inspected the generated JavaScript options and confirmed that <code>subscription_id</code> was passed to Razorpay Checkout and an ordinary <code>order_id</code> was absent.</p>
+
+
+
+<p class="wp-block-paragraph">We have not established whether the recurring-amount correction caused the signature issue or merely exposed another integration problem.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please help us confirm:</p>
+
+
+
+<ol start="1">
+<li>Whether the example payment belongs to the subscription listed above.</li>
+
+
+
+<li>Why its Checkout signature is rejected by the official PHP SDK.</li>
+
+
+
+<li>Whether there have been changes to subscription Checkout options, callback signatures, or WooCommerce integration requirements.</li>
+
+
+
+<li>The recommended setup for a ₹0 free-trial checkout that registers a mandate for a positive recurring amount.</li>
+
+
+
+<li>Whether subscription Checkout requires any additional options or callback handling beyond our implementation.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We can provide relevant integration code and redacted logs through this private ticket.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-additional-2-charge-while-card-payments/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay Additional 2% charge while card payments</title>
+					<link>https://wordpress.org/support/topic/razorpay-additional-2-charge-while-card-payments/</link>
+					<pubDate>Wed, 18 Nov 2026 12:44:33 +0000</pubDate>
+					<dc:creator>neha099</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">hello, I have razorpay integrated on my wordpress website. I have a product priced 15,000INR what I want is, when the user goes to checkout it should show total as 15,000INR but when the user proceeds the payment with razorpay and selects &#8220;Card&#8221; option in the razorpay payment window a extra 2%(or whaterver razorpay charges are at the moment of purchase) should be added to the total for the customer to pay. This should happen only if the user selects &#8220;Card&#8221; option in the razorpay payment window if the user selectes UPI then the total must show the original price for payment</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/enable-apple-pay-for-international-payments/</guid>
+					<title>[Razorpay for WooCommerce] Enable Apple pay for international payments</title>
+					<link>https://wordpress.org/support/topic/enable-apple-pay-for-international-payments/</link>
+					<pubDate>Thu, 08 Oct 2026 05:59:57 +0000</pubDate>
+					<dc:creator>neha099</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello, we are using the Razorpay WooCommerce plugin on an India-based WooCommerce website.</p>
+
+
+
+<p class="wp-block-paragraph">We want to enable <strong>Apple Pay specifically for international payments</strong> for customers outside India.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please confirm whether the current Razorpay WooCommerce plugin supports this, and if any specific plugin configuration, domain verification, or other technical setup is required?</p>
+
+
+
+<ol></ol>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/running-cron-every-5-minutes/</guid>
+					<title>[Razorpay for WooCommerce] running cron every 5 minutes</title>
+					<link>https://wordpress.org/support/topic/running-cron-every-5-minutes/</link>
+					<pubDate>Tue, 06 Oct 2026 14:42:11 +0000</pubDate>
+					<dc:creator>Sarankumar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">While optimizing our WooCommerce website, we noticed that the Razorpay cron job <code>rzp_webhook_exec_cron</code> runs every five minutes.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please explain what this cron job does and why it needs to run at this frequency?</p>
+
+
+
+<p class="wp-block-paragraph">If it is used to check or update payment statuses, could this be handled through WooCommerce Action Scheduler when a new order or payment is created, instead of running the cron job every five minutes?</p>
+
+
+
+<p class="wp-block-paragraph">We are trying to reduce unnecessary server usage and would like to know whether this cron job is required to run so frequently.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/subscription-coupon-amount-mismatch/</guid>
+					<title>[Razorpay for WooCommerce] Subscription Coupon Amount Mismatch</title>
+					<link>https://wordpress.org/support/topic/subscription-coupon-amount-mismatch/</link>
+					<pubDate>Wed, 22 Jul 2026 12:59:25 +0000</pubDate>
+					<dc:creator>pawanshastri9670</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Team,</p>
+
+
+
+<p class="wp-block-paragraph">I found a critical issue while using the following plugins:</p>
+
+
+
+<ul>
+<li>WooCommerce</li>
+
+
+
+<li>WooCommerce Subscriptions</li>
+
+
+
+<li>Razorpay for WooCommerce (Official)</li>
+
+
+
+<li>Razorpay Subscriptions</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Issue:</p>
+
+
+
+<p class="wp-block-paragraph">I created a WooCommerce Subscription Product priced at ₹999.</p>
+
+
+
+<p class="wp-block-paragraph">I applied a 99% percentage coupon.</p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce correctly calculated the order:</p>
+
+
+
+<p class="wp-block-paragraph">Subtotal: ₹999.00<br />Discount: ₹989.01<br />Order Total: ₹9.99<br />Paid: ₹9.99</p>
+
+
+
+<p class="wp-block-paragraph">However, Razorpay Checkout ignored the discounted amount and showed ₹999. The customer was charged ₹999, and Razorpay Dashboard also shows ₹999 captured.</p>
+
+
+
+<p class="wp-block-paragraph">Details:</p>
+
+
+
+<p class="wp-block-paragraph">Website: <a href="https://sursarita.in" rel="nofollow ugc">https://sursarita.in</a><br />WooCommerce Order ID: 2148<br />Razorpay Payment ID: pay_TGYFU1J7zlr7hL<br />Razorpay Order ID: order_TGYDlwOwFkeDLI</p>
+
+
+
+<p class="wp-block-paragraph">Expected Result:<br />Razorpay Checkout should charge ₹9.99 (the WooCommerce order total).</p>
+
+
+
+<p class="wp-block-paragraph">Actual Result:<br />WooCommerce records ₹9.99, but Razorpay Checkout charges ₹999.</p>
+
+
+
+<p class="wp-block-paragraph">This creates a serious payment mismatch and can overcharge customers.</p>
+
+
+
+<p class="wp-block-paragraph">Please investigate and provide a solution.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-status-not-updating-immediately-after-successful-payment/</guid>
+					<title>[Razorpay for WooCommerce] Order Status Not Updating Immediately After Successful Payment</title>
+					<link>https://wordpress.org/support/topic/order-status-not-updating-immediately-after-successful-payment/</link>
+					<pubDate>Mon, 01 Jun 2026 14:29:00 +0000</pubDate>
+					<dc:creator>abdul810</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Razorpay Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are experiencing an issue with the Razorpay WordPress plugin on our website.</p>
+
+
+
+<p class="wp-block-paragraph">Issue Details:</p>
+
+
+
+<ol start="1">
+<li>A customer places an order and proceeds to payment.</li>
+
+
+
+<li>The payment is completed successfully on Razorpay.</li>
+
+
+
+<li>After the payment is successful, the customer is redirected back to the Checkout page instead of the Thank You / Order Confirmation page.</li>
+
+
+
+<li>When we check the order immediately in the WooCommerce dashboard, the order status remains &#8220;Pending Payment&#8221;.</li>
+
+
+
+<li>After approximately 1 minute, the order status automatically changes to &#8220;Processing&#8221;, which indicates that the payment was actually received successfully.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Expected Behavior:</p>
+
+
+
+<ul>
+<li>Once the payment is completed successfully, the order status should update immediately from &#8220;Pending Payment&#8221; to &#8220;Processing&#8221;.</li>
+
+
+
+<li>The customer should be redirected directly to the Thank You page after successful payment.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Actual Behavior:</p>
+
+
+
+<ul>
+<li>There is a delay of approximately 1 minute before the order status changes to &#8220;Processing&#8221;.</li>
+
+
+
+<li>During this delay, the customer is redirected back to the checkout page instead of the Thank You page.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We suspect there may be an issue with the payment callback/webhook response or the plugin&#8217;s order status synchronization process.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please help us investigate why the order status is not updating immediately after successful payment and why the customer is not being redirected to the Thank You page?</p>
+
+
+
+<p class="wp-block-paragraph">Please let us know if you require any logs, webhook details, plugin version information, or additional debugging data.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-trusted-business-badge-showing-wrong-website-url/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay Trusted Business Badge Showing Wrong Website URL</title>
+					<link>https://wordpress.org/support/topic/razorpay-trusted-business-badge-showing-wrong-website-url/</link>
+					<pubDate>Fri, 27 Feb 2026 09:41:26 +0000</pubDate>
+					<dc:creator>pickmysite007</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">We have integrated the Razorpay Trusted Business badge on our website. However, when we click the badge, it redirects to a different website (Exotic India) instead of our actual website.</p>
+
+
+
+<p class="wp-block-paragraph">Our correct website URL is:<br />👉 <a href="https://goldsun.in" rel="ugc">https://goldsun.in</a></p>
+
+
+
+<p class="wp-block-paragraph">Currently, the Trusted Business page is displaying incorrect business details and website information.</p>
+
+
+
+<p class="wp-block-paragraph">Kindly update and link the Razorpay Trusted Business badge to our correct website (goldsun.in) and ensure the business details reflect our company:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Business Name:</strong> Goldsun Auto Pvt Ltd<br /><strong>Website:</strong> <a href="https://goldsun.in" rel="ugc">https://goldsun.in</a></p>
+
+
+
+<p class="wp-block-paragraph">URL: <a href="https://razorpay.com/trustedbusiness/?merchant_key=rzp_live_gDadM7CVa9nbeA&amp;referrer=https:goldsun.in/book/details/stay-healthy-by-consuming-right-foods-rather-than-medicines-set-of-2-books-in-marathi-nzs359/" rel="ugc">https://razorpay.com/trustedbusiness/?merchant_key=rzp_live_gDadM7CVa9nbeA&#038;referrer=https:goldsun.in/book/details/stay-healthy-by-consuming-right-foods-rather-than-medicines-set-of-2-books-in-marathi-nzs359/</a></p>
+
+
+
+<p class="wp-block-paragraph">Please let us know if you require any verification or additional details from our side.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+<ul id="bbp-topic-revision-log-18835691" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18835691-item-18835697" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-redirecting-to-showing-white-screen/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay redirecting to Showing White Screen</title>
+					<link>https://wordpress.org/support/topic/razorpay-redirecting-to-showing-white-screen/</link>
+					<pubDate>Wed, 11 Feb 2026 04:26:18 +0000</pubDate>
+					<dc:creator>sagar10</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Razorpay redirecting to Showing White Screen after the payment is suceessfull.<br />Below is url : <a href="https://domainname.com/?wc-api=razorpay&amp;order_key=wc_order_qhAUwKiBvg8VO" rel="nofollow ugc">https://domainname.com/?wc-api=razorpay&#038;order_key=wc_order_qhAUwKiBvg8VO</a><br /><br />It is not redirecting to the Order Received page after payment complete</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-status-stuck-on-pending-payment-payment-captured-by-razorpay/</guid>
+					<title>[Razorpay for WooCommerce] Order Status Stuck on “Pending Payment” payment captured by Razorpay</title>
+					<link>https://wordpress.org/support/topic/order-status-stuck-on-pending-payment-payment-captured-by-razorpay/</link>
+					<pubDate>Thu, 16 Oct 2025 17:36:04 +0000</pubDate>
+					<dc:creator>gunadurai</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph"><img data-recalc-dims="1" src="https://i0.wp.com/pixel.wp.com/t.gif?ssl=1" />Hello,<br />We’ve been encountering an issue over the past few weeks where customers complete their payment, but the order status remains stuck on “pending payment” or “failed” and does not update to “processing” on WordPress. Could you please look into this matter and assist in resolving it as soon as possible?<br /><br />Following error i got from error log</p>
+
+
+
+<p class="wp-block-paragraph">2025-10-16T00:02:00+00:00 Critical Uncaught Error: Call to a member function get_status() on null in /home/u472582607/domains/baskinnature.in/public_html/wp-content/plugins/woo-razorpay/includes/razorpay-webhook.php:314<br />Additional context<br />{<br />&#8220;error&#8221;: {<br />&#8220;type&#8221;: 1,<br />&#8220;file&#8221;: &#8220;/home/u472582607/domains/baskinnature.in/public_html/wp-content/plugins/woo-razorpay/includes/razorpay-webhook.php&#8221;,<br />&#8220;line&#8221;: 314<br />},<br />&#8220;remote-logging&#8221;: true,<br />&#8220;backtrace&#8221;: [<br />&#8220;&#8221;,<br />&#8220;#0 /home/u472582607/domains/baskinnature.in/public_html/wp-content/plugins/woo-razorpay/woo-razorpay.php(3254): RZP_Webhook-&gt;paymentAuthorized()&#8221;,<br />&#8220;#1 /home/u472582607/domains/baskinnature.in/public_html/wp-includes/class-wp-hook.php(324): execRzpWooWebhookEvents()&#8221;,<br />&#8220;#2 /home/u472582607/domains/baskinnature.in/public_html/wp-includes/class-wp-hook.php(348): WP_Hook-&gt;apply_filters()&#8221;,<br />&#8220;#3 /home/u472582607/domains/baskinnature.in/public_html/wp-includes/plugin.php(565): WP_Hook-&gt;do_action()&#8221;,<br />&#8220;#4 /home/u472582607/domains/baskinnature.in/public_html/wp-cron.php(191): do_action_ref_array()&#8221;,<br />&#8220;#5 {main}&#8221;,<br />&#8220;thrown&#8221;<br />]<br />}</p>
+
+
+
+<p class="wp-block-paragraph"><img data-recalc-dims="1" src="https://i0.wp.com/pixel.wp.com/t.gif?ssl=1" /></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/larification-on-razorpay-plugins-for-woocommerce-subscriptions/</guid>
+					<title>[Razorpay for WooCommerce] larification on Razorpay Plugins for WooCommerce Subscriptions</title>
+					<link>https://wordpress.org/support/topic/larification-on-razorpay-plugins-for-woocommerce-subscriptions/</link>
+					<pubDate>Thu, 04 Sep 2025 07:50:13 +0000</pubDate>
+					<dc:creator>dhanashreeraut</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello Team,<br /><br />Do I need to install both <strong>Razorpay for WooCommerce</strong> and <strong>Razorpay Subscriptions for WooCommerce</strong> in order to accept payments for <strong>simple products</strong> as well as <strong>subscription products</strong>?</p>
+
+
+
+<p class="wp-block-paragraph">Or will a single plugin be sufficient to handle both cases, without needing separate gateway integrations?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/v4-7-7-backdoorphp-wpsetroleadmin-echo-8922/</guid>
+					<title>[Razorpay for WooCommerce] v4.7.7 Backdoor:PHP/wpsetroleadmin.echo.8922</title>
+					<link>https://wordpress.org/support/topic/v4-7-7-backdoorphp-wpsetroleadmin-echo-8922/</link>
+					<pubDate>Fri, 29 Aug 2025 18:20:56 +0000</pubDate>
+					<dc:creator>iwebdev</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph"><strong>Filename: </strong>/wp-content/plugins/woo-razorpay/tests/phpunit/bootstrap.php<br /><strong>Details:</strong> The matched text in this file is: <strong>&#8211;</strong>&gt;set_role( &#8216;administrator&#8217; );\x0a\x0aecho PHP_EOL;\x0aecho &#8216;Using WordPress core : &#8216; . ABSPATH . PHP_EOL;\x0aecho<br /><strong>The issue type is: </strong>Backdoor:PHP/wpsetroleadmin.echo.8922<br /><strong>Description:</strong> Script used to create Admin accounts.<br /><br />If this file is exposed on your live server, an attacker could access it directly via URL (e.g. <code>example.com/wp-content/plugins/woo-razorpay/tests/phpunit/bootstrap.php</code>) and trigger code execution especially if auto-loaded or misconfigured.</p>
+
+
+<ul id="bbp-topic-revision-log-18619899" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18619899-item-18619903" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-18619899-item-18619913" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-18619899-item-18619916" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-logo-showing/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay logo showing</title>
+					<link>https://wordpress.org/support/topic/razorpay-logo-showing/</link>
+					<pubDate>Fri, 22 Aug 2025 10:32:36 +0000</pubDate>
+					<dc:creator>avisbedlinen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">For the last two weeks, my website has been showing the Razorpay logo in multiple places instead of my own website logo.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Problems I am facing:</strong></p>
+
+
+
+<ol>
+<li>A tiny Razorpay logo appears on the <strong>top left corner (favicon area)</strong> of all pages of my site.</li>
+
+
+
+<li>When I share my website link on <strong>social media</strong>, the <strong>thumbnail image shows Razorpay’s logo</strong> instead of my brand logo.</li>
+
+
+
+<li>On <strong>Google Search &amp; Google Ads</strong>, my brand logo does not appear properly – sometimes it is missing or replaced with Razorpay’s logo.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">I have already tried:</p>
+
+
+
+<ul>
+<li>Removing the Razorpay plugin</li>
+
+
+
+<li>Uploading my own Site Icon (favicon) from <strong>Appearance → Customize → Site Identity</strong></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">But the Razorpay logo is still showing up.</p>
+
+
+
+<p class="wp-block-paragraph">I believe some Razorpay code (favicon or Open Graph meta tags) might still be injected into my website. I would really appreciate help in finding where this code is located and how I can permanently remove it, so that only my <strong>brand logo</strong> shows everywhere (favicon, social media preview, and Google search results).</p>
+
+
+
+<p class="wp-block-paragraph">Thank you in advance for your support.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/undefined-array-key-http_referer-3/</guid>
+					<title>[Razorpay for WooCommerce] Undefined array key &#8220;HTTP_REFERER&#8221;</title>
+					<link>https://wordpress.org/support/topic/undefined-array-key-http_referer-3/</link>
+					<pubDate>Tue, 19 Aug 2025 08:16:02 +0000</pubDate>
+					<dc:creator>priyanks</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello there,</p>
+
+
+
+<p class="wp-block-paragraph">I was investigating a slow down on my store and when I check the log file I see an entry as below &#8211; This is getting triggered multiple times. Although it appears as a PHP warning its still causing some amount of slowness.<br /><br /><strong>&#8220;Undefined array key &#8220;HTTP_REFERER&#8221; in wp-content/plugins/woo-razorpay/includes/plugin-instrumentation.php on line 130&#8243;</strong><br /><br />Please advise how this can be resolved,</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!! Priyanka.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-plugin-badrequesterror-the-id-provided-does-not-exist/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay Plugin — “BadRequestError: The id provided does not exist”</title>
+					<link>https://wordpress.org/support/topic/razorpay-plugin-badrequesterror-the-id-provided-does-not-exist/</link>
+					<pubDate>Tue, 19 Aug 2025 07:17:17 +0000</pubDate>
+					<dc:creator>richagupta1808</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I am using the Razorpay WooCommerce plugin (version 4.7.6) on my website running on:</p>
+
+
+
+<p class="wp-block-paragraph">WordPress version: 6.8.2</p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce version: 10.1.0</p>
+
+
+
+<p class="wp-block-paragraph">PHP version: 8.2.28</p>
+
+
+
+<p class="wp-block-paragraph">The payment gateway setup is complete with the correct API key and key secret, and the integration works — orders are getting placed successfully.</p>
+
+
+
+<p class="wp-block-paragraph">However, every time a new order is created (even for Cash on Delivery), I am receiving a WordPress fatal error email with this message:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">BadRequestError: The id provided does not exist<br />Error location: /home/u440620…&#8221;, Plugin involved: 1 Razorpay: Signup for FREE PG` (part of Razorpay plugin)</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">I have already tried:</p>
+
+
+
+<p class="wp-block-paragraph">Re-entering API credentials ✔</p>
+
+
+
+<p class="wp-block-paragraph">Using the official Razorpay plugin ✔</p>
+
+
+
+<p class="wp-block-paragraph">Clearing cache ✔</p>
+
+
+
+<p class="wp-block-paragraph">But the error still comes after every order.</p>
+
+
+
+<p class="wp-block-paragraph">Can anyone please guide me on:</p>
+
+
+
+<p class="wp-block-paragraph">What exactly this error means?</p>
+
+
+
+<p class="wp-block-paragraph">How to stop Razorpay from throwing this background “order id” API call (especially for COD)?</p>
+
+
+
+<p class="wp-block-paragraph">Is there any fix for this?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you in advance for your help.</p>
+
+
+
+
+<ul id="bbp-topic-revision-log-18604531" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18604531-item-18604545" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/deprecated-error-43/</guid>
+					<title>[Razorpay for WooCommerce] Deprecated Error</title>
+					<link>https://wordpress.org/support/topic/deprecated-error-43/</link>
+					<pubDate>Thu, 14 Aug 2025 07:11:51 +0000</pubDate>
+					<dc:creator>M Rashid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Php 8 to latest </p>
+
+
+
+<p class="wp-block-paragraph"><strong>Deprecated</strong>: Calling get_class() without arguments is deprecated in <strong>/Users/radiustheme07/Local Sites/shopbuilder/app/public/wp-content/plugins/woo-razorpay/razorpay-sdk/src/Errors/ErrorCode.php</strong> on line <strong>15</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Warning</strong>: Trying to access array offset on false in&nbsp;<strong>/Users/radiustheme07/Local Sites/shopbuilder/app/public/wp-content/plugins/woo-razorpay/includes/plugin-instrumentation.php</strong>&nbsp;on line&nbsp;<strong>18</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Deprecated</strong>: substr(): Passing null to parameter #1 ($string) of type string is deprecated in&nbsp;<strong>/Users/radiustheme07/Local Sites/shopbuilder/app/public/wp-content/plugins/woo-razorpay/includes/plugin-instrumentation.php</strong>&nbsp;on line&nbsp;<strong>20</strong><br />RAZORPAY ERROR: Order creation failed with the message: &#8216;Authentication failed&#8217;.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/check-out-in-razorpay-version-4-7-5/</guid>
+					<title>[Razorpay for WooCommerce] Check out in Razorpay version 4.7.5</title>
+					<link>https://wordpress.org/support/topic/check-out-in-razorpay-version-4-7-5/</link>
+					<pubDate>Sat, 19 Jul 2025 07:19:03 +0000</pubDate>
+					<dc:creator>girijakp</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I am using Razorpay Version: 4.7.5 and getting error while checkout with razorpay. It is not showing payment screen but an error message &#8216;There has been a critical error on this website&#8217;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/razorpay-notifications-failing-on-v4-7-4-critical-error-on-v4-7-5/</guid>
+					<title>[Razorpay for WooCommerce] Razorpay Notifications Failing on v4.7.4 &#038; Critical Error on v4.7.5</title>
+					<link>https://wordpress.org/support/topic/razorpay-notifications-failing-on-v4-7-4-critical-error-on-v4-7-5/</link>
+					<pubDate>Tue, 15 Jul 2025 11:35:31 +0000</pubDate>
+					<dc:creator>pickmysite007</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are currently experiencing issues with Razorpay notifications not being received correctly when a customer places an order on our website.</p>
+
+
+
+<p class="wp-block-paragraph">Here are our current setup details:</p>
+
+
+
+<ul>
+<li><strong>WordPress:</strong> 6.8.1</li>
+
+
+
+<li><strong>WooCommerce:</strong> 9.9.5</li>
+
+
+
+<li><strong>Razorpay Plugin Version:</strong> 4.7.4</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We attempted to update to <strong>Razorpay 4.7.5</strong>, but it caused a <strong>critical error</strong> on the site, so we had to roll back to 4.7.4. The notification issue persists in this version.</p>
+
+
+
+<p class="wp-block-paragraph">Please investigate the issue and let us know how to resolve both the notification problem and the error with the latest plugin version.</p>
+
+
+
+<p class="wp-block-paragraph">Let me know if you need further information.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/v-4-7-5-is-having-a-conflict-with-order-numbering-plugins/</guid>
+					<title>[Razorpay for WooCommerce] v 4.7.5 is having a conflict with order numbering plugins.</title>
+					<link>https://wordpress.org/support/topic/v-4-7-5-is-having-a-conflict-with-order-numbering-plugins/</link>
+					<pubDate>Thu, 10 Jul 2025 08:08:05 +0000</pubDate>
+					<dc:creator>Vachan Kudmule</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">the new version update to 4.7.5 is calling the order number instead of the order id; this leading to a fetal error!</p>
+
+
+
+<p class="wp-block-paragraph">Quick resolve: rolllback to v 4.7.4</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/getting-fatal-error-fater-recent-plugin-update/</guid>
+					<title>[Razorpay for WooCommerce] Getting Fatal error fater recent plugin update</title>
+					<link>https://wordpress.org/support/topic/getting-fatal-error-fater-recent-plugin-update/</link>
+					<pubDate>Thu, 15 May 2025 06:45:25 +0000</pubDate>
+					<dc:creator>piyushdear</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi team, We are using razorpay with Woocommerce plugin.</p>
+
+
+
+<p class="wp-block-paragraph">After recent update we are getting Fatal error.</p>
+
+
+
+<p class="wp-block-paragraph">Fatal error: Uncaught Error: Class &#8220;Razorpay\Api\Request&#8221; not found in /home2/asgtrcao/bagwaan.com/wp-content/plugins/woo-razorpay_1/razorpay-sdk/src/Api.php:67 Stack trace: #0 /home2/asgtrcao/bagwaan.com/wp-content/plugins/woo-razorpay_1/includes/plugin-instrumentation.php(181): Razorpay\Api\Api-&gt;__get(&#8216;request&#8217;) #1 /home2/asgtrcao/bagwaan.com/wp-content/plugins/woo-razorpay_1/includes/plugin-instrumentation.php(130): TrackPluginInstrumentation-&gt;rzpTrackSegment(&#8216;plugin upgrade&#8217;, Array) #2 /home2/asgtrcao/bagwaan.com/wp-includes/class-wp-hook.php(324): TrackPluginInstrumentation-&gt;razorpayPluginUpgraded(Object(Plugin_Upgrader), Array) #3 /home2/asgtrcao/bagwaan.com/wp-includes/class-wp-hook.php(348): WP_Hook-&gt;apply_filters(NULL, Array) #4 /home2/asgtrcao/bagwaan.com/wp-includes/plugin.php(517): WP_Hook-&gt;do_action(Array) #5 /home2/asgtrcao/bagwaan.com/wp-admin/includes/class-wp-upgrader.php(988): do_action(&#8216;upgrader_proces&#8230;&#8217;, Object(Plugin_Upgrader), Array) #6 /home2/asgtrcao/bagwaan.com/wp-admin/includes/class-plugin-upgrader.php(224): WP_Upgrader-&gt;run(Array) #7 /home2/asgtrcao/bagwaan.com/wp-admin/update.php(74): Plugin_Upgrader-&gt;upgrade(&#8216;woo-razorpay_1/&#8230;&#8217;) #8 {main} thrown in&nbsp;/home2/asgtrcao/bagwaan.com/wp-content/plugins/woo-razorpay_1/razorpay-sdk/src/Api.php&nbsp;on line&nbsp;67</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-status-stuck-on-pending-payment-despite-successful-payment/</guid>
+					<title>[Razorpay for WooCommerce] Order Status Stuck on &#8220;Pending Payment&#8221; Despite Successful Payment</title>
+					<link>https://wordpress.org/support/topic/order-status-stuck-on-pending-payment-despite-successful-payment/</link>
+					<pubDate>Mon, 12 May 2025 09:51:25 +0000</pubDate>
+					<dc:creator>pickmysite007</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello,<br />We’ve been encountering an issue over the past few weeks where customers complete their payment, but the order status remains stuck on &#8220;pending payment&#8221; or &#8220;failed&#8221; and does not update to &#8220;processing&#8221; on WordPress. Could you please look into this matter and assist in resolving it as soon as possible?<br />Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/database-error-unknown-column-in-where-clause/</guid>
+					<title>[Razorpay for WooCommerce] Database Error: Unknown Column in WHERE Clause</title>
+					<link>https://wordpress.org/support/topic/database-error-unknown-column-in-where-clause/</link>
+					<pubDate>Thu, 24 Apr 2025 11:57:00 +0000</pubDate>
+					<dc:creator>kush2904</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Database Error: Unknown Column in WHERE Clause (Razorpay Webhook)</p>
+
+
+
+<p class="wp-block-paragraph">This is the error log:<br /><br />Unknown column &#8216;2280rzp_order_id&#8217; in &#8216;where clause&#8217;<br />SELECT rzp_webhook_data FROM c6_rzp_webhook_requests where order_id=2280rzp_order_id=order_QM32FeYf3PS6IO<br /><br />The Razorpay webhook plugin is executing a malformed SQL query.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s trying to look for a column named <code>2280rzp_order_id</code>, which clearly isn&#8217;t a valid column.</p>
+
+
+
+<p class="wp-block-paragraph">Looks like a <strong>concatenation error</strong> in how the plugin is processing order IDs in the SQL <code>WHERE</code> clause.</p>
+
+
+
+<p class="wp-block-paragraph">The <code>WHERE</code> clause is malformed.</p>
+
+
+
+<p class="wp-block-paragraph"><code>2286rzp_order_id=order_QM9zcghzNIL9Zx</code> is not valid SQL.</p>
+
+
+
+<p class="wp-block-paragraph"><code>2286rzp_order_id</code> is being interpreted as a column (which doesn’t exist).<br /><br />Suggest a fix.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/database-error-unknown-column-in-where-clause-razorpay-webhook/</guid>
+					<title>[Razorpay for WooCommerce] Database Error: Unknown Column in WHERE Clause (Razorpay Webhook)</title>
+					<link>https://wordpress.org/support/topic/database-error-unknown-column-in-where-clause-razorpay-webhook/</link>
+					<pubDate>Thu, 24 Apr 2025 11:55:36 +0000</pubDate>
+					<dc:creator>kush2904</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">This is the error log:<br /><br />Unknown column &#8216;2280rzp_order_id&#8217; in &#8216;where clause&#8217;<br />SELECT rzp_webhook_data FROM c6_rzp_webhook_requests where order_id=2280rzp_order_id=order_QM32FeYf3PS6IO<br /><br /></p>
+
+
+
+<p class="wp-block-paragraph">The Razorpay webhook plugin is executing a malformed SQL query.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s trying to look for a column named <code>2280rzp_order_id</code>, which clearly isn&#8217;t a valid column.</p>
+
+
+
+<p class="wp-block-paragraph">Looks like a <strong>concatenation error</strong> in how the plugin is processing order IDs in the SQL <code>WHERE</code> clause.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">The <code>WHERE</code> clause is malformed.</p>
+
+
+
+<p class="wp-block-paragraph"><code>2286rzp_order_id=order_QM9zcghzNIL9Zx</code> is not valid SQL.</p>
+
+
+
+<p class="wp-block-paragraph"><code>2286rzp_order_id</code> is being interpreted as a column (which doesn’t exist).<br /><br />Suggest a fix.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/order-not-marked-confirmed-even-after-successful-second-time-payment/</guid>
+					<title>[Razorpay for WooCommerce] Order not marked confirmed even after successful second-time payment.</title>
+					<link>https://wordpress.org/support/topic/order-not-marked-confirmed-even-after-successful-second-time-payment/</link>
+					<pubDate>Wed, 09 Apr 2025 07:40:45 +0000</pubDate>
+					<dc:creator>satheeshmallow</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph"><strong>Hello Team,</strong></p>
+
+
+
+<p class="wp-block-paragraph">We have integrated Razorpay with WordPress, and everything is working well except for one specific scenario:</p>
+
+
+
+<p class="wp-block-paragraph">When a customer’s first payment attempt fails (e.g., due to card issues), and they try again without refreshing the page—this time using a different method like UPI—the Razorpay payment goes through successfully. The WordPress order notes even record the successful payment with the Razorpay ID:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Razorpay ID:</strong> <code>{Payment ID}</code></p>
+
+
+
+<p class="wp-block-paragraph">However, the order status remains <strong>&#8220;Failed&#8221;</strong> instead of updating to <strong>&#8220;Processing&#8221;</strong> or <strong>&#8220;Confirmed&#8221;</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">Please assist in resolving this issue. Let us know if any additional logs or steps are needed.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/resolving-razorpay-plugin-compatibility-issues/</guid>
+					<title>[Razorpay for WooCommerce] Resolving Razorpay Plugin Compatibility Issues</title>
+					<link>https://wordpress.org/support/topic/resolving-razorpay-plugin-compatibility-issues/</link>
+					<pubDate>Fri, 24 Jan 2025 19:09:27 +0000</pubDate>
+					<dc:creator>Creative ALT Media Group</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph"><strong>Understanding the Issue</strong></p>
+
+
+
+<p class="wp-block-paragraph">When the Razorpay plugin is activated:</p>
+
+
+
+<ul>
+<li>The dashboard sections break or display incorrectly.</li>
+
+
+
+<li>Title font size increases.</li>
+
+
+
+<li>The layout looks disorganized or &#8220;messed up.&#8221;</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">When the Razorpay plugin is deactivated, everything returns to normal.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Possible Causes</strong></p>
+
+
+
+<ol>
+<li><strong>CSS Conflict</strong>: The plugin might be overriding some styles used in your dashboard.</li>
+
+
+
+<li><strong>JavaScript Conflict</strong>: A conflict with another script could be breaking dashboard functionality.</li>
+</ol>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/partial-payments-10/</guid>
+					<title>[Razorpay for WooCommerce] Partial Payments</title>
+					<link>https://wordpress.org/support/topic/partial-payments-10/</link>
+					<pubDate>Thu, 16 Jan 2025 11:41:16 +0000</pubDate>
+					<dc:creator>backpackingseries</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">How to accept a large payment in two parts? I&#8217;m using the Deposit Payment extension for WooCommerce, but Razorpay does not accept the part payment (errors out).</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards, </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/seamless-payment-integration-with-razorpay-a-game-changer-crm-for-startups/</guid>
+					<title>[Razorpay for WooCommerce] Seamless Payment Integration with Razorpay A Game-Changer CRM for Startups</title>
+					<link>https://wordpress.org/support/topic/seamless-payment-integration-with-razorpay-a-game-changer-crm-for-startups/</link>
+					<pubDate>Tue, 07 Jan 2025 08:52:29 +0000</pubDate>
+					<dc:creator>Pratik Sinha</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Razorpay has transformed our business by enhancing customer engagement and streamlining payments.</p>
+
+
+
+<p class="wp-block-paragraph">Its seamless integration with gateways like PhonePay and Paytm offers customers freedom of choice, reducing checkout friction and lowering cart abandonment. The recurring payments feature simplifies subscription management, boosting renewals and retention.</p>
+
+
+
+<p class="wp-block-paragraph">With PCI compliance and SSL encryption, Razorpay ensures secure transactions, building customer trust. Plus, their responsive support team provides personalized assistance, fostering loyalty and confidence.</p>
+
+
+
+<p class="wp-block-paragraph">If you value simplicity, security, and customer satisfaction, Razorpay is a must-have for your business.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/does-razorpay-magic-checkout-support-the-latest-woocommerce-rest-api-v2-or-v3/</guid>
+					<title>[Razorpay for WooCommerce] Does Razorpay Magic Checkout Support the Latest WooCommerce REST API (v2 or v3)?</title>
+					<link>https://wordpress.org/support/topic/does-razorpay-magic-checkout-support-the-latest-woocommerce-rest-api-v2-or-v3/</link>
+					<pubDate>Tue, 03 Dec 2024 06:06:20 +0000</pubDate>
+					<dc:creator>MahdiAli Khanusiya</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I am currently using Razorpay Magic Checkout for my WooCommerce store, and I noticed that it requires the Legacy REST API to be enabled. Given that the Legacy REST API is deprecated, I wanted to ask if Magic Checkout supports the latest WooCommerce REST API (v2 or v3) instead.</p>
+
+
+
+<p class="wp-block-paragraph">If not, are there any plans to migrate Magic Checkout to the newer REST API for better compatibility and security? It would be great to future-proof my setup and avoid relying on legacy systems.</p>
+
+
+
+<p class="wp-block-paragraph">Looking forward to your response.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/warning-trying-to-access-array-offset-on-false-in-error-message/</guid>
+					<title>[Razorpay for WooCommerce] Warning: Trying to access array offset on false in Error Message</title>
+					<link>https://wordpress.org/support/topic/warning-trying-to-access-array-offset-on-false-in-error-message/</link>
+					<pubDate>Wed, 27 Nov 2024 06:48:00 +0000</pubDate>
+					<dc:creator>Yogesh Khetani Patel</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I have setup Razor Pay plugin on my blog but on the website its showing this error &#8211; </p>
+
+
+
+<figure class="wp-block-image"><img src="https://wordpress.org/f524fd5b-ac38-430b-8c9e-9c2b44dbee51" alt="" /></figure>
+
+
+
+<figure class="wp-block-image"><img src="https://wordpress.org/80c5ff0b-faa8-4b19-9067-89b37970695b" alt="" /></figure>
+
+
+
+<p class="wp-block-paragraph">You can have a look at it here &#8211; <a href="https://konarkdoors.com/product/wpc-door-frame/" rel="nofollow ugc">https://konarkdoors.com/product/wpc-door-frame/</a></p>
+
+
+
+<p class="wp-block-paragraph">What&#8217;s the problem?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/affordability-widget-loads-although-its-disabled-in-plugin-settings/</guid>
+					<title>[Razorpay for WooCommerce] Affordability widget loads although its disabled in plugin settings.</title>
+					<link>https://wordpress.org/support/topic/affordability-widget-loads-although-its-disabled-in-plugin-settings/</link>
+					<pubDate>Fri, 18 Oct 2024 15:39:57 +0000</pubDate>
+					<dc:creator>Karan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello:</p>
+
+
+
+<p class="wp-block-paragraph">Although we have disabled the Affodability widget in the Woocommerce &gt; Payments&gt; Razorpay settings. Still the widget loads the affordability.js on our all product pages.</p>
+
+
+
+<p class="wp-block-paragraph">How to disable it since it is hampering our Core web vitals?</p>
+
+
+
+<p class="wp-block-paragraph">Regards</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

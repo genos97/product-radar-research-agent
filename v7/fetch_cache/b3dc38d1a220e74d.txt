@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Razorpay for WooCommerce] Reviews</title>
+		<atom:link href="https://wordpress.org/support/plugin/woo-razorpay/reviews/feed/?filter=1" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woo-razorpay/reviews/feed/?filter=1</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:14:40 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-needs-a-lot-of-improvements/</guid>
+					<title>[Razorpay for WooCommerce] Plugin needs a lot of improvements (1 star)</title>
+					<link>https://wordpress.org/support/topic/plugin-needs-a-lot-of-improvements/</link>
+					<pubDate>Tue, 21 Jan 2025 09:29:26 +0000</pubDate>
+					<dc:creator>webfluid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The plugins is not able to capture payment status efficiently. 2-3 orders out of every 10 successful payments are showing as failed in Woocommerce orders page, even though the payments are captured successfully on the Razorpay dashboard. This is causing a lot of headache as we have to manually check every failed payments. </p>
+
+
+
+<p class="wp-block-paragraph">Razorpay really need to hire good developers for maintaining this plugin. Even other thirdparty plugins works very well. I&#8217;m now using <strong>Razorpay Payment Links for WooCommerce</strong> plugin from the past 30 days and never faced order capture issues.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/poor-support-184/</guid>
+					<title>[Razorpay for WooCommerce] Poor Support (1 star)</title>
+					<link>https://wordpress.org/support/topic/poor-support-184/</link>
+					<pubDate>Tue, 17 Sep 2024 17:50:53 +0000</pubDate>
+					<dc:creator>sungraizfaryad</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin has caused severe performance issues on my website, drastically slowing down load times. What’s even worse is that I reported this problem to the support team multiple times and received absolutely <strong>no response</strong>. It’s clear that they either can’t be bothered to address critical issues or simply don’t care about user experience.</p>
+
+
+
+<p class="wp-block-paragraph">If you value your website’s performance and need responsive support, <strong>do not</strong> install this plugin. It’s shocking that something like this is even allowed to stay on the WordPress repository. I wasted my time, and I strongly urge others to avoid making the same mistake.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/latest-update-adds-a-massive-banner-ad-that-cannot-be-dismissed-permanently/</guid>
+					<title>[Razorpay for WooCommerce] Latest Update adds a MASSIVE banner Ad that cannot be dismissed permanently (1 star)</title>
+					<link>https://wordpress.org/support/topic/latest-update-adds-a-massive-banner-ad-that-cannot-be-dismissed-permanently/</link>
+					<pubDate>Thu, 25 Apr 2024 13:38:52 +0000</pubDate>
+					<dc:creator>preshit</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The latest update, Version 4.6.3, adds a HUGE banner — 1600&#215;800 pixels in size — in the WP Admin area for their Magic Checkout product offering. You can dismiss this banner, but it comes back on every page load. What a load of crap. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/4-5-4-crashed-the-site/</guid>
+					<title>[Razorpay for WooCommerce] 4.5.4 Crashed the Site (1 star)</title>
+					<link>https://wordpress.org/support/topic/4-5-4-crashed-the-site/</link>
+					<pubDate>Fri, 04 Aug 2023 07:58:20 +0000</pubDate>
+					<dc:creator>Ram Shengale</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Really pathetic. Updating plugin to 4.5.4 crashed the website. We&#8217;ve been facing a lot of issues with the Razorpay Woocommerce Subscriptions plugin already because of sloppy and not well-thought after development. <br /><br />Faced bad support experience when trying to resolve that for over 1 month. And now this. <br /><br />Note to Razorpay management: Guys hire at least 1 full-time experienced WordPress developer. One person should be enough to maintain your WordPress plugins.</p>
+
+
+<ul id="bbp-topic-revision-log-16946529" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16946529-item-16946530" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cant-trust-absurd-behavior-and-absurd-policy/</guid>
+					<title>[Razorpay for WooCommerce] Can&#8217;t trust&#8230; absurd behavior and absurd policy. (1 star)</title>
+					<link>https://wordpress.org/support/topic/cant-trust-absurd-behavior-and-absurd-policy/</link>
+					<pubDate>Wed, 26 Jul 2023 19:43:35 +0000</pubDate>
+					<dc:creator>Nick</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Out of different payment gateway on our site we receive very-very small payment through this Gateway.. Anyways with recent interaction they started demanding absurd details to be posted on all our website. Their responses are arrogant. We are disabling this payment gateway, <strong>since we don&#8217;t want our clients money to get stuck</strong>. <strong>If these guys  suddenly stop releasing the payment and implement some absurd rule as they are doing it right now&#8230; </strong></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/request-for-razorpay-payments-gateway-plugin-update-block-checkout-support/</guid>
+					<title>[Razorpay for WooCommerce] Request for Razorpay Payments Gateway Plugin Update &#8211; Block Checkout Support (1 star)</title>
+					<link>https://wordpress.org/support/topic/request-for-razorpay-payments-gateway-plugin-update-block-checkout-support/</link>
+					<pubDate>Mon, 22 May 2023 13:50:55 +0000</pubDate>
+					<dc:creator>raghoo4real</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Dear Razorpay Payments Gateway Plugin Team,</p>
+
+
+
+<p class="wp-block-paragraph">I hope this message finds you well. I am reaching out to you as a dedicated WordPress developer who has been utilizing the Razorpay Payments Gateway Plugin for my clients&#8217; websites. I am incredibly satisfied with the functionality and ease of use provided by your plugin. However, I have recently come across a need for an essential update to enhance the user experience and improve the overall compatibility of the plugin with the latest WordPress features.</p>
+
+
+
+<p class="wp-block-paragraph">I am writing this support request to kindly ask if you could consider updating the Razorpay Payments Gateway Plugin to support the Block Cart and Checkout modules. These modules have become integral components of modern WordPress websites, offering enhanced visual editing and user-friendly customization options. By incorporating support for these modules into your plugin, you would greatly contribute to streamlining the payment process and making it more efficient for both website owners and their customers.</p>
+
+
+
+<p class="wp-block-paragraph">The Block Cart module allows website owners to create visually appealing and dynamic shopping carts using the WordPress block editor. It offers greater flexibility in terms of design and customization, allowing for a seamless integration of the payment gateway within the cart itself. By enabling compatibility with the Block Cart module, your plugin would empower users to create stunning and user-friendly shopping experiences that drive conversions.</p>
+
+
+
+<p class="wp-block-paragraph">Similarly, the Checkout module enhances the checkout process by providing a visually appealing and intuitive interface. With this module, website owners can customize the checkout page, improving the overall user experience and reducing cart abandonment rates. By updating the Razorpay Payments Gateway Plugin to support the Checkout module, you would enable website owners to offer a consistent and visually engaging payment experience throughout the entire transaction process.</p>
+
+
+
+<p class="wp-block-paragraph">I believe that incorporating support for the Block Cart and Checkout modules in the Razorpay Payments Gateway Plugin would greatly benefit your users and contribute to the success of their online businesses. As a WordPress developer, I have seen the increasing adoption of these modules across various industries, and it would be wonderful to have them seamlessly integrated with your plugin.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for considering my request. I genuinely appreciate the effort and dedication your team puts into maintaining and improving the Razorpay Payments Gateway Plugin. I look forward to the possibility of an update that includes support for the Block Cart and Checkout modules, allowing for a more streamlined and visually engaging payment experience.</p>
+
+
+
+<p class="wp-block-paragraph">Should you require any further information or assistance, please feel free to reach out to me. I would be more than happy to provide any additional insights or collaborate with your team to ensure a successful integration.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you once again for your attention to this matter. I eagerly anticipate your positive response and the potential for an updated version of the Razorpay Payments Gateway Plugin that supports the Block Cart and Checkout modules.</p>
+
+
+<ul id="bbp-topic-revision-log-16757940" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16757940-item-16999264" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/the-worst-service/</guid>
+					<title>[Razorpay for WooCommerce] The worst service (1 star)</title>
+					<link>https://wordpress.org/support/topic/the-worst-service/</link>
+					<pubDate>Fri, 01 Apr 2022 14:17:56 +0000</pubDate>
+					<dc:creator>VISHNU BISHNOI</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>im waiting from last 3 months to activate my account &#8230; but my account still under review. i losed lots of customers bcz of this  poor plugin and support team &#8230; when i try to contact them i got an email for some Clarifications and when i reply i got this email &#8211; Thank you for your email. This is a non-monitored email id.<br />
+<strong>every payment fail</strong></p>
+<p>don&#8217;t use this &#8230;.</p>
+
+
+<ul id="bbp-topic-revision-log-15517854" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-15517854-item-15517857" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/the-worst-1-out-of-5-payment-is-dropped/</guid>
+					<title>[Razorpay for WooCommerce] The worst, 1 out of 5 payment is dropped (1 star)</title>
+					<link>https://wordpress.org/support/topic/the-worst-1-out-of-5-payment-is-dropped/</link>
+					<pubDate>Sat, 15 Jan 2022 13:53:15 +0000</pubDate>
+					<dc:creator>hinddoc</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>There is no indian alternative so i have to keep using this plugin. 1 in every 5 payment is randomly failing. I have multiple complaints from my clients saying it doesnt work, sometimes its UPI sometimes its netbanking. Its all random. Absolutly unacceptable as it eats up all my profit margins. Better use stripe.</p>
+
+
+<ul id="bbp-topic-revision-log-15255482" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-15255482-item-15255483" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/account-activation-takes-forever/</guid>
+					<title>[Razorpay for WooCommerce] Account Activation takes forever! (1 star)</title>
+					<link>https://wordpress.org/support/topic/account-activation-takes-forever/</link>
+					<pubDate>Tue, 30 Nov 2021 10:27:20 +0000</pubDate>
+					<dc:creator>toglehome</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p>1 star &#8211; cannot give below that. These guys take forever to activate the account. They are like a committee of members deciding where you can do business or not by not activating your account. bullsh*t Razorpay. Making payments easy is not alone enough. Merchants&#8217; onboarding should also be easy. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-confirmation-not-being-recieved-after-woocomerce-update/</guid>
+					<title>[Razorpay for WooCommerce] Payment confirmation not being recieved after Woocomerce Update (1 star)</title>
+					<link>https://wordpress.org/support/topic/payment-confirmation-not-being-recieved-after-woocomerce-update/</link>
+					<pubDate>Sun, 18 Apr 2021 18:08:01 +0000</pubDate>
+					<dc:creator>SoftwareCodes</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>Even after the customer pays, it&#8217;s stuck on payment pending after the Woocomerce update. I am having this issue.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/taking-too-much-time-to-activate/</guid>
+					<title>[Razorpay for WooCommerce] Taking too much time to activate. (1 star)</title>
+					<link>https://wordpress.org/support/topic/taking-too-much-time-to-activate/</link>
+					<pubDate>Fri, 09 Apr 2021 10:51:50 +0000</pubDate>
+					<dc:creator>sandipdevp</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>Everything else is fine. I will change my rating if you reduce activation time from 30 days to 3 days.</p>
+
+
+<ul id="bbp-topic-revision-log-14297542" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-14297542-item-14297668" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/poor-service-9/</guid>
+					<title>[Razorpay for WooCommerce] Poor service (1 star)</title>
+					<link>https://wordpress.org/support/topic/poor-service-9/</link>
+					<pubDate>Sat, 13 Feb 2021 13:00:13 +0000</pubDate>
+					<dc:creator>priyanka86199</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>Poor service</p>
+<p>Not Good</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-stopped-working-197/</guid>
+					<title>[Razorpay for WooCommerce] Plugin stopped working (1 star)</title>
+					<link>https://wordpress.org/support/topic/plugin-stopped-working-197/</link>
+					<pubDate>Wed, 26 Aug 2020 14:01:39 +0000</pubDate>
+					<dc:creator>artimenterprise</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p>The plugin has stopped functioning and repeated mail exchange with developers did not yield any solution</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

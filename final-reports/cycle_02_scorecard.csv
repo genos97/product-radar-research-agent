@@ -1,0 +1,5 @@
+"id","concept","verdict","score_100","evidence_confidence","dem_15","att_15","dist_15","wedge_12","sev_10","freq_10","conv_8","tech_5","price_5","time_5","est_som_arr","mor_stack"
+"C2-CAND-07","MailPatch (HTML Email Preview & MSO/Dark-Mode Auto-Fixer)","INVESTIGATE FURTHER","80.1","Medium-High","7","9","8","7","8","9","9","6","8","9","$705,600","Paddle / Polar.sh ($29-$49/mo)"
+"C2-CAND-09","Shopify 2027 Deprecation & Conflict Auditor","REJECT (P0)","0","High","0","0","0","0","0","0","0","0","0","0","N/A","Killed by Critic P0 (API & Churn Cliff)"
+"C2-CAND-08","Zero-Per-Seat Proposal + E-Sign + Deposit Link","REJECT (P0)","0","High","0","0","0","0","0","0","0","0","0","0","N/A","Killed by Critic P0 (Red Ocean)"
+"C2-CAND-03","Lightweight WooCommerce GA4 Webhook Tracker","REJECT (P0)","0","High","0","0","0","0","0","0","0","0","0","0","N/A","Killed by Critic P0 (SweetCode Parity)"

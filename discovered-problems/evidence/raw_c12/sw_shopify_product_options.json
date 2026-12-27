@@ -1,0 +1,70 @@
+{
+  "topic": "shopify product options",
+  "count": 7,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify product options",
+      "date": "2021-02-13",
+      "engagement": 13,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66185620/graphql-shopify-get-all-products-or-totalcount-of-products",
+      "snippet": "GraphQL, Shopify Get All products or totalcount of products"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify product options",
+      "date": "2017-06-11",
+      "engagement": 12,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/44480754/shopify-toggle-cart-button-location",
+      "snippet": "Shopify Toggle Cart Button location"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify product options",
+      "date": "2017-04-23",
+      "engagement": 9,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/43575659/how-to-get-all-product-id-from-shopify-python-api",
+      "snippet": "How to get all product id from Shopify Python API"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify product options",
+      "date": "2013-12-17",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20643484/add-to-cart-using-ajax-in-shopify",
+      "snippet": "Add to Cart using AJAX in Shopify"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify product options would pay for",
+      "date": "2026-11-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50465777",
+      "snippet": "Building BitTorrent into the browser is a bad design. I tried and measured it. It makes the browser even more bloated and busy and less responsive and vulnerable to crashing than it currently is, which is a leap in the wrong direction. It's much better to run just one BitTorrent client as a separate"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify product options price increase",
+      "date": "2026-07-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48944312",
+      "snippet": "> It destroys the library model used by Spotify, Netflix, and all the other similar services for one example. Why would that model not work if you got to keep one copy of the current catalog? Consider the existing failure mode of the fractured streaming market: The user signs up for Netflix for one "
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify product options price increase",
+      "date": "2026-03-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47403975",
+      "snippet": "You asked about the ones I particularly hated. I've switched to paid Kagi and I'd consider a paid video service too. I initially signed up for Hulu to get the add-free experience. Then they started showing adds anyway and I cancelled. Amazon Prime is a far degraded experience form what I initially g"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "query": "woocommerce",
+  "count": 26,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce (7,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/frustrating-38/",
+      "date": "Sat, 28 Nov 2026",
+      "installs_or_engagement": "7,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce] Frustrating (2 stars): Replies: 3 Rating: 2 stars I\u2019ve been trying to update products in my store for 4 days. The site has been \u201cupdating\u201d changes from 4 days ago for the entire 4 days, AND IS STILL \u201cUPDATING\u201d. The site also can\u2019t seem to SAVE any changes without reverting to the origi"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Stripe Payment Gateway (700,000+ installs)",
+      "url": "https://wordpress.org/support/topic/updates-force-features-to-turn-on-magically/",
+      "date": "Wed, 02 Sep 2026",
+      "installs_or_engagement": "700,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Stripe Payment Gateway] Updates force features to Turn on magically (1 star): Replies: 3 Rating: 1 star Almost every update has been re-enabling the \u201clink\u201d feature. Now with the latest update , despite begin disabled , it is forcing the link options to be present and confusing customers"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Stripe Payment Gateway (700,000+ installs)",
+      "url": "https://wordpress.org/support/topic/features-magically-turn-on-and-the-support-is-useless/",
+      "date": "Wed, 24 Jun 2026",
+      "installs_or_engagement": "700,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Stripe Payment Gateway] Features magically turn on and the support is useless (1 star): Replies: 1 Rating: 1 star Two latest updates have been a disaster. The Adaptive Checkout got turned on AUTOMATICALLY adding the the payment options which haven\u2019t even been activated by Stripe itself."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Stripe Payment Gateway (700,000+ installs)",
+      "url": "https://wordpress.org/support/topic/bug-with-last-version-3/",
+      "date": "Fri, 12 Jun 2026",
+      "installs_or_engagement": "700,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Stripe Payment Gateway] Bug with last version (1 star): Replies: 2 Rating: 1 star On a website with last WooCommerce version + WordPress7 + last version of the plugin 10.8.1 connection is good, webhook too, but successfull payment won\u2019t return to woocommerce command wich becomes \u201ccancel"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/frustrating-experience-5/",
+      "date": "Mon, 14 Dec 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] Frustrating experience (1 star): Replies: 1 Rating: 1 star Very frustrating experience. I tried connecting the plugin to WordPress, but every time I signed in with Google, the page just refreshed. After four attempts, I still couldn\u2019t get it to connect."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/a-modern-day-scam/",
+      "date": "Wed, 04 Nov 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] A modern-day scam (1 star): Replies: 1 Rating: 1 star A modern-day scam. Especially the promise of advertising credit if you spend $500 on ads. I recently spent $650 on Google Ads, and not only did I receive no credit, but a Google representative told me that the offer was n"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/requires-woocommerce-have-full-control-of-your-ads-account/",
+      "date": "Sun, 11 Oct 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] Requires Woocommerce have full control of your ads account (1 star): Replies: 3 Rating: 1 star In order to connect, asks you to check boxes to agree to: 1) Manage Google Ads accounts and data; 2) Manage Google Shopping product listings; 3) Manage Google site verifications Do"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/%d8%a7%d9%84%d9%89-%d8%ad%d8%af-%d9%85%d8%a7/",
+      "date": "Tue, 15 Sep 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] \u0627\u0644\u0649 \u062d\u062f \u0645\u0627 (3 stars): Replies: 1 Rating: 3 stars \u0627\u0639\u062a\u0645\u062f\u062a \u0639\u0644\u064a\u0647\u0627 \u0628\u0634\u0643\u0644 \u0643\u0628\u064a\u0631 \u0645\u0624\u062e\u0631\u0627"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/not-connecting-16/",
+      "date": "Fri, 10 Jul 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] Not connecting (1 star): Replies: 1 Rating: 1 star Oops, something went wrong We\u2019re sorry for the inconvenience. Please try reloading the page, or you can get support from the community forums."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/great-for-merchant-center-feeds-but-conversion-tracking-creates-conflicts-with/",
+      "date": "Wed, 08 Jul 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] Great for Merchant Center feeds, but conversion tracking creates conflicts with (1 star): Replies: 5 Rating: 1 star I\u2019ve spent several weeks testing this plugin on a live WooCommerce store together with Google Ads, Google Analytics 4 and Google Tag Manager. The plugin does a"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Google for WooCommerce (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/the-worst-plugin-ive-ever-used-2/",
+      "date": "Sat, 04 Jul 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Google for WooCommerce] The worst plugin I\u2019ve ever used (1 star): Replies: 1 Rating: 1 star It crashed my MySQL by running the \u201cfailed action scheduler\u201d process exactly 7.7 million times, congratulations to the WooCommerce team on this; they\u2019ve created an excellent plugin."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooPayments: Integrated WooCommerce Payments (800,000+ installs)",
+      "url": "https://wordpress.org/support/topic/teuer-und-langsam/",
+      "date": "Wed, 28 Oct 2026",
+      "installs_or_engagement": "800,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooPayments: Integrated WooCommerce Payments] Teuer und Langsam (1 star): Replies: 1 Rating: 1 star Regelm\u00e4\u00dfig 4-5% Transaktionsgeb\u00fchren sind schon extrem hoch. Dazu dauert es in der Regel etwa ein bis zwei Wochen, bis eine Zahlung vom Kunden auf meinem Konto ist. Dazu gibt es keinen Support und ke"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/complete-waste-of-time-does-not-work-2/",
+      "date": "Thu, 03 Dec 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Complete waste of time. Does not work! (1 star): Replies: 1 Rating: 1 star I\u2019ve been in an endless loop for the past few days trying to connect my website to meta. I\u2019ll go through all of their steps, only to arrive at the beginning. At first, I thought it was due to something "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/issues-with-multiple-data-sources-and-invalid-video-field-format/",
+      "date": "Fri, 16 Oct 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Issues with multiple data sources and invalid video field format (1 star): Replies: 1 Rating: 1 star I am using the Meta for WooCommerce plugin and encountered several technical issues that affect my catalog health: Source Conflict : The plugin creates multiple data sources (F"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/caused-multiple-site-crashes/",
+      "date": "Thu, 20 Aug 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Caused multiple site crashes (1 star): Replies: 1 Rating: 1 star Not built with the performance or stability of larger WooCommerce stores in mind whatsoever. We ran this on a dedicated VPS with 8 CPU cores and 24 GB RAM, and its catalogue/feed syncing brought the site to its k"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/not-connecting-18/",
+      "date": "Sun, 09 Aug 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Not Connecting (1 star): Replies: 1 Rating: 1 star Still trying to connect this plugin to the facebook page\u2026 2 days in\u2026 not working\u2026. WTF is wrong with META?"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/silent-failure-during-setup-caused-by-blocked-third-party-cookies/",
+      "date": "Mon, 13 Jul 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Silent failure during setup caused by blocked third-party cookies (1 star): Replies: 0 Rating: 1 star After struggling with this setup for far too long, and after the usual experience of trying to get help from the Meta Help Center (which was, unsurprisingly, not very helpful)"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/this-plugin-is-garbage-2/",
+      "date": "Fri, 19 Jun 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] This Plugin is Garbage (1 star): Replies: 2 Rating: 1 star This has to be one of the worst plugins in the WordPress repository. I can\u2019t even get the configuration screen to load and whenever the plugin syncs with Meta it eats up almost all of my server\u2019s resources (32 GB RAM, "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/frustrating-37/",
+      "date": "Mon, 18 May 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] Frustrating! (1 star): Replies: 4 Rating: 1 star Adding one more review noting that it does not work. I get stuck in connecting the plugin through WordPress to my Facebook catalog. I get as far as clicking to continue to set up products \u2013 but it just closes the window for Face"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "Meta for WooCommerce (400,000+ installs)",
+      "url": "https://wordpress.org/support/topic/pesima-y-pauperrima/",
+      "date": "Wed, 11 Feb 2026",
+      "installs_or_engagement": "400,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Meta for WooCommerce] p\u00e9sima y paup\u00e9rrima (1 star): Replies: 1 Rating: 1 star Mala experiencia: duplica eventos, soporte in\u00fatil, p\u00e9sima y paup\u00e9rrima"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/not-userfriendly-and-buggy/",
+      "date": "Sun, 15 Nov 2026",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] Not userfriendly and buggy. (1 star): Replies: 1 Rating: 1 star Not user friendly, complicated and unintuitive. The plugin stopped pulling tax data. The whole process of disconnecting the connection and reconnecting to WordPress AND WooCommerce"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/hidden-jetpack-dependency-and-blocked-for-regulated-stores/",
+      "date": "Mon, 08 Sep 2025",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] Hidden Jetpack dependency and blocked for \u201cregulated\u201d stores (1 star): Replies: 1 Rating: 1 star Nowhere in the description does it say the plugin depends on Jetpack, yet support informed me that it uses Jetpack\u2019s backend services. That means I"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/my-site-went-down-after-updates/",
+      "date": "Mon, 21 Jul 2025",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] My site went down after updates (1 star): Replies: 1 Rating: 1 star It was reckless to update the plugin can caused error to my website, customers was so panic and they had to cancel my orders."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/fatal-errors-109/",
+      "date": "Mon, 21 Jul 2025",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] fatal errors (1 star): Replies: 1 Rating: 1 star Releases a plugin that isn\u2019t properly tested which causes 100s of sites to go down, cool stuff"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/automated-tax-does-not-work/",
+      "date": "Fri, 14 Mar 2025",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] Automated tax does not work (1 star): Replies: 1 Rating: 1 star Don\u2019t waste your time. automated tax does not work."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "woocommerce",
+      "target_product": "WooCommerce Tax (formerly WooCommerce Shipping & Tax) (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/requires-wordpress-com-connection-too-bad/",
+      "date": "Mon, 28 Oct 2024",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WooCommerce Tax (formerly WooCommerce Shipping & Tax)] Requires wordpress.com connection, too bad (1 star): Replies: 2 Rating: 1 star Automattic should stay far away from indipendent developers plugins."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Post-Sage+Inventory+Forecasting+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 449,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 448,
+      "total": 448
+    },
+    "total": 449
+  },
+  "query": "Post-Sage Inventory Forecasting pricing OR manual",
+  "serverTimeMS": 454
+}

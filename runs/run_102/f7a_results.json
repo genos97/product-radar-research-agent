@@ -1,0 +1,13 @@
+{
+  "CAND-101-04": {
+    "cand_id": "CAND-101-04",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v4\\redteam\\CAND-101-04_r1.md",
+    "rt_evs": [
+      "EV-RT-run_102-CAND-101-04-HN-001",
+      "EV-RT-run_102-CAND-101-04-HN-002",
+      "EV-RT-run_102-CAND-101-04-HN-003",
+      "EV-RT-run_102-CAND-101-04-GH-003"
+    ],
+    "upheld_p0": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "topic": "WooCommerce Subscriptions",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Subscriptions",
+      "date": "2013-03-23",
+      "engagement": 34,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15592633/woocommerce-add-to-cart-button-redirect-to-checkout",
+      "snippet": "Woocommerce add to cart button redirect to checkout"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Subscriptions",
+      "date": "2017-02-22",
+      "engagement": 21,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/42403821/detecting-if-the-current-user-has-an-active-subscription",
+      "snippet": "Detecting if the current user has an active subscription"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Subscriptions",
+      "date": "2018-03-20",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/49382193/empty-cart-before-add-to-cart-in-woocommerce",
+      "snippet": "Empty cart before add to cart in WooCommerce"
+    },
+    {
+      "source": "github_issues",
+      "query": "WooCommerce Subscriptions alternative OR expensive",
+      "date": "2025-10-13",
+      "engagement": 3,
+      "scope": "issue",
+      "url": "https://github.com/WPCV/wpcv-woo-civi-integration/issues/70",
+      "snippet": "WooCommerce Subscriptions plugin support - Ive created a small plugin that intergrates Woocommerce subscription renewal payments. The aproach is simple and could be implemented in the main woo civi intergration plugin. https://github.com/freedjack/woocommerce-subscriptions-civicrm-bridge"
+    }
+  ]
+}

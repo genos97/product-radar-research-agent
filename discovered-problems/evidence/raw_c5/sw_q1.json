@@ -1,0 +1,142 @@
+{
+  "topic": "shopify returns Loop Returns",
+  "count": 15,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2014-11-21",
+      "engagement": 16,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/27060447/web-api-2-return-ok-response-but-continue-processing-in-the-background",
+      "snippet": "Web API 2 return OK response but continue processing in the background"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2012-07-18",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/11537968/selecting-a-specific-metafield-for-a-product-using-shopify-api-ruby-on-rails",
+      "snippet": "Selecting a specific metafield for a product using Shopify API, Ruby on Rails"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2020-07-23",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/63053573/removing-last-trailing-in-liquid",
+      "snippet": "Removing last trailing \", \" in Liquid"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2020-06-03",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/62176121/liquid-unless-for-loop-always-seems-to-be-last",
+      "snippet": "liquid - unless for.loop always seems to be last"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2016-09-16",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39539315/how-to-handle-shopifys-api-call-limit-using-microapps-node-js-module",
+      "snippet": "How to handle Shopify&#39;s API call limit using microapps Node.js module"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2021-06-14",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/67971565/shopify-app-gets-caught-in-a-redirect-loop",
+      "snippet": "Shopify App get&#39;s caught in a redirect Loop"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2021-03-30",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66873245/loop-through-metafields-appending-indexnumber-in-liquid-that-need-to-be-assigne",
+      "snippet": "loop through metafields appending _indexNumber in liquid that need to be assigned to an object value to match to a specific key"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2020-10-09",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/64278381/what-are-the-differences-between-using-serializers-and-for-loop-to-return-a-json",
+      "snippet": "What are the differences between using serializers and for loop to return a json response?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2017-10-24",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/46919589/excel-vba-api-get-request",
+      "snippet": "Excel VBA API GET request"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2023-03-15",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/75745909/how-to-paginate-metaobjects-in-shopify",
+      "snippet": "How to paginate metaobjects in Shopify?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2022-06-07",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/72526544/is-there-an-api-call-to-list-all-available-product-ids-ids-alone-in-shopify",
+      "snippet": "Is there an API call to list all available product id&#39;s (ID&#39;s alone) in Shopify?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2021-02-19",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66279095/loop-through-liquid-advanced-custom-field-to-return-multiple-metafield-values",
+      "snippet": "Loop through liquid advanced custom field to return multiple metafield values"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2020-09-18",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/63959596/is-my-liquid-syntax-wrong-or-am-i-missing-a-reference",
+      "snippet": "Is my Liquid syntax wrong, or am I missing a reference?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2018-11-02",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/53125956/return-dependent-promises-sequentially-inside-loop",
+      "snippet": "Return dependent promises sequentially inside loop"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify returns Loop Returns",
+      "date": "2016-09-19",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39564265/function-that-parses-array-is-always-returning-true",
+      "snippet": "Function That Parses Array Is Always Returning \"True\""
+    }
+  ]
+}

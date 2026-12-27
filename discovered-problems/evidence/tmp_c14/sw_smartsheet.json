@@ -1,0 +1,79 @@
+{
+  "topic": "Smartsheet",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Smartsheet",
+      "date": "2018-03-09",
+      "engagement": 27,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/49187200/convert-linux-date-to-yyyy-mm-ddthhmmssz-format",
+      "snippet": "convert Linux date to yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39; format"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Smartsheet",
+      "date": "2015-03-10",
+      "engagement": 17,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/28966434/arff-loader-attributeerror-dict-object-has-no-attribute-data",
+      "snippet": "Arff Loader : AttributeError: &#39;dict&#39; object has no attribute &#39;data&#39;"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Smartsheet",
+      "date": "2015-09-26",
+      "engagement": 12,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32793830/error-while-trying-to-use-an-api-java-lang-nosuchfielderror-instance",
+      "snippet": "Error while trying to use an API. java.lang.NoSuchFieldError: INSTANCE"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Smartsheet",
+      "date": "2018-11-09",
+      "engagement": 10,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/53224268/outlook-delete-email-after-is-saved",
+      "snippet": "Outlook Delete email after is saved"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Smartsheet alternative to",
+      "date": "2026-08-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49376347",
+      "snippet": "CritPath AI is a web-based schedule-risk platform for R&D and industrial scaleup programs \u2014 combining Critical Path Method, Critical Chain (CCPM&#x2F;Theory of Constraints), Monte Carlo simulation, and decision gates with a Claude + Gemini copilot \u2014 competing as an alternative to legacy risk tools ("
+    },
+    {
+      "source": "hacker_news",
+      "query": "Smartsheet alternative to",
+      "date": "2026-08-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49364242",
+      "snippet": "Firefox now supports WebSerial though. An alternative to Via&#x2F;Vial could perhaps use that, with the USB device exposing a virtual serial port. Kinesis' keyboards with their \"Clique\" keyboard has a web-based configuration tool that does that. Their older \"SmartSet\" firmware instead exposed a virt"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Smartsheet alternative to",
+      "date": "2026-08-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49361224",
+      "snippet": "Seriously, what\u2019s wrong with: > A local-first alternative to Logitech Options+, written in Rust. Remap buttons, drive DPI and SmartShift over HID++. No account, no telemetry. ?? I see nothing wrong in there, every word is immediately useful to me as a person interested in this software. You\u2019re being"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Smartsheet alternative to",
+      "date": "2026-03-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47514052",
+      "snippet": "Having worked in non-swe enterprise for two decades I would argue that this is less true today than it was 10 years ago. It used to be that new hires would come with a basic knowledge of windows and office, but that's no longer the case. At the same time, you have things like Smartsheets and so on, "
+    }
+  ]
+}

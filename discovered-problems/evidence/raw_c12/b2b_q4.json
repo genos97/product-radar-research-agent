@@ -1,0 +1,10 @@
+{
+  "query": "ApprovalMax OR Chaser OR Paidnice Xero OR QuickBooks pricing increase OR review OR alternative 2025 2026",
+  "count": 0,
+  "errors": [
+    "AMO API (400): HTTP 400: Bad Request",
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 0 distinct platforms (); target >=4"
+  ],
+  "results": []
+}

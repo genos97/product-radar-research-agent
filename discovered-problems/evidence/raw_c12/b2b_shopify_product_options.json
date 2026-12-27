@@ -1,0 +1,20 @@
+{
+  "query": "shopify product options",
+  "count": 1,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "shopify product options",
+      "target_product": "Custom Fields Options Editor for Project Admins",
+      "url": "https://marketplace.atlassian.com/apps/1238374/cloud.oriolus.jira.fieldoptionsforprojectadmins?tab=reviews",
+      "date": "2026-09-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "This app as no documentation on how to use it."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "topic": "PandaDoc",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PandaDoc",
+      "date": "2015-08-11",
+      "engagement": 10,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/31932016/how-to-drag-placeholders-onto-a-pdf",
+      "snippet": "How to drag placeholders onto a PDF"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PandaDoc",
+      "date": "2022-02-16",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/71136826/how-to-remove-source-maps-from-webpack-5-react-js-webpack-5",
+      "snippet": "How to remove source maps from webpack 5 @React.js @webpack 5"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PandaDoc",
+      "date": "2021-10-21",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/69664457/view-and-edit-pandadoc-document-before-send-to-recipient",
+      "snippet": "view and edit PandaDoc Document Before Send to Recipient"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PandaDoc",
+      "date": "2015-03-07",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/28916500/get-request-pandadoc-api-php",
+      "snippet": "GET Request Pandadoc API PHP"
+    }
+  ]
+}

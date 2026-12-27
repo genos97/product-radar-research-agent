@@ -1,0 +1,31 @@
+{
+  "query": "xero",
+  "count": 2,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xero",
+      "target_product": "Clockwork Lite Time Tracker - Time Tracking and Timesheets",
+      "url": "https://marketplace.atlassian.com/apps/1220750/clockwork-free-cloud?tab=reviews",
+      "date": "2025-08-18",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "cannot uninstall easily if you have the lite and pro. very very annoying."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xero",
+      "target_product": "Easy Reports - Custom Charts for Jira Dashboard & Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1226236/io.bloompeak.jira-reports-pro?tab=reviews",
+      "date": "2025-08-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Documentation is so far out of date, I couldn't even get past the first step to try. So this app may be good but right now, it's not worth wasting the time on until they indicate the documentation is up to date with the recent major Jira UI/UX changes."
+    }
+  ]
+}

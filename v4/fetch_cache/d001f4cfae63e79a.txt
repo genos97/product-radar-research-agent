@@ -1,0 +1,175 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "gst",
+            "tax",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe payments data to your own Postgres database:\n<a href=\"https://github.com/pretzelai/stripe-no-webhooks\" rel=\"nofollow\">https://github.com/pretzelai/stripe-no-webhooks</a>.<p>Here's a demo video: <a href=\"https://youtu.be/cyEgW7wElcs\" rel=\"nofollow\">https://youtu.be/cyEgW7wElcs</a><p>Why is this useful? (1) You don't have to figure out which webhooks you need <em>or</em> write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https://dj-stripe.dev/\" rel=\"nofollow\">https://dj-stripe.dev/</a>). (2) Stripe's API has a 100 rpm rate limit. If you're checking subscription status frequently <em>or</em> building internal tools, you'll hit it. Querying your own Postgres doesn't have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug payment issues—failed charges, refunds, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based billing. It also lets you generate a <em>pricing</em> table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  billing.subscriptions.<em>get</em>({ userId });\n  billing.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  billing.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don't have to deal with either the Stripe dashboard <em>or</em> the Stripe API/SDK any more if you don't want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription payment use-cases.<p>Let's see how it works with a quick example. Say you have a billing plan like Cursor (the IDE) used to have: $20/mo, you <em>get</em> 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              // 1 cent per unit\n        trackUsage: true,               // Enable usage billing\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and up/downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await billing.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow <em>manual</em> top-ups by the user:<p><pre><code>  await billing.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     // buy 500 credits, charges $5.00\n  });\n</code></pre>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/pretzelai/stripe-no-webhooks"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_prasoonds",
+        "story_46963177",
+        "show_hn"
+      ],
+      "children": [
+        46964282,
+        46966007,
+        46969288,
+        46964143,
+        46966247,
+        46976118,
+        46964375,
+        46965963,
+        46969502,
+        46979971,
+        46968698,
+        46966185,
+        46968640
+      ],
+      "created_at": "2026-02-10T17:14:48Z",
+      "created_at_i": 1770743688,
+      "num_comments": 30,
+      "objectID": "46963177",
+      "points": 66,
+      "story_id": 46963177,
+      "story_text": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe payments data to your own Postgres database:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks</a>.<p>Here&#x27;s a demo video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs</a><p>Why is this useful? (1) You don&#x27;t have to figure out which webhooks you need or write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https:&#x2F;&#x2F;dj-stripe.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;dj-stripe.dev&#x2F;</a>). (2) Stripe&#x27;s API has a 100 rpm rate limit. If you&#x27;re checking subscription status frequently or building internal tools, you&#x27;ll hit it. Querying your own Postgres doesn&#x27;t have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug payment issues—failed charges, refunds, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based billing. It also lets you generate a pricing table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  billing.subscriptions.get({ userId });\n  billing.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  billing.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don&#x27;t have to deal with either the Stripe dashboard or the Stripe API&#x2F;SDK any more if you don&#x27;t want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription payment use-cases.<p>Let&#x27;s see how it works with a quick example. Say you have a billing plan like Cursor (the IDE) used to have: $20&#x2F;mo, you get 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              &#x2F;&#x2F; 1 cent per unit\n        trackUsage: true,               &#x2F;&#x2F; Enable usage billing\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and up&#x2F;downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await billing.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow manual top-ups by the user:<p><pre><code>  await billing.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     &#x2F;&#x2F; buy 500 credits, charges $5.00\n  });\n</code></pre>",
+      "title": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB",
+      "updated_at": "2026-03-05T23:34:07Z",
+      "url": "https://github.com/pretzelai/stripe-no-webhooks"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "gst",
+            "tax",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN, we’re the cofounders of Lago: an open-source alternative to Stripe Billing, Chargebee, and Recurly. That is, we make software that helps businesses calculate how much their own customers should pay them—based on their subscription, consumption, discounts, <em>taxes</em>, credit notes, <em>or</em> negotiated terms—and then <em>invoice</em> them.<p>Our website is at <a href=\"https://www.getlago.com\">https://www.getlago.com</a> and our Github is here: <a href=\"https://github.com/getlago/lago\">https://github.com/getlago/lago</a>.<p>We’re focused on composability (use only the parts you need), metering (measuring how much of a software service end users use, so that the service can charge them based on that), code transparency (we’re open source, so no black box - you can have a full understanding of how we built our API)  auditable code, no lock-in into anyone’s ecosystem, and fair <em>pricing</em> (we don’t take a cut of your revenue).<p>We’ve been in Fintech for more than 7 years, and were the earliest employees at Qonto.com (SMB Neobank in EU), where we built and scaled the billing system and led the revenue team that took the company from pre-launch to $100M+ of ARR.<p>Back in the early days at Qonto, our <em>pricing</em> was very simple, a single “all-included” subscription. We budgeted 3 months of a single back-end to “<em>get</em> it done, once and for all”.  As we shipped new features (add-ons, new tiers, usage-based etc), improved the packaging, changed our reporting structure as we matured (<em>or</em> instance, we changed the billing cycles from anniversary dates to calendar dates which looked trivial until we had to migrate 100K+ companies), launched new countries (new prices, new <em>taxes</em> implications new reporting!), we iterated on <em>pricing</em> dozens of times.<p>We consistently underestimated the engineering nightmare billing would create, and learned the hard way about side effects: delayed launches at best, billing errors at worst, resulting in churning users. We wrote an article about this that had a large HN thread last year (<a href=\"https://news.ycombinator.com/item?id=31424450\" rel=\"nofollow\">https://news.ycombinator.com/item?id=31424450</a>).<p>We tried to <em>get</em> rid of our home-grown system many times but never found an alternative that was flexible enough. As a result, there were only two options: either stop iterating on <em>pricing</em> and leave revenue on the table, <em>or</em> grow a billing engineering team. We chose the second, but it was expensive. Finding <em>pricing</em> <em>or</em> monetization experts living in spreadsheets is easy, but finding technical professionals to build and maintain a billing system is a real bottleneck. Few engineers <em>or</em> product managers have experience in billing, and it’s rarely a career path they look forward to.<p>At some point, we realized we’d stopped being able to do <em>pricing</em> strategy based on what was best for the company and found ourselves driven by what was easiest to implement—not because we wanted to, but because it was all too complicated. We asked around and realized a lot of companies were in a similar situation. There are a lot of clunky internal billing systems out there! We spent a lot of time analyzing why no one had solved this problem, as we thought companies like Stripe <em>or</em> Chargebee had partially addressed it.  We came to the conclusion that a proper solution needed to be open source.<p>A lot of teams continue to build their billing system themselves because they have unique edge cases that closed-source solutions can’t address. They are part of the “long tail”, which a closed-source SaaS has no incentive to invest in solving. That’s how we arrived at the idea of open sourcing “core billing” foundations that other people could use and build on. We don’t solve 100% of use cases either, but what we don’t solve, others can build, without having to reinvent an entire system. We think of Lago’s features like “Legos” you can pick to build your own system, rather than a “one size fits all” billing platform.<p>Unlike closed source solutions, we aim at giving full transparency on how Lago works (auditable code), and enable our users to pick only the parts of our product that are relevant to their needs (e.g., if they are already handling subscription management but want to manage prepaid credits with Lago, they can). You can make your own design decisions, build anything custom that you need, and collaborate with other engineers in the community.<p>For instance, one of our users built a Javascript SDK that is now available to everyone. Others are developing additional “charge models”: for instance we don’t offer the ability to “cap a charge” yet: if you’re a fintech processing transactions, you’d like to bill for instance “2% of the transaction amount capped at $50”, to make your <em>pricing</em> attractive. We’re working with a team who are contributing this to Lago. Other contributions involve adding native integrations with local payment processors (in India, Northern Europe, Africa, Middle East), because they usually cater better to the needs of local players in these regions: better payment success rates, better conversions at checkout pages, and usually better prices.<p>We’re making Lago as open as possible to adjacent tools (e.g., payment processors, quoting software, CRMs, etc.)—both market leaders and niche solutions in smaller markets. We’ve built native integrations with GoCardless and Stripe Payments, but our API is usable with any payment processor from any region, and some community members are already doing so.<p>We’re also partnering with Osohq.com, open-source as well, that manages authorization and entitlements (granting access to a specific feature if a user had subscribed to a specific plan): <a href=\"https://doc.getlago.com/docs/integrations/entitlements/oso\">https://doc.getlago.com/docs/integrations/entitlements/oso</a>\nYou can also use Lago with automation tools like n8n.io to create workflows, for instance if you notice your end users have an unusually high consumption of your product, and you want to avoid “bill shock”, you might want to alert them <em>or</em> your customer success team to take proactive actions: <a href=\"https://doc.getlago.com/docs/integrations/alerting/n8n#overconsumption-alerting-example-with-n8n\">https://doc.getlago.com/docs/integrations/alerting/n8n#overc...</a><p>We’re actively working to build an ecosystem around Lago and address the long tail of edge cases that makes billing and monetization complex, with the help of the community.<p>How it works: Lago collects HTTP events sent by a backend application. These events are automatically aggregated to create “units to be charged”. Each unit can be priced using different <em>pricing</em> models (tiers, packages, percentages). At the end of each billing period (month, quarter, year), a worker gathers all the fees into an <em>invoice</em> (PDF <em>or</em> JSON webhook message). The issued <em>invoice</em> can be connected to various services (payment providers, accounting tools, CRMs) and edited with discounts <em>or</em> credit notes to adjust it.<p>Once the back-end events are sent to Lago, non-technical users can use our user interface and manage <em>pricing</em> without help from engineers. This is what our UI looks like: <a href=\"https://youtu.be/dXnoMRetsr4\" rel=\"nofollow\">https://youtu.be/dXnoMRetsr4</a><p>Lago is self-hostable and you can download a Docker image here: <a href=\"https://github.com/getlago/lago\">https://github.com/getlago/lago</a>. We also have a cloud product that is being used in production. For now we’re still granting access <em>manual</em>ly, but we’ll make it generally available in the near future. In terms of <em>pricing</em>: the self-hosted product, which contains the core billing features, is free. We’ve tried to make it featureful enough for a business to just use the free product and build what they need on top of it. Premium (i.e paid) features currently include billing on different time zones, credit notes, and will include Salesforce integration in the future. Beyond that, we’re still working out our approach to <em>pricing</em> and have written some of our thoughts about it here: <a href=\"https://www.getlago.com/blog/how-we-think-about-our-own-pricing\">https://www.getlago.com/blog/how-we-think-about-our-own-pric...</a>.<p>The billing / monetization is space is huge and we’re continuing to learn every day, so we would greatly appreciate and are (nervously) eager for your feedback! Thanks!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Launch HN: Lago (YC S21) – Open-source usage-based billing"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Rafsark",
+        "story_34773442",
+        "launch_hn"
+      ],
+      "children": [
+        34777336,
+        34774152,
+        34773821,
+        34773761,
+        34775094,
+        34774728,
+        34777384,
+        34776496,
+        34777732,
+        34782972,
+        34773950,
+        34775916,
+        34775113,
+        34774364,
+        34788095,
+        34777483,
+        34785732,
+        34786972,
+        34775074,
+        34775163,
+        34777115,
+        34775014,
+        34779043,
+        34777339,
+        34778717,
+        34774233,
+        34776198,
+        34779073,
+        34773698,
+        34775331,
+        34777701,
+        34811880,
+        34774065,
+        34773804,
+        34775562,
+        34775241,
+        34774554,
+        34773896,
+        34782515,
+        34773603,
+        34775775,
+        34778914,
+        34774246
+      ],
+      "created_at": "2023-02-13T14:01:29Z",
+      "created_at_i": 1676296889,
+      "num_comments": 141,
+      "objectID": "34773442",
+      "points": 442,
+      "story_id": 34773442,
+      "story_text": "Hi HN, we’re the cofounders of Lago: an open-source alternative to Stripe Billing, Chargebee, and Recurly. That is, we make software that helps businesses calculate how much their own customers should pay them—based on their subscription, consumption, discounts, taxes, credit notes, or negotiated terms—and then invoice them.<p>Our website is at <a href=\"https:&#x2F;&#x2F;www.getlago.com\">https:&#x2F;&#x2F;www.getlago.com</a> and our Github is here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago\">https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago</a>.<p>We’re focused on composability (use only the parts you need), metering (measuring how much of a software service end users use, so that the service can charge them based on that), code transparency (we’re open source, so no black box - you can have a full understanding of how we built our API)  auditable code, no lock-in into anyone’s ecosystem, and fair pricing (we don’t take a cut of your revenue).<p>We’ve been in Fintech for more than 7 years, and were the earliest employees at Qonto.com (SMB Neobank in EU), where we built and scaled the billing system and led the revenue team that took the company from pre-launch to $100M+ of ARR.<p>Back in the early days at Qonto, our pricing was very simple, a single “all-included” subscription. We budgeted 3 months of a single back-end to “get it done, once and for all”.  As we shipped new features (add-ons, new tiers, usage-based etc), improved the packaging, changed our reporting structure as we matured (or instance, we changed the billing cycles from anniversary dates to calendar dates which looked trivial until we had to migrate 100K+ companies), launched new countries (new prices, new taxes implications new reporting!), we iterated on pricing dozens of times.<p>We consistently underestimated the engineering nightmare billing would create, and learned the hard way about side effects: delayed launches at best, billing errors at worst, resulting in churning users. We wrote an article about this that had a large HN thread last year (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31424450\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31424450</a>).<p>We tried to get rid of our home-grown system many times but never found an alternative that was flexible enough. As a result, there were only two options: either stop iterating on pricing and leave revenue on the table, or grow a billing engineering team. We chose the second, but it was expensive. Finding pricing or monetization experts living in spreadsheets is easy, but finding technical professionals to build and maintain a billing system is a real bottleneck. Few engineers or product managers have experience in billing, and it’s rarely a career path they look forward to.<p>At some point, we realized we’d stopped being able to do pricing strategy based on what was best for the company and found ourselves driven by what was easiest to implement—not because we wanted to, but because it was all too complicated. We asked around and realized a lot of companies were in a similar situation. There are a lot of clunky internal billing systems out there! We spent a lot of time analyzing why no one had solved this problem, as we thought companies like Stripe or Chargebee had partially addressed it.  We came to the conclusion that a proper solution needed to be open source.<p>A lot of teams continue to build their billing system themselves because they have unique edge cases that closed-source solutions can’t address. They are part of the “long tail”, which a closed-source SaaS has no incentive to invest in solving. That’s how we arrived at the idea of open sourcing “core billing” foundations that other people could use and build on. We don’t solve 100% of use cases either, but what we don’t solve, others can build, without having to reinvent an entire system. We think of Lago’s features like “Legos” you can pick to build your own system, rather than a “one size fits all” billing platform.<p>Unlike closed source solutions, we aim at giving full transparency on how Lago works (auditable code), and enable our users to pick only the parts of our product that are relevant to their needs (e.g., if they are already handling subscription management but want to manage prepaid credits with Lago, they can). You can make your own design decisions, build anything custom that you need, and collaborate with other engineers in the community.<p>For instance, one of our users built a Javascript SDK that is now available to everyone. Others are developing additional “charge models”: for instance we don’t offer the ability to “cap a charge” yet: if you’re a fintech processing transactions, you’d like to bill for instance “2% of the transaction amount capped at $50”, to make your pricing attractive. We’re working with a team who are contributing this to Lago. Other contributions involve adding native integrations with local payment processors (in India, Northern Europe, Africa, Middle East), because they usually cater better to the needs of local players in these regions: better payment success rates, better conversions at checkout pages, and usually better prices.<p>We’re making Lago as open as possible to adjacent tools (e.g., payment processors, quoting software, CRMs, etc.)—both market leaders and niche solutions in smaller markets. We’ve built native integrations with GoCardless and Stripe Payments, but our API is usable with any payment processor from any region, and some community members are already doing so.<p>We’re also partnering with Osohq.com, open-source as well, that manages authorization and entitlements (granting access to a specific feature if a user had subscribed to a specific plan): <a href=\"https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;entitlements&#x2F;oso\">https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;entitlements&#x2F;oso</a>\nYou can also use Lago with automation tools like n8n.io to create workflows, for instance if you notice your end users have an unusually high consumption of your product, and you want to avoid “bill shock”, you might want to alert them or your customer success team to take proactive actions: <a href=\"https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;alerting&#x2F;n8n#overconsumption-alerting-example-with-n8n\">https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;alerting&#x2F;n8n#overc...</a><p>We’re actively working to build an ecosystem around Lago and address the long tail of edge cases that makes billing and monetization complex, with the help of the community.<p>How it works: Lago collects HTTP events sent by a backend application. These events are automatically aggregated to create “units to be charged”. Each unit can be priced using different pricing models (tiers, packages, percentages). At the end of each billing period (month, quarter, year), a worker gathers all the fees into an invoice (PDF or JSON webhook message). The issued invoice can be connected to various services (payment providers, accounting tools, CRMs) and edited with discounts or credit notes to adjust it.<p>Once the back-end events are sent to Lago, non-technical users can use our user interface and manage pricing without help from engineers. This is what our UI looks like: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;dXnoMRetsr4\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;dXnoMRetsr4</a><p>Lago is self-hostable and you can download a Docker image here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago\">https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago</a>. We also have a cloud product that is being used in production. For now we’re still granting access manually, but we’ll make it generally available in the near future. In terms of pricing: the self-hosted product, which contains the core billing features, is free. We’ve tried to make it featureful enough for a business to just use the free product and build what they need on top of it. Premium (i.e paid) features currently include billing on different time zones, credit notes, and will include Salesforce integration in the future. Beyond that, we’re still working out our approach to pricing and have written some of our thoughts about it here: <a href=\"https:&#x2F;&#x2F;www.getlago.com&#x2F;blog&#x2F;how-we-think-about-our-own-pricing\">https:&#x2F;&#x2F;www.getlago.com&#x2F;blog&#x2F;how-we-think-about-our-own-pric...</a>.<p>The billing &#x2F; monetization is space is huge and we’re continuing to learn every day, so we would greatly appreciate and are (nervously) eager for your feedback! Thanks!",
+      "title": "Launch HN: Lago (YC S21) – Open-source usage-based billing",
+      "updated_at": "2025-12-22T02:22:44Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Invoice+Gst+Tax+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 121,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 16
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 65,
+      "scanning": 54,
+      "total": 120
+    },
+    "total": 121
+  },
+  "query": "Invoice Gst Tax pricing OR manual",
+  "serverTimeMS": 123
+}

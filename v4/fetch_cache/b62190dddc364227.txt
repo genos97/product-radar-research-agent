@@ -1,0 +1,174 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "Related:<p>PRQL (higher-level abstraction language for SQL)<p><a href=\"https://prql-lang.org/\" rel=\"nofollow\">https://prql-lang.org/</a><p>HN Article, PRQL:<p><a href=\"https://news.ycombinator.com/item?id=36866861\">https://news.ycombinator.com/item?id=36866861</a><p>Google search, site: <em>GitHub</em>, &quot;SQL Transpiler&quot;:<p><a href=\"https://www.google.com/search?q=site%3Agithub.com+%22SQL+Transpiler%22\" rel=\"nofollow\">https://www.google.com/search?q=site%3Agithub.com+%22SQL+Tra...</a><p><em>GitHub</em> <em>general</em> list of <em>open</em>-<em>source</em> Transpilers:<p><a href=\"https://github.com/topics/transpiler\">https://<em>github</em>.com/topics/transpiler</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Transpile Any SQL to PostgreSQL Dialect"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://gitlab.com/dalibo/transqlate"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_peter_d_sherman",
+        "story_39741956"
+      ],
+      "comment_text": "Related:<p>PRQL (higher-level abstraction language for SQL)<p><a href=\"https:&#x2F;&#x2F;prql-lang.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;prql-lang.org&#x2F;</a><p>HN Article, PRQL:<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=36866861\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=36866861</a><p>Google search, site: GitHub, &quot;SQL Transpiler&quot;:<p><a href=\"https:&#x2F;&#x2F;www.google.com&#x2F;search?q=site%3Agithub.com+%22SQL+Transpiler%22\" rel=\"nofollow\">https:&#x2F;&#x2F;www.google.com&#x2F;search?q=site%3Agithub.com+%22SQL+Tra...</a><p>GitHub general list of open-source Transpilers:<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;topics&#x2F;transpiler\">https:&#x2F;&#x2F;github.com&#x2F;topics&#x2F;transpiler</a>",
+      "created_at": "2024-03-18T16:43:27Z",
+      "created_at_i": 1710780207,
+      "objectID": "39746766",
+      "parent_id": 39741956,
+      "story_id": 39741956,
+      "story_title": "Transpile Any SQL to PostgreSQL Dialect",
+      "story_url": "https://gitlab.com/dalibo/transqlate",
+      "updated_at": "2024-09-20T16:38:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "Microsoft buying <em>Github</em> was the best thing that could've happened to <em>Github</em>/<em>open</em> <em>source</em> in <em>general</em>.<p>Screw the people who still spread MS FUD. I cannot think of any other company, certainly not FB/Goog (Amzn has nothing in this space and no interest outside paid AWS services) that would've done anything close to what MS have done.<p>Everything is better, tons of things are now free, integration has improved, there's full transparency. It helps that MS's own tools like VSCode, VS online etc are best in class by some margin and used by everyone."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "Thank you, <em>GitHub</em>"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://<em>github</em>.blog/2021-11-03-thank-you-<em>github</em>/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dirkg",
+        "story_29095747"
+      ],
+      "children": [
+        29100889
+      ],
+      "comment_text": "Microsoft buying Github was the best thing that could&#x27;ve happened to Github&#x2F;open source in general.<p>Screw the people who still spread MS FUD. I cannot think of any other company, certainly not FB&#x2F;Goog (Amzn has nothing in this space and no interest outside paid AWS services) that would&#x27;ve done anything close to what MS have done.<p>Everything is better, tons of things are now free, integration has improved, there&#x27;s full transparency. It helps that MS&#x27;s own tools like VSCode, VS online etc are best in class by some margin and used by everyone.",
+      "created_at": "2021-11-03T21:53:26Z",
+      "created_at_i": 1635976406,
+      "objectID": "29100818",
+      "parent_id": 29095747,
+      "story_id": 29095747,
+      "story_title": "Thank you, GitHub",
+      "story_url": "https://github.blog/2021-11-03-thank-you-github/",
+      "updated_at": "2024-09-20T09:42:44Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "&quot;If you are planning to learn filesystems, start from the scratch. You can look from the first commit in this repository and move the way up.&quot;<p>Slightly off topic - I've always thought this is a very interesting use case for <em>Github</em> and <em>open</em> <em>source</em> in <em>general</em> - especially for understanding such low level concepts and their implementations. Provided the commit history is clear and comprehensive, this might be the best way to learn, other than do the whole thing yourself from scratch. Has somebody actually taken this path? What's your experience?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "A simple, kernel-space, on-disk filesystem from scratch"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://<em>github</em>.com/psankar/simplefs"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_deepakprakash",
+        "story_7491423"
+      ],
+      "children": [
+        7492020,
+        7492031,
+        7493233
+      ],
+      "comment_text": "&quot;If you are planning to learn filesystems, start from the scratch. You can look from the first commit in this repository and move the way up.&quot;<p>Slightly off topic - I&#x27;ve always thought this is a very interesting use case for Github and open source in general - especially for understanding such low level concepts and their implementations. Provided the commit history is clear and comprehensive, this might be the best way to learn, other than do the whole thing yourself from scratch. Has somebody actually taken this path? What&#x27;s your experience?",
+      "created_at": "2014-03-29T12:13:36Z",
+      "created_at_i": 1396095216,
+      "objectID": "7492003",
+      "parent_id": 7491423,
+      "points": null,
+      "story_id": 7491423,
+      "story_title": "A simple, kernel-space, on-disk filesystem from scratch",
+      "story_url": "https://github.com/psankar/simplefs",
+      "updated_at": "2023-09-06T22:32:49Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1457,
+  "nbPages": 334,
+  "page": 0,
+  "params": "query=General+Github+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 46,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 30,
+      "total": 41
+    },
+    "total": 46
+  },
+  "query": "General Github open source",
+  "serverTimeMS": 46
+}

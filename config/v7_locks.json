@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27T17:19:05.247600+00:00",
+  "files": {
+    "config/v7_objective.yaml": "731207e285188e5cc2b19f6b038a37d27950ca21d0c43eb4861b007b67f7776b",
+    "tools/v7/evaluate.py": "ab66c08f360c35f8234d70b5d66a0057d9910bd8d34032184966b5ce87617ed7",
+    "tools/v7/judge.py": "05178b326dc2fc4b0f03704e736799bc70a1829721f9180e5f630a066b87d6b4",
+    "tools/v7/money_verifier.py": "682a9082fd0a359bf9c8be607af520be9ccfd0a5acaadf31c20c79476d9fbb83",
+    "tools/v7/orchestrator.py": "70b161869116bbef0f6416bcf246cc7e13a4112371edab25c15d3b19b4e07ca5",
+    "tools/v7/pain_classifier.py": "025da70b43b89f0610659d61ba5e63997d31ed243b5f754554bcdd996c4b12c0",
+    "tools/v7/pii_scan.py": "673b375643b195cf0df486ea47b0fd0f88ac911a3ba8f454134f8e3e50bbb395",
+    "tools/v7/planner.py": "097d57c8b95b136a010f0a28047fe68c997510fb2c8ebd2e8c1f463cce1a313c",
+    "tools/v7/reaudit.py": "e0986442772ed3650294b9f34700087da305e56766234208a5f458efbcad571e",
+    "tools/v7/relock.py": "79aa0444725dff9778ba9eee00f72556cee7c5a6b91540ff9bb699a191588e41",
+    "tools/v7/scrubber.py": "fcff2157093a891420a29d74f3f5fd142de77b1ce2501261a7c16f55e19e95d6",
+    "v7/gold/label_guide_v7.md": "7a5fc316b299b159e05bfe726275b8ea194c772fa4125a8a3b5f318301218eba"
+  }
+}

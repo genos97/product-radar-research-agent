@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "tags": [
+        "openai-api"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 76826537,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1691053820,
+      "creation_date": 1691053820,
+      "body": "When testing my OpenAI API, I used the examples provided on the official OpenAI website. The curl format worked normally and output results, but the Python format caused errors. Even setting it as a system variable did not work. It still prompted this error: &quot;openai.error.APIError: HTTP code 401 from API (wrong api key)&quot;. However, I could see in the usage that costs had already been incurred.\nWhen I tried curl format like below:\n\nI can get response successfully, but when I change to python format like:\n\nI can only get an error message &quot;openai.error.APIError: HTTP code 401 from API (wrong api key)&quot;,although I have already set OPENAI_API_KEY as system variable and in Usage, costs had already been incurred",
+      "excerpt": "When testing my <span class=\"highlight\">OpenAI</span> <span class=\"highlight\">API</span>, I used the examples provided on the official <span class=\"highlight\">OpenAI</span> website. The curl format worked normally and output results, but the Python format caused errors. &hellip; It still prompted this error: &quot;openai.error.APIError: HTTP code 401 from <span class=\"highlight\">API</span> (wrong <span class=\"highlight\">api</span> key)&quot;. However, I could see in the usage that costs had already been incurred. &hellip; ",
+      "title": "OpenAI API Errors"
+    },
+    {
+      "tags": [
+        "javascript",
+        "html",
+        "json",
+        "vs-code",
+        "google-chrome-extension"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 79487392,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1741199781,
+      "creation_date": 1741199781,
+      "body": "I am currently working on a Chrome extension called Summarizer. The extension allows users to highlight a paragraph and summarize it. I am using the OpenAI API for summarization, but I am facing issues with the API integration and its cost. I need help fixing my code to ensure that the summarization works correctly.\nHere’s how my extension works:\nThe user highlights a paragraph.\nA &quot;Summarize It?&quot; button appears near the highlighted text.\nWhen clicked, the button sends the highlighted text to the OpenAI API for summarization.\nThe summarized text is displayed in an alert and saved in the sidebar history.\nI have already implemented most of the features, but I am stuck on the summarization logic. Here are my files:\nbackground.js\n\ncontent.js\n\nmanifest.json\n\nsidebar.html\n\nsidebar.js\n",
+      "excerpt": "I am using the <span class=\"highlight\">OpenAI</span> <span class=\"highlight\">API</span> for summarization, but I am facing issues with the <span class=\"highlight\">API</span> integration and its <span class=\"highlight\">cost</span>. I need help fixing my code to ensure that the summarization works correctly. &hellip; When clicked, the button sends the highlighted text to the <span class=\"highlight\">OpenAI</span> <span class=\"highlight\">API</span> for summarization.\nThe summarized text is displayed in an alert and saved in the sidebar history. &hellip; ",
+      "title": "How to Implement Text Summarization in a Chrome Extension Using OpenAI API?"
+    },
+    {
+      "tags": [
+        "python",
+        "artificial-intelligence",
+        "crewai"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 78547756,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1716965348,
+      "creation_date": 1716965044,
+      "body": "I have this code which is intended to use YoutubeChannelSearchTool with huggingface open source models, the objective is to create a custom tool to be used as an alternative to OpenAI API enablig the use of the tool without any costs while ensuring results closer to the ones provided by OpenAI, i came up with this code, which mostly the YoutubeChannelSearchTool class with adjustments made to integrate open source models.\n\nIm getting this error that i can&#39;t figure out what&#39;s the problem in order to solve it:\n",
+      "excerpt": "I have this code which is intended to use YoutubeChannelSearchTool with huggingface open source models, the objective is to create a custom tool to be used as an alternative to <span class=\"highlight\">OpenAI</span> <span class=\"highlight\">API</span> enablig the use &hellip; of the tool without any costs while ensuring results closer to the ones provided by <span class=\"highlight\">OpenAI</span>, i came up with this code, which mostly the YoutubeChannelSearchTool class with adjustments made to integrate &hellip; ",
+      "title": "Custom tool for crewai im trying to build as na alternative to OpenAi API"
+    },
+    {
+      "tags": [
+        "azure",
+        "openai-api",
+        "azure-openai",
+        "azure-cost-calculation"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 79918080,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1775004848,
+      "creation_date": 1775001990,
+      "body": "Problem\nI&#39;m using the Azure OpenAI Realtime API () via the .NET  SDK to measure token consumption. The  server event includes a  object with a detailed token breakdown, but when I compare these values against the Azure Cost Management meter data for the same isolated session, every single meter is significantly different.\nThis is a single voice turn with no custom system instruction, no tools, and no function calls — the simplest possible scenario — yet the numbers diverge substantially.\nCode\nThe scenario is minimal — one audio file sent, one response received:\n\nConsole output\n\nConversation\nUser (transcribed from audio):\n\nHello! My name is Hamed. What is your name and what can you do for me? For example, what is the weather in Tehran?\n\nAssistant (audio response transcript):\n\nHi Ahmed! Great to meet you. I&#39;m an AI assistant and I&#39;m here to help with all sorts of things—whether it&#39;s the weather, information, advice, or anything else. Now, let me get the latest weather for Tehran—give me just a moment. Alright, the current weather in Tehran is around 15 degrees Celsius, partly cloudy, with a slight breeze. If you need more details or anything else, let me know!\n\nRaw  from  event\n\nAzure Cost Management meter values (same isolated session)\nI filtered the Azure Cost Management report to only this deployment on the exact date this test ran, with no other traffic on the deployment.\n\n\n\nAzure Meter Name\nAPI  Value\nAzure Cost Report Value\nRatio\n\n\n\n\n (audio input)\n110\n640\n5.8&#215;\n\n\n (audio output)\n420\n631\n1.5&#215;\n\n\n (text input)\n119\n357\n3.0&#215;\n\n\n (text output)\n117\n181\n1.5&#215;\n\n\n (cached text input)\n64\n0\n—\n\n\n (cached audio input)\n64\n0\n—\n\n\n\nKey observations\n\nEvery single meter is different — not one value matches between the API response and Azure billing.\n\nCached tokens (128 total): The API reports 64 cached text + 64 cached audio input tokens, but Azure reports 0 for both cached meters. Are cached tokens rolled into the non-cached meters for billing?\n\nAudio input is ~6&#215; higher on Azure (640 vs 110): Even if cached audio is added (110 + 64 = 174), there are still 466 unexplained audio input tokens. Could Whisper transcription (which processes the same audio) be billed under this same meter? The  event returned , suggesting Azure bills transcription by duration rather than tokens.\n\nAudio output is ~1.5&#215; higher on Azure (631 vs 420): Where do the extra 211 audio output tokens come from?\n\nText input is ~3&#215; higher on Azure (357 vs 119): Even with cached text added (119 + 64 = 183), 174 tokens are unaccounted for. Could the default system instructions (which the model ships with — I did not set any custom instructions) be tokenized and billed but excluded from the  usage?\n\nText output is ~1.5&#215; higher on Azure (181 vs 117): Could Whisper&#39;s transcription output be billed under this text-output meter?\n\n\nWhat I&#39;ve verified\n\nThis was the only session on this deployment that day — no background usage.\nI logged all 162 server events to JSON. There is exactly one  with non-zero tokens.\nOnly one  event (one audio turn).\nThe  event reported .\nA benign VAD error () occurred after the response — this does not trigger billing.\n\nQuestions\n\nHow does Azure map  usage fields to billing meters? Is there documented mapping, especially for cached vs non-cached tokens?\n\nDoes Whisper transcription get billed under the same  and  meters as the main model — even when  reports duration-based usage?\n\nAre there hidden &quot;internal&quot; tokens (default system instructions, audio framing overhead, internal chain-of-thought) that Azure bills but  does not report?\n\nIs  usage intended to reflect actual billing, or is it only an approximation?\n\nHas anyone successfully reconciled  token counts with Azure Cost Management for the Realtime API?\n\n\nEnvironment\n\nSDK:  .NET NuGet package ( namespace)\nRuntime: .NET 10\nAzure region: Sweden Central\nModel: \nDate: March 31, 2026\n",
+      "excerpt": "Problem\nI&#39;m using the Azure <span class=\"highlight\">OpenAI</span> Realtime <span class=\"highlight\">API</span> (gpt-realtime-mini-2025-12-15) via the .NET OpenAI.Realtime SDK to measure token consumption. &hellip; Has anyone successfully reconciled response.done token counts with Azure <span class=\"highlight\">Cost</span> Management for the Realtime <span class=\"highlight\">API</span>? &hellip; ",
+      "title": "Azure OpenAI Realtime API: Token usage from `response.done` event does not match Azure Cost Management meter data"
+    },
+    {
+      "tags": [
+        "python",
+        "openai-api",
+        "langchain",
+        "py-langchain"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": false,
+      "question_id": 78342436,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1714041999,
+      "creation_date": 1713370354,
+      "body": "I&#39;m currently developing an application that utilizes  and OpenAI&#39;s API to handle conversational interactions. The application interacts with users through a chat interface, where both user messages and bot responses are processed using OpenAI&#39;s models.\nMy goal is to track the token costs associated with both the user&#39;s messages (as prompt tokens) and the bot&#39;s responses (as completion tokens). Right now, it&#39;s logging all interactions as 0 tokens &amp; cost, which is incorrect. How can I ensure that the token details are captured accurately? Here&#39;s a simplified version of the current setup:\n",
+      "excerpt": "I&#39;m currently developing an application that utilizes LangChain and OpenAI&#39;s <span class=\"highlight\">API</span> to handle conversational interactions. &hellip; Right now, it&#39;s logging all interactions as 0 tokens &amp; <span class=\"highlight\">cost</span>, which is incorrect. How can I ensure that the token details are captured accurately? &hellip; ",
+      "title": "Getting token details from Langchain/OpenAI callback handler"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 133
+}

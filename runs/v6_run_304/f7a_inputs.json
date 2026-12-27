@@ -1,0 +1,101 @@
+[
+  {
+    "cand_id": "V6-CAND-304-03",
+    "problem_statement": "Interface qui a un bug, le descriptif qui était en français passe desormais en anglais alors que tous les parametres sont réglés en français sur printful et shopify. Les premiers jours cela fonctionnait mais plus mainten",
+    "who_pays": "Shopify & D2C merchants paying $100-$2,000/mo apps",
+    "evidence_ids": [
+      "EV-v6_run_301-SHOP1-001",
+      "EV-v6_run_301-SHOP2-001",
+      "EV-v6_run_301-SHOP2-002",
+      "EV-v6_run_301-SHOP2-003",
+      "EV-v6_run_301-DEV1-001",
+      "EV-v6_run_301-DEV1-005",
+      "EV-v6_run_302-SHOP2-002",
+      "EV-v6_run_302-SHOP2-003",
+      "EV-v6_run_303-SHOP1-001",
+      "EV-v6_run_303-SHOP1-002",
+      "EV-v6_run_303-SHOP1-003",
+      "EV-v6_run_303-SHOP2-002",
+      "EV-v6_run_303-SHOP2-006",
+      "EV-v6_run_304-SHOP3-001",
+      "EV-v6_run_304-SHOP3-002",
+      "EV-v6_run_304-SHOP3-003",
+      "EV-v6_run_304-SHOP4-001",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-001",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-003",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-005",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-006",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-007",
+      "EV-v6_run_304-V6-CAND-304-03-SH1-008",
+      "EV-v6_run_304-V6-CAND-304-03-SH3-002",
+      "EV-v6_run_304-V6-CAND-304-03-SH3-003"
+    ],
+    "claim_ids": [
+      "CL-v6_run_304-V6-CAND-304-03-01",
+      "CL-v6_run_304-V6-CAND-304-03-02"
+    ]
+  },
+  {
+    "cand_id": "V6-CAND-304-06",
+    "problem_statement": ">* Curated collections added to home page<br>* Captcha integration for secure login<br>* Bug fixes</div></div></section><c-data id=",
+    "who_pays": "Indian tenants, landlords & RWAs",
+    "evidence_ids": [
+      "EV-v6_run_302-GPIN2-002",
+      "EV-v6_run_302-GPIN2-004",
+      "EV-v6_run_302-GPIN2-006",
+      "EV-v6_run_303-GPIN2-003",
+      "EV-v6_run_303-GPIN2-004",
+      "EV-v6_run_303-GPIN2-005",
+      "EV-v6_run_304-V6-CAND-304-06-GP1-005",
+      "EV-v6_run_304-V6-CAND-304-06-GP1-007",
+      "EV-v6_run_304-V6-CAND-304-06-GP2-005",
+      "EV-v6_run_304-V6-CAND-304-06-GP2-006",
+      "EV-v6_run_304-V6-CAND-304-06-GP2-008",
+      "EV-v6_run_304-V6-CAND-304-06-GP2-009",
+      "EV-v6_run_304-V6-CAND-304-06-IOS2-008"
+    ],
+    "claim_ids": [
+      "CL-v6_run_304-V6-CAND-304-06-01",
+      "CL-v6_run_304-V6-CAND-304-06-02"
+    ]
+  },
+  {
+    "cand_id": "V6-CAND-304-08",
+    "problem_statement": "Once you email them, you get generic, template responses with no resolution and absolutely no refund for missing food. Charging full money and giving zero live assistance when an order goes wrong is unacceptable. Fix you",
+    "who_pays": "Indian travelers & urban quick-commerce buyers",
+    "evidence_ids": [
+      "EV-v6_run_301-GPIN1-001",
+      "EV-v6_run_301-GPIN1-004",
+      "EV-v6_run_301-GPIN1-006",
+      "EV-v6_run_301-GPIN2-002",
+      "EV-v6_run_301-GPIN2-003",
+      "EV-v6_run_301-GPIN2-004",
+      "EV-v6_run_301-GPIN4-006",
+      "EV-v6_run_301-IOS1-004",
+      "EV-v6_run_302-GPIN1-004",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-004",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-006",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-007",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-008",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-009",
+      "EV-v6_run_304-V6-CAND-304-08-GP1-010",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-004",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-005",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-006",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-007",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-008",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-009",
+      "EV-v6_run_304-V6-CAND-304-08-GP2-010",
+      "EV-v6_run_304-V6-CAND-304-08-IOS2-003",
+      "EV-v6_run_304-V6-CAND-304-08-IOS2-006",
+      "EV-v6_run_304-V6-CAND-304-08-GP3-007",
+      "EV-v6_run_304-V6-CAND-304-08-GP3-009",
+      "EV-v6_run_304-V6-CAND-304-08-GP3-010",
+      "EV-v6_run_304-V6-CAND-304-08-IOS3-002",
+      "EV-v6_run_304-V6-CAND-304-08-IOS3-005"
+    ],
+    "claim_ids": [
+      "CL-v6_run_304-V6-CAND-304-08-01"
+    ]
+  }
+]

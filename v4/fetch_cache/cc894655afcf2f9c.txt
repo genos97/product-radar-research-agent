@@ -1,0 +1,267 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "And Automattic's control over WordPress is part of <i>their</i> &quot;marketing&quot; budget. Let's not forget how valuable the exclusive commercial license for the WordPress trademark is to Automattic, their ability to use the WordPress.com domain has huge commercial value to them. I have no doubt that <em>WP</em> Engine would pay tens of millions of dollars per year for the exclusive commercial license to the WordPress trademark which is tens of millions that could be funnelled to the WordPress Foundation, which is tens of millions more than Automattic spend. Ask yourself how Matt justifies Automattic spending millions of dollars per year on hosting WordPress.org and millions of dollars on the 100+ staff Automattic have working on WordPress.org.<p>We can't pick and choose which contributions are valid and which aren't. <em>WP</em> Engine spend money on the development of WPGraphQL a <i><em>free</em> <em>plugin</em></i>, <em>WP</em> Engine spend money on the development of Advanced Custom Fields which they release for <em>free</em> for millions of WordPress sites to use... <i>of course</i> they're not doing that out of some altruistic moral crusade, of course it's a clear calculus about the benefit to their bottom line, but that doesn't change that they're contributing.<p>The &quot;Five for the Future&quot; contributions are specifically about contributing to WordPress Core, which is owned and controlled by Matt Mullenweg: you're playing into Matt's absurd narrative that the only valid contribution is one that is made to something under Matt's control.<p>I think <em>WP</em> Engine are Private Equity leeches, I have zero doubt about that, I wish that they were to contribute more <i>but that's the deal with <em>Open</em> <em>Source</em> software</i>, that's what we choose to allow by releasing <em>Open</em> <em>Source</em> software. The moral obligation we have when we use <em>Open</em> <em>Source</em> software is to respect the license, Matt had the choice about the license to release WordPress under, he made the choice for it to be GPL.<p>dhh is more eloquent and authoritative than I, read these if you need further convincing:<p><a href=\"https://world.hey.com/dhh/automattic-is-doing-open-source-dirty-b95cf128\" rel=\"nofollow\">https://world.hey.com/dhh/automattic-is-doing-<em>open</em>-<em>source</em>-di...</a><p><a href=\"https://world.hey.com/dhh/open-source-royalty-and-mad-kings-a8f79d16\" rel=\"nofollow\">https://world.hey.com/dhh/<em>open</em>-<em>source</em>-royalty-and-mad-kings-...</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "plugin"
+          ],
+          "value": "The ACF <em>plugin</em> on the WordPress directory has been taken over by WordPress.org"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wp"
+          ],
+          "value": "https://twitter.com/<em>wp</em>_acf/status/1845169499064107049"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author__fjg8",
+        "story_41821400"
+      ],
+      "children": [
+        41826051,
+        41829987
+      ],
+      "comment_text": "And Automattic&#x27;s control over WordPress is part of <i>their</i> &quot;marketing&quot; budget. Let&#x27;s not forget how valuable the exclusive commercial license for the WordPress trademark is to Automattic, their ability to use the WordPress.com domain has huge commercial value to them. I have no doubt that WP Engine would pay tens of millions of dollars per year for the exclusive commercial license to the WordPress trademark which is tens of millions that could be funnelled to the WordPress Foundation, which is tens of millions more than Automattic spend. Ask yourself how Matt justifies Automattic spending millions of dollars per year on hosting WordPress.org and millions of dollars on the 100+ staff Automattic have working on WordPress.org.<p>We can&#x27;t pick and choose which contributions are valid and which aren&#x27;t. WP Engine spend money on the development of WPGraphQL a <i>free plugin</i>, WP Engine spend money on the development of Advanced Custom Fields which they release for free for millions of WordPress sites to use... <i>of course</i> they&#x27;re not doing that out of some altruistic moral crusade, of course it&#x27;s a clear calculus about the benefit to their bottom line, but that doesn&#x27;t change that they&#x27;re contributing.<p>The &quot;Five for the Future&quot; contributions are specifically about contributing to WordPress Core, which is owned and controlled by Matt Mullenweg: you&#x27;re playing into Matt&#x27;s absurd narrative that the only valid contribution is one that is made to something under Matt&#x27;s control.<p>I think WP Engine are Private Equity leeches, I have zero doubt about that, I wish that they were to contribute more <i>but that&#x27;s the deal with Open Source software</i>, that&#x27;s what we choose to allow by releasing Open Source software. The moral obligation we have when we use Open Source software is to respect the license, Matt had the choice about the license to release WordPress under, he made the choice for it to be GPL.<p>dhh is more eloquent and authoritative than I, read these if you need further convincing:<p><a href=\"https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;automattic-is-doing-open-source-dirty-b95cf128\" rel=\"nofollow\">https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;automattic-is-doing-open-source-di...</a><p><a href=\"https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;open-source-royalty-and-mad-kings-a8f79d16\" rel=\"nofollow\">https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;open-source-royalty-and-mad-kings-...</a>",
+      "created_at": "2024-10-13T07:18:50Z",
+      "created_at_i": 1728803930,
+      "objectID": "41825884",
+      "parent_id": 41825831,
+      "story_id": 41821400,
+      "story_title": "The ACF plugin on the WordPress directory has been taken over by WordPress.org",
+      "story_url": "https://twitter.com/wp_acf/status/1845169499064107049",
+      "updated_at": "2025-08-14T22:30:58Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "That is really great context. I appreciate you taking the time to help me understand this all.<p>I'm going to bookmark your post so I have it now. This is all interesting and exciting to think about, and it makes me think of &quot;Should I perhaps set up another VPS?&quot; and &quot;Should I look into becoming a website builder using some of these tools?&quot; or maybe &quot;Should I learn about the <em>WP</em> <em>plugin</em> ecosystem and consider becoming a <em>plugin</em> developer?&quot; and many more. I do know from past experience though that going down any of these routes could turn into something that is quite time intensive and quite likely would not yield immediate results (and my time is, at the moment, mostly spoken for, and I have a full-time job). Still, it is definitely something I am thinking about, and I guess another thought that came about after reading your post was: &quot;Wouldn't it be cool if there was a low-or-no-cost (low-cost most likely) way for non-tech-people to self-host things?&quot; A sort of community anti-cloud VPS thing. Maybe run by some devops folks for very cheap, with the option of providing support and resiliency features at some cost. You just made me think: The idea of a small business or restaurant needing a low-touch website with the capability to self-update it is of course a very good one that makes total sense. And taking it a step further, wouldn't it be neat if stores could run their own online shopping sites without the need to pay someone like Shopify the large amount they do, and if restaurants could run their own delivery logistics without restoring to DoorDash, Uber Eats, or Skip the dishes? I guess I lean to the <em>free</em> <em>open</em>-<em>source</em> direction and envision a tech community that could keep wiki docs on how to self-host these things and the folks who ran them could update the docs as needed, and write code as needed, and so on. I don't know if what I'm saying is at all realistic; I just like a few things you have said, like Vanilla <em>WP</em> being one of the best things to happen to the web; I am guessing it just gives so many people the ability to have a nice website... I think it's a nice avenue of exploration and I am getting fed up with the centralization of all things web."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The WordPress 100 Year Plan"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wordpress.com/100-year/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_avg_dev",
+        "story_37271764"
+      ],
+      "comment_text": "That is really great context. I appreciate you taking the time to help me understand this all.<p>I&#x27;m going to bookmark your post so I have it now. This is all interesting and exciting to think about, and it makes me think of &quot;Should I perhaps set up another VPS?&quot; and &quot;Should I look into becoming a website builder using some of these tools?&quot; or maybe &quot;Should I learn about the WP plugin ecosystem and consider becoming a plugin developer?&quot; and many more. I do know from past experience though that going down any of these routes could turn into something that is quite time intensive and quite likely would not yield immediate results (and my time is, at the moment, mostly spoken for, and I have a full-time job). Still, it is definitely something I am thinking about, and I guess another thought that came about after reading your post was: &quot;Wouldn&#x27;t it be cool if there was a low-or-no-cost (low-cost most likely) way for non-tech-people to self-host things?&quot; A sort of community anti-cloud VPS thing. Maybe run by some devops folks for very cheap, with the option of providing support and resiliency features at some cost. You just made me think: The idea of a small business or restaurant needing a low-touch website with the capability to self-update it is of course a very good one that makes total sense. And taking it a step further, wouldn&#x27;t it be neat if stores could run their own online shopping sites without the need to pay someone like Shopify the large amount they do, and if restaurants could run their own delivery logistics without restoring to DoorDash, Uber Eats, or Skip the dishes? I guess I lean to the free open-source direction and envision a tech community that could keep wiki docs on how to self-host these things and the folks who ran them could update the docs as needed, and write code as needed, and so on. I don&#x27;t know if what I&#x27;m saying is at all realistic; I just like a few things you have said, like Vanilla WP being one of the best things to happen to the web; I am guessing it just gives so many people the ability to have a nice website... I think it&#x27;s a nice avenue of exploration and I am getting fed up with the centralization of all things web.",
+      "created_at": "2023-08-28T03:05:37Z",
+      "created_at_i": 1693191937,
+      "objectID": "37289237",
+      "parent_id": 37283910,
+      "story_id": 37271764,
+      "story_title": "The WordPress 100 Year Plan",
+      "story_url": "https://wordpress.com/100-year/",
+      "updated_at": "2024-09-20T15:04:25Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I'm glad WordPress is 18 and successful.<p>I wish it had stronger <em>open</em> <em>source</em> competition.<p><em>WP</em> is ripe for disruption in so many areas:<p>||| Price |||<p><em>WP</em> succeeded in part because it was cheap and easy to host. This is still true to an extent but the story is weaker than it was.<p><em>WP</em> hosting is a race-to-the-bottom market, but hosting secure, fast <em>WP</em> sites with good backup and support remains valuable. The <em>WP</em> hosting market matured and there are enough customers who won't pay for cheap hosting because they've seen their sites get hacked or experienced performance and reliability issues. This supports an industry offering expensive managed hosting at a high markup tiered by monthly visits.<p>So it's not surprising that Squarespace/Wix/Shopify price points are no longer the turn-off they used to be for many at the low to mid end, and that larger businesses are looking at Jamstack and static sites for the potential cost savings at the mid to high end.<p>Takeaway: A CMS built for “start for <em>free</em>” hosting platforms like Cloudflare Pages and Netlify could provide an even more compelling story than <em>WP</em>, reignite the DIY <em>open</em> <em>source</em> site building movement, and be a more natural fit for enterprise customers.<p>The “Jamstack” movement is the closest thing we have to this, but there's no strong frontrunner that includes both a modern and compelling admin area for publishers coupled to the mechanisms for previewing, building, and deploying a site out of the box. Devs still have to cobble pieces together into a semi-coherent whole. This is currently touted as a strength because you can “use the best tools for your unique scenario”, but it might be healthier for the Jamstack community to start treating this as a major flaw blocking wider adoption instead. That way they could just build a good apple pie instead of asking everyone to first create the universe.<p>||| Deployment |||<p>When technical users in a company get to pick the stack, it is easier, cheaper, and faster to deploy to Netlify/Cloudflare|GitHub Pages/Vercel using modern deployment practices (like the ability to preview multiple deployments — one for each PR) than it is to ship updates to a <em>WP</em> host. Cloudflare Pages pricing is also tiered on deploys/month instead of visits/month or bandwidth, which is more palatable for most.<p>Takeaway: A headless CMS that deployed the admin app and website to an edge network could outperform <em>WP</em> for ease of deployment, performance, affordability, and access to other built-in perks of edge hosting platforms that are hard and expensive to get right with <em>WP</em> today (caching, security).<p>||| Marketplace |||<p><em>WP</em>.org offers <em>free</em> <em>plugins</em> and themes, but it still does not (and may never) offer paid themes and <em>plugins</em>. This makes commercial <em>WP</em> options decentralized, but it provides users with a poor experience: comparing, purchasing, updating, and getting support for paid themes/<em>plugins</em> is a wild west that is still harder and more frustrating than it should be. It also means anyone who wants to sell themes or <em>plugins</em> has to manage their own sales infrastructure.<p>Takeaway: A CMS platform with a built-in marketplace could be more compelling than <em>WP</em> for end-users. It could also pull <em>plugin</em> and theme developers away from <em>WP</em> — most <em>plugin</em>/theme devs would probably prefer to spend their time making themes and <em>plugins</em> than figuring out how to sell and deliver updates securely.<p>||| UX and ease of use |||<p><em>WP</em> can be overwhelming for new users, in part because of the disconnect between the promise on its homepage (“the freedom to build anything you want“) and the journey people have to go on to achieve that lofty goal.<p>The main issue is that there is no real guidance — you can build an ecommmerce site or a podcasting network or a gated content blog or a newsletter or even just a simple blog with WordPress, but in all cases you're basically on your own to figure out how to achieve those things. Yes, there are a huge number of blog posts with titles like, “9 Best WordPress LMS <em>Plugins</em> to Sell Courses” and “We Pretended to Test the 46 Best WordPress Contact Form <em>Plugins</em> and Then Just Recommended the One that Gives us the Highest Affiliate Commission” that you can sift through, but WordPress itself gives you very little help.<p>Takeaway: A modern CMS or user-friendly application platform that claimed you could “build anything you want” would actively help you to do that. It could perhaps offer starter templates for different scenarios, tutorials, or _basically anything at all_ that didn't just dump you into an admin area that was last refreshed in 2013 containing some vestigial apparatus for blogging but no real clues as to how to even succeed with that goal let alone anything more complex.<p>||| Localization |||<p>It's 2021 and you still need <em>plugins</em> to translate content in WordPress. Naturally there are a lot of localization <em>plugins</em> that you'll have to compare and experiment with first, and you'll find that all of them offer a worse experience than you can get with a hosted CMS like Contentful or GraphCMS.<p>The good news is that built-in content localization is on <em>WP</em>'s product roadmap, so this should eventually improve. The other positive is that while content localization is pretty bad in <em>WP</em> right now, <em>plugin</em>/theme localization is generally quite good.<p>Takeaway: there's a small window of opportunity here to present a more compelling content localization experience than <em>WP</em> does by default.<p>||| PHP and the developer experience |||<p>A large number of developers who use WordPress would rather not. (<em>WP</em> was the “most dreaded platform” in Stack Overflow's 2020 survey with 67% of developers who are using it not expressing an interest in continuing to do so.[1])<p>Of more concern for the health of WordPress is that new web developers generally aren't picking PHP. It's not even that PHP is especially bad these days, and even <em>WP</em> APIs are gradually improving — it's just that new developers targeting the web as a platform are probably writing JavaScript or TypeScript. And, because they're not writing PHP, they might not choose WordPress if a compelling alternative existed in the language they prefer.<p>Yes, Headless WordPress is a thing, and every <em>WP</em> host is jumping on that boat because they can see the writing on the wall. But <em>WP</em> is going to be tightly coupled with PHP for a long time, and that may be an opportunity for a CMS that can attract new blood simply because “we use your favorite language instead of PHP” becomes a competitive advantage.<p>||| ECommerce |||<p>WooCommerce is used for a huge volume of transactions ($20 billion a year was mentioned in State of the Word 2020).<p>But if you need to build an online store today, Shopify is in most cases a quicker and more stable path that will let you focus on your business and products, simply because it's built for commerce out of the box.<p>If you need to sell products casually, Gumroad/Stripe Payment Links[2] are probably a better choice than WooCommerce.<p>If you need to gate content behind a paywall on a multi-author content site, Ghost is increasingly a more compelling choice than <em>WP</em>, since it includes subscription commerce as well as audience building and outreach features by default: <a href=\"https://ghost.org/features/\" rel=\"nofollow\">https://ghost.org/features/</a><p><em>WP</em> can be an ecommerce platform, but it isn't one by default. Making <em>WP</em> do ecommerce feels very much like any other form of digital alchemy or contortion.<p>A CMS built from day one with commerce and monetization in mind would look quite different to <em>WP</em>. It could be all the more compelling for users who want those options out of the box.<p>[1]: <a href=\"https://insights.stackoverflow.com/survey/2020#technology-most-loved-dreaded-and-wanted-platforms-dreaded5\" rel=\"nofollow\">https://insights.stackoverflow.com/survey/2020#technology-mo...</a><p>[2]: <a href=\"https://stripe.com/en-at/payments/payment-links\" rel=\"nofollow\">https://stripe.com/en-at/payments/payment-links</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "WordPress 18"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://ma.tt/2021/05/wordpress-18/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_modernerd",
+        "story_27311198"
+      ],
+      "children": [
+        27314991
+      ],
+      "comment_text": "I&#x27;m glad WordPress is 18 and successful.<p>I wish it had stronger open source competition.<p>WP is ripe for disruption in so many areas:<p>||| Price |||<p>WP succeeded in part because it was cheap and easy to host. This is still true to an extent but the story is weaker than it was.<p>WP hosting is a race-to-the-bottom market, but hosting secure, fast WP sites with good backup and support remains valuable. The WP hosting market matured and there are enough customers who won&#x27;t pay for cheap hosting because they&#x27;ve seen their sites get hacked or experienced performance and reliability issues. This supports an industry offering expensive managed hosting at a high markup tiered by monthly visits.<p>So it&#x27;s not surprising that Squarespace&#x2F;Wix&#x2F;Shopify price points are no longer the turn-off they used to be for many at the low to mid end, and that larger businesses are looking at Jamstack and static sites for the potential cost savings at the mid to high end.<p>Takeaway: A CMS built for “start for free” hosting platforms like Cloudflare Pages and Netlify could provide an even more compelling story than WP, reignite the DIY open source site building movement, and be a more natural fit for enterprise customers.<p>The “Jamstack” movement is the closest thing we have to this, but there&#x27;s no strong frontrunner that includes both a modern and compelling admin area for publishers coupled to the mechanisms for previewing, building, and deploying a site out of the box. Devs still have to cobble pieces together into a semi-coherent whole. This is currently touted as a strength because you can “use the best tools for your unique scenario”, but it might be healthier for the Jamstack community to start treating this as a major flaw blocking wider adoption instead. That way they could just build a good apple pie instead of asking everyone to first create the universe.<p>||| Deployment |||<p>When technical users in a company get to pick the stack, it is easier, cheaper, and faster to deploy to Netlify&#x2F;Cloudflare|GitHub Pages&#x2F;Vercel using modern deployment practices (like the ability to preview multiple deployments — one for each PR) than it is to ship updates to a WP host. Cloudflare Pages pricing is also tiered on deploys&#x2F;month instead of visits&#x2F;month or bandwidth, which is more palatable for most.<p>Takeaway: A headless CMS that deployed the admin app and website to an edge network could outperform WP for ease of deployment, performance, affordability, and access to other built-in perks of edge hosting platforms that are hard and expensive to get right with WP today (caching, security).<p>||| Marketplace |||<p>WP.org offers free plugins and themes, but it still does not (and may never) offer paid themes and plugins. This makes commercial WP options decentralized, but it provides users with a poor experience: comparing, purchasing, updating, and getting support for paid themes&#x2F;plugins is a wild west that is still harder and more frustrating than it should be. It also means anyone who wants to sell themes or plugins has to manage their own sales infrastructure.<p>Takeaway: A CMS platform with a built-in marketplace could be more compelling than WP for end-users. It could also pull plugin and theme developers away from WP — most plugin&#x2F;theme devs would probably prefer to spend their time making themes and plugins than figuring out how to sell and deliver updates securely.<p>||| UX and ease of use |||<p>WP can be overwhelming for new users, in part because of the disconnect between the promise on its homepage (“the freedom to build anything you want“) and the journey people have to go on to achieve that lofty goal.<p>The main issue is that there is no real guidance — you can build an ecommmerce site or a podcasting network or a gated content blog or a newsletter or even just a simple blog with WordPress, but in all cases you&#x27;re basically on your own to figure out how to achieve those things. Yes, there are a huge number of blog posts with titles like, “9 Best WordPress LMS Plugins to Sell Courses” and “We Pretended to Test the 46 Best WordPress Contact Form Plugins and Then Just Recommended the One that Gives us the Highest Affiliate Commission” that you can sift through, but WordPress itself gives you very little help.<p>Takeaway: A modern CMS or user-friendly application platform that claimed you could “build anything you want” would actively help you to do that. It could perhaps offer starter templates for different scenarios, tutorials, or _basically anything at all_ that didn&#x27;t just dump you into an admin area that was last refreshed in 2013 containing some vestigial apparatus for blogging but no real clues as to how to even succeed with that goal let alone anything more complex.<p>||| Localization |||<p>It&#x27;s 2021 and you still need plugins to translate content in WordPress. Naturally there are a lot of localization plugins that you&#x27;ll have to compare and experiment with first, and you&#x27;ll find that all of them offer a worse experience than you can get with a hosted CMS like Contentful or GraphCMS.<p>The good news is that built-in content localization is on WP&#x27;s product roadmap, so this should eventually improve. The other positive is that while content localization is pretty bad in WP right now, plugin&#x2F;theme localization is generally quite good.<p>Takeaway: there&#x27;s a small window of opportunity here to present a more compelling content localization experience than WP does by default.<p>||| PHP and the developer experience |||<p>A large number of developers who use WordPress would rather not. (WP was the “most dreaded platform” in Stack Overflow&#x27;s 2020 survey with 67% of developers who are using it not expressing an interest in continuing to do so.[1])<p>Of more concern for the health of WordPress is that new web developers generally aren&#x27;t picking PHP. It&#x27;s not even that PHP is especially bad these days, and even WP APIs are gradually improving — it&#x27;s just that new developers targeting the web as a platform are probably writing JavaScript or TypeScript. And, because they&#x27;re not writing PHP, they might not choose WordPress if a compelling alternative existed in the language they prefer.<p>Yes, Headless WordPress is a thing, and every WP host is jumping on that boat because they can see the writing on the wall. But WP is going to be tightly coupled with PHP for a long time, and that may be an opportunity for a CMS that can attract new blood simply because “we use your favorite language instead of PHP” becomes a competitive advantage.<p>||| ECommerce |||<p>WooCommerce is used for a huge volume of transactions ($20 billion a year was mentioned in State of the Word 2020).<p>But if you need to build an online store today, Shopify is in most cases a quicker and more stable path that will let you focus on your business and products, simply because it&#x27;s built for commerce out of the box.<p>If you need to sell products casually, Gumroad&#x2F;Stripe Payment Links[2] are probably a better choice than WooCommerce.<p>If you need to gate content behind a paywall on a multi-author content site, Ghost is increasingly a more compelling choice than WP, since it includes subscription commerce as well as audience building and outreach features by default: <a href=\"https:&#x2F;&#x2F;ghost.org&#x2F;features&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ghost.org&#x2F;features&#x2F;</a><p>WP can be an ecommerce platform, but it isn&#x27;t one by default. Making WP do ecommerce feels very much like any other form of digital alchemy or contortion.<p>A CMS built from day one with commerce and monetization in mind would look quite different to WP. It could be all the more compelling for users who want those options out of the box.<p>[1]: <a href=\"https:&#x2F;&#x2F;insights.stackoverflow.com&#x2F;survey&#x2F;2020#technology-most-loved-dreaded-and-wanted-platforms-dreaded5\" rel=\"nofollow\">https:&#x2F;&#x2F;insights.stackoverflow.com&#x2F;survey&#x2F;2020#technology-mo...</a><p>[2]: <a href=\"https:&#x2F;&#x2F;stripe.com&#x2F;en-at&#x2F;payments&#x2F;payment-links\" rel=\"nofollow\">https:&#x2F;&#x2F;stripe.com&#x2F;en-at&#x2F;payments&#x2F;payment-links</a>",
+      "created_at": "2021-05-28T08:02:30Z",
+      "created_at_i": 1622188950,
+      "objectID": "27312845",
+      "parent_id": 27311198,
+      "story_id": 27311198,
+      "story_title": "WordPress 18",
+      "story_url": "https://ma.tt/2021/05/wordpress-18/",
+      "updated_at": "2024-09-20T08:39:40Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "As a JS/React dev, I had to do some <em>WP</em> work a few years back and the whole experience left a bad taste in my mouth. I found <em>WP</em> itself to be nice to work with but the ecosystem around it is just jarring.<p>In the JS ecosystem if you have an issue then you usually go look it up and someone either recommends a fix or a NPM package to get around the issue you are having. With <em>WP</em> when you tried to figure out an issue it was always endless blogspam with an upsell to a <em>plugin</em> or consulting services in the end.<p>I remember reading so many articles on really basic topics where the author would dance around the solution before finally going &quot;well if you want the real answer, please hire my <em>WP</em> consulting firm and we can take a look&quot;.<p>And with plugins I found it very hard to find anything <em>open</em> <em>source</em> or <em>free</em>. Every <em>plugin</em>, no matter how small, always seemed to have it's core features locked behind a &quot;premium&quot; version. Now I get it, plugins take time to develop and people want to be paid for their work but it was just really jarring to go from a community where folks contribute to developing the best solution for something together versus everyone hacking it on their own because they wanted to sell a <em>plugin</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "So long WordPress"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://chriswiegman.com/2024/10/so-long-wordpress/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author__fat_santa",
+        "story_41974637"
+      ],
+      "children": [
+        41975780,
+        41984056
+      ],
+      "comment_text": "As a JS&#x2F;React dev, I had to do some WP work a few years back and the whole experience left a bad taste in my mouth. I found WP itself to be nice to work with but the ecosystem around it is just jarring.<p>In the JS ecosystem if you have an issue then you usually go look it up and someone either recommends a fix or a NPM package to get around the issue you are having. With WP when you tried to figure out an issue it was always endless blogspam with an upsell to a plugin or consulting services in the end.<p>I remember reading so many articles on really basic topics where the author would dance around the solution before finally going &quot;well if you want the real answer, please hire my WP consulting firm and we can take a look&quot;.<p>And with plugins I found it very hard to find anything open source or free. Every plugin, no matter how small, always seemed to have it&#x27;s core features locked behind a &quot;premium&quot; version. Now I get it, plugins take time to develop and people want to be paid for their work but it was just really jarring to go from a community where folks contribute to developing the best solution for something together versus everyone hacking it on their own because they wanted to sell a plugin.",
+      "created_at": "2024-10-28T19:45:40Z",
+      "created_at_i": 1730144740,
+      "objectID": "41975317",
+      "parent_id": 41974637,
+      "story_id": 41974637,
+      "story_title": "So long WordPress",
+      "story_url": "https://chriswiegman.com/2024/10/so-long-wordpress/",
+      "updated_at": "2024-11-04T18:33:55Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "&gt; However, they copied it to their commercial Wordpress site and offered it as part of their &quot;business plan&quot; and also their paid premium plan.<p>That part is absolutely fine and is covered in the original article under &quot;Wait, aren’t WordPress <em>plugins</em> <em>open</em> <em>source</em> and <em>free</em> to modify&quot;: ( <a href=\"https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/#wait-arent-wordpress-plugins-open-source-and-free-to-modify\" rel=\"nofollow\">https://wpfusion.com/business/regarding-our-cease-and-desist...</a> ) You can copy, fork, and even &quot;sell&quot; <em>free</em> software if you like, as long as you comply with its license terms.<p>This is a trademark dispute, not a copyright dispute.<p>The <i>trademark dispute</i> here is the use of the phrase &quot;Advanced Custom Fields&quot; in Automatic's marketing and on their website, as illustrated in the picture just above that section of the article. Automatic's core response is probably correct in a technical detail: e.g. in marketing for &quot;<em>Open</em> Office Sheets&quot;, you <i>are</i> allowed to say &quot;<em>Open</em> Office Sheets is better than Microsoft Office Excel because...&quot; Even though &quot;Microsoft Office Excel&quot; is trademarked by Microsoft, you're using the name to draw clear distinctions, not to imply endorsement, nor to confuse people into thinking you're selling their product.<p>It would be an interesting legal case because even though Automatic may have been using the phrase in an allowable way, the result <i>did</i> create confusion in customers. Customers aren't reading the full sentences of the article, they're using Google to find something, clicking &quot;buy&quot;, and then later contacting <em>WP</em> Engine for support for something they bought from Automatic. That's proof of the confusion that Automatic created."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Regarding our Cease and Desist letter to Automattic"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_zugi",
+        "story_41891799"
+      ],
+      "children": [
+        41892242,
+        41892395,
+        41892628,
+        41900401
+      ],
+      "comment_text": "&gt; However, they copied it to their commercial Wordpress site and offered it as part of their &quot;business plan&quot; and also their paid premium plan.<p>That part is absolutely fine and is covered in the original article under &quot;Wait, aren’t WordPress plugins open source and free to modify&quot;: ( <a href=\"https:&#x2F;&#x2F;wpfusion.com&#x2F;business&#x2F;regarding-our-cease-and-desist-letter-to-automattic&#x2F;#wait-arent-wordpress-plugins-open-source-and-free-to-modify\" rel=\"nofollow\">https:&#x2F;&#x2F;wpfusion.com&#x2F;business&#x2F;regarding-our-cease-and-desist...</a> ) You can copy, fork, and even &quot;sell&quot; free software if you like, as long as you comply with its license terms.<p>This is a trademark dispute, not a copyright dispute.<p>The <i>trademark dispute</i> here is the use of the phrase &quot;Advanced Custom Fields&quot; in Automatic&#x27;s marketing and on their website, as illustrated in the picture just above that section of the article. Automatic&#x27;s core response is probably correct in a technical detail: e.g. in marketing for &quot;Open Office Sheets&quot;, you <i>are</i> allowed to say &quot;Open Office Sheets is better than Microsoft Office Excel because...&quot; Even though &quot;Microsoft Office Excel&quot; is trademarked by Microsoft, you&#x27;re using the name to draw clear distinctions, not to imply endorsement, nor to confuse people into thinking you&#x27;re selling their product.<p>It would be an interesting legal case because even though Automatic may have been using the phrase in an allowable way, the result <i>did</i> create confusion in customers. Customers aren&#x27;t reading the full sentences of the article, they&#x27;re using Google to find something, clicking &quot;buy&quot;, and then later contacting WP Engine for support for something they bought from Automatic. That&#x27;s proof of the confusion that Automatic created.",
+      "created_at": "2024-10-20T01:26:18Z",
+      "created_at_i": 1729387578,
+      "objectID": "41892168",
+      "parent_id": 41892072,
+      "story_id": 41891799,
+      "story_title": "Regarding our Cease and Desist letter to Automattic",
+      "story_url": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/",
+      "updated_at": "2024-10-28T21:31:56Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 27,
+  "nbPages": 6,
+  "page": 0,
+  "params": "query=Wp+Plugin+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 37,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 23
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 23,
+      "total": 34
+    },
+    "total": 37
+  },
+  "query": "Wp Plugin free open source",
+  "serverTimeMS": 40
+}

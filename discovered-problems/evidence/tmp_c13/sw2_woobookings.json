@@ -1,0 +1,43 @@
+{
+  "topic": "WooCommerce Bookings",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Bookings",
+      "date": "2017-12-17",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/47854995/woocommerce-checkout-page-internal-server-error",
+      "snippet": "Woocommerce checkout page internal server error"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Bookings",
+      "date": "2016-08-30",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39234409/auto-add-or-remove-a-freebie-product-from-cart-in-woocommerce",
+      "snippet": "Auto add or remove a freebie product from cart in Woocommerce"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Bookings",
+      "date": "2016-02-17",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/35464453/woocommerce-search-by-attributes",
+      "snippet": "Woocommerce Search by Attributes"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "WooCommerce Bookings",
+      "date": "2015-06-08",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/30714222/query-woocommerce-booking-by-availability-date",
+      "snippet": "Query woocommerce booking by availability date"
+    }
+  ]
+}

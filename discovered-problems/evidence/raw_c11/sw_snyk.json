@@ -1,0 +1,115 @@
+{
+  "topic": "Snyk",
+  "count": 12,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "Snyk alternative to",
+      "date": "2026-09-28",
+      "engagement": 38,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=49881505",
+      "snippet": "Hey HN! We're Dudu and Topaz from Vespper ( https:&#x2F;&#x2F;vespper.com ). Vespper is an MCP that lets AI agents efficiently edit Word documents, powered by our fine-tuned model. It's currently 3\u00d7 faster, 2\u00d7 cheaper and more accurate than the closest alternative. Check out an overview of how the p"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Snyk",
+      "date": "2021-11-12",
+      "engagement": 27,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/69936667/how-do-i-get-details-of-a-veracode-vulnerability-report",
+      "snippet": "How do I get details of a veracode vulnerability report?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Snyk",
+      "date": "2022-09-13",
+      "engagement": 22,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/73707768/upgrade-to-snakeyaml-1-31-in-spring-boot-starter-parent-2-7-3",
+      "snippet": "upgrade to SnakeYaml 1.31 in spring-boot-starter-parent 2.7.3"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Snyk",
+      "date": "2021-07-22",
+      "engagement": 17,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/68478387/docker-build-show-output-from-run",
+      "snippet": "`docker build` show output from `RUN`"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Snyk",
+      "date": "2019-10-10",
+      "engagement": 17,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/58316191/google-play-store-security-alert-says-that-your-app-contains-vulnerable-javascri",
+      "snippet": "Google Play Store Security Alert Says that your app contains Vulnerable JavaScript libraries how to remove the security warning?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk price increase",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50852262",
+      "snippet": "> I'd also challenge the very premise that AI&#x2F;data centers actually caused anything you're saying Perhaps we can start with giant pollution plumes visible from space? Pollution Surged at Elon Musk\u2019s Giant Data Center, Satellite Data Shows: https:&#x2F;&#x2F;www.nytimes.com&#x2F;interactive&#x2F"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk switched from",
+      "date": "2026-11-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50678461",
+      "snippet": "Moloch is basically the outcomes that nobody wants but that the systems we have built keep producing. Nobody designed it to do that. They just didn't design it not to. It's basically the \"anti-illuminati.\" Any time you see something that sucks, and makes no sense, it's logical to think \"some asshole"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk would pay for",
+      "date": "2026-10-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50055642",
+      "snippet": "> because the market (as broken as it often is) usually, eventually, selects for taste being visible in the end product. The operative word being \"visible\", in the most literal sense? 9 times out of 10 the market seems to select for cost first, appearance second, functionality third. I think prime e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk alternative to",
+      "date": "2026-10-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50003828",
+      "snippet": "This is generally a bad idea. There's no dispute resolution mechanism if you get scammed and no way to get your money back. However the EU is getting the \"digital euro\" in a few years as an alternative to VISA&#x2F;Mastercard which is supposed to have similar dispute resolution mechanisms."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk alternative to",
+      "date": "2026-10-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49920025",
+      "snippet": "That's one of the boldest claims I've read this year. If that's a distinction without a difference, as you say, then whenever someone says something they must understand the full contextual meaning of those words and all of their consequences, such that any harmful consequences can be assumed to be "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk alternative to",
+      "date": "2026-09-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49683609",
+      "snippet": "Agreeing with you. Trump's attitude on the global stage has been to disrespect, insult and threaten every ally. Come at everyone with a \"we're better than you\" attitude and show that he can't be trusted. The only rational response is to take steps to be more independent and find ways to work around "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Snyk price increase",
+      "date": "2026-06-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48372031",
+      "snippet": "I think people are also literally fighting datacenters. As others have said the increase in energy costs is a problem for the average person. Not only is AI potentially competing for your job, it's also competing for your access to energy to power your home or your vehicle. Energy costs also affect "
+    }
+  ]
+}

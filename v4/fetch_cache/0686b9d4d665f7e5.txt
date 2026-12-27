@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "tags": [
+        "java",
+        "xml",
+        "web-services",
+        "soap",
+        "wsdl"
+      ],
+      "owner": {
+        "account_id": 3121314,
+        "reputation": 653,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/1be0d013a9711d11e3e06daec2cfd6a3?s=256&d=identicon&r=PG",
+        "display_name": "Fr Jeremy Krieg",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 5322,
+      "accepted_answer_id": 53699667,
+      "answer_count": 2,
+      "score": 3,
+      "last_activity_date": 1544417369,
+      "creation_date": 1532072798,
+      "question_id": 51437600,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/51437600/wsimport-failing-to-parse-wsdl-premature-end-of-file-on-a-schema-file",
+      "title": "wsimport failing to parse WSDL (Premature end of file on a schema file)"
+    }
+  ],
+  "has_more": false,
+  "quota_max": 300,
+  "quota_remaining": 150
+}

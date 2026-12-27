@@ -1,0 +1,1955 @@
+[
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=43780490",
+    "date": "2025-04-24",
+    "points": 0,
+    "story_title": "[dead]",
+    "quote": "Atlassian is sunsetting Opsgenie. If you're a CTO or eng leader still relying on it for incident response, the clock's ticking especially if you're bundled with JSM (cutoff: Oct 2025). This blog breaks down what comes next, why JSM + Compass won’t cut it, and how to migrate with zero downtime. Inclu"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=43287740",
+    "date": "2025-03-07",
+    "points": 0,
+    "story_title": "Atlassian announces end of support for Opsgenie",
+    "quote": "Except that nothing is going away. We did the same, migrate from PD to OpsGenie. As soon as they offered to use JSM instead, we tried it and it’s great. Only one mobile client for everything, all old OpsGenie integrations just keep running, you still have heartbeats. JSM is the same product, just in"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=43284884",
+    "date": "2025-03-06",
+    "points": 0,
+    "story_title": "Atlassian announces end of support for Opsgenie",
+    "quote": "Founder of ilert.com here. For months, we’ve heard from customers jumping ship to ilert, citing Opsgenie’s stagnation as Atlassian folded its features into Jira Service Management (JSM). JSM’s a beefy ITSM platform - great if you need the extras, overkill if you just want real-time incident response"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=35328013",
+    "date": "2023-03-27",
+    "points": 0,
+    "story_title": "Jsonnet – The Data Templating Language",
+    "quote": "We've been using Jsonnet to generate Pods for our complex DAGs at Opsgenie, wrote a similar one using Tekton: https://mustafaakin.dev/posts/2020-04-26-using-jsonnet-to-ge... But if I was doing it again now, I would just use https://cuelang.org/ or https://dagger.io Jsonnet is really hard to debug."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=33449339",
+    "date": "2022-11-03",
+    "points": 0,
+    "story_title": "Ask HN: Who wants to be hired? (November 2022)",
+    "quote": "Location: Caen, France Remote: yes > skills.unix() [Freebsd, RedHat(+forks), VoidLinux, Arch, Gentoo, Debian(+forks)] > skills.programming() [REGEX, Python(2/3), Django, DRF, Perl, Golang, PHP(5.*,7), Shell, Lua, Yaml, Toml, Json, Html5/Css3, Jinja2] > skills.technologies() [Git, Ansible, Docker, Dj"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=31934073",
+    "date": "2022-06-30",
+    "points": 0,
+    "story_title": "Atlassian is 20 years old and unprofitable",
+    "quote": "The product suite differs significantly from 2015. Put aside new and acquired products like Trello and OpsGenie, the existing products have significantly expanded their capabilities and added Premium and Enterprise tiers. Revenue in 2015 was $320M, In 2021 it was $2B. That kind of growth requires gr"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=28779602",
+    "date": "2021-10-06",
+    "points": 0,
+    "story_title": "Terraform vs. AWS CloudFormation",
+    "quote": "Main use case of Terraform is not portability. Have fun porting your SQS queue, DynamoDB table or VPC config to GCP or Azure equivalents. It won't look like similar at all except the resource name. However, If you are only running containers and virtual machines, sure you can benefit from portabilit"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" JSM",
+    "url": "https://news.ycombinator.com/item?id=25890954",
+    "date": "2021-01-24",
+    "points": 0,
+    "story_title": "MkLinux",
+    "quote": "Some months ago, something snapped and I decided to finally let myself start working on the impossible projects that I have dreamed about for a while. I got back that feeling I had as a teenager, of coding without any ideas of the limits of my own abilities. Specifically, I want to make some devops "
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=46937353",
+    "date": "2026-02-08",
+    "points": 0,
+    "story_title": "Show HN: Why it's hard to know which deployment caused a production incident",
+    "quote": "Nice. The \"5 deploys in one hour, which one broke it?\" scenario is painfully common. We deal with this weekly. One thing I'd love to see: integration with PagerDuty/OpsGenie so that when an alert fires, it could automatically surface the ranked list of suspect changes."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=45717039",
+    "date": "2025-10-27",
+    "points": 0,
+    "story_title": "Ask HN: Best open source opsgenie alternatives?",
+    "quote": "We moved a small team from opsgenie paid plan to a free one on PagerDuty. No complaints."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=44009446",
+    "date": "2025-05-16",
+    "points": 0,
+    "story_title": "What do people use for on-call these days?",
+    "quote": "Pretty much everyone still uses PagerDuty, but Incident.io is starting to be competitive as well. I've never heard of anyone using Opsgenie or Splunk for on-call, and Opsgenie's 3-week outage or whatever is pretty damning."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=43296804",
+    "date": "2025-03-08",
+    "points": 0,
+    "story_title": "Atlassian announces end of support for Opsgenie",
+    "quote": "This seems like the end of an era. While Pagerduty was always the most expensive, OpeGenie seemed like a good alternative for smaller teams. But today's incident management needs to be a lot more than just paging. For anyone looking to unlock a lot more value out of their incident management tool, m"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=43285222",
+    "date": "2025-03-06",
+    "points": 0,
+    "story_title": "Atlassian announces end of support for Opsgenie",
+    "quote": "Founder of All Quiet here. Sorry - this is also promotional :) We've created All Quiet as an Alternative to Opsgenie and PagerDuty et al. We are building an incident management platform for developers from developers. We devs don't need a \"full service platform\" that also brews our team's coffee. We"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"Opsgenie\" PagerDuty",
+    "url": "https://news.ycombinator.com/item?id=43285105",
+    "date": "2025-03-06",
+    "points": 0,
+    "story_title": "Atlassian announces end of support for Opsgenie",
+    "quote": "We're a small team (15 engineers) running a popular local service in Eastern Europe. We'll be checking that out. I don't get the pricing of PagerDuty and OpsGenie. It seems too expensive for us. We're only a few people on-call and we need something simple, barebones, that just works and works reliab"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=49448800",
+    "date": "2026-08-26",
+    "points": 0,
+    "story_title": "Building a backyard office, the build and cost breakdown",
+    "quote": "I have couple of true (and therefore more expensive) CO2 sensors around the apartment, all of them Adafruit SCD-40, each connected to its own ESP32 which broadcasts the metrics (including temperature and humidity) to MQTT broker which feeds into Prometheus. A Grafana instance running on a Raspberry "
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=47087344",
+    "date": "2026-02-20",
+    "points": 0,
+    "story_title": "Infrastructure decisions I endorse or regret after 4 years at a startup (2024)",
+    "quote": "Pagerduty: They haven't yet hit that point where PD doubles the prices for them. Or they don't have everyone on the platform, it will be their next Datadog (too expensive)"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44243822",
+    "date": "2025-06-11",
+    "points": 0,
+    "story_title": "It's the end of observability as we know it (and I feel fine)",
+    "quote": "Again, sales pitch aside , this is one of the handful of valuable LLM applications out there. Monitoring and observability have long been the exclusive domains of SRE teams in large orgs while simultaneously out of reach to smaller orgs (speaking strictly from an IT perspective, NOT dev), because id"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44009652",
+    "date": "2025-05-16",
+    "points": 0,
+    "story_title": "What do people use for on-call these days?",
+    "quote": "JJ here, obviously bias as I am the founder of Rootly.com that's building in this space. We are a modern AI-native on-call and incident management platform here at Rootly.com. We are helping fast-growing companies like from Replit, Figma, NVIDIA, and 100s of others respond faster. Some of the bigges"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44009505",
+    "date": "2025-05-16",
+    "points": 0,
+    "story_title": "What do people use for on-call these days?",
+    "quote": "The biggest knock against pagerduty is its both expensive and doesnt have simple features like connecting Pagerduty schedules to slack user groups. For example if I want to have a slack group that pings (not pages) to current oncall person ``` @oc-platform ``` I need to pay $25/month to a random thi"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=40040440",
+    "date": "2024-04-15",
+    "points": 0,
+    "story_title": "[dead]",
+    "quote": "Pagerduty is a popular Incident Management platform that helps teams respond to alerts and incidents quickly and efficiently. However, its pricing structure can be complex and expensive for scaling businesses and Incident Response teams. Find the best Pagerduty alternatives in 2024, and choose the b"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=39748247",
+    "date": "2024-03-18",
+    "points": 0,
+    "story_title": "Software Company HashiCorp Is Weighing a Potential Sale",
+    "quote": "At Rootly we also recently released an on-call paging solution and many of our customers have been making the move off of PagerDuty. We’ve made it super easy to migrate and our solution is about 50% less expensive than PD. But really the biggest benefit is probably the consolidation of all incident "
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=39503061",
+    "date": "2024-02-25",
+    "points": 0,
+    "story_title": "Forget about overpopulation, soon there will be too few humans",
+    "quote": "Well, I’ll take the other end of it, and feel free to ignore me as well because the pessimistic take is depressing. The web didn’t exist, but then neither did social media, which apparently is driving record teenage depression and anxiety (and I’d guess it isn’t limited to teenagers either). You cou"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=39323602",
+    "date": "2024-02-10",
+    "points": 0,
+    "story_title": "Almost every infrastructure decision I endorse or regret",
+    "quote": "I mostly agreed with OP's article, but you basically nailed all of the points of disagreement I did have. Jira: Its overhyped and overpriced. Most HATE jira. I guess I don't care enough. I've never met a ticket system that I loved. Jira is fine. Its overly complex sure. But once you set it up, you d"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" expensive",
+    "url": "https://news.ycombinator.com/item?id=39322813",
+    "date": "2024-02-10",
+    "points": 0,
+    "story_title": "Almost every infrastructure decision I endorse or regret",
+    "quote": "PagerDuty’s cheapest plan is $21 per user month OpsGenie’s cheapest is $9 per user month but arbitrarily crippled, the plan anybody would want to use is $19 per user month So instead of a factor of ten it’s ten percent cheaper. And i just kind of expect Atlassian to suck. Datadog is ridiculously exp"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=47533663",
+    "date": "2026-03-26",
+    "points": 0,
+    "story_title": "Thoughts on slowing the fuck down",
+    "quote": "If only the AI understands your code, then vendor lock-in and exposure to price hikes will be the least of your problems. I don't think that you will be able to add Claude as the Dev-On-Call to your pagerduty schedule. If you are in an industry that requires due diligence and you get sued for bugs t"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=46196751",
+    "date": "2025-12-08",
+    "points": 0,
+    "story_title": "NVIDIA frenemy relation with OpenAI and Oracle",
+    "quote": "The problem is that stocks are often valued and traded on revenue growth, not profit[0] So circular funding generates stock price bumps when, as you said, there's no inherent value underneath. Creates a recipe for a crash. [0] consider pagerduty, incredibly profitable with little revenue growth. Tra"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=39322497",
+    "date": "2024-02-10",
+    "points": 0,
+    "story_title": "Almost every infrastructure decision I endorse or regret",
+    "quote": "Agreed on PagerDuty It doesn't really do a lot, administrating it is fairly finicky, and most shops barely use half the functionality it has anyway. To me its whole schedule interface is atrocious for its price, given from an SRE/dev perspective, that's literally its purpose - scheduled escalations."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=37603849",
+    "date": "2023-09-21",
+    "points": 0,
+    "story_title": "Cisco Acquires Splunk",
+    "quote": "Splunk bought VictorOps and the product has been stagnant or even worse since then. PagerDuty is significantly better for about the same price and demonstrates ways in which the product could have kept improving."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=37603025",
+    "date": "2023-09-21",
+    "points": 0,
+    "story_title": "Cisco Acquires Splunk",
+    "quote": "That's super true of PagerDuty. It's a pretty good product and cheap when you only have a few people on it. However, the jump from the basic license to the next tier is HUGE and any add-ons you might need (ie. webhook triggers) bump the price up even more. Just having a simple monitoring solution wi"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=32559342",
+    "date": "2022-08-23",
+    "points": 0,
+    "story_title": "Why is Snowflake so expensive",
+    "quote": "\"In my experience, companies are typically evaluating spend on other platforms and after some testing, moving additional workloads there to displace cost elsewhere\" Fair point, some of that net revenue increase is because of consolidation of workloads, although the majority of the cost is likely sti"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=31747652",
+    "date": "2022-06-15",
+    "points": 0,
+    "story_title": "Grafana releases OnCall open source project",
+    "quote": "We did the same thing. We were fairly early and heavy users of the pagerduty API. We'd been using it for over a year and had integrated it fairly deeply into our SRE stack. When the renewal came up (we had a 3 year contract), they wanted to massively up the price due to our API usage. IIRC, it was m"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=22733722",
+    "date": "2020-03-31",
+    "points": 0,
+    "story_title": "WeWork sells Meetup",
+    "quote": "I was just thinking about this recently. SAAS tools have gotten so expensive. For any given tool you use, inevitably the team building it is VC backed and wants to continually expand into more and more tangential areas and be able to afford a higher and higher CAC to grow into a 10 billion dollar bu"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=22723400",
+    "date": "2020-03-29",
+    "points": 0,
+    "story_title": "How to burn the most money with a single click in Azure",
+    "quote": "Thank you for this. How can anyone run ANY service with ANY company and not add a clause in the contract (and then have the alerts up an running) in controlling costs? I remember PagerDuty was advertising (a lot) on Leo Laporte's podcasts a few years back. A clause in the contract: if monthly bill r"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=19763465",
+    "date": "2019-04-27",
+    "points": 0,
+    "story_title": "What is your company's on-call compensation scheme?",
+    "quote": "Would be funny to see PagerDuty launch an auction/market for taking on-call slots. Price goes up until someone takes it."
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=17281946",
+    "date": "2018-06-11",
+    "points": 0,
+    "story_title": "Taxation of Carried Interest",
+    "quote": "It's easy to fudge and difficult to investigate whether employee use of company assets/funds is actually compensation or actually for business purposes. I'm a software engineer. My company assigns me a Macbook Pro and iPhone with data plan to do my work, use 2-factor auth, and answer PagerDuty. It d"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=13646492",
+    "date": "2017-02-14",
+    "points": 0,
+    "story_title": "High-Memory Instances and $5 Linodes",
+    "quote": "We moved >1K$ hosting per month from them to StormOnDemand because of the lack of transparency on security issues, particularly the PagerDuty incident. This was heartbreaking because Linode's value (performance, reliability, support, price) is almost impossible to match if your requirements fit thei"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=13067753",
+    "date": "2016-11-30",
+    "points": 0,
+    "story_title": "Grafana 4.0 with alerting is released",
+    "quote": "> - customization will be very expensive, if not impossible You've got a full API and integrations with a hundred different tools and services out of the box. Seriously, my coworker was skeptic at first too (so was I). Then we configured the full integrations with AWS/the-agent/statsd/postgre/mysql/"
+  },
+  {
+    "topic": "PagerDuty / Opsgenie",
+    "query": "\"PagerDuty\" \"price\"",
+    "url": "https://news.ycombinator.com/item?id=11481749",
+    "date": "2016-04-12",
+    "points": 0,
+    "story_title": "Cloudcraft Pro",
+    "quote": "I've heard similar feedback, and it's entirely possible the pricing is wrong and I may have to adjust, however for a certain type of company I think the value is there. Based on the number of companies signing up for the trial, it's looking good. Something I wrote earlier to explain the thinking beh"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=46193010",
+    "date": "2025-12-08",
+    "points": 0,
+    "story_title": "IBM to acquire Confluent",
+    "quote": "We moved off HashiCorp's Terraform Cloud when they tried to hike the price 100x on us, although that was technically pre-acquisition I think (it was their move to resource-based pricing). In talking with our account manager, they basically said they only really cared about enterprise accounts, and t"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45361875",
+    "date": "2025-09-24",
+    "points": 0,
+    "story_title": "Project OpenTaco: An Open Standard for Terraform Automation",
+    "quote": "Hi HN - one of the founders of Digger here, the company behind Project OpenTaco. Allow me to explain the initiative. Under per-run and resources-under-management pricing models many organizations have adopted workarounds and shortcuts that slow the growth of IaC adoption, and are incredibly frustrat"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=42795444",
+    "date": "2025-01-22",
+    "points": 0,
+    "story_title": "It's Time to Switch to OpenTofu",
+    "quote": "OpenTofu with v1.9 [0] has for_each for providers, something that HashiCorp blocked me on their GitHub, because I kept insisting for them to implement it and they kept giving excuses! One of my points there they didn't like is that instead of improving Terraform and Terraform Cloud so that it can AT"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=39722771",
+    "date": "2024-03-16",
+    "points": 0,
+    "story_title": "Software Company HashiCorp Is Weighing a Potential Sale",
+    "quote": "I think transparent, fixed, and reasonable pricing would have avoided all this. Charging per resource? Paying per json file? Per secret or managed instance? That's silly. Terraform Cloud could be $25 per user per month while remaining profitable but that's just a guess."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=38359154",
+    "date": "2023-11-21",
+    "points": 0,
+    "story_title": "Terraform Cloud Pricing Changes Sticker Shock",
+    "quote": "Same games as with Terraform Cloud - no published Enterprise pricing!"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=38335575",
+    "date": "2023-11-19",
+    "points": 0,
+    "story_title": "Terraform Cloud Pricing Changes Sticker Shock",
+    "quote": "Shameless plug: Co-founder of Terrateam[0] here. We have flat rate pricing with unlimited operations and users. Terraform Cloud pricing is absolutely crazy. [0]: https://terrateam.io"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=38334938",
+    "date": "2023-11-19",
+    "points": 0,
+    "story_title": "Terraform Cloud Pricing Changes Sticker Shock",
+    "quote": "Just as a quick fact check there: Pulumi may have a similar pricing model, but if you're claiming that means HashiCorp copied the Pulumi pricing model, then you must also conclude that Pulumi copied the original HashiCorp pricing model. Resource-based pricing was the original pricing model for what "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=38334649",
+    "date": "2023-11-19",
+    "points": 0,
+    "story_title": "Terraform Cloud Pricing Changes Sticker Shock",
+    "quote": "Can confirm. Had a good experience using Terraform Cloud on personal projects. Tried to bring it to my Big Co team but leadership / accounting couldn't get over the sticker shock from their resource based pricing. Azure DevOps does a good enough job for us."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37092401",
+    "date": "2023-08-11",
+    "points": 0,
+    "story_title": "HashiCorp adopts Business Source License",
+    "quote": "> Pulumi is free, except you pay for the features that aren't free: https://www.pulumi.com/pricing/ . The paid features have nothing to do with the providers; AFAICT that's competing with Hashicorps's backend / state management offerings - namely, Terraform Cloud: https://www.hashicorp.com/products/"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37087076",
+    "date": "2023-08-11",
+    "points": 0,
+    "story_title": "HashiCorp adopts Business Source License",
+    "quote": "HashiCorp’s problem is not competition. I started using Terraform Cloud three years ago for my small department. Prior, I had introduced Terraform Enterprise at a large company. I was initially excited at how much easier it was to get going on TFC than TFE. Of course, that’s often the way of Saas. F"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37086271",
+    "date": "2023-08-11",
+    "points": 0,
+    "story_title": "HashiCorp adopts Business Source License",
+    "quote": "I don't know the details of BSL, but can HashiCorp now require compensation/$$$ from Spacelift, Scalr, Env0, etc? In that case, these products can be forced to offer similar pricing as Terraform Cloud."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37085772",
+    "date": "2023-08-11",
+    "points": 0,
+    "story_title": "HashiCorp adopts Business Source License",
+    "quote": "Feels like this could be a big issue for companies like https://www.scalr.com/ - I wonder if they have a commercial license already. I've been tempted to try and put together a terraform cloud alternative myself - whilst I enjoy using it, the pricing is pretty expensive if you have many state files."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" pricing",
+    "url": "https://news.ycombinator.com/item?id=36239715",
+    "date": "2023-06-08",
+    "points": 0,
+    "story_title": "Hashicorp lays off 8% of staff",
+    "quote": "I think I may have been too subtle with the point about security. Hashicorp’s providers are more trusted because they come from the tool vendor, they are using them in a commercial product and running them on their own hardware as part of terraform cloud. They are all but “implicitly” trusted since "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50916003",
+    "date": "2026-12-16",
+    "points": 0,
+    "story_title": "Tell HN: It's \"IBM's HCP Terraform Breach\", Not \"HashiCorp's\"",
+    "quote": "HashiCorp has had no CEO since Aug 2025, and IBM has run all its operations since Sept 2025. The scuttlebutt is that IBM's CEO personally vetoed public updates during the 50+ hour silence after the Dec 9 suspension. There is no \"HashiCorp\" left to hold accountable. When you write about this, name IB"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50898215",
+    "date": "2026-12-14",
+    "points": 0,
+    "story_title": "HashiCorp HCP Terraform is still down after the weekend",
+    "quote": "yeah, i think of all the warts it has, how do you bootstrap the cluster is the worst one. i like that most flavors have a solution that is easy, so imo it's not a big deal. if you are on prem bootstrapping matters, if you are not, it does not. the people using HCP terraform are using it to automate "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50892596",
+    "date": "2026-12-14",
+    "points": 0,
+    "story_title": "HashiCorp HCP Terraform is still down after the weekend",
+    "quote": "Can't believe nobody recommended https://github.com/terrakube-io/terrakube yet, which is the closest thing to an actual HCP Terraform alternative, including protected access to state files and server-side terraform plan/apply. I'm also familiar with https://github.com/leg100/otf , and https://openta"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50858158",
+    "date": "2026-12-11",
+    "points": 0,
+    "story_title": "HashiCorp hasn't updated about the breach since 44 hours",
+    "quote": "They just updated their forum post ( https://discuss.hashicorp.com/t/hcsec-2026-64-security-updat... ) with the following: > We are providing an update on the December 9, 2026, security bulletin regarding unauthorized access within the HCP Terraform environment. A small subset of customers have been"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50841486",
+    "date": "2026-12-10",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "I've moved two companies to a TACO now and operated a couple more that I inherited. Terraform Cloud/HCP Terraform was always something I wanted to love, but they are in an unfortunate position where they're necessarily less flexible than any competitor because they only want to support their ecosyst"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50834618",
+    "date": "2026-12-10",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "I'm co-founder and CTO of Stategraph Thanks for the shoutout! A little vendor spam here so ignore if you hate that: Our pricing is amazing and transparent. Our HCP Terraform and Spacelift competitor product is $12k/yr, unlimited users, unlimited runs, unlimited everything, self-hosted (which I highl"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"HCP Terraform\"",
+    "url": "https://news.ycombinator.com/item?id=50830719",
+    "date": "2026-12-09",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "Full-on disclosure here (I'm an engineer at Pulumi), but under the circumstances, if anyone needs to move off HCP Terraform and onto something else, Pulumi Cloud recently added TF state backend support, along with a number of other features for TF-based teams. Docs here, and it's available on the fr"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50856914",
+    "date": "2026-12-11",
+    "points": 0,
+    "story_title": "HashiCorp hasn't updated about the breach since 44 hours",
+    "quote": "I definitely don't blame you for making the choices you did at the time. I used to think \"gosh wouldn't it be nice to have terraform cloud? Sadly, too expensive...\". Handling the state file can really feel like handling a loaded gun when you're new to it, just waiting for one wrong twitch to blow up"
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50829266",
+    "date": "2026-12-09",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "IaC already comes with a changelog/audit log. Nobody is immune to security incidents, especially now. Terraform Cloud has been solid, just very expensive after they switched their model to be per resource, which was the dumbest mistake they've ever made! So, they made their service crazy expensive, "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50829217",
+    "date": "2026-12-09",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "Why do you need to switch from one SaaS to another? Terraform Cloud (I refuse to call it HCP Terraform) came out to be cheaper than Spacelift. Both are super expensive, but in 2026 you don't need either, because there are plenty of options: - Terrapod ( https://github.com/mattrobinsonsre/terrapod ) "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50826708",
+    "date": "2026-12-09",
+    "points": 0,
+    "story_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "quote": "Funny that Terraform Cloud was so expensive we could never afford it. And now everyone who could pays the price."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=40321285",
+    "date": "2024-05-10",
+    "points": 0,
+    "story_title": "Did IBM make a $6.4B blunder by buying HashiCorp?",
+    "quote": "Yes, an expensive mistake. What is actually acquiring? Where is the value? Maybe, for Vault, in the enterprise release, but 6.4B for that and the Terraform Cloud. Marketing, training, sales, ... community advocates don't have that value. There are better options, could have acquired Env0 and commit "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=38334665",
+    "date": "2023-11-19",
+    "points": 0,
+    "story_title": "Terraform Cloud Pricing Changes Sticker Shock",
+    "quote": "Hashicorp is one of the extreme examples. Terraform Cloud is an okay product at best, which went from expensive to very expensive. Moreover, they aggressively changed the Terraform license from open-source to BSL. So after the whole community contributed a lot of providers, they want to profit from "
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=37294219",
+    "date": "2023-08-28",
+    "points": 0,
+    "story_title": "OpenTF announces fork of Terraform",
+    "quote": "Never used terraform cloud and probably never will. Its too expensive and doesn’t really provide all that much benefit over using terraform with eg atlantis."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=36235824",
+    "date": "2023-06-08",
+    "points": 0,
+    "story_title": "Hashicorp lays off 8% of staff",
+    "quote": "Hopefully they realize their products are too expensive for the value they provide beyond the open core offering. The recent Terraform Cloud pricing changes are not going in the right direction, please hire folks who understand how to price and capture value for your customers appropriately."
+  },
+  {
+    "topic": "HCP Terraform / Terraform Cloud",
+    "query": "\"Terraform Cloud\" expensive",
+    "url": "https://news.ycombinator.com/item?id=26569243",
+    "date": "2021-03-24",
+    "points": 0,
+    "story_title": "How to price your SaaS product",
+    "quote": "Last time we looked, they charged per seat for Terraform Cloud. Quickly became too expensive."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=44674154",
+    "date": "2025-07-24",
+    "points": 0,
+    "story_title": "How we are trying to disrupt Stripe with open-source",
+    "quote": "For context, we (useautumn.com) are building an open-source layer over Stripe that allows you to implement any pricing model in 3 function calls. We were often asked: \"What if Stripe builds this?\" so this is our answer. The \"what if ${incumbent} builds this\" question is usually asked as a meme. Real"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=42464522",
+    "date": "2024-12-19",
+    "points": 0,
+    "story_title": "Show HN: Entitlements, metering, and teams for Stripe powered by Planship",
+    "quote": "Congrats on the launch! I can definitely understand the pain point; frequent plan/pricing iteration in the early days always leaves a pile of \"grandfathered entitlements\" that get carried around. Two questions. 1) Entitlements seem to permeate systems in few ways (pricing pages & billing systems as "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37613306",
+    "date": "2023-09-22",
+    "points": 0,
+    "story_title": "Principles for building and scaling feature flag systems",
+    "quote": "I more or less know all the answers for LaunchDarkly (except pricing details), and for the internal feature flag service we're deprecating, but I haven't gone through and answered it for all the other offerings. It would be time-consuming, but very useful. Also, undoubtedly contentious. If you want "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=37612756",
+    "date": "2023-09-22",
+    "points": 0,
+    "story_title": "Principles for building and scaling feature flag systems",
+    "quote": "One more update. I spent a little time the other day trying to find all the feature flag products I could. I'm sure I missed a ton. Let me know in the comments! LaunchDarkly Split Apptimize CloudBees ConfigCat DevCycle FeatBit FeatureHub Flagsmith Flipper Flipt GrowthBook Harness Molasses OpenFeatur"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=36298119",
+    "date": "2023-06-12",
+    "points": 0,
+    "story_title": "Launch HN: DevCycle (YC W14) – a feature flag platform built for developers",
+    "quote": "Hey, thanks for the question. The primary differences stem from a difference in focus. We believe that LaunchDarkly is a great first-mover in the space and has done well in their validation of the space. Their focus has traditionally been on the enterprise, which manifests itself in a product focus "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=26613175",
+    "date": "2021-03-28",
+    "points": 0,
+    "story_title": "Show HN: Togglee – Feature flags/toggles OS library and SaaS",
+    "quote": "Apart from pricing, how does Togglee compare against LaunchDarkly?"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=19473857",
+    "date": "2019-03-24",
+    "points": 0,
+    "story_title": "How we manage plans and features in our SaaS app",
+    "quote": "I've previously wondered [1] if there was a market for a pricing SaaS, that does this customer feature tracking separately, like LaunchDarkly, but tied to payment processing, like Stripe. [1]: https://www.indiehackers.com/forum/ask-ih-how-do-you-keep-tr..."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=16539002",
+    "date": "2018-03-07",
+    "points": 0,
+    "story_title": "Launch HN: Airship (YC W18) – Controlled rollouts of new features",
+    "quote": "Yeah, the product looks super cool, congratulations on the launch. Definitely have work cut out for you to compete with launchdarkly, but it feels like the market penetration for such services is currently on the low end either way. Pricing plans allowing for more experimentation definitely give you"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=11485738",
+    "date": "2016-04-13",
+    "points": 0,
+    "story_title": "Show HN: Feature flag management for feature lifecycle control",
+    "quote": "Of course-- we have a dogfood instance of LaunchDarkly. We use LD as our plan permissioning system (the plans you see on our pricing page are managed by LD). We also use it for ops-- we migrated a key piece of our analytics infrastructure over to DynamoDB, for example, and controlled the rollout of "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" pricing",
+    "url": "https://news.ycombinator.com/item?id=10936345",
+    "date": "2016-01-20",
+    "points": 0,
+    "story_title": "Feature Toggles",
+    "quote": "I really like the idea of feature toggles but i'm scared of quickly having a lot of technical debt because of them. I was looking at using something like https://launchdarkly.com but the pricing is very expensive even at fairly small scale."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=42902745",
+    "date": "2025-02-01",
+    "points": 0,
+    "story_title": "It's OK to hardcode feature flags",
+    "quote": "I have found feature flagged rollouts to be one of the biggest advances in fairly recent software development. Probably too much to say about it in a comment, but they massively de-risk launches in a number of important ways, both in being able to quickly turn a feature off if it has unintended cons"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=41100742",
+    "date": "2024-07-29",
+    "points": 0,
+    "story_title": "Ask HN: What feature flags platform do you use?",
+    "quote": "I just finished evaluating a bunch of feature flag platforms for my employer this past week. Self-hosting and having a .Net SDK was important to us. Below are the results. Best options: ----------------- Flagsmith: has UI and can be self-hosted for free (BSD-3 license). GO Feature Flag: Completely f"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=39328110",
+    "date": "2024-02-10",
+    "points": 0,
+    "story_title": "Ask HN: Do you use a feature flag system? What does it look like?",
+    "quote": "If you’re interested in a good flag system that’s not LaunchDarkly or Split (which have gotten really expensive) Statsig has a really good offering. Their original thing was analytical feature flags for testing the impact of rollouts, but they basically offer the full suite that the others do."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=36153871",
+    "date": "2023-06-01",
+    "points": 0,
+    "story_title": "Show HN: LaunchDarkly Remover",
+    "quote": "Launchdarkly became extremely expensive for no good reason, but the code proliferated through our codebase and it became hard to remove. When GPT4 came out, we decided to get out of it once and for all, and built this tool to help us. Putting it here for free in case anyone else wants to go down thi"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=33466187",
+    "date": "2022-11-04",
+    "points": 0,
+    "story_title": "Ask HN: How to you track if newly released features have expected engagement?",
+    "quote": "I'm not familiar with Segment, but you can't go wrong with launchdarkly[0] even though they get a bit expensive recently. [0] https://launchdarkly.com/"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=31748961",
+    "date": "2022-06-15",
+    "points": 0,
+    "story_title": "Grafana releases OnCall open source project",
+    "quote": "Time and time again. \"Business should focus on its core competency\" * Outsource in-house infra to cloud. This begets lock-in as every engineer is doing heaven knows what with Lambda. Still need that huge infra team to manage AWS. * Outsource in-house metrics and visibility to SignalFx, Splunk, DataD"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=24366707",
+    "date": "2020-09-03",
+    "points": 0,
+    "story_title": "Optimizely to be acquired by Episerver",
+    "quote": "Completely unsurprised. Experimentation-done-right is too expensive and too ambiguous to sell as a product. Every product experiment requires a complex set up, a lengthy running period across a huge base of users, and then heavy analysis in order to achieve statistical confidence over a specific fea"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=24365976",
+    "date": "2020-09-03",
+    "points": 0,
+    "story_title": "Optimizely to be acquired by Episerver",
+    "quote": "This sounds like a bad exit. From what I can tell the original Optimizely space has been slowly becoming a more discrete area of progressive delivery, rather than an industry on its own. Many players have jumped into this space with their own A/B testing and Feature Flags solutions as part of their "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "query": "\"LaunchDarkly\" expensive",
+    "url": "https://news.ycombinator.com/item?id=13231518",
+    "date": "2016-12-21",
+    "points": 0,
+    "story_title": "LaunchDarkly gets $8.7M to put the right features in front of right users",
+    "quote": "We've used LaunchDarkly (LD) for about a year now. We previously used our own Feature Flag library built by our CTO: https://www.npmjs.com/package/dipswitch . LD provided a lot more, and continues to release new features that would've been much more expensive for us to build vs. buy here. We’ve been"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=49536414",
+    "date": "2026-09-02",
+    "points": 0,
+    "story_title": "Ask HN: Who wants to be hired? (September 2026)",
+    "quote": "Location: The Netherlands (UTC+1) Remote: Yes (I've been working fully remote for 10 years) Willing to relocate: Not yet, but Scandinavia, Austria or Switzerland in a year or so is on the table Technologies: Python, TypeScript, JavaScript, Swift, Objective-C Résumé/CV: https://www.loopwerk.io/about/"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=47716834",
+    "date": "2026-04-10",
+    "points": 0,
+    "story_title": "Claude Managed Agents Explained, with a Live Build",
+    "quote": "I spent today testing Anthropic's new Managed Agents release. The article covers what managed agents are (and how they differ from Claude Code/Cowork), the four building blocks (agent, environment, session, events), pricing, what Notion/Rakuten/Asana/Sentry/Vibecode have built with them, and a walkt"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=47373329",
+    "date": "2026-03-14",
+    "points": 0,
+    "story_title": "Optimizing Content for Agents",
+    "quote": "The \"if you're an agent then do this\" is interesting because of security too. Here's it's benign but if a human goes to sentry.io and sees a nice landing page and then is too lazy to read the pricing so pastes it into claude code and says \"please summarize this\" and then claude sees something comple"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=46853237",
+    "date": "2026-02-02",
+    "points": 0,
+    "story_title": "[dead]",
+    "quote": "StealthCoder.ai is an autonomous code governance engine that: UNDERSTANDS YOUR ENTIRE CODEBASE • Knowledge graph of symbols, functions, and call edges • Dependency graphs track how changes ripple across files • Cross-file reasoning - not isolated file-by-file analysis • Interactive Repo Nexus visual"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45866237",
+    "date": "2025-11-09",
+    "points": 0,
+    "story_title": "Show HN: I built a self-hosted error tracker in Rails",
+    "quote": "Interesting pricing model, and it seems the pain of Sentry is getting real those days. Many folks need something simpler, that just works. Totally support the idea. The alternative starting with a G has been mentioned a few times already, so I'll also mention that's been operating in the space and t"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45864555",
+    "date": "2025-11-09",
+    "points": 0,
+    "story_title": "Show HN: I built a self-hosted error tracker in Rails",
+    "quote": "Thanks! I’m not really competing with Sentry itself. I’m competing with self-hosted Sentry, which is notoriously hard to install and maintain (and has steeper hardware requirements). I'd say my customers prefer my product because: - They want self-hosting without the maintenance burden. - They work "
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45864513",
+    "date": "2025-11-09",
+    "points": 0,
+    "story_title": "Show HN: I built a self-hosted error tracker in Rails",
+    "quote": "I think this is a great idea with the wrong pricing model. Look at all the one off payment products that involve code, they're all dead. Just charge a lower but recurring price so I can be sure that you make enough money that you keep working on it. $20/month flat price to keep the license working a"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45421371",
+    "date": "2025-09-30",
+    "points": 0,
+    "story_title": "Ask HN: What are you working on? (September 2025)",
+    "quote": "I am working on FastFileLink ( https://fastfilelink.com/ ), yet another file-sharing CLI/app that uses WebRTC for P2P transfer but exposes HTTPS links, making it compatible with browsers and tools like curl/wget. It's ~90% production-ready. We use it internally to move files between containers and h"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=45125004",
+    "date": "2025-09-04",
+    "points": 0,
+    "story_title": "Ask HN: Freelancer? Seeking freelancer? (September 2025)",
+    "quote": "SEEKING WORK | REMOTE | Worldwide (EU-based) | Senior iOS Developer Stack: iOS, Swift, SwiftUI, UIKit, Objective-C, SwiftData, CoreData, Swift Concurrency, Swift Testing, XCTest, CloudKit, StoreKit, CI/CD (Fastlane, Bitrise), product analytics (Segment, Amplitude, Braze), error tracking (Sentry, Cra"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=44765207",
+    "date": "2025-08-02",
+    "points": 0,
+    "story_title": "Ask HN: Freelancer? Seeking freelancer? (August 2025)",
+    "quote": "SEEKING WORK | REMOTE | Worldwide (EU-based) | Senior iOS Developer Stack: iOS, Swift, SwiftUI, UIKit, Objective-C, SwiftData, CoreData, Swift Concurrency, Swift Testing, XCTest, CloudKit, StoreKit, CI/CD (Fastlane, Bitrise), product analytics (Segment, Amplitude, Braze), error tracking (Sentry, Cra"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=44166832",
+    "date": "2025-06-03",
+    "points": 0,
+    "story_title": "Ask HN: Freelancer? Seeking freelancer? (June 2025)",
+    "quote": "SEEKING WORK | REMOTE | EU-based (CET, EST friendly) | Lead/Senior iOS Developer Stack: iOS, Swift, SwiftUI, UIKit, Objective-C, SwiftData, CoreData, Swift Concurrency, Swift Testing, XCTest, CloudKit, StoreKit, CI/CD (Fastlane, Bitrise), product analytics (Segment, Amplitude, Braze), error tracking"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" pricing",
+    "url": "https://news.ycombinator.com/item?id=43867221",
+    "date": "2025-05-02",
+    "points": 0,
+    "story_title": "Ask HN: Freelancer? Seeking freelancer? (May 2025)",
+    "quote": "SEEKING WORK | REMOTE | EU-based | iOS Developer Stack: iOS, Swift, SwiftUI, UIKit, Objective-C, SwiftData, CoreData, Swift Concurrency, Swift Testing, XCTest, CloudKit, StoreKit, CI/CD (Fastlane, Bitrise), product analytics (Segment, Amplitude, Braze), error tracking (Sentry, Crashlytics), Git, ser"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=49339102",
+    "date": "2026-08-17",
+    "points": 0,
+    "story_title": "Stripe will reportedly acquire OpenRouter for $7B+",
+    "quote": "Here you go > Sentry processes 594 trillion events a year across 200,000 organizations.[1] That translates to an average of 18.8M events/sec , peak is likely 3-5x of that rather than evenly distributed 365dx24h. Even in 2019/2020 they were doing 500B events a year[2]. There are few single applicatio"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=48743575",
+    "date": "2026-07-01",
+    "points": 0,
+    "story_title": "Claude Code is steganographically marking requests",
+    "quote": "I think the comments in this thread are a little unhinged, and it's making me concerned about the sincerity and knowledge of the average commenter here. The fact is the post shows no evidence of anything malicious being hidden, only that stuff is being hidden. There are a few obvious explanations in"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=43047674",
+    "date": "2025-02-14",
+    "points": 0,
+    "story_title": "On Bloat",
+    "quote": "This type of arguments come up often here on HN, and I would guess many developers including myself will agree that things are bloated and bloated is not good. But the solution to this problem has to be in small actionable steps, not built on assuming (or shaming) everyone to put nice principles abo"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=41949634",
+    "date": "2024-10-25",
+    "points": 0,
+    "story_title": "Tesla's Cybertruck is outselling almost every other EV in the US",
+    "quote": "My girlfriend owns one so to share our experience, the cybertruck is an unreliable POS. She's had it three, four months now & we have had it in the shop for suspension repair, an ECU computer which fried itself at a charging station (2k), a coolant leak part replacement from the cyberbeast rear engi"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=39355647",
+    "date": "2024-02-13",
+    "points": 0,
+    "story_title": "Twenty years of my work with Arm architecture",
+    "quote": "At least for us, we made the switch in preparation for the release of the M1 Mac machines. It took about a year for things to simplify - originally we had to use qemu for dependencies and had to hack and compile a few other bits along the way. We have more gnarly deps than your average web app thoug"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=38011550",
+    "date": "2023-10-25",
+    "points": 0,
+    "story_title": "Tarsnap has given 2^18 dollars to open source",
+    "quote": "Even donating an (averaged out) hour of December profits would yield $13.44 million, based on your 10 billion number. 10^10 / 31 / 24 / 10^6 To beat Sentry's 500k, they'd need to spend about 2 minutes and 20 seconds worth of December profit."
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=36448434",
+    "date": "2023-06-23",
+    "points": 0,
+    "story_title": "The Pentagon’s $52k trash can",
+    "quote": "I think this idea is disproven in the first couple paragraphs by simply comparing markup over previous payments: > Until 2010, Boeing charged an average of $300 for a trash container used in the E-3 Sentry, a surveillance and radar plane based on the 707 civilian airliner. When the 707 fell out of u"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=36446432",
+    "date": "2023-06-23",
+    "points": 0,
+    "story_title": "The Pentagon’s $52k trash can",
+    "quote": ">Until 2010, Boeing charged an average of $300 for a trash container used in the E-3 Sentry, a surveillance and radar plane based on the 707 civilian airliner. When the 707 fell out of use in the United States, the trash can was no longer a “commercial” item, meaning that Boeing was not obligated to"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=36446186",
+    "date": "2023-06-23",
+    "points": 0,
+    "story_title": "The Pentagon’s $52k trash can",
+    "quote": "An alternate explanation would be that their accountants used the average cost method, and the trash can got averaged with a bunch of actual E-3 Sentry planes, or expensive component systems, or something."
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" overage",
+    "url": "https://news.ycombinator.com/item?id=35522018",
+    "date": "2023-04-11",
+    "points": 0,
+    "story_title": "Supabase Logs: open-source logging server",
+    "quote": "Hi I’m one of the logflare devs and I work on observability at Supabase. Great question. To directly address some of the tools you mentioned: - Logstash is the transport and transformation portion (along with Filbert) in the elastic stack, and it performs the same functions as vector. It is out of s"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50735960",
+    "date": "2026-12-02",
+    "points": 0,
+    "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+    "quote": "Location: Potsdam area, Germany (Berlin is in reach) Remote: Yes. Berlin hybrid also fine Willing to relocate: No Technologies: Go, TypeScript, Rust, C, Swift, Objective-C, Python; Claude Code (hooks, subagents, worktrees), MCP, sandboxing (gVisor, VMs, Landlock, seccomp); crash reporting, profilers"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=50434077",
+    "date": "2026-11-09",
+    "points": 0,
+    "story_title": "Product analytics events, nearly too cheap to meter",
+    "quote": "Hey all, a little while ago I set up Openpanel in some of my projects but very quickly hit the limits and was starting to have to pay $50 to keep the events flowing in. I thought this was crazy, as I really wasnt sending that many events. I was thinking, surely it can't be that expensive to store ev"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=49813875",
+    "date": "2026-09-23",
+    "points": 0,
+    "story_title": "Porsche puts wireless EV charging into production",
+    "quote": "This sounds like a great improvement actually, but Porsche should maybe first work on their own Porsche chargers at the Porsche dealerships to be working, make sure that their card / mobile app work with all chargers from all charger companies (I don't care if some contracts they have are more expen"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=49763222",
+    "date": "2026-09-19",
+    "points": 0,
+    "story_title": "Vibe coding did not kill making money out of engineering, open source and SaaS",
+    "quote": "I've built an i18n system that I started coding last year. Engineering it was cool : it's an i18n systems with no keys (because I hate looking at my codebase with keys everywhere) and designed in a way that, by design, there can not be any hole in translation. Of course I use it for all my projects,"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=49752024",
+    "date": "2026-09-18",
+    "points": 0,
+    "story_title": "Pentagon weighs pulling nearly a third of U.S. forces from Europe",
+    "quote": "Yeah, recent events have clarified how much Israel and Saudi (and Bahrain, Jordan etc) are real defense priorities for the US. Expended a lot of Patriot interceptors and lost several aircraft on the ground including an incredibly expensive E-3 Sentry."
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=49252348",
+    "date": "2026-08-11",
+    "points": 0,
+    "story_title": "Confessions of a Long-Distance Sailor",
+    "quote": "A few years ago I was part of a national-level rescue chain, the chain that starts with a phonecall and snakes it way up through different first responders. The group I worked with were at pretty much the far end of the chain. I am all for people doing great things, but for every great-thing-doing l"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=48313451",
+    "date": "2026-05-28",
+    "points": 0,
+    "story_title": "PostHog training on end-users; Indie Alternatives?",
+    "quote": "If you want you can self-host open replay. Open replay is really really advanced and is prob the most advanced session replay too for all platforms there is. If you want something hosted, look into either one of these: > Sentry: David Cramer promised on X today to not pull off something like this wi"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=48130592",
+    "date": "2026-05-14",
+    "points": 0,
+    "story_title": "Traceway: MIT-licensed observability stack you can self-host in ~90s",
+    "quote": "Hi, creator of Traceway here. Sorry for the late response, I didn't know this got posted and then my account was rate limiting on comments. A lot of tools in this space, most pretty good. The goals when I started Traceway were: - simple to host and reason about - cheap to host - comes pre configured"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=47911135",
+    "date": "2026-04-26",
+    "points": 0,
+    "story_title": "Show HN: Knock-Knock v2 – Visualizing bot attacks in multi-protocol Technicolor",
+    "quote": "OP here. Check out the new https://knock-knock.net . v1 got 40,000+ visits from HN alone, hoping you'll find v2 worth checking out too. Watch bots trying to break into my honeypots, gain access to my files, place expensive VOIP calls, attack my HTTP server, and relay SPAM email. The new knock-knock."
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=47820231",
+    "date": "2026-04-18",
+    "points": 0,
+    "story_title": "Observability Stack – AI First?",
+    "quote": "Are you asking about other 3rd party solutions, or thinking of DIY? AFAIK, Datadog is still the best/most expensive. Any provider offering AI analysis is just going to add to your cost. > I love putting time into this stuff > like the reason for using Heroku - I have a lot of other stuff I need to f"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=47621873",
+    "date": "2026-04-03",
+    "points": 0,
+    "story_title": "U.S. is burning through Tomahawk cruise missile stockpile",
+    "quote": "This is indeed to save on more expensive missiles. A very cheap missile, the APKWS, is augmented with a cheap laser guidance kit to make the APKWS II, a cheap short range air-to-air missile. APKWS II isn't useful for counter-manoeuvring targets like fighter jets, but it is perfect for one way drones"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=47056593",
+    "date": "2026-02-18",
+    "points": 0,
+    "story_title": "Launch HN: Sonarly (YC W26) – AI agent to triage and fix your production alerts",
+    "quote": "interesting. yeah the only reason it’s on cron is because the sentry-github integration didnt work for this (can’t remember why), and i didnt want to maintain another webhook. the timing is not a huge issue though because the type of bugs being caught at this stage are rarely so critical they need t"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=46897575",
+    "date": "2026-02-05",
+    "points": 0,
+    "story_title": "When internal hostnames are leaked to the clown",
+    "quote": "Because sentry.io is a commercial application monitoring tool which has zero incentive to any kind of application monitoring on non-paying customers. That's just costs without benefits. You now have to argue that a random third party is using and therefore paying sentry.io to do monitoring of random"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44251033",
+    "date": "2025-06-11",
+    "points": 0,
+    "story_title": "Compiler Explorer Cost Transparency",
+    "quote": "I want to start with - this is incredibly lean, and is super impressive to see such an extensive breakdown. I think that even the most savvy and frugal people would struggle to make large savings here. A few thoughts/ideas still - have you asked Sentry [0] or Grafana (no link) for support? They migh"
+  },
+  {
+    "topic": "Sentry",
+    "query": "\"Sentry\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44193385",
+    "date": "2025-06-05",
+    "points": 0,
+    "story_title": "I think I'm done thinking about GenAI for now",
+    "quote": "I left this comment originally on lobsters: While I understand the fear, I don’t really share it. And if I where to go to the root of it, I think I really most take issue with this: > My experiences of genAI are all extremely bad, but that is barely even anecdata. Their experiences are neutral-to-po"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" pricing",
+    "url": "https://news.ycombinator.com/item?id=46788721",
+    "date": "2026-01-27",
+    "points": 0,
+    "story_title": "[dead]",
+    "quote": "Hey HN! I'm excited to share CodePhreak v4.0 – an open-source autonomous pentesting platform that uses multi-agent AI to find security vulnerabilities in your infrastructure. *The Problem:* Two years ago, I was paying $8K-15K per pentest for my SaaS company. At quarterly testing (required for SOC2),"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" pricing",
+    "url": "https://news.ycombinator.com/item?id=34287996",
+    "date": "2023-01-07",
+    "points": 0,
+    "story_title": "Ask HN: Main things to consider when building an app for business/enterprise?",
+    "quote": "I started a side project turned bootstrapped B2B SaaS that was eventually acquired, so I can share a bit of what I learned. Some day I’ll write up a longer list of lessons. Security - complexity will absolutely kill you. I know it’s fun to experiment with Kubernetes and multi-region infrastructure d"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" pricing",
+    "url": "https://news.ycombinator.com/item?id=33691071",
+    "date": "2022-11-21",
+    "points": 0,
+    "story_title": "Kite is saying farewell and open-sourcing its code",
+    "quote": "Which category? Ones I excluded for bring \"not worth it\" are Lens ($20/user/mo), Snyk ($139/user/month) and Postman ($36/user/month) - contrast those with Gitlabs pricing to understand the value trade-off."
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" pricing",
+    "url": "https://news.ycombinator.com/item?id=30522273",
+    "date": "2022-03-02",
+    "points": 0,
+    "story_title": "Show HN: Socket – Secure your JavaScript supply chain",
+    "quote": "Congrats on the launch. There is both a large need for improvements in npm supply chain security and a market willing to pay for them. Concerns: 1) npm Open-Source Terms condition four[1] states. You may access and use data about the security of Packages, such as vulnerability reports, audit status "
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" pricing",
+    "url": "https://news.ycombinator.com/item?id=15715412",
+    "date": "2017-11-16",
+    "points": 0,
+    "story_title": "Security alerts on GitHub",
+    "quote": "Clicked through the link to the security apps on the Github Marketplace and had a look at Snyk.io's pricing: 119$ through Github, 99$ if you get it straight from Snyk.io. And looking deeper into Github Marketplace pricing, I can see that Github takes a 25% cut ( https://developer.github.com/apps/add"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" expensive",
+    "url": "https://news.ycombinator.com/item?id=45311309",
+    "date": "2025-09-20",
+    "points": 0,
+    "story_title": "Less is safer: Reducing the risk of supply chain attacks",
+    "quote": "Exactly. If you can avoid having to do _any_ patches except those that have a security purpose you've already reduced your risk to supply chain attacks considerably. This isn't trivial to organise though since semver by it's self doesn't denote when a patch is security related or not. Of course, you"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" expensive",
+    "url": "https://news.ycombinator.com/item?id=29692931",
+    "date": "2021-12-26",
+    "points": 0,
+    "story_title": "Useful Old Technologies: ASN.1 (2013)",
+    "quote": "> In essence, ecosystem failure due to a non-existent overlap of the telecom industry (full of commercial and expensive solutions) and the Internet community (working in a standards committee that tracks pre-existing permissionless innovation distributing the standards at no cost, strongly affiliate"
+  },
+  {
+    "topic": "Snyk",
+    "query": "\"Snyk\" expensive",
+    "url": "https://news.ycombinator.com/item?id=27631492",
+    "date": "2021-06-25",
+    "points": 0,
+    "story_title": "AWS BugBust",
+    "quote": "Half-OT: What do you use for JavaScript/TypeScript? (CodeGuru only works for Java and Python) I looked into Snyk Code, but it's mad expensive."
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=49111625",
+    "date": "2026-07-30",
+    "points": 0,
+    "story_title": "Git worktrees are not an isolation boundary for coding agents",
+    "quote": "Git worktrees are a great isolation boundary for _changes_ (especially making changes in parallel on a single machine), but not behavior. If you are trying to actually run autonomous agents securely you need something that lives outside the harness that actually blocks actions in a way that can't be"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=48732102",
+    "date": "2026-06-30",
+    "points": 0,
+    "story_title": "Rocketlab acquires Iridium",
+    "quote": "Well they've circumvented the need for dedicated hardware to achieve NTN on unmodified UE, ahead of any such implementation in the 3GPP specs. The incumbents all rely on dedicated proprietary platforms - not an off-the-shelf Android SoC smartphone which represents the target-device in the developing"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=47152141",
+    "date": "2026-02-25",
+    "points": 0,
+    "story_title": "1Password pricing increasing up to 33% in March",
+    "quote": "If the main use case is shared team secrets (API keys, tokens, .env equivalents), there are team-secrets-specific tools worth considering as alternatives: - KeyEnv (keyenv.dev) — CLI-first secrets manager, syncs across team via CLI. Works like .env but centralized and access-controlled. No per-seat "
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=47149772",
+    "date": "2026-02-25",
+    "points": 0,
+    "story_title": "Show HN: KeyEnv – manage team secrets without scattered .env files",
+    "quote": "Fair question. A few differentiators: On open source: tools like Vault, Doppler, or Infisical are excellent but require setup, maintenance, and infra (or their hosted tier). KeyEnv's value prop is zero infra — install the CLI, run `keyenv run -- your-command`, done. For small teams that don't want t"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=47138951",
+    "date": "2026-02-24",
+    "points": 0,
+    "story_title": "Show HN: enveil – hide your .env secrets from prAIng eyes",
+    "quote": "This is a great breakdown. Particularly the point about Docker ARG/ENV baking secrets into images — that catches so many teams. On the \"read from secret managers directly\" option — that's the ideal but the friction is what kills adoption. Most small teams look at Vault's setup guide and go back to ."
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" secrets",
+    "url": "https://news.ycombinator.com/item?id=47005411",
+    "date": "2026-02-13",
+    "points": 0,
+    "story_title": "Ask HN: Any real OpenClaw (Clawd Bot/Molt Bot) users? What's your experience?",
+    "quote": "Not a user of any of those in the root parent comment. My formerly OpenClaw agents have been \"eating their own cooking\" and have all migrated to SEKSBot, which is a secure OpenClaw fork we've been working on. SEKS = Secure Environment for Key Services My SEKSBot agents can script and develop without"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" Infisical",
+    "url": "https://news.ycombinator.com/item?id=47336995",
+    "date": "2026-03-11",
+    "points": 0,
+    "story_title": "Ask HN: What Are You Working On? (March 2026)",
+    "quote": "Working on https://dataraven.io/ – a low-cost, cloud-agnostic data movement platform focused on object storage. In the past month I've added API keys, audit logs, and rclone.conf import for rapid onboarding. RClone is doing the heavy lifting of reliable & fast cloud to cloud transfer. I'm wrapping i"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" Infisical",
+    "url": "https://news.ycombinator.com/item?id=46941251",
+    "date": "2026-02-09",
+    "points": 0,
+    "story_title": "Ask HN: What are you working on? (February 2026)",
+    "quote": "Working on https://dataraven.io/ – a low-cost, cloud-native data movement platform focused on object storage. RClone is doing the heavy lifting (amazing project). I'm wrapping it with the operational features clients have asked me for over the years: - Team workspaces with role-based access control "
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" Infisical",
+    "url": "https://news.ycombinator.com/item?id=46897272",
+    "date": "2026-02-05",
+    "points": 0,
+    "story_title": "Ask HN: What are you working on? (February 2026)",
+    "quote": "Working on https://dataraven.io/ - a low-cost cloud native data movement platform, focusing on object storage initially RClone is doing the heavy lifting (amazing project). I'm adding some bells and whistles clients have asked me for over the years - Team workspaces with role-based access control - "
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" Infisical",
+    "url": "https://news.ycombinator.com/item?id=36099288",
+    "date": "2023-05-27",
+    "points": 0,
+    "story_title": "How to mitigate risk from secrets leaks",
+    "quote": "We migrated a few month ago from doppler to infisical as the latter supports end-to-end encryption and happy so far!"
+  },
+  {
+    "topic": "Doppler",
+    "query": "\"Doppler\" Infisical",
+    "url": "https://news.ycombinator.com/item?id=34956397",
+    "date": "2023-02-27",
+    "points": 0,
+    "story_title": "Launch HN: Infisical (YC W23) – Open-source secrets manager for developers",
+    "quote": "2 main points: - Infisical is by default end-to-end encrypted which means that we are not able to read you secrets (unless you give us explicit permissions for integrations that require it). This is not the case for many other products in the market, like Doppler. - \"Open source\" is actually a big d"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=49398275",
+    "date": "2026-08-22",
+    "points": 0,
+    "story_title": "\"That's not SOC 2 compliant\"",
+    "quote": "Regarding the SOC2 compliance I have a free evidence collector for you guys. The project is open source https://github.com/nurlanyerasyl-jpg/fission-accountant You can also directly download it here at fissionworx.com If you want to pay a tribute you may purchase a pro license in the near future, Pr"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=49172683",
+    "date": "2026-08-04",
+    "points": 0,
+    "story_title": "Show HN: Ex-Deloitte auditor open-sourced the whole SOC 2 method for your AI",
+    "quote": "It's great to see SOC2 going in this direction. I've had to set up all kinds of compliance automation over the past decade (mainly Drata, Vanta, Oneleet), but at the end of the day it's a huge pain grabbing screenshots for what feels like a very performative process. I asked a SOC2 auditor a while b"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=48604412",
+    "date": "2026-06-19",
+    "points": 0,
+    "story_title": "Need guidance on Go-To-Market strategy",
+    "quote": "It's blocked in Australia as far as I can tell so I'm only going off your post. This feels like something that Vanta, Drata, or Iru may just patch into their existing platforms that already have mass market adoption. Maybe if you get some traction a company like that would be willing to buy it, but "
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=48153448",
+    "date": "2026-05-15",
+    "points": 0,
+    "story_title": "Ask HN: How to be SOC2 Type 2 compliant as a solo-entreprenuer?",
+    "quote": "I have an extended take on things like Drata and Vanta elsewhere in the thread. I think they're great if you know what you're doing, but dangerous if you don't: the expenses they incur are insidious, because they're not the sticker price of the software or the audit, but rather the unnecessary engin"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=48153191",
+    "date": "2026-05-15",
+    "points": 0,
+    "story_title": "Ask HN: How to be SOC2 Type 2 compliant as a solo-entreprenuer?",
+    "quote": "Even though I agree SOC2 in practice is of dubious security value, I do think you can lose out on sales if you don't have it. I recently had to choose among a bevy of headless CRM options for a client, and they were adamant that whatever platform we used _had_ to be SOC2 compliant. This narrowed the"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=47482302",
+    "date": "2026-03-22",
+    "points": 0,
+    "story_title": "We indexed the Delve audit leak: 533 reports, 455 companies, 99.8% identical",
+    "quote": "I'd find this more compelling if you looked at a few thousand Vanta or Drata reports grouped by auditor. You're going to find the same commonalities with only trivial language differences. SOC2 reports are private between you and the auditor (that way if you \"fail\" you can just find another auditor "
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=47482097",
+    "date": "2026-03-22",
+    "points": 0,
+    "story_title": "We indexed the Delve audit leak: 533 reports, 455 companies, 99.8% identical",
+    "quote": "That's a difficult question to answer. It shouldn't be, but it is. The reality is, SOC2 is a sales-enablement tool. You should: * Run a SOC2/compliance program that is entirely disjoint from your security practice. * Defer SOC2 until the work required to sell into customers demanding it (phone calls"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=46738282",
+    "date": "2026-01-23",
+    "points": 0,
+    "story_title": "European Alternatives",
+    "quote": "Speaking of missing categories — there's no \"Compliance Tools\" or \"GRC\" category yet. I'm building humadroid.io (SOC 2 / ISO 27001 compliance platform, based in Poland) and as far as I can tell, there aren't many European alternatives in this space. Most of the established players (Vanta, Drata, Sec"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=46310901",
+    "date": "2025-12-18",
+    "points": 0,
+    "story_title": "Ask HN: Those making $500/month on side projects in 2025 – Show and tell",
+    "quote": "Honestly, great questions - this is either good exercise for me or actionable feedback. Both valuable. Right now I recommend auditors but don't have formal partnerships. Vanta/Drata's auditor relationships are... let's say on the edge of conflicted? I don't want to go that route. And at $250/month I"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=46310803",
+    "date": "2025-12-18",
+    "points": 0,
+    "story_title": "Ask HN: Those making $500/month on side projects in 2025 – Show and tell",
+    "quote": "Gotcha. And then how does that translate into the audit process? Because Vanta/Drata have auditors they work with regularly, there's a bit of an incentive on both sides to use these templates because then it speeds up that part tremendously. I can't imagine the auditors being happy about really divi"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=46310494",
+    "date": "2025-12-18",
+    "points": 0,
+    "story_title": "Ask HN: Those making $500/month on side projects in 2025 – Show and tell",
+    "quote": "The big difference is context-awareness. Vanta/Drata give you templates and checklists. Humadroid starts by understanding your company - what you actually do, how you operate, your tech stack. From there, the AI generates policies that are yours, not generic docs with [COMPANY NAME] placeholders. Sa"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Drata\" Vanta",
+    "url": "https://news.ycombinator.com/item?id=46310265",
+    "date": "2025-12-18",
+    "points": 0,
+    "story_title": "Ask HN: Those making $500/month on side projects in 2025 – Show and tell",
+    "quote": "What's the USP over something like Vanta/Drata (aside the cost being much lower currently)?"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" renewal",
+    "url": "https://news.ycombinator.com/item?id=41968040",
+    "date": "2024-10-28",
+    "points": 0,
+    "story_title": "Ask HN: What Are You Working On? (October 2024)",
+    "quote": "I am working on the Vanta for sustainability and climate disclosures. Climate and sustainability disclosures are starting to come online in many sectors and parts of the world. We offer compliance-as-a-service so that startups and covered entities can fulfill their compliance requirements in a mostl"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" renewal",
+    "url": "https://news.ycombinator.com/item?id=32025724",
+    "date": "2022-07-08",
+    "points": 0,
+    "story_title": "SOC2: The screenshots will continue until security improves",
+    "quote": "Thanks for the detailed response. I definitely don't take it angrily. One additional point of context is I managed a Series B SAAS companies first SOC 2 (and its renewal) in the recent past, so I definitely understand what you're saying, and I think it lines up with the point I was trying to make. M"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" renewal",
+    "url": "https://news.ycombinator.com/item?id=24123463",
+    "date": "2020-08-11",
+    "points": 0,
+    "story_title": "Mozilla lays off 250 employees while it refocuses on commercial products",
+    "quote": "Haha, this is what it looks like to cater to the privacy/security crowd. They have a picture of ideological purity. They don't actually use your product. Essentially if these were customers you'd want to fire them. People in this business always discover this stuff and then they're always like \"Why "
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" expensive",
+    "url": "https://news.ycombinator.com/item?id=44362665",
+    "date": "2025-06-24",
+    "points": 0,
+    "story_title": "Excalidraw+ Is Now SoC 2 Certified",
+    "quote": "Former Head of Security GRC at Meta FinTech, and ex-CISO at Motorola. Now, Technical Founder at a compliance remediation engineering startup. Some minor nits. One can't be SOC 2 \"certified\". You can only receive an attestation that the controls are designed (for the Type 1) and operating effectively"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" expensive",
+    "url": "https://news.ycombinator.com/item?id=41616492",
+    "date": "2024-09-22",
+    "points": 0,
+    "story_title": "Does SoC 2 worth it?",
+    "quote": "Eventually it becomes a requirement for closing deals with companies who have compliance requirements with their own customers. But it’s expensive and time consuming, so only worth it if it’s actually blocking large contracts. You can use something like Vanta when you’re ready."
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" expensive",
+    "url": "https://news.ycombinator.com/item?id=35811360",
+    "date": "2023-05-04",
+    "points": 0,
+    "story_title": "Ask HN: Should my one person company get a ISO 27001?",
+    "quote": "Not Vanta, I researched it though. I examined SecureFrame and Drata, settled on Drata as it's more polished UI which matters to my management - expensive though, around 17k. Honestly you might be better off reviewing the COSO principles in the SOC2 standard itself and think how you can implement- it"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" expensive",
+    "url": "https://news.ycombinator.com/item?id=25812013",
+    "date": "2021-01-17",
+    "points": 0,
+    "story_title": "The SOC2 Starting Seven (2020)",
+    "quote": "We found Vanta very helpful for identifying and managing all of the to-do's (gap analysis). Our initial discussion with an auditor was very paperwork-focused, and Vanta helped us see the gap analysis as technical/process focused (with the paperwork following, describing what we were now actually doi"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "query": "\"Vanta\" expensive",
+    "url": "https://news.ycombinator.com/item?id=25538927",
+    "date": "2020-12-25",
+    "points": 0,
+    "story_title": "Dasung just released a 25 inch eInk monitor",
+    "quote": "I agree with you. I have an old Seiko watch with something paper like behind the display. At some viewing angles, it looks great. Frankly, I could use either tech for similar reasons. E-ink would be superior for overall viewing and eye strain, however both have merit. The LCD would likely be faster,"
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=47273373",
+    "date": "2026-03-06",
+    "points": 0,
+    "story_title": "Ask HN: Why is integrating external partners to Jira so hard?",
+    "quote": "The SCIM provisioning piece is usually where it falls apart first. Even when both sides have Atlassian Access, the external org's IdP doesn't cleanly federate, so you end up with manually provisioned guest accounts that nobody deactivates when the contractor rolls off. Infosec says no to that, and t"
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=33047996",
+    "date": "2022-10-01",
+    "points": 0,
+    "story_title": "Does Company ‘X’ have an Azure Active Directory Tenant?",
+    "quote": "Jira’s cheapest license is $7.5, Atlassian Access as its most expensive is $4 a month. It will never double your Jira bill."
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=33047235",
+    "date": "2022-10-01",
+    "points": 0,
+    "story_title": "Does Company ‘X’ have an Azure Active Directory Tenant?",
+    "quote": "Jira, and the whole of Atlassian Cloud services, bundle SSO as a separate service you pay for. It's called Atlassian Access and it costs $4-$2 depending on number of users, so many companies skip it because it easily doubles your Jira/Confluece costs. sso.tax"
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=30332666",
+    "date": "2022-02-14",
+    "points": 0,
+    "story_title": "Show HN: No-code alternative to Retool, Appsmith, Internal, etc.",
+    "quote": "Yes, and I find it absolutely ridiculous. But I have found a couple companies that do a sort of \"middle-ground\" – SSO via SAML2 locked behind some \"call us\" enterprise BS, but Google Auth available to all. MailGun does this, and so does Linear. Atlassian charges extra for SSO (via Atlassian Access) "
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=25022566",
+    "date": "2020-11-08",
+    "points": 0,
+    "story_title": "Jira on premises end of life starts feb 2021",
+    "quote": "Jira Cloud is slow and expensive, and requires Atlassian Access subscription if you need SSO/2FA. Jira Data Center doesn't get any new features anymore besides administrative back-end things, and is also very expensive. Things look bleak in the Atlassian ecosystem."
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=24826147",
+    "date": "2020-10-19",
+    "points": 0,
+    "story_title": "Atlassian moving to cloud-only, will stop selling server licenses",
+    "quote": "The primary reason that the company I work for chose the Atlassian Confluence server licence was for LDAP integration with Active Directory. Yes, Atlassian supports SSO, but it requires Atlassian Access which costs $3/user/month. Further SSO with Access requires user management to be done within Acc"
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=24666194",
+    "date": "2020-10-02",
+    "points": 0,
+    "story_title": "Trello co-founder Michael Pryor on pandering to power users",
+    "quote": "I'm sorry it's confusing. It's trying to say that SAML SSO is provided via Atlassian Access - but you don't need to buy Enterprise to buy Atlassian Access - it's a totally separate product (and does not require Enterprise). We are in transition right now (formerly SSO was provided by Enterprise) and"
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=24665943",
+    "date": "2020-10-02",
+    "points": 0,
+    "story_title": "Trello co-founder Michael Pryor on pandering to power users",
+    "quote": "That doesn't appear to be what the website says: https://trello.com/en-GB/enterprise \"Exclusive Enterprise Features: [..] SAML SSO via Atlassian Access\" Similarly, on the pricing page: https://trello.com/pricing - it lists \"SAML SSO via Atlassian Access\" only on the Enterprise column."
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=24665860",
+    "date": "2020-10-02",
+    "points": 0,
+    "story_title": "Trello co-founder Michael Pryor on pandering to power users",
+    "quote": "It's the other way around. You only need to buy Atlassian Access to get the SSO + enforced 2FA for your Trello (and also any other Atlassian product) users. Trello Enterprise (optionally) would secure your content (i.e. attachment restrictions, power-up restrictions, token restrictions, audit logs, "
+  },
+  {
+    "topic": "Atlassian Guard / SSO Tax",
+    "query": "\"Atlassian Access\"",
+    "url": "https://news.ycombinator.com/item?id=24665161",
+    "date": "2020-10-02",
+    "points": 0,
+    "story_title": "Trello co-founder Michael Pryor on pandering to power users",
+    "quote": "We have blocked Trello accounts in our org, mainly because SSO and enforced 2FA was locked behind Trello Enterprise. The department that wanted to use it couldn't get budget approval for that plan, which leaves no alternative but to block it. (And as I understand it, Trello Enterprise doesn't even g"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50915477",
+    "date": "2026-12-16",
+    "points": 0,
+    "story_title": "AI attack tools are making margin calls on tech debt",
+    "quote": "> you can 1 click implement: FIPS 140-2/140-3, DISA-STIG, CIS, NIST 800-53, FedRAMP, CMMC, PCI-DSS, HIPAA, NIS2, the EU Cyber Resilience Act, UK Cyber Essentials, and UK NCSC Software Security Code of Practice compliance for your ubuntu server. “…compliance for your Ubuntu server” is doing a lot of "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50915081",
+    "date": "2026-12-16",
+    "points": 0,
+    "story_title": "AI attack tools are making margin calls on tech debt",
+    "quote": ">How are small frys supposed to protect their software here? Deploy it properly? What a weird question. Security standards are published freely? If you pay Canonical a few bucks, you can 1 click implement: FIPS 140-2/140-3, DISA-STIG, CIS, NIST 800-53, FedRAMP, CMMC, PCI-DSS, HIPAA, NIS2, the EU Cyb"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50789661",
+    "date": "2026-12-07",
+    "points": 0,
+    "story_title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+    "quote": "No, the opposite is true. The EU's 'Cyber Resilience Act' is coming into full force over the next year or two, and it requires secure boot processes and signed firmware updates. No one who sells a product will want to lose access to the European market, so you can expect CRA compliance to be effecti"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50619657",
+    "date": "2026-11-23",
+    "points": 0,
+    "story_title": "Apple removed my open-source app from EU App Stores after 9 years",
+    "quote": "If it's free none of that should apply, if you're an individual, no? Or at least that was my understanding with the DSA when I was considering releasing some experimental slop on the JetBrains marketplace. Not that I've not seen plenty of plugins (around May/June) over there with commercial tiers an"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50365407",
+    "date": "2026-11-04",
+    "points": 0,
+    "story_title": "Hackers hit French national blood bank",
+    "quote": "It is hard to wrap your head around a freezer reaching EOL due to no longer providing firmware updates though. I can absolutely understand why you'd have a hard time convincing a manager that you need to spend money to replace a \"perfectly good\" freezer just because the vendor no longer provides fir"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"Cyber Resilience Act\"",
+    "url": "https://news.ycombinator.com/item?id=50177962",
+    "date": "2026-10-21",
+    "points": 0,
+    "story_title": "Feds suspect ransom negotiator ran ShinyHunters extortion site",
+    "quote": "I mean for just the EU you have: Digital Operational Resilience Act (DORA) and Cyber Resilience Act (CRA) which enforce mandatory governance and processes like resilience testing and cybersecurity lifecycle requirements. GDPR & Data Protection frameworks which requires architecture to support CRUD o"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49807527",
+    "date": "2026-09-22",
+    "points": 0,
+    "story_title": "'We hacked the FBI:' Hackers say they have data on all FBI employees",
+    "quote": "PeopleSoft 0-day. Just goes to show that the wall of IT bureaucracy does nothing. I'm sure they had an ATO, a several-hundred-page SBOM, compliance audits, etc."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48659519",
+    "date": "2026-06-24",
+    "points": 0,
+    "story_title": "Minimus container images are now free",
+    "quote": "Totally get it… practically if you don’t want to have to deal with constantly updating images you have to have some degree of trust in whomever you get them from… that said, we try to be as transparent as possible with a cryptographically verifiable SBOM for every build of every image, signing every"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=47364912",
+    "date": "2026-03-13",
+    "points": 0,
+    "story_title": "Nanny state discovers Linux, demands it check kids' IDs before booting",
+    "quote": "> Many small distros are hobby distros... Then region lock. You don't have to support California or NY or ... > Different states are passing different requirements that often contradict each other. This is going to be a nightmare Create regional feature flags or region lock. It's a solved problem. >"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=47191650",
+    "date": "2026-02-28",
+    "points": 0,
+    "story_title": "Package Managers à la Carte: a formal model of dependency resolution",
+    "quote": "I will make it simpler to understand. There is only one thing that make or breaks package resolution: do you support diamond dependencies and when. A diamond dependency is when you have package A depending on package B and C. B depends on package D@v1 while C depends on D@v2. V1 and V2 are incompati"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=47033088",
+    "date": "2026-02-16",
+    "points": 0,
+    "story_title": "CodeSlick Security Scanner Is Now Live on the GitHub Marketplace",
+    "quote": "Exciting News! CodeSlick Security Scanner is now LIVE on the GitHub Marketplace! As your ultimate code guardian, it automatically reviews every pull request to catch vulnerabilities, AI-generated code risks (like hallucinations from Copilot or ChatGPT), and ensures OWASP 2025 compliance – all right "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=46373332",
+    "date": "2025-12-24",
+    "points": 0,
+    "story_title": "Could lockfiles just be SBOMs?",
+    "quote": "The checksum just tells you what the hash is, nothing more. Supply chain attacks aren't always against the main executable either. With authenticode, the \"catalog\" can be signed. You're even more opposite of OP than I (OP proposes lockfiles which are at runtime). It shouldn't be for \"just\" any state"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=46372178",
+    "date": "2025-12-24",
+    "points": 0,
+    "story_title": "Could lockfiles just be SBOMs?",
+    "quote": "> what is it that SBOM is used for that lockfiles aren’t? Compliance. The article mentions \"the EU’s Cyber Resilience Act will push vendors toward providing SBOMs\", and having package managers generate SBOMs directly would certainly be convenient for that."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=45331485",
+    "date": "2025-09-22",
+    "points": 0,
+    "story_title": "Show HN: Tips to stay safe from NPM supply chain attacks",
+    "quote": "Also, don't use npx. With the colors incident back in 2022, random stuff started to break not when people updated their dependencies, but immediately, because npx would resolve dependencies when the command is executed. This means it's not really possible to reason about what code is going to execut"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=44899925",
+    "date": "2025-08-14",
+    "points": 0,
+    "story_title": "PYX: The next step in Python packaging",
+    "quote": "Yeah, uv is cool and a step above conda, but that business model doesn’t look very profitable… They did say they want their thing to have understanding of the code, so maybe they’ll sell semgrep-like features and SBOM/compliance on top. Semgrep is ok popular, but if it maybe bundled into something e"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=44644268",
+    "date": "2025-07-22",
+    "points": 0,
+    "story_title": "Global hack on Microsoft Sharepoint hits U.S., state agencies, researchers say",
+    "quote": "The root cause might less be whether an entity uses Linux or Windows but whether they use cloud or on-prem. No matter how skilled, the on-prem stuff getting maintained by IT/SOC (often external contractors) are unlikely to deliver the same level of diligence as one of the big cloud vendors. Things a"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=43965202",
+    "date": "2025-05-12",
+    "points": 0,
+    "story_title": "OpenEoX to Standardize End-of-Life (EOL) and End-of-Support (EOS) Information",
+    "quote": "It doesn't force someone who already wasn't checking their dependencies for CVEs / maintained-ness to start doing that. It does make someone who *was* doing that be able to show they're doing that in some standard way. In other words it doesn't force you to add an SBOM + EOX checker step to your CI "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=43879680",
+    "date": "2025-05-03",
+    "points": 0,
+    "story_title": "Accountability Sinks",
+    "quote": "Actual accountability. Do not let companies be like \"Well, we were SOC2 compliant, this breach is not our fault despite not updating Apache Struts! Tee Hee\" When Equifax got away with what was InfoSec murder by 6 months of jail time suspended, Executives stopped caring. This is political problem, no"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"SBOM\" compliance",
+    "url": "https://news.ycombinator.com/item?id=42723556",
+    "date": "2025-01-16",
+    "points": 0,
+    "story_title": "[dead]",
+    "quote": "What’s New? SCANOSS introduces the Code Compare feature, a new tool that integrates directly into your workflow. This tool helps developers detect hidden or risky open source code, while they are coding. With a simple command, Code Compare opens a side-by-side visual comparison of your code and the "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=50692767",
+    "date": "2026-11-29",
+    "points": 0,
+    "story_title": "Why I can't sell you a €1 email inbox",
+    "quote": "This definitely isn't legal advice, but you may want to check what kind of enforcement actions regulators usually take in EU countries (not necessarily tied to just NIS2). These do differ somewhat, but often they just want the business to get into compliance and usually laws do not make the fines ma"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=50096672",
+    "date": "2026-10-14",
+    "points": 0,
+    "story_title": "Fire at Starlink site in Bulgaria after suspected sabotage in Poland",
+    "quote": "Even more in this case: The business Starlink is operating is classified as critical infrastructure (in both EU and US) As providers in the business of critical infrastructure they need to comply to the HIGHEST physical and digital security requirements, which includes taking preventive measures aga"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=50095047",
+    "date": "2026-10-14",
+    "points": 0,
+    "story_title": "Fire at Starlink site in Bulgaria after suspected sabotage in Poland",
+    "quote": "I don't know why it should be the governments job to secure private properties of corporations against vandalism/arson. It sounds much more absurd to me. Starlink providing services to a customer (which made them a target in this case) is not a matter the local government of that site needs to prote"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49984329",
+    "date": "2026-10-06",
+    "points": 0,
+    "story_title": "Friendship ended with Deno, now Node is my best friend",
+    "quote": "If compliance is the main deciding factor, wouldn't Deno be a major selling point since its inherently NIS2 compliant out of the box? Security is its primary foundational selling point Bun has the same permissive trust model as Node"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49983684",
+    "date": "2026-10-06",
+    "points": 0,
+    "story_title": "Friendship ended with Deno, now Node is my best friend",
+    "quote": "I think Bun is still all the rage in some areas. For us the fact that it makes it easy to work with compliance, means it's often what we pick in place of Node when we work with typescript. Being able to build an API without using anything but the Bun runtime, the Microsoft Azure and our own internal"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49718843",
+    "date": "2026-09-15",
+    "points": 0,
+    "story_title": "America's Driver's License Breach Is a National Security Disaster",
+    "quote": "In EU, NIS2 regulations already hold top management personally liable both financially and in worst case criminally. Does wonders for how c-level treats compliance work, now if only middle management followed..."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49519587",
+    "date": "2026-09-01",
+    "points": 0,
+    "story_title": "AI Can Make You Suck Faster Too",
+    "quote": "I don't think you should keep AI away from software development for security reasons. We're in the European economic area and are completely NIS2 compliant and we use LLM's to aid in our software development for high risk systems. None of that is vibe coded though, so it's not like I disagree with y"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49241059",
+    "date": "2026-08-10",
+    "points": 0,
+    "story_title": "Ask HN: What are you working on? (August 2026)",
+    "quote": "Still making fellow founders' lives easier when it comes to SOC2/ISO27001. AuditBadger ( https://auditbadger.com ) is a compliance management platform where AI drafts policies, controls, risks, business continuity plans, and so on. Humans are always in the loop; everything needs to be signed off (I "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48958705",
+    "date": "2026-07-18",
+    "points": 0,
+    "story_title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+    "quote": "We're also at the point where you can roll out context to your entire organisation. I created an app for our m365 Cowork and deployed it to everyone who develops software. It does a couple of things, but it main knows our compliance policies and can guide developers through writing the documentation"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48655348",
+    "date": "2026-06-24",
+    "points": 0,
+    "story_title": "Vulnerability reports are not special anymore",
+    "quote": "Working in the EU energy sector where we have to work with NIS2 compliance, I'd argue that your security team rightly pointed it out. I suspect that's what you mean though, and the rightly is just there because you agree with it but don't like it. We work with even more tight dependencies policies t"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48566235",
+    "date": "2026-06-17",
+    "points": 0,
+    "story_title": "Leaked OpenAI financials show $38.5B loss and compute burn",
+    "quote": "Microsoft quietly won the AI race in enterprise with the addition of cowork to their copilot app. Being in the energy sector in Europe we're quite limited in what we can do because of things like NIS2 compliance. We have access to corporate AI tool though the equity fund which owns part of us, and w"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48436905",
+    "date": "2026-06-07",
+    "points": 0,
+    "story_title": "LLMs are eroding my software engineering career and I don't know what to do",
+    "quote": "With opus 4.8 we're frankly aproaching the 100% of the work, but only if tasked by the right people. A decade ago I worked as an enterprise architect and left it because I preffered coding. Now I'm an enterprise architect again, and we're at the point where I've setup a Microsoft Fabric and integrat"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"NIS2\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48380297",
+    "date": "2026-06-03",
+    "points": 0,
+    "story_title": "1-Click GitHub Token Stealing via a VSCode Bug",
+    "quote": "I heard that Zed came with a lot of integrated AI and team sharing features that phone home, so that's an issue for anyone working with stuff like NIS2 compliance. Not that VSCode isn't a compliance nightmare as well."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=50169267",
+    "date": "2026-10-20",
+    "points": 0,
+    "story_title": "Google Cloud outage affects almost all banking and other operations in Europe",
+    "quote": "Anyone have a read on the implications for Digital Operational Resilience Act (DORA) compliance here? Google Cloud seems to be a critical third-party vendor for these financial institutions. The top penalties for DORA can be very expensive (% of worldwide revenue fines)."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=49492307",
+    "date": "2026-08-29",
+    "points": 0,
+    "story_title": "Monzo Stand-In",
+    "quote": "So I've been spending a lot of time in the financial services/payment space and might be able to answer some of your questions. The EU activated the Digital Online Resiliency Act (DORA) last year (passed in 2023) which, amongst other things, mandates that financial services providers who run their c"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=48151037",
+    "date": "2026-05-15",
+    "points": 0,
+    "story_title": "Ask HN: How to be SOC2 Type 2 compliant as a solo-entreprenuer?",
+    "quote": "*Plenty of successful firms don't have SOC2s. If you're losing sales where SOC2 is a factor, you didn't have those sales to begin with.* We do have ISO27k1 and we had \"customer/prospect for more\" and they have a person that requires us to be \"DORA compliant\" it is just an excuse I know because we do"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=47247533",
+    "date": "2026-03-04",
+    "points": 0,
+    "story_title": "Intel's make-or-break 18A process node debuts for data center with 288-core Xeon",
+    "quote": "Many people assume that companies need or want global enterprise level of management of infrastructure or 24/7 support. That's simply not the case. Many small and mid-sized companies just need their applications to run. There is no CTO on the board and nobody else really cares where the stuff runs i"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=47170391",
+    "date": "2026-02-26",
+    "points": 0,
+    "story_title": "Ask HN: How are you handling EU AI Act compliance as a developer?",
+    "quote": "We're building in this space so I'll share what we've learned rather than what we sell. The fundamental problem with Article 50 compliance isn't knowing the obligations — it's operationalizing them continuously. You can read Article 50 once and understand you need to: (1) notify users they're intera"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=46236195",
+    "date": "2025-12-11",
+    "points": 0,
+    "story_title": "What should a security CLI include for SMEs and NIS2/DORA?",
+    "quote": "For SMEs, clarity and actionable output are the most important signals. Having a simple CLI that emits SARIF/JUnit for automated pipelines is great, but adding a minimal “human readable summary” with clear pass/fail thresholds and context for compliance checks can make a huge difference in adoption."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=46236118",
+    "date": "2025-12-11",
+    "points": 0,
+    "story_title": "What should a security CLI include for SMEs and NIS2/DORA?",
+    "quote": "We shipped ScortonJS CLI (MIT, 450 weekly downloads) to make security checks and EU compliance mapping runnable from the terminal. Supports: scan, audit, score; compliance (dora|nis2|both); report generation. Goal: lightweight audits that emit a publishable markdown/PDF report for client reviews or "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=45875856",
+    "date": "2025-11-10",
+    "points": 0,
+    "story_title": "Ask HN: Who is hiring? (November 2025)",
+    "quote": "MastarRec | SOC Analyst | London, UK | Onsite | 65,000 - 85,000 GBP / year | Startup | Full-Time Tech used: Support, Security, ServiceNow, AWS, Azure, GCP We are seeking an experienced GRC Consultant to support and advise clients in managing cyber risks, ensuring compliance with industry standards, "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=45775034",
+    "date": "2025-10-31",
+    "points": 0,
+    "story_title": "Another European agency shifts off US Tech as digital sovereignty gains steam",
+    "quote": "Believe it or not, it’s partly because of regulation. If you’re on Azure for example as a bank you know that most of the (eg DORA) requirements are met, because regulators have directly talked to Microsoft. There are high compliance and migration cost for switching with no immediate gain for the bus"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=45646767",
+    "date": "2025-10-20",
+    "points": 0,
+    "story_title": "AWS multiple services outage in us-east-1",
+    "quote": "Part of the company I work at is doing infrastructure consulting. We're in fact seeing companies moving to bare metal, with the rise of turnkey container systems between Nutanix, Purestorage, Redhat, ... At this point in time, a few remotely managed boxes in a rack can offer a really good experience"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=45576599",
+    "date": "2025-10-14",
+    "points": 0,
+    "story_title": "Don’t Look Up: Sensitive internal links in the clear on GEO satellites [pdf]",
+    "quote": "Who do you imagine will get fired? The CISO who's been recommending various security imporvements and been trying to get them implemented, but been unable to do so due to a lack of C level interest in IT. Or the C level's who lack interest in IT security until it bites them in the investor? At least"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=43971272",
+    "date": "2025-05-13",
+    "points": 0,
+    "story_title": "Ask HN: How are you acquiring your first hundred users?",
+    "quote": "Of course. Most of the AI cases (that turn out to be an actual success) focus around a few repeatable patterns and a limited use of \"AI\". Here are a few interesting ones: (1) Data extraction. E.g. extracting specs of electronic components from data-sheets (it was applied to address a USA market with"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "query": "\"DORA\" compliance",
+    "url": "https://news.ycombinator.com/item?id=42133877",
+    "date": "2024-11-14",
+    "points": 0,
+    "story_title": "A Student's Guide to Writing with ChatGPT",
+    "quote": "Our internal metrics show a decrease in productivity when more inexperienced developers use AI, and an increase when experienced developers with 10+ years use it. We see a decrease in code quality across experience levels which needs to be rectified across all experience levels but even with the tim"
+  }
+]

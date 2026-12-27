@@ -1,0 +1,1 @@
+[Out of scope v1] Razorpay, UPI, and INR pricing with GST invoices. Deferred from v1. **Why deferred:** Needs an Indian entity or a partner arrangement. The `PaymentProvider` interface is the seam Source: docs/SPRINT_PLAN.md, Out of scope section. Not scheduled in any sprint.

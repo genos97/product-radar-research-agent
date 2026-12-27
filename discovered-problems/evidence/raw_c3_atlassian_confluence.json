@@ -1,0 +1,216 @@
+{
+  "query": "confluence",
+  "count": 19,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "ScriptRunner for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1215215/com.onresolve.confluence.groovy.groovyrunner?tab=reviews",
+      "date": "2026-10-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "With their botched migration of ScriptRunner Custom Macros to Forge, my rating has gone from 4 (out of 5) stars to 1. What was a great (but not quite perfect) and unique tool has become a critical failure for us. I don't believe in throwing around 1-star reviews just because a few small things that "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "HTML for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/252/org.swift.confluence.html?tab=reviews",
+      "date": "2023-06-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "the last version is broke my plotly html renders =( pls fix it <3"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "HTML for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/252/org.swift.confluence.html?tab=reviews",
+      "date": "2022-02-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It doesnt render correctly. characters are not encoded correctly, so it basically does nothing."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Mermaid Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1226567/com.stratusaddons.confluence.plugins.mermaid?tab=reviews",
+      "date": "2026-01-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It works okay. But I do find it refreshes randomly and the diagram disappears for 1-2 seconds, at least inside Expand widgets that remain fully expanded. The editor works fine, but I prefer using the mermaid playground at https://www.mermaidchart.com/play As for the Widget itself, I really like the "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Mermaid Diagrams for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1226567/com.stratusaddons.confluence.plugins.mermaid?tab=reviews",
+      "date": "2025-07-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'm unable to insert a diagram using text directly in confluence. When I insert a diagram in the special popup editor, it refuses to publish my diagram until I've first set up a template. After setting up a template, then i can modify it but it doesn't preview in the special Mermaid editor. I'm shoc"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2026-10-23",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "So questions for Confluence in Cloud, does not ship by default? If so, that is a shame. Any plans to do that?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2026-03-18",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Added the app. Tried to add new questions (finding where to ask the questions was quiete challenging in the first place). Asked question are nowhere visible in confluence..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2025-12-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "This application is very limited: (1) You cannot specifically restrict who can submit questions Vs. who answers them. (2) You cannot restrict labels or who creates them. (3) The search functionality searches for titles ONLY, not what's in the description. (4) It does not have a selective FAQ/custom "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2025-01-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "No import or export function, and no availability of a REST API when used with Atlassian Cloud."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2024-03-15",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Unauthorized action You're not allowed to perform this action. Ask your admin to grant you permission. I am the Admin!!! IT basically doesn't work."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Questions for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1211644/com.atlassian.confluence.plugins.confluence-questions?tab=reviews",
+      "date": "2022-11-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The search is awful, making it difficult for people to find the answers they are looking for."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Visibility for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/202/net.customware.confluence.plugin.visibility?tab=reviews",
+      "date": "2023-12-13",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "does NOT really hide the information. In Page-debug-Mode everything is readable in clear text."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Visibility for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/202/net.customware.confluence.plugin.visibility?tab=reviews",
+      "date": "2019-12-11",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Cannot justify the cost. Uninstalling. 1500? Give me a break."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Translations for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/28648/ch.bitvoodoo.confluence.plugins.language?tab=reviews",
+      "date": "2024-08-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "All sections on a page need to be added in a macro container. All possible languages need to be added separately which makes this too much work"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Translations for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/28648/ch.bitvoodoo.confluence.plugins.language?tab=reviews",
+      "date": "2022-07-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Quite nice but interferres with other apps. i.e. it's not possible to use a filter app for tables inside a language container...."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Translations for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/28648/ch.bitvoodoo.confluence.plugins.language?tab=reviews",
+      "date": "2021-10-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I like the ease but sadly the formatting really suffers with this tool."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Advanced Tables for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/197/org.swift.confluence.table?tab=reviews",
+      "date": "2026-04-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'm sorry to have to rate your app negatively - we used to love this app for its enhanced functionality over the built-in tables. Unfortunately, this function no longer exists. For example, both the jira-legacy and a new Jira macro are no longer working properly. The ability to embed macros into the"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Advanced Tables for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/197/org.swift.confluence.table?tab=reviews",
+      "date": "2026-01-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Instructions most useless. No starter examples. I have a confluence table that has a column of numbers. How do I add them up? Show me an example. Show any example!"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "confluence",
+      "target_product": "Advanced Tables for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/197/org.swift.confluence.table?tab=reviews",
+      "date": "2024-10-19",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Ooof this not intuitive. If I cannot figure out within 10 minutes on how to generate a simple 4x4 table in a confluence page, I am out. Let's try another app."
+    }
+  ]
+}

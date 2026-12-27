@@ -1,0 +1,14 @@
+timestamp	eval_version	target	n_signals	real_pain_rate	money_signal_rate	pr_pull_caught	pii_findings	f1_pain	f1_money
+2026-12-26T08:28:59.894651+00:00	2.0	cycle_02_signals.csv	158	1.0	0.1582	0	4	NA	NA
+2026-12-26T08:28:59.913474+00:00	2.0	cycle_03_signals.csv	64	1.0	0.0938	0	0	NA	NA
+2026-12-26T08:28:59.931858+00:00	2.0	cycle_04_signals.csv	75	1.0	0.16	0	1	NA	NA
+2026-12-26T08:28:59.949858+00:00	2.0	cycle_05_signals.csv	60	1.0	0.15	0	0	NA	NA
+2026-12-26T08:28:59.967855+00:00	2.0	cycle_06_signals.csv	75	1.0	0.1067	0	0	NA	NA
+2026-12-26T08:28:59.981856+00:00	2.0	cycle_07_signals.csv	60	1.0	0.2167	0	0	NA	NA
+2026-12-26T08:28:59.999857+00:00	2.0	cycle_08_signals.csv	61	1.0	0.1639	0	1	NA	NA
+2026-12-26T08:29:00.016858+00:00	2.0	cycle_09_signals.csv	59	1.0	0.0508	0	0	NA	NA
+2026-12-26T08:29:00.031857+00:00	2.0	cycle_10_signals.csv	68	1.0	0.1618	0	1	NA	NA
+2026-12-26T08:29:00.048490+00:00	2.0	cycle_11_signals.csv	64	1.0	0.125	0	1	NA	NA
+2026-12-26T08:29:00.060832+00:00	2.0	cycle_12_signals.csv	52	1.0	0.2885	0	0	NA	NA
+2026-12-26T08:29:00.075837+00:00	2.0	cycle_13_signals.csv	57	1.0	0.193	0	0	NA	NA
+2026-12-26T08:29:00.102837+00:00	2.0	cycle_14_signals.csv	57	0.9123	0.0702	5	1	NA	NA

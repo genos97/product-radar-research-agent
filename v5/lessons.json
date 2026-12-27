@@ -1,0 +1,33 @@
+{
+  "schema_version": "2.0",
+  "lessons": [
+    {
+      "lesson_id": "LES-EXP-201-01",
+      "tags": [
+        "v5",
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern filtered by EXP-201-01",
+      "example_ids": [],
+      "detection": "Adopted: precision=1.000, false_drop=0.0%",
+      "fix": "Drop 4-5 star praise, works fine, and Show HN promo",
+      "status": "active",
+      "proven_by": "EXP-201-01"
+    },
+    {
+      "lesson_id": "LES-EXP-202-01",
+      "tags": [
+        "v5",
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern filtered by EXP-202-01",
+      "example_ids": [],
+      "detection": "Adopted: precision=1.000, false_drop=0.0%",
+      "fix": "Drop rows with $",
+      "status": "active",
+      "proven_by": "EXP-202-01"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "items": [
+    {
+      "tags": [
+        "python",
+        "jira"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 60427303,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1583527267,
+      "creation_date": 1582784380,
+      "body": "My Company is using JIRA.\nAnd My task is need to use API get data in Service Desk.\nCurrent we are exporting csv file from JIRA. and we want to improve use api get data instead of export file csv.\nSome Field im csv file is &quot; Summary, Issue key, Issue id, Issue Type, Status, Priority, Resolution, Assignee, Reporter, Creator, Created, Updated, Last Viewed, Resolved, Comment ..... &quot;\nI have learned about jira&#39;s api ,\nEx : /rest/servicedeskapi/request.\nIt only retrieves requests made by the user or assigned to the user (Ex user is me).\nI need to get all the requests in that project.\nI need to your help with api ( python ) get data in Service Desk Jira.\nThanks All.",
+      "excerpt": "My Company is using <span class=\"highlight\">JIRA</span>.\nAnd My task is need to use <span class=\"highlight\">API</span> get data in Service Desk.\nCurrent we are exporting <span class=\"highlight\">csv</span> file from <span class=\"highlight\">JIRA</span>. and we want to improve use <span class=\"highlight\">api</span> get data instead of <span class=\"highlight\">export</span> file <span class=\"highlight\">csv</span>. &hellip; I need to your help with <span class=\"highlight\">api</span> ( python ) get data in Service Desk <span class=\"highlight\">Jira</span>.\nThanks All. &hellip; ",
+      "title": "Use API get data in Service Desk JIRA"
+    },
+    {
+      "tags": [
+        "python",
+        "pandas",
+        "csv",
+        "jira",
+        "jira-rest-api"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 53206727,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1564323913,
+      "creation_date": 1541676078,
+      "body": "I want to query Jira issues automatically from Python and export them to csv. I am using atlassian-python-api library to query Jira and Pandas to export Json to csv. However, I cannot see csv:\n\n\n\nCan anyone please tell me what am I doing wrong?\nThanks",
+      "excerpt": "I want to query <span class=\"highlight\">Jira</span> issues automatically from Python and <span class=\"highlight\">export</span> them to <span class=\"highlight\">csv</span>. I am using atlassian-python-<span class=\"highlight\">api</span> library to query <span class=\"highlight\">Jira</span> and Pandas to <span class=\"highlight\">export</span> Json to <span class=\"highlight\">csv</span>. &hellip; However, I cannot see <span class=\"highlight\">csv</span>:\n\nimport pandas as pd\nfrom atlassian import <span class=\"highlight\">Jira</span>\n\n<span class=\"highlight\">jira</span> = <span class=\"highlight\">Jira</span>(\n    url=&#39;https://myserver.atlassian.net&#39;,\n    username=&#39;XXXXX&#39;,\n    password=&#39;XXXXX&#39;)\n\nJQL = &#39;project = DEMO and &hellip; ",
+      "title": "Export Jira issues to CSV from Python"
+    },
+    {
+      "tags": [
+        "jira",
+        "jira-rest-api",
+        "jira-rest-java-api",
+        "python-jira"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 4,
+      "is_answered": true,
+      "question_id": 41858291,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1720077076,
+      "creation_date": 1485366689,
+      "body": "I am trying to export JIRA tasks via API and I hit a wall on excel due to JIRA only allowing a 1000 limit. I can do an export manually to CSV and get over 1000 results and was wondering if anyone had any luck with large JIRA exports via REST API and can help point me in the right direction on this.\n\nGuessing an export to CSV then pull into excel for reporting might work?\n\nThanks!",
+      "excerpt": "I am trying to <span class=\"highlight\">export</span> <span class=\"highlight\">JIRA</span> tasks via <span class=\"highlight\">API</span> and I hit a wall on excel due to <span class=\"highlight\">JIRA</span> only allowing a 1000 limit. &hellip; I can do an <span class=\"highlight\">export</span> manually to <span class=\"highlight\">CSV</span> and get over 1000 results and was wondering if anyone had any luck with large <span class=\"highlight\">JIRA</span> exports via REST <span class=\"highlight\">API</span> and can help point me in the right direction on this. &hellip; ",
+      "title": "Exporting &gt; 1000 issues from JIRA"
+    },
+    {
+      "tags": [
+        "python",
+        "rest",
+        "jira",
+        "jira-rest-api",
+        "atlassian-python-api"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 67006379,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1619101107,
+      "creation_date": 1617892937,
+      "body": "I want to extract data using python rest api, but it only allow 200 records at same time\nis there any way to get all data in Jira que ?\nGuessing an export to CSV then pull into excel for reporting might work?\nThanks!",
+      "excerpt": "I want to extract data using python rest <span class=\"highlight\">api</span>, but it only allow 200 records at same time\nis there any way to get all data in <span class=\"highlight\">Jira</span> que ? &hellip; Guessing an <span class=\"highlight\">export</span> to <span class=\"highlight\">CSV</span> then pull into excel for reporting might work?\nThanks! &hellip; ",
+      "title": "Jira Data Extraction Rest API"
+    },
+    {
+      "tags": [
+        "excel",
+        "powerbi",
+        "jira",
+        "powerquery",
+        "m"
+      ],
+      "question_score": 7,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 3,
+      "is_answered": true,
+      "question_id": 76638477,
+      "item_type": "question",
+      "score": 7,
+      "last_activity_date": 1752582882,
+      "creation_date": 1688745329,
+      "body": "I would like to have a powerquery in my excel file which pulls all the issues from a jira board.\nI have:\n\ncreated a filter in jira for the issues already.\ncaptured the link to the csv export:\n\nhttps://[mycompany].atlassian.net/sr/jira.issueviews:searchrequest-csv-with-bom-all-fields/12170/SearchRequest-12170.csv?atl_token=8e034a3-9a77-484b-9138-a0be45b9ff7b_1aaca7d5e98a798a9df94a3d032ab32e23de3433_lin&amp;tempMax=1000\n\nin &quot;excel/powerquery/new source/other sources/web&quot; I have keyed in the first part of the url:\n\n\nhttps://[mycompany].atlassian.net/sr/jira.issueviews:searchrequest-csv-with-bom-all-fields/12170/SearchRequest-12170.csv\n\nI&#39;ve read that basic authentication is deprecated and I couldn&#39;t get anonymous,windows or organsational authentication to work, hence i chose webapi.\n\nIn jira, i created an api token, named it &quot;excel&quot;.\n\n\nin power query, i keyed in the api token string and specified the url for the jira csv download:\n\n\n[Error Step] - when i try to connect, I receive the message: &quot;a web api key can only be specified when a web api key name is provided&quot;\n\n\n-&gt; What do I need to do?\nI hypothesize that some people have many api keys and I need to reference the one i named &quot;excel&quot;?\nHow would I do this?\nAny insights appreciated :)",
+      "excerpt": "I have:\n\ncreated a filter in <span class=\"highlight\">jira</span> for the issues already.\ncaptured the link to the <span class=\"highlight\">csv</span> <span class=\"highlight\">export</span>:\n\nhttps://[mycompany].atlassian.net/sr/jira.issueviews:searchrequest-<span class=\"highlight\">csv</span>-with-bom-all-fields/12170/SearchRequest &hellip; In <span class=\"highlight\">jira</span>, i created an <span class=\"highlight\">api</span> token, named it &quot;excel&quot;. &hellip; ",
+      "title": "How to import a Jira board into Excel using powerquery"
+    },
+    {
+      "tags": [
+        "jira",
+        "data-migration"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 66715074,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1617351524,
+      "creation_date": 1616185079,
+      "body": "I want to move a single project from a Jira 5.0 instance to a new Jira 8.0 instance being already used for other projects - so the process must not bring in configurations, workflows, etc. nor should alter existing projects.\nI&#39;m only interested in importing issues and related data:\n\ntitle, description, etc (obviously)\nattachments (images, files, whatever)\nissue links\nissue type (with mapping to new types in case they don&#39;t match)\n... (other properties that I&#39;m forgetting right now)\n\nI&#39;ve just started searching for the topic and already found several options - and it&#39;s not clear if they&#39;re all available to be, mosly due to the starting Jira version, they are:\n\nExport to CSV and import to CSV\nExport to XML\nImport from JSON (though I&#39;ve yet to find a JSON export)\nRest API\nImport project from backup\n... and surely others\n\nOf course I&#39;d like the most complete yet less error-prone method, though if resorting to the REST API will be the only way to be sure to import all I want, I&#39;m ready to write a script / program.\nSo, what should I choose?\nP.S.: I&#39;m not sure if this fits this community, is there a more proper one?",
+      "excerpt": "I want to move a single project from a <span class=\"highlight\">Jira</span> 5.0 instance to a new <span class=\"highlight\">Jira</span> 8.0 instance being already used for other projects - so the process must not bring in configurations, workflows, etc. nor should alter &hellip; version, they are:\n\n<span class=\"highlight\">Export</span> to <span class=\"highlight\">CSV</span> and import to <span class=\"highlight\">CSV</span>\n<span class=\"highlight\">Export</span> to XML\nImport from JSON (though I&#39;ve yet to find a JSON <span class=\"highlight\">export</span>)\nRest <span class=\"highlight\">API</span>\nImport project from backup\n... and surely others\n\nOf course I&#39;d like &hellip; ",
+      "title": "Best way to migrate single project from Jira 5.0 to Jira 8?"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 144
+}

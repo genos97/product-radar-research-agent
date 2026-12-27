@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T22:43:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14959642705"
+        },
+        "title": {
+          "label": "Very difficult interface"
+        },
+        "content": {
+          "label": "Difficult to use. Too many changes for permissions required if you use an iPhone. Doesn’t share phone number of landlord.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T19:34:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14955376039"
+        },
+        "title": {
+          "label": "Worst app they will keep calling you day and night for every thing you select in this"
+        },
+        "content": {
+          "label": "Worst app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T06:31:12-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14953206114"
+        },
+        "title": {
+          "label": "App throws nginx error and not load"
+        },
+        "content": {
+          "label": "The app keeps throwinf nginx error and not able\nto use it at all",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T05:33:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14953008715"
+        },
+        "title": {
+          "label": "Not able to update existing mail"
+        },
+        "content": {
+          "label": "Why you are not providing option to update the user email even can’t see the information in profile menu",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T04:19:47-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14952774648"
+        },
+        "title": {
+          "label": "Useless app, no free ad only paid ads"
+        },
+        "content": {
+          "label": "I posted a rental flat ad in NoBroker which never got activated, when I asked them they said there are many properties available for rent in this location so I have to pay for listing it. This is against ethics of a NoBroker app. If I have to pay, I will go with better apps like 99acres.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T00:23:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14952167362"
+        },
+        "title": {
+          "label": "Extremely disappointing experience"
+        },
+        "content": {
+          "label": "Extremely disappointing experience with NoBroker Relax Plan!\n\nBefore payment, I received countless calls from the sales team convincing me to subscribe. But after making the payment, there is hardly any response to my calls, messages or emails.\n\nThe relationship manager shared irrelevant properties, and the three properties I shortlisted myself were already rented out when I contacted the owners. Isn’t property verification NoBroker’s responsibility? Why should paying customers waste their time verifying unavailable properties and providing feedback?\n\nNobody seems accountable once the payment is made. The entire experience feels misleading and almost like a fraud. Complete waste of money, time and energy. I strongly request a full refund. Would not recommend this service!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T22:39:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14951935729"
+        },
+        "title": {
+          "label": "Beware of this scam app"
+        },
+        "content": {
+          "label": "I had purchased the premium plan of this no-broker. Immediately after purchase, they have ghosted me. They do not respond properly. This app is nowhere useful. Do not buy any kind of premium package. Their representative promised, assured that he would deliver, but he failed. No, nobody is responding at all. All calls are getting unanswered or disconnected. I have enough proof to drag them to court. Never, ever ever download this app or pay a single rupee to them.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T08:42:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14949671452"
+        },
+        "title": {
+          "label": "Not user friendly"
+        },
+        "content": {
+          "label": "Not user friendly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T00:51:47-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14944160336"
+        },
+        "title": {
+          "label": "Extremely Disappointed with NoBroker – A Very Bad Experience!"
+        },
+        "content": {
+          "label": "I am extremely disappointed with NoBroker’s services and would strongly advise everyone to think twice before enrolling in any of their plans.\n\nTheir sales representatives make big promises over the phone just to convince you to purchase a plan, but when it comes to delivering those promises, the story is completely different.\n\nI purchased their ₹13,500 plan after being specifically promised that if I sold my property independently, I could get the full amount refunded by submitting the Sale Deed. I was initially interested in their ₹25,000 plan, which was explained as 100% refundable even if the property was not sold within three months. However, their representative convinced me to choose the ₹13,500 plan with a specific refund assurance.\n\nComing to their service, my property was listed for three months, but during the first two months, they did not generate even a single genuine lead or bring even one interested buyer to view my property. Is this the level of service expected from such a big company?\n\nNow, after selling my property independently and submitting the Sale Deed, they are refusing to refund my ₹13,500 and claiming that no such commitment was ever made!\n\nThen why was this promise made to me before taking my money?\n\nThis is completely unacceptable. I have had disappointing experiences with NoBroker multiple times, and unfortunately, they never seem to deliver what they promise.\n\nMy humble request to everyone: Please don’t fall for their attractive sales promises. Get everything in writing before paying them. In my opinion, Housing.com is a better alternative.\n\nExtremely poor service, misleading commitments and disappointing customer support. I would never recommend NoBroker!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T01:01:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14940050227"
+        },
+        "title": {
+          "label": "Waste of money"
+        },
+        "content": {
+          "label": "Totally a waste of money 💯",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T01:34:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14936014273"
+        },
+        "title": {
+          "label": "Charged incorrectly, Scammers"
+        },
+        "content": {
+          "label": "Very disappointing experience with NoBroker!\nBooked electrician service instead of actual task, that made the VIP discounts not applicable. Waste of paying for membership. \n* Electrician arrived 1 hour late.\n* Charged installation fees instead of replacement charges. Electrician hurriedly asked me to accept, continuously following ip to accept though there was no hurry in it. \n* VIP membership discounts were not applied despite paying for membership.\n* Unjustified additional charges were collected.\n\nPaying for VIP membership and still not receiving the promised benefits is unacceptable. Poor service, incorrect billing and a disappointing customer support experience. Would not recommend!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T19:31:04-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14930885239"
+        },
+        "title": {
+          "label": "Pathetic UI For IOS"
+        },
+        "content": {
+          "label": "The UI is really bad for the IOS app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T22:50:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14927243732"
+        },
+        "title": {
+          "label": "Super Money back plan Scam"
+        },
+        "content": {
+          "label": "Thanks for removing my previous feedback from backend, \n\nIt’s 88 days 0 leads, 0 visits. Thanks for wasting my time and money.\n\nAnd the more interesting part is, this flat is located in one of the prime areas and you are not able to sell it, to be honest you are not working on it at all.\n\nYou customer support doesn’t respond for weeks, this is total scam",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T04:02:36-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14923980016"
+        },
+        "title": {
+          "label": "Looters"
+        },
+        "content": {
+          "label": "No broker app is no less than a smart legitimate scam. Since they can’t scam people officially, they are scamming using an official platform. I have been on a “relaxed” plan, they are literally relaxing for my relaxed plan. I paid money to get visits, because I can get calls and messages without them interfering too. The reason I have paid is to get results, that is Visits. No single call and visit since 1 month!!! What is this other than an official scam??\n\nEdit: Still a scam, after 70 days of relaxed plan, still no luck. No visits no call nothing!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T22:19:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14923125567"
+        },
+        "title": {
+          "label": "Waste Of Money"
+        },
+        "content": {
+          "label": "I have buyed there plan for renting my flat on 20th November till today not even single person has visited .Just they schedule a visit (which i think is dummy) also when i have asked for refund just after 2 days of purchasing my package they denied they have told me to wait for the plan period but now almost 1 month is completed not even single person has visited and they are also not providing refund.Very worst service of NoBroker.\nAlso no one is there to help you out",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T19:39:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14922756314"
+        },
+        "title": {
+          "label": "I am money back guarantee plan user"
+        },
+        "content": {
+          "label": "There is no way to come back from map view, from the suggestion swipe list",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T05:32:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14920171202"
+        },
+        "title": {
+          "label": "*Title: Worst Experience - Refund Plan is a SCAM, Lost ₹8,000*"
+        },
+        "content": {
+          "label": "Very disappointing and bad experience with NoBroker.\n\nI subscribed to their Refund Plan by paying ₹8,000 with the trust that if I don't finalise a house through NoBroker, I will get my money back.\n\nI did NOT finalise any house via NoBroker. I found my house on my own.\n\nWhen I asked for refund, they rejected it by saying the house is \"not in the area filtered in the segment\" - a condition they never clearly explained at the time of selling the plan.\n\nIf the plan was not applicable for my area, why did they sell it to me in the first place? They happily took my ₹8,000, and now they are giving silly excuses to not refund.\n\nThis is complete cheating and misleading. The sales team promises 100% refund on call, but the support team has different rules.\n\nI lost my hard-earned ₹8,000 for nothing. No house, no refund, no proper response.\n\nPlease DO NOT buy any Refund Plan / Premium Plan from NoBroker. It's a trap to take your money.\n\nVery bad customer service, zero transparency.\n\nI want my full ₹8,000 refund back.\n\n*Rating: 1 Star*\n\n---\n\nWant me to make a shorter version for Google Play Store / Trustpilot also? Play Store needs a shorter one, Trustpilot allows this long one.\n\nAlso, if you want, tell me:\n1. Which city / area you searched for?\n2. Your plan name?\n\nI’ll add those details to make the review look more genuine and harder for them to ignore.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T22:34:46-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14918998783"
+        },
+        "title": {
+          "label": "Bug"
+        },
+        "content": {
+          "label": "There is a bug. When I open the app it shows loading and keep on showing loading but do not route me to the home page",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T19:23:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14918527205"
+        },
+        "title": {
+          "label": "Not getting in."
+        },
+        "content": {
+          "label": "Keep on loading, after the update. Have a check for api errors and navigate it to correct page. If not display a proper error message. I tried many times, same issue, it keeps on loading",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T01:13:59-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14915232731"
+        },
+        "title": {
+          "label": "Make it User friendly"
+        },
+        "content": {
+          "label": "This app is bit complicated it could have been more user friendly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T23:23:21-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14914976581"
+        },
+        "title": {
+          "label": "AI spam"
+        },
+        "content": {
+          "label": "This company is overly relying on AI and keeps spamming with AI calls and AI assistant pop-up every time. It’s very frustrating to use their app and website because of the constant interruptions",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T08:18:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14912507871"
+        },
+        "title": {
+          "label": "Pathetic app"
+        },
+        "content": {
+          "label": "The app has become useless nothing happen in this app anymore , you can’t even purchase their plan",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T06:49:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14912198910"
+        },
+        "title": {
+          "label": "Premium Plan – Complete Waste of Money!"
+        },
+        "content": {
+          "label": "Extremely disappointing experience! This app is nothing but a money-making platform. They convince you to purchase premium plans, but once you pay, you barely receive any service. I received just one call after purchasing the plan. When I tried contacting the assigned executive, they either don’t answer or simply disconnect the call.\n\nWhat’s the point of paying for premium services if there’s no actual support or follow-up? Complete waste of money. I genuinely regret purchasing the plan. Would not recommend it to anyone.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T03:03:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14911463362"
+        },
+        "title": {
+          "label": "Cheaters"
+        },
+        "content": {
+          "label": "No broker is a cheater!!! Did not pay for my damage ever though I had an insurance",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T02:48:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14911423805"
+        },
+        "title": {
+          "label": "Speedy process by Swathi"
+        },
+        "content": {
+          "label": "I would like to extend my appreciation for the excellent support provided by SWATHIMUTTU S R From CPMS Servicing at NoBroker.com. She has been extremely helpful, prompt, and professional throughout the process. Her clear communication, patience, and proactive approach made the entire experience smooth and hassle-free. It’s reassuring to have someone so reliable and courteous handling the service. Thank you, SWATHIMUTTU S R, for your outstanding assistance.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T01:39:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14911251825"
+        },
+        "title": {
+          "label": "Extremely buggy"
+        },
+        "content": {
+          "label": "Way to buggy to use smoothly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T00:53:54-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.8"
+        },
+        "id": {
+          "label": "14911144853"
+        },
+        "title": {
+          "label": "DISGUSTING APP"
+        },
+        "content": {
+          "label": "Disgusting app totally made to harass customers.\nCall and call block one number they will call you from 10 others.\nMessage emails notifications. No option to delete account",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T08:56:01-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14908527444"
+        },
+        "title": {
+          "label": "Worst packer and movers"
+        },
+        "content": {
+          "label": "No onwership got damadge goods",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T12:54:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14905139564"
+        },
+        "title": {
+          "label": "1 Lakh rupee stuck"
+        },
+        "content": {
+          "label": "Horrible experience, they took 1 Lakh rupee as part of token amount, and when the seller didn’t share the documents, these people ate still not refunding my months. Stuck from multiple months",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T09:00:14-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14904393122"
+        },
+        "title": {
+          "label": "Pathetic service"
+        },
+        "content": {
+          "label": "This is a brokered service not holding responsibility of the ill doings of the 3rd party.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T22:20:01-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14902454881"
+        },
+        "title": {
+          "label": "Free Listing is a Fraud"
+        },
+        "content": {
+          "label": "They will aggressively contact you to take premium plan. Once you deny they will remove your property from free listing. Worst app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T19:48:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14902090999"
+        },
+        "title": {
+          "label": "A"
+        },
+        "content": {
+          "label": "Never take there paid services, they are a bunch of scammers",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T16:12:42-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14901493607"
+        },
+        "title": {
+          "label": "Worst Service"
+        },
+        "content": {
+          "label": "1. Misleading Quotation: The initial quoted amount was significantly lower than the actual amount charged.\n\n2. False Delivery Commitment: Next-day delivery was confirmed through email, and extra charges were collected, but the commitment was not fulfilled.\n\n3. Dedicated Vehicle Not Provided: I paid extra for a dedicated vehicle, but my goods were transported in a shared vehicle.\n\n4. Damaged Goods: Several of my belongings were damaged during transportation. I have uploaded the damage photographs in the NoBroker app.\n\n5. No Response to Damage Complaints: Despite reporting the damages, there has been no proper response or resolution from the team.\n\n6. No Accountability After Payment: NoBroker is actively involved until booking and payment, but after that, responsibility is shifted to third-party vendors.\n\n7. No Proper Tracking: Tracking was promised during booking, but after loading, there was no reliable way to know where my goods were.\n\n8. Packing Team Appreciation: The packing team did a good job, and I genuinely appreciate their efforts.\n\n9. Multiple Vehicle Changes: My goods were transferred between multiple vehicles, which raises serious concerns and may have contributed to the damages.\n\n10. No Direct Customer Support: There is no dedicated point of contact to address customer queries or resolve issues.\n\n11. Hidden Additional Charges: Extra charges were demanded for additional cartons, even though they were promised during booking.\n\n12. False Promises: Several commitments made during booking were not honoured after the payment was completed.\n\n13. Installation Services Not Provided: At the time of booking, I was promised that all installations would be handled except TV and washing machine. After delivery, the team refused, stating that installations were not part of their responsibility.\n\n14. Trust Issues: The gap between what was promised and what was delivered has completely damaged my trust in NoBroker.\n\n15. Lack of Transparency: Dedicated vehicles, delivery timelines, tracking, installation services, and additional packing materials were not handled as communicated.\n\n16. No Ownership of Issues: Nobody takes responsibility when something goes wrong. Customers are forced to follow up with multiple teams and third-party vendors.\n\n17. Poor Customer Experience: Customer support before booking and after payment is completely different. It feels like collecting payment is the only priority.\n\n18. Mental Stress and Inconvenience: The entire experience caused unnecessary stress, frustration, financial burden, and inconvenience.\n\n19. Brand Reputation vs Actual Service: The actual service quality does not match the professional image and promises made by NoBroker.\n\n20. Never Again: I have completely lost confidence in NoBroker Packers and Movers and will never use or recommend their services to anyone.\n\nFinal Comment:\n\nNoBroker makes attractive promises during booking but fails to deliver them in reality. From misleading quotations and false commitments to damaged goods and zero customer support, the overall experience has been extremely disappointing.\n\nCustomer service should not end once the payment is collected. NoBroker must take responsibility until the goods are safely delivered and every promised service is fulfilled. This experience has completely destroyed my trust in NoBroker. I will never recommend NoBroker Packers and Movers to anyone.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T04:51:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14899369495"
+        },
+        "title": {
+          "label": "Promised Soft Copy in 24 hours But No Show"
+        },
+        "content": {
+          "label": "Pathetic service- while submitting may be 10-15 calls I received once payment done all of them hidden somewhere and not answering my calls \n\nI need to hear where is my agreement",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T02:40:16-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14898976803"
+        },
+        "title": {
+          "label": "Fake"
+        },
+        "content": {
+          "label": "They don’t even address the issue simple decline the call waste and worst customer support I never seen",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T11:18:50-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14892510285"
+        },
+        "title": {
+          "label": "Waste of time for renting flat"
+        },
+        "content": {
+          "label": "Most of the contact they share are already rented out. Waste of money  in buying plan.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T06:19:08-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14891477262"
+        },
+        "title": {
+          "label": "Useless property showing"
+        },
+        "content": {
+          "label": "Not showing property as per requirements",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T04:01:07-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.7"
+        },
+        "id": {
+          "label": "14890984355"
+        },
+        "title": {
+          "label": "Misguided"
+        },
+        "content": {
+          "label": "I have purchased plan but while purchasing not provided validity of plan",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T06:34:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14887457517"
+        },
+        "title": {
+          "label": "Fraud app"
+        },
+        "content": {
+          "label": "Guy don’t trust this app all the property which are there in the app are fraud they will ask you the money and the no broker app agents will call you till you take the premium member ship\nOnce you take they wil not respond to\nYour call soo please stop\nUsing this app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T05:38:06-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14887259211"
+        },
+        "title": {
+          "label": "Complete Waste of Money – Extremely Disappointing & Useless Service!"
+        },
+        "content": {
+          "label": "One of the biggest wastes of money and time! I purchased NoBroker’s most expensive package, expecting professional service, genuine leads and meaningful results. But the reality has been absolutely pathetic.\n\nNot even a single genuine enquiry or lead received till date. Not even ONE!\n\nAfter paying for their premium package, I haven’t received even the most basic value for my money. Their service is completely useless, poorly organised and extremely disappointing.\n\nThey are excellent at selling expensive packages but seem to have no accountability when it comes to delivering results.\n\nHonestly, this has been nothing but a complete waste of money, time and effort. I deeply regret choosing NoBroker.\n\nI would strongly warn anyone considering their expensive packages: THINK TWICE before wasting your hard-earned money. Absolutely NOT RECOMMENDED!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T04:06:57-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14886978249"
+        },
+        "title": {
+          "label": "Worst Service - Done with no broker"
+        },
+        "content": {
+          "label": "Absolutely pathetic experience! Unable to subscribe to the Tenant Plan through either the app or website. To make matters worse, customer support is arrogant and unprofessional, disconnecting calls without even listening to the issue. Such a disappointing level of service. Definitely not worth paying for. Wouldn’t recommend it to anyone!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T01:42:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14882570330"
+        },
+        "title": {
+          "label": "Most Fraud company in the world"
+        },
+        "content": {
+          "label": "They just loot money and they provide the paid service without notice they remove the account from accessing. You guys have to be punished very badly.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T21:36:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14882020426"
+        },
+        "title": {
+          "label": "They are scammers"
+        },
+        "content": {
+          "label": "Don’t take their premium because they will scam you after taking and they will not call you back. First. I will tell you there are house near you after paying subscription. You will get scamming 5 to 6 year old houses. Owners number, they have listed six year ago, six years, their reposting brokers and they have nothing responsible. They are genuine or fake. They will not just they want money before paying once.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T10:09:22-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14880096735"
+        },
+        "title": {
+          "label": "Can not set location manually"
+        },
+        "content": {
+          "label": "I am not able to set location manually",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T04:51:48-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14878969841"
+        },
+        "title": {
+          "label": "Money back plan scam"
+        },
+        "content": {
+          "label": "A STRONG WORD OF CAUTION TO EVERYONE: Please do not fall for their money-back plan. Based on my experience, it appears to be nothing but a scam designed to mislead customers.\n\nThey conveniently change their requirements midway through the process and then use their terms and conditions to justify those changes, leaving customers at a disadvantage.\n\nI strongly urge everyone to STAY AWAY from this platform unless you are fully prepared to risk your hard-earned money. Do not be fooled by their promises or attractive money-back guarantees. Read every clause carefully, question everything, and think twice before making any payment.\n\nPLEASE BE AWARE AND DON’T LEARN THIS LESSON THE HARD WAY. Share this warning so others don’t fall into the same trap.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T23:18:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14878069355"
+        },
+        "title": {
+          "label": "Complete scammers"
+        },
+        "content": {
+          "label": "Complete scam , they ask for money, you pay, then they ask for money",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T21:27:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14877805192"
+        },
+        "title": {
+          "label": "Spam"
+        },
+        "content": {
+          "label": "Please stop spamming msg \nI literally logged into ur app and check one property and u keep spamming unwanted msg everyday it irritates a lot please kindly stop this 🙏🏻\nThis is not useful to any of us and it’s not appreciated",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T19:25:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14877493374"
+        },
+        "title": {
+          "label": "Not worth the subscription"
+        },
+        "content": {
+          "label": "Most of the owner listings have fake pictures and calls taken by AI bots. You dont need to push AI slop down to user’s throat everywhere. Rather, improve your listings and penalise fake listings.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T06:44:19-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14875117471"
+        },
+        "title": {
+          "label": "Very bad experience"
+        },
+        "content": {
+          "label": "Sofa damaged, estimate cost was 5k but compensation given only 2k … very very bad experience",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T05:24:36-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "8.6.6"
+        },
+        "id": {
+          "label": "14874823760"
+        },
+        "title": {
+          "label": "Bad experience"
+        },
+        "content": {
+          "label": "Waste of time and money",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1200507100&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T08:32:35-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=1200507100/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1200507100/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1200507100/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=10/id=1200507100/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1200507100/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1200507100/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1200507100/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=1200507100/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1200507100/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=1200507100/sortBy=mostRecent/json"
+    }
+  }
+}

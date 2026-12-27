@@ -1,0 +1,183 @@
+{
+  "query": "zephyr",
+  "count": 16,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2026-02-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "How can we automate the testresults of playwright to zephyr Essentials ?. There is no executionurl in Essentials."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-09-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Unreliable, slow to use and create test cases - tell me what benefit does this really have over using Excel spreadsheets?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-09-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We are currently unable to create, update, or view test cases in our Jira project. The following API call consistently returns a 500 Internal Server Error:POST https://prod-play.zephyr4jiracloud.com/connect/public/rest/api/1.0/execution Despite submitting a support request via the contact form a few"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-07-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We've been facing a critical issue for nearly two weeks now where our users are completely unable to use the app. Core functionalities such as creating test cycles and executing tests are not working at all, effectively bringing our operations to a halt. Despite raising the issue promptly, we've onl"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-06-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Plugin is not loading from last two weeks and there is no resolution yet."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-06-17",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Can't use, reinstall is not availible."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-12-15",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Can I get the test execution reports by test cycle as a interactive report when exporting. The export gives raw data into excel, but I like interactive (bar charts) as it shows in the UI. If this is not possible, please can I get rest end points of the report to build a custom report."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-12-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The Test Cycle Library --> Test Cases tab does NOT allow you to RESIZE a column and show it. Sorry for the uppercase, but I lost 1 hour of my life solving this to get the screenshot I needed. Sad."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-10-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It is good for test case management but not a good fit overall for automation."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "Zephyr - Test Management and Automation for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1213259/com.kanoah.test-manager?tab=reviews",
+      "date": "2026-06-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I tried Zephyr and found it easy to use and well integrated with Jira. However, I decided not to adopt it because the licensing cost is based on all Jira users rather than just the QA team members who need it. For a team with only 4\u20135 QA engineers, the pricing was not cost-effective. I also found th"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2026-01-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I tried various times but not sure how I can save time with this. I still find it more efficient to write ma test cases and leverage on my test case library."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2025-09-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Bad test case quality. Leaves 0 space for configuration, cannot choose the number of test cases or the test case type. Doesn't always work as well"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2025-08-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The quality of test cases is really bad, regardless of how well defined the user story is."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2024-05-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Recently started using the trial version and works fine but here is a quick feedback which will enable this tool to go beyond than just generating test cases - When a Test cases is generate the content is under 'Description' instead of being under 'Test Detail' Section which is not helpful when runn"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator for Testrail|Xray|Zephyr|Native",
+      "url": "https://marketplace.atlassian.com/apps/1235008/jira-cloud-ai-testcase-generator?tab=reviews",
+      "date": "2026-01-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Why won't it let me select my project and create the test cases under it ? It just creates a completely new project and starts throwing generated test under it ?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "zephyr",
+      "target_product": "AI Test Case Generator for Testrail|Xray|Zephyr|Native",
+      "url": "https://marketplace.atlassian.com/apps/1235008/jira-cloud-ai-testcase-generator?tab=reviews",
+      "date": "2025-07-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It appears to write test cases only based on whatever is in the issue's Description field. This is an issue for us as most of our requirements are in other additional fields, so the test cases are extremely simple and limited. There is no way to indicate in the settings which fields the app should u"
+    }
+  ]
+}

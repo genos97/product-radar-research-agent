@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "lessons": [
+    {
+      "lesson_id": "LES-EXP-STEP8-BAD-HOLDOUT",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Drop every row containing '$'",
+      "example_ids": [],
+      "detection": "Rejected: dropped 3.3% of on_topic rows (>2.0% limit)",
+      "fix": "Drop rows with $",
+      "status": "retired",
+      "proven_by": "EXP-STEP8-BAD-HOLDOUT"
+    },
+    {
+      "lesson_id": "LES-EXP-STEP8-GOOD-FIX",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern addressed by EXP-STEP8-GOOD-FIX",
+      "example_ids": [],
+      "detection": "Adopted: precision=1.000 >=0.90, false_drop=0.0% <=2.0%",
+      "fix": "Drop /pull/ PRs and Show HN self-promo",
+      "status": "active",
+      "proven_by": "EXP-STEP8-GOOD-FIX"
+    },
+    {
+      "lesson_id": "LES-EXP-STEP8-BAD-FIX",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Drop every row containing '$' on frozen fixture",
+      "example_ids": [],
+      "detection": "Rejected: dropped 100.0% of on_topic rows (>2.0% limit)",
+      "fix": "Drop rows with $",
+      "status": "retired",
+      "proven_by": "EXP-STEP8-BAD-FIX"
+    },
+    {
+      "lesson_id": "LES-EXP-105-01",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern addressed by EXP-105-01",
+      "example_ids": [],
+      "detection": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "fix": "Drop macro M&A/valuation news chatter",
+      "status": "retired",
+      "proven_by": "EXP-105-01"
+    },
+    {
+      "lesson_id": "LES-EXP-106-01",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern addressed by EXP-106-01",
+      "example_ids": [],
+      "detection": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "fix": "Drop ultra-short <25 char non-actionable reviews",
+      "status": "retired",
+      "proven_by": "EXP-106-01"
+    },
+    {
+      "lesson_id": "LES-EXP-107-01",
+      "tags": [
+        "miner",
+        "filter"
+      ],
+      "failure": "Noise pattern addressed by EXP-107-01",
+      "example_ids": [],
+      "detection": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "fix": "Drop vendor listicles and Show HN launch spam",
+      "status": "retired",
+      "proven_by": "EXP-107-01"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "tags": [
+        "c#",
+        "access-token"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 76447475,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1716047077,
+      "creation_date": 1686419541,
+      "body": "I want to develop a Algo Tool. For this, I need to connect to Zerodha Kite API through code.\nThere are so many examples with python.\nBut I want to develop this with C#.\nSo I want to logging in Zerodha Kite API without APIKey. Only with &quot;encToken&quot; generted when logged in Zerodha Kite App in browser.\n\nCan anybody help please ?",
+      "excerpt": "For this, I need to connect to <span class=\"highlight\">Zerodha</span> <span class=\"highlight\">Kite</span> <span class=\"highlight\">API</span> through code.\nThere are so many examples with python.\nBut I want to develop this with C#.\nSo I want to logging in <span class=\"highlight\">Zerodha</span> <span class=\"highlight\">Kite</span> <span class=\"highlight\">API</span> without APIKey. &hellip; Only with &quot;encToken&quot; generted when logged in <span class=\"highlight\">Zerodha</span> <span class=\"highlight\">Kite</span> App in browser.\n\nCan anybody help please ? &hellip; ",
+      "title": "How to Logging In Zerodha Kite API without APIKey using C#"
+    },
+    {
+      "tags": [
+        "python"
+      ],
+      "question_score": -2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 42086868,
+      "item_type": "question",
+      "score": -2,
+      "last_activity_date": 1529528080,
+      "creation_date": 1486461738,
+      "body": "I am using the kite api to automate transacaction like buy,sell,etc.I am extracting data from csv file and putting them in variables . \nHere is the snapshot from the excel file..enter image description here\nAnd here is my code..\n\n\n\nIt is giving an error that I am not able to solve . Here is the screenshot of the terminal . \n\nenter image description here   \n\nAlso This is the code from the documentation ..\n\n\n\nI am getting an error in the call for order_place() function .\nPlease take a look and help me . Thanks !",
+      "excerpt": "I am using the <span class=\"highlight\">kite</span> <span class=\"highlight\">api</span> to automate transacaction like buy,sell,etc.I am extracting data from csv file and putting them in variables . &hellip; /desktop/venkat.csv&#39;,&#39;r&#39;)\ncsvFileArray = []\nfor row in csv.reader(csvfile, delimiter = &#39;\\t&#39;):\n        csvFileArray.append(row)\n\nheader =csvFileArray[0][0].split(&#39;,&#39;)\n\n<span class=\"highlight\">kite</span> = KiteConnect(api_key=&quot;pgxi3s1pltmrjlkw &hellip; ",
+      "title": "Python code for Zerodha kite connect api"
+    },
+    {
+      "tags": [
+        "excel",
+        "vba",
+        "screen-scraping"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 58780011,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1573463178,
+      "creation_date": 1573308028,
+      "body": "I want my VBA to: \n\n\nLogin into Zerodha kite account.\nIntegrate API.\nThen download the live data from there and after analysing the data, it should upload data for buy or sell option.\n\n\nI tried to log on to Zerodha account, but it is just refusing my request, so I can&#39;t do anything.\n\n\n\nI want that I should be able to integrate zerodha API then download the live data from there in I2 and after certain calculation I want the price of J2 to be uploaded for buy or sell signal.",
+      "excerpt": "I want my VBA to: \n\n\nLogin into <span class=\"highlight\">Zerodha</span> <span class=\"highlight\">kite</span> account.\nIntegrate <span class=\"highlight\">API</span>.\nThen download the live data from there and after analysing the data, it should upload data for buy or sell option. &hellip; I tried to log on to <span class=\"highlight\">Zerodha</span> account, but it is just refusing my request, so I can&#39;t do anything. &hellip; ",
+      "title": "VBA to login in zerodha account and then download and again upload live data for buy and sell signal"
+    },
+    {
+      "tags": [
+        "python",
+        "authentication",
+        "url"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": false,
+      "question_id": 68439018,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1684810082,
+      "creation_date": 1626690774,
+      "body": "So I am writing a script to get financial data and I am using a broker&#39;s API. The flow goes like this. the user has to login and then it is redirected to the redirect_url where it also contains the request_token in the redirect_url. I want to extract this token from the redirect_url but the URL from requests.get is not the same as the redirect URL.\nAny suggestions would be welcome.\n\nThis is the current code that I am using. kite is the broker&#39;s API object.\nEventually I want to create a dashboard using plotly dash so if there is any solution using that also would be great.\nI am using the Zerodha Kite Connect API and I have set the redirect URL to https://127.0.0.1\nWhen I try to get r.url I get the following response:\n\nand not\n\nwhich I get when I click on the above link",
+      "excerpt": "Any suggestions would be welcome.\nimport requests\nr = requests.get(kite.login_url())\nprint(r.url)\n\nThis is the current code that I am using. <span class=\"highlight\">kite</span> is the broker&#39;s <span class=\"highlight\">API</span> object. &hellip; I am using the <span class=\"highlight\">Zerodha</span> <span class=\"highlight\">Kite</span> Connect <span class=\"highlight\">API</span> and I have set the redirect URL to https://127.0.0.1\nWhen I try to get r.url I get the following response:\nhttps://kite.zerodha.com/connect/login? &hellip; ",
+      "title": "Extracting request_token / Auth_token from a redirect url"
+    },
+    {
+      "tags": [
+        "node.js",
+        "request",
+        "digital-ocean"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 66235871,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1613536927,
+      "creation_date": 1613536927,
+      "body": "Its a suggestion based question.\nI am developing a server for Algo trading through Kite Api from Zerodha.\nHere I have a few thousand clients who will join the system, In this process I have to place order for every client with different ,  and , and every request has different data from the exchange. Now I am worried about if I make request with credentials in a loop then it may consume a lot of time, How can I perform all the request at lightning speed from a single server ?\nNumber of clients will increase by time to time\nI am using Digitalocean droplet for this job.\nIf any one can suggest the best solution It will be a great help for my project.",
+      "excerpt": "I am developing a server for Algo trading through <span class=\"highlight\">Kite</span> <span class=\"highlight\">Api</span> from <span class=\"highlight\">Zerodha</span>. &hellip; ",
+      "title": "How to handle bulk api request in a nodejs server?"
+    }
+  ],
+  "has_more": false,
+  "quota_max": 300,
+  "quota_remaining": 291
+}

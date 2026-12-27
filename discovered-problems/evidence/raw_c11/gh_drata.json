@@ -1,0 +1,43 @@
+{
+  "topic": "Drata",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "Drata alternative OR expensive",
+      "date": "2026-09-23",
+      "engagement": 4,
+      "scope": "issue",
+      "url": "https://github.com/open-autonomy-org/evidence-desk/issues/114",
+      "snippet": "Owner direction: be the open-source alternative to the SOC2 SaaS - Owner direction, 2026-09-23, sharpening the [autonomous strategy mandate](hermes/skills/project-communications/SKILL.md#autonomous-strategy-mandate): > \"we need it to be the BEST of such a thing - it should be the open source alterna"
+    },
+    {
+      "source": "github_issues",
+      "query": "Drata alternative OR expensive",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/mariellecamba-gtm/gtm-jobs-feed/issues/938",
+      "snippet": "Drata \u2014 GTM Engineer \u00b7 US - **Company:** [Drata](https://www.linkedin.com/company/drata) **Role:** GTM Engineer (GTM Engineer) **Location:** San Francisco, US \u00b7 US **Posted:** 2026-12-10 **Job post:** https://www.linkedin.com/jobs/view/gtm-engineer-at-drata-4501076078 **Company size:** 501-1000 empl"
+    },
+    {
+      "source": "github_issues",
+      "query": "Drata alternative OR expensive",
+      "date": "2026-11-28",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/groktopus/proprio/issues/484",
+      "snippet": "Drata: send recurring evidence and structured custom test inputs - ## Workflow Configure per-workspace control mapping. Submit the frozen package as an Evidence Library item (upload file then reference the file key, or use an approved URL), and separately send scoped JSON records to a Custom Connect"
+    },
+    {
+      "source": "github_issues",
+      "query": "Drata alternative OR expensive",
+      "date": "2026-11-13",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/TheMorpheus407/european-alternatives/issues/705",
+      "snippet": "New Alternative: OffSeq Pulse - ### Name OffSeq Pulse ### Description \ud83c\uddec\ud83c\udde7 Device posture agent for Windows, macOS and Linux, hosted in Germany: checks twelve hardening controls (disk encryption, firewall, updates, screen lock and more) on every device, fixes many in one click and keeps evidence mappe"
+    }
+  ]
+}

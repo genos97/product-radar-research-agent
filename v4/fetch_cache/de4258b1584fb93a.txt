@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=jira+OR+woocommerce+OR+stripe&tags=story&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 27,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 25,
+      "total": 26
+    },
+    "total": 27
+  },
+  "query": "jira OR woocommerce OR stripe",
+  "serverTimeMS": 29
+}

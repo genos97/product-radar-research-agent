@@ -1,0 +1,21 @@
+{
+  "schema_version": "2.0",
+  "filters": [
+    {
+      "id": "V5-FLT-001",
+      "description": "Drop GitHub /pull/ PRs, 4-5 star praise, Show HN promo, and macro M&A news",
+      "experiment_id": "BASELINE",
+      "precision_on_gold": 1.0,
+      "false_drop_rate": 0.0,
+      "active": true
+    },
+    {
+      "id": "V5-FLT-002",
+      "description": "Drop 4-5 star praise, works fine, and Show HN promo",
+      "experiment_id": "EXP-201-01",
+      "precision_on_gold": 1.0,
+      "false_drop_rate": 0.0,
+      "active": true
+    }
+  ]
+}

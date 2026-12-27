@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=EU+CRA+SBOM%2FVEX+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 58,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 26
+    },
+    "fetch": {
+      "query": 56,
+      "total": 57
+    },
+    "total": 58
+  },
+  "query": "EU CRA SBOM/VEX pricing OR manual",
+  "serverTimeMS": 59
+}

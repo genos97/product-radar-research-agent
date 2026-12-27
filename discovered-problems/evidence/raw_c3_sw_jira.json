@@ -1,0 +1,520 @@
+{
+  "topic": "jira",
+  "count": 57,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2015-07-28",
+      "engagement": 320,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/31673587/error-unable-to-verify-the-first-certificate-in-nodejs",
+      "snippet": "Error: unable to verify the first certificate in nodejs"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2016-09-20",
+      "engagement": 264,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/39591795/what-is-the-difference-relationship-between-github-projects-and-milestones",
+      "snippet": "What is the difference / relationship between GitHub Projects and Milestones?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2010-01-27",
+      "engagement": 209,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2145913/how-to-find-issues-that-at-some-point-has-been-assigned-to-you",
+      "snippet": "How to find issues that at some point has been assigned to you?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2011-02-02",
+      "engagement": 170,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/4871656/using-gradle-to-build-a-jar-with-dependencies",
+      "snippet": "Using Gradle to build a JAR with dependencies"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2010-09-09",
+      "engagement": 141,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/3677380/proper-hibernate-annotation-for-byte",
+      "snippet": "proper hibernate annotation for byte[]"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2010-04-06",
+      "engagement": 132,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2582877/find-issues-that-were-ever-assigned-to-me",
+      "snippet": "Find issues that were ever assigned to me"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2016-04-09",
+      "engagement": 131,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/36520372/designing-uri-for-current-logged-in-user-in-rest-applications",
+      "snippet": "Designing URI for current logged in user in REST applications"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2014-02-20",
+      "engagement": 130,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/21920268/basic-authentication-for-rest-api-using-spring-resttemplate",
+      "snippet": "Basic authentication for REST API using spring restTemplate"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2012-07-17",
+      "engagement": 121,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/11517610/how-to-check-work-log-for-individuals-in-jira",
+      "snippet": "How to check work log for individuals in Jira"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2011-03-29",
+      "engagement": 114,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/5474316/why-jsf-saves-the-state-of-ui-components-on-server",
+      "snippet": "Why JSF saves the state of UI components on server?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2010-04-26",
+      "engagement": 107,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2713770/jira-jql-searching-by-date-is-there-a-way-of-getting-today-date-instead-of",
+      "snippet": "JIRA JQL searching by date - is there a way of getting Today() (Date) instead of Now() (DateTime)"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2012-08-24",
+      "engagement": 105,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/12113725/how-do-i-tell-spring-cache-not-to-cache-null-value-in-cacheable-annotation",
+      "snippet": "How do I tell Spring cache not to cache null value in @Cacheable annotation"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2015-08-18",
+      "engagement": 92,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/32076263/jira-epics-vs-labels-vs-components",
+      "snippet": "JIRA: Epics vs Labels vs Components"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2009-10-20",
+      "engagement": 91,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/1593328/best-ways-to-fit-bug-fixing-into-a-scrum-process",
+      "snippet": "Best ways to fit bug fixing into a Scrum process?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "jira",
+      "date": "2015-07-23",
+      "engagement": 90,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/31582524/how-to-check-multiple-objects-for-nullity",
+      "snippet": "How to check multiple objects for nullity?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-03-10",
+      "engagement": 4,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47328448",
+      "snippet": "Over the past few months I completely rebuilt my approach to software development. I used to write code myself. Now I strategically manage neural networks. Before, I spent time on architecture, reading documentation, and understanding other people's code. Now I spend my time choosing the right model"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-10-12",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50055306",
+      "snippet": "I have had DNSSEC verification enabled for a couple of months in systemd-resolved. Not that I am particular paranoid or do any nuclear-sensitive stuff on my machine. Don't even own any Bitcoin. But mostly out of technical curiosity. Until yesterday I had only noticed 2 broken sites (or sites affecte"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50990256",
+      "snippet": "All of that exists. There are many cheaper alternatives to Jira, like there are many cheaper alternatives to SAP. Yet many companies still use their services. Like the vibe coded Craft suite has shown, the 80&#x2F;20 rule holds up really well. Devs look at Jira like it's just a slightly more elabora"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50988590",
+      "snippet": "Is there any commonly used SaaS out there today that prevents you from using it for building a competitor? I'm sure many would be hesitant to close deals with directly competing companies, but this is not what Anthropic does - they sell you the service, and then prevent certain uses of it that may c"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50961927",
+      "snippet": "This is much more egregious than what MS and goog were investigated for, and were close to being split &#x2F; forced to sell parts of their business (MS didn't forbid other browsers from being installed they just made theirs the default and had dark patterns in promoting theirs, and goog didn't proh"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50916998",
+      "snippet": "I work at the frontline of the business with sales&#x2F; presales&#x2F; product. Problems I see that give me confidence the industry and skillset will last (but still evolve). - Prototypes are still prototypes. They might have a bit more functionality and we can put things into a dashboard instead o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira would pay for",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50910010",
+      "snippet": "Software models that are looking shaky: 1. Software that would be relatively simple if it didn't have to be so configurable. I've seen a large number of vibe coded apps that had a mini version of just the parts of JIRA that they wanted to actually use in them. It's going to be super hard to persuade"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira would pay for",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50906903",
+      "snippet": "I've been building a software \"factory\" for my company - a mature infrastructure SaaS - since early October. We wanted to quickly code up over 100 external integrations for our service and I was finding that effort got quickly out of hand when it was managed from a desktop meta-harness like T3 Code."
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-12-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50880007",
+      "snippet": "I don't think it was the only moat. Clearly there are reasons other than software quality that people pick some software, especially e.g. Jira which is widely reviled. But it was definitely a significant barrier to entry. Making a Jira would have cost at least a couple of million, and with no custom"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50849532",
+      "snippet": "> local AI or just a subscription to a frontier lab? Non-local Copilot. I mean, right now, in an org that is a s&#x2F;ware dev org of maybe 100 people, around 15 have Claude (devs), while the rest just use Copilot in its current state to mangle spreadsheets, word documents, write emails, business do"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50805615",
+      "snippet": "This has been true in a lesser sense since the existence of Excel. I literally got my professional start in software because my organization's core systems couldn't really talk to each other. I (poorly) hacked together excel workbooks that took exports from all the relevant systems and churned for m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50805018",
+      "snippet": "It is an alternative to jira and monday too. What makes you say not Linear though?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-12-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50804926",
+      "snippet": "it might be an alternative to jira, monday.com or anything in that domain but not linear"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-11-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50630522",
+      "snippet": "Yeah I'm sure there are some switching costs, but I'd put it closer to something like JIRA. Yes they can charge a premium and have some lockin for corporate. But this has a few effects: 1. Consumers don't care -- they use whatever (Todoist, etc) 2. There aren't network effects or heavy lock-in, its "
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-11-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50628246",
+      "snippet": "I've been there but reverted and I'm escaping the browser unless we talk about small web. - I write in Scrivener, Zed and Helix Editor, also Word and Acrobat, also Typst to automatize various things to the right outcome - I design in Photoshop and similar apps on desktop - I do programming in termin"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-11-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50567025",
+      "snippet": "It matters greatly & it's not functionally equivalent. stock owners gain a lot more from buybacks than dividends. Juice your gains. Die. Dont pay taxes. Buybacks likely also increase liquidity&#x2F;market efficiency which is a stock owners benefit [0] (companies buy when price is low to prop it up. "
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50289637",
+      "snippet": "I love the Mamdani DoorDash story because it demonstrates that government can work. When it doesn't, it's because it's made not to work or the people in charge have absolutely no interest in doing anything than feathering their own nests. Back during Covid, Congress passed and Biden signed the Infla"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-10-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50209564",
+      "snippet": "It's a blurry line. When you replace the deck of \"bad stuff happens\" cards in a solo game with an app that reads them out to you, but the app could have been a deck of cards, which side of the line does that land? What about if the app starts tracking game state for you as well? Game state that coul"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira alternative to",
+      "date": "2026-10-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50163015",
+      "snippet": "There are already many open-source Jira alternatives. So why are not every > 100 person company just hosting and using those for free instead of paying tens of thousands of dollars to Atlassian?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira would pay for",
+      "date": "2026-10-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50144567",
+      "snippet": "> No company is going to pay e.g. $15&#x2F;user&#x2F;month for Jira when they can get the same thing for free - better even It wouldn't be for free though, would it? People need to build and maintain it (and there's LLM cost associated with it too). Let's say you are a 5 person start-up. It makes mu"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira switched from",
+      "date": "2026-10-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50135442",
+      "snippet": "- A colleague's whole system has been freezing for a full minute every time he joins a meeting. This has been going on for over a year, including after multiple full system resets - On macOS, I regularly (~once a week) end up in different broken sync states, where message histories for all chats are"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira would pay for",
+      "date": "2026-10-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49924900",
+      "snippet": "All this speculation is pointless. Superfund sites haven't had their cleanup funded by the companies doing the pollution since 1995, when congress decided that the tax on companies to fund such cleanup (which had funded 70% of the cleanup of superfund sites up to that point) no longer needed to exis"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira we pay someone",
+      "date": "2026-09-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49734690",
+      "snippet": "I really wish articles like this wouldn't anchor around this refrain of \"... while their wealth increased by $XXX\". It's a staple of tax law that you're only taxed when income is actually realized, and there are a few glaring loopholes that allow people to avoid realizing capital gains. At the very "
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-09-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49666722",
+      "snippet": "I get the temptation to self-host your support platform, as the existing tooling out there can be quite expensive when you want to upgrade from just using an email inbox. If any founders find themselves reading this, and don't think it's the best idea to self-host your own support infra, I've just s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira would pay for",
+      "date": "2026-08-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49511671",
+      "snippet": "My buddy called me yesterday just before he got into the playa so I could cover a sound tech gig for him. He's not \"wealthy\" by most folks' standards. He is a tech guy, though. But he keeps having to go to oil production facilities on site in Wyoming to maintain IT infra. It pays okay but it's not t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-08-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49268391",
+      "snippet": "If there is any way that customer support tickets make their way into your JIRA pile (which might not be the case now but is likely to become the case as your desire to automate will increase from those successful first results), then there is a non-zero likelihood to one day get a customer support "
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira we pay someone",
+      "date": "2026-08-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49245395",
+      "snippet": "Hey Kira! I'm Matt, I run Product & Engineering at Ona. First, thank you for trying the product and for taking the time to write this up. I shared the post with our product engineering team. There are several things in your experience that simply aren't good enough, and we're working on them. I've a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-08-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49206775",
+      "snippet": "> If you make it hard to change code by requiring multiple levels of reviews, a web of Jira tickets, a horde of people needing to sign off, and other red tape, you might effectively kill a whole class of changes I remember this theater on things which were suspected to be too expensive with insiffiu"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-07-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48988622",
+      "snippet": "> The mistake is upstream of the architecture diagram. People price agents the way they price people: senior time is expensive, so minimize senior involvement. > But the expensive part of an agent's day is not the fixing, building, or even the thinking. Opus fixing things does not cost money. Opus r"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-07-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48884865",
+      "snippet": "Flip side is customer psychology. Choosing a more expensive tier leaves better emotion. Also i doubt there was jira ticket with \u201cmake llm more verbose\u201d, rather ticket with \u201cbug makes llms too verbose\u201d gets prioritised taking revenue impact into account."
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-06-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48618239",
+      "snippet": "Moats for software&#x2F;web companies that are entirely \"we've built it, it would be too expensive for you to replicate it\" are getting much weaker. It's now quick to produce something that at least looks close to an existing product. You can't clone the backend, the know-how to handle some weird in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-06-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48564975",
+      "snippet": "> You're the one that brought up a comically inflated 70% number as if it were realistic. Nothing \"comically inflated\" about it. That's pretty much the upper bound. It's not just income taxes, we've got property taxes, vehicle taxes, financial taxes, not to mention taxes on consumption, especially f"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira we pay someone",
+      "date": "2026-06-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48438815",
+      "snippet": "> None of this is evenly distributed. Wealth data show extreme inequality among older Americans: early work using the AHEAD survey found that households with someone 70 or older in the top tenth of the wealth distribution held around 2,500 times as much wealth as those in the bottom tenth, and more "
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-05-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48264907",
+      "snippet": "I can see very naive points here: * \"Corporate hackers\" is a... not a very common thing. In the corporate world most programmers do what they are told to do and nothing more. Initiative is punishable. * API wrappers aren't actually good. Not to mention that the API itself is very poor. JIRA has a tr"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-05-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47988666",
+      "snippet": "There's no monolithic \"Job Market\", so specific details matter. I have not been tracking details too closely but here are two things I am tracking: - CRUD generation by running through JIRA tickets and clearing backlogs seem to be replaced by agentic workflows. So if you were an extremely productive"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-04-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47935993",
+      "snippet": "A bunch of refutations: None of the prices are inflation-adjusted. That gives more sticker shock than reality. > The Starter Home &#x2F; No bidding war. &#x2F; Gary just... bought it. That was back when land was plentiful and cheap, and homes had fewer features and comforts. Now all the desirable la"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira still doing this in Excel",
+      "date": "2026-04-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47773388",
+      "snippet": "I feel Gastown is an attempt at answering: what if i push the multi-agent paradigm to its chaotic end? But I think the point that Yegge doesn't address and that I had to discover for myself is: getting many agents working in parallel doing different things -- while cool and exciting (in an anthromor"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-04-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47701962",
+      "snippet": "> surely you know how often it happens that developers of popular extensions are approached by shady businesses and sometimes do even sell. Yes, developers of free extensions who sell for a pittance. I don't have a popular extension. My extension is relatively expensive and thus unpopular. I don't h"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-03-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47414596",
+      "snippet": "AI autocomplete and suggestions built-in to Jira are making our ticket tracker so goddamn spammy that I\u2019m 100% sure that \u201cfeature\u201d has done more harm than good. I don\u2019t think anybody\u2019s tracking the actual net-effects of any of this crap on productivity, just the \u201cvibes\u201d they get in the moment, using"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-02-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46926252",
+      "snippet": "IT perspective here. Simon hits the nail on the head as to what I'm genuinely looking forward to: > How do you clone the important parts of Okta, Jira, Slack and more? With coding agents! This is what's going to gut-punch most SaaS companies repeatedly over the next decade, even if this whole build-"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira too expensive",
+      "date": "2026-02-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46894748",
+      "snippet": "Agree on the valuations. Most have come down and many have overcorrected imho. As expensive as some of these software seem in terms of cost per seat, most of the subscription contract rarely exceed a few hundred thousand &#x2F; year if even $1mm, which is drop in a bucket for many companies. (vs run"
+    },
+    {
+      "source": "hacker_news",
+      "query": "jira price increase",
+      "date": "2026-01-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46603056",
+      "snippet": ">The guns in the US don't seem to be helping people avoid getting shot by ICE. I don't see ICE prowling \"the cops don't come serve a warrant here with anything less than a SWAT team\" parts of New Orleans or St. Louis. Stop thinking about this based on indoctrinated emotion and politics. Think about "
+    }
+  ]
+}

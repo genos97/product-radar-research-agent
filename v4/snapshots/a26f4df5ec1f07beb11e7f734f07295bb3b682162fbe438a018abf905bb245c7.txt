@@ -1,0 +1,66 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "FLUF Connect (fluf.io) lets resellers list a product once and push it to Depop, eBay, Vinted, Vestiaire Collective, <em>Shopify</em>, Facebook Marketplace, Temu, and Yaga with real-time inventory sync. Available as a web dashboard, Chrome extension, and mobile app (iOS + Android).<p>The hard problem isn't the listing — it's the sync. When something sells on Depop at 2am, eBay and Vinted stock needs to update in seconds <em>or</em> the seller wakes up to overselling complaints and bad reviews.<p>Some things I learned building this:<p>- Marketplace APIs lie: Response formats change silently. Endpoints <em>return</em> 404 for reasons that have nothing to do with the item not existing. You can't trust the contract — you need fallbacks for everything.<p>- Relisting matters more than listing: Resellers delete and re-post items to boost visibility in marketplace algorithms. The difference between random relisting and data-driven relisting is measurable in sales.<p>- AI handles the heavy lifting: Take a photo, and AI generates the title, description, category, price, and condition — ready to list across all platforms. The mobile app also has an AI chat agent that helps sellers refine existing listings with better copy and <em>pricing</em> based on what actually sells.<p>- Smart <em>pricing</em> across platforms: Each marketplace has different fee structures, shipping costs, and buyer expectations. We built a <em>pricing</em> engine that adjusts prices per-platform so sellers hit their target sellthrough rates everywhere without <em>manual</em> calculations.<p>- Mobile app for on-the-go sourcing: Sellers photograph items at charity shops <em>or</em> car boot sales, AI creates the listing, and it's live on 8 platforms before they leave the shop.<p>- WordPress scales further than people think: We process 500,000+ products and tens of thousands of async jobs daily on a PHP/WordPress stack. It's not sexy but it works.<p>~1,000 resellers use it. 30-day free trial, paid plans from £19/month.<p>Happy to answer questions about the reselling market <em>or</em> building on top of platforms that don't want you to."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Built a crosslister (in PHP!) that supports Vinted (which has no API)"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_gosixl",
+        "story_47427739",
+        "show_hn"
+      ],
+      "created_at": "2026-03-18T16:23:48Z",
+      "created_at_i": 1773851028,
+      "num_comments": 0,
+      "objectID": "47427739",
+      "points": 1,
+      "story_id": 47427739,
+      "story_text": "FLUF Connect (fluf.io) lets resellers list a product once and push it to Depop, eBay, Vinted, Vestiaire Collective, Shopify, Facebook Marketplace, Temu, and Yaga with real-time inventory sync. Available as a web dashboard, Chrome extension, and mobile app (iOS + Android).<p>The hard problem isn&#x27;t the listing — it&#x27;s the sync. When something sells on Depop at 2am, eBay and Vinted stock needs to update in seconds or the seller wakes up to overselling complaints and bad reviews.<p>Some things I learned building this:<p>- Marketplace APIs lie: Response formats change silently. Endpoints return 404 for reasons that have nothing to do with the item not existing. You can&#x27;t trust the contract — you need fallbacks for everything.<p>- Relisting matters more than listing: Resellers delete and re-post items to boost visibility in marketplace algorithms. The difference between random relisting and data-driven relisting is measurable in sales.<p>- AI handles the heavy lifting: Take a photo, and AI generates the title, description, category, price, and condition — ready to list across all platforms. The mobile app also has an AI chat agent that helps sellers refine existing listings with better copy and pricing based on what actually sells.<p>- Smart pricing across platforms: Each marketplace has different fee structures, shipping costs, and buyer expectations. We built a pricing engine that adjusts prices per-platform so sellers hit their target sellthrough rates everywhere without manual calculations.<p>- Mobile app for on-the-go sourcing: Sellers photograph items at charity shops or car boot sales, AI creates the listing, and it&#x27;s live on 8 platforms before they leave the shop.<p>- WordPress scales further than people think: We process 500,000+ products and tens of thousands of async jobs daily on a PHP&#x2F;WordPress stack. It&#x27;s not sexy but it works.<p>~1,000 resellers use it. 30-day free trial, paid plans from £19&#x2F;month.<p>Happy to answer questions about the reselling market or building on top of platforms that don&#x27;t want you to.",
+      "title": "Show HN: Built a crosslister (in PHP!) that supports Vinted (which has no API)",
+      "updated_at": "2026-03-18T16:29:19Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+Returns+%26+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 202,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 65,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 156,
+      "scanning": 45,
+      "total": 202
+    },
+    "total": 202
+  },
+  "query": "Shopify Returns & pricing OR manual",
+  "serverTimeMS": 268
+}

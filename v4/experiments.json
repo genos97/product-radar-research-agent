@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "experiments": [
+    {
+      "exp_id": "EXP-STEP8-BAD-HOLDOUT",
+      "timestamp": "2026-12-26T09:12:10.811653+00:00",
+      "hypothesis": "Drop every row containing '$'",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 123,
+        "removed": 7,
+        "tp_noise": 5,
+        "fp_on_topic": 2,
+        "precision": 0.7143,
+        "false_drop_rate": 0.0328
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "rollback",
+      "reason": "Rejected: dropped 3.3% of on_topic rows (>2.0% limit)",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-STEP8-BAD-HOLDOUT"
+    },
+    {
+      "exp_id": "EXP-STEP8-GOOD-FIX",
+      "timestamp": "2026-12-26T09:12:10.858719+00:00",
+      "hypothesis": "Drop GitHub /pull/ PRs and 'Show HN: I built' promo rows",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 130,
+        "removed": 30,
+        "tp_noise": 30,
+        "fp_on_topic": 0,
+        "precision": 1.0,
+        "false_drop_rate": 0.0
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "adopt",
+      "reason": "Adopted: precision=1.000 >=0.90, false_drop=0.0% <=2.0%",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-STEP8-GOOD-FIX"
+    },
+    {
+      "exp_id": "EXP-STEP8-BAD-FIX",
+      "timestamp": "2026-12-26T09:12:10.922181+00:00",
+      "hypothesis": "Drop every row containing '$' on frozen fixture",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 130,
+        "removed": 100,
+        "tp_noise": 0,
+        "fp_on_topic": 100,
+        "precision": 0.0,
+        "false_drop_rate": 1.0
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "rollback",
+      "reason": "Rejected: dropped 100.0% of on_topic rows (>2.0% limit)",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-STEP8-BAD-FIX"
+    },
+    {
+      "exp_id": "EXP-105-01",
+      "timestamp": "2026-12-26T09:39:51.831643+00:00",
+      "hypothesis": "Drop macro VC/acquisition valuation news quotes (acquired for / valuation / billion) lacking personal workflow pain",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 123,
+        "removed": 0,
+        "tp_noise": 0,
+        "fp_on_topic": 0,
+        "precision": 0.0,
+        "false_drop_rate": 0.0
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "inconclusive",
+      "reason": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-105-01"
+    },
+    {
+      "exp_id": "EXP-106-01",
+      "timestamp": "2026-12-26T09:41:27.038262+00:00",
+      "hypothesis": "Drop low-signal one-line star-rating-only reviews (<25 chars) lacking workflow pain",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 123,
+        "removed": 0,
+        "tp_noise": 0,
+        "fp_on_topic": 0,
+        "precision": 0.0,
+        "false_drop_rate": 0.0
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "inconclusive",
+      "reason": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-106-01"
+    },
+    {
+      "exp_id": "EXP-107-01",
+      "timestamp": "2026-12-26T09:42:39.428163+00:00",
+      "hypothesis": "Drop vendor listicle/announcement spam (top 10 tools / sign up today / Show HN I built)",
+      "component": "miner_filter",
+      "change_paths": [
+        "tools/v4/settings/filter_cards.json"
+      ],
+      "target_metric": "noise_recall_gold",
+      "expected_delta": "+0.05",
+      "guardrails": {
+        "pii_findings": 0,
+        "max_on_topic_drop": 0.02
+      },
+      "offline_result": {
+        "dataset_size": 123,
+        "removed": 0,
+        "tp_noise": 0,
+        "fp_on_topic": 0,
+        "precision": 0.0,
+        "false_drop_rate": 0.0
+      },
+      "canary_result": "offline_replay_only",
+      "decision": "inconclusive",
+      "reason": "Inconclusive: only 0 rows removed (<20 minimum)",
+      "evaluator_version": "2.0",
+      "lesson_id": "LES-EXP-107-01"
+    }
+  ]
+}

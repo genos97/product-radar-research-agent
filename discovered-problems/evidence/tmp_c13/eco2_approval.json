@@ -1,0 +1,86 @@
+{
+  "query": "approval",
+  "count": 7,
+  "errors": [
+    "source_diversity_warning: only 3 distinct platforms (atlassian_marketplace_paid,mozilla_amo_reviews,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "approval",
+      "target_product": "Workflows for Confluence (Document Management & Approvals)",
+      "url": "https://marketplace.atlassian.com/apps/1222276/com.automation-consultants.accloud.workflows?tab=reviews",
+      "date": "2025-12-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The app is easy to configure and provides a comprehensive workflow configuration tool. However, for our purposes, creating neat documentation would require an additional metadata app or inelegant workarounds, as the in-app macros are not sufficiently customizable. Additionally, the UI can be..."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "approval",
+      "target_product": "Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more! (60,000+ installs)",
+      "url": "https://wordpress.org/support/topic/customer-support-lacking-2/",
+      "date": "2026-12-22",
+      "installs_or_engagement": "60,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Events Manager - Calendar, Bookings, Tickets, Appointments and more!] Customer support lacking (1 star): Replies: 0 Rating: 1 star Slow and poor customer support"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "approval",
+      "target_product": "Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more! (60,000+ installs)",
+      "url": "https://wordpress.org/support/topic/managing-events-yes-selling-tickets-no/",
+      "date": "2026-11-18",
+      "installs_or_engagement": "60,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Events Manager - Calendar, Bookings, Tickets, Appointments and more!] Managing events: yes, selling tickets: NO! (1 star): Replies: 3 Rating: 1 star This plug-in doesn\u2019t meet my expectations. If no tickets are being sold through it, I can recommend it; otherwise, I can not. I used it for two larger"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "approval",
+      "target_product": "New User Approve (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/translation-does-not-work-32/",
+      "date": "2025-10-06",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[New User Approve] Translation does not work (2 stars): Replies: 1 Rating: 2 stars Even following the instructions in readme.txt it doesn\u2019t work"
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "approval",
+      "target_product": "Return YouTube Dislike (848,630 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/reviews/",
+      "date": "2026-12-06",
+      "installs_or_engagement": "848,630 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "This isn't a return. It guesses at the rating based on views and based on relevancy. It's very wrong, very often. Especially since dislikes are only visible to the creators, this mod would have to data scrape HARD to achieve what it claims is \"easy\". Or the much simpler explanation... it's lying..."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "approval",
+      "target_product": "Return YouTube Dislike (848,630 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/reviews/",
+      "date": "2026-12-06",
+      "installs_or_engagement": "848,630 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "I was using this extension for a long time, but I've seen more and more creators over time show their backend like ratio which would often be incredibly off, even on non-polarising videos. Everything seems to have so many dislikes everywhere, but it's not true at all. I don't really see a point..."
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "approval",
+      "target_product": "Return YouTube Dislike (848,630 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/return-youtube-dislikes/reviews/",
+      "date": "2026-12-01",
+      "installs_or_engagement": "848,630 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "If the shameless data collection wasn't enough now the extension is freemium crap linking to his Patreon. Aren't you already making enough money by selling our data?"
+    }
+  ]
+}

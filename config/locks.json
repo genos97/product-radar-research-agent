@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-26T09:14:37.451664+00:00",
+  "files": {
+    "config/objective.yaml": "b006fc8dbcc17d7eb555eb6bec31ecdda9e23882bce674ee588c1c7d884eb819",
+    "tools/v4/evaluate.py": "7ba1a359ff6d0ff006bc051d5d5bf06599e85e1db451d4002b457e0d4cd1c4c2",
+    "tools/v4/judge.py": "359dd9284665f80d62400bdf5450654fb194199a3fe4a64830c1056e7fd83f71",
+    "tools/v4/orchestrator.py": "b656c6824937d060e9a9b362dd14faea8e35ee34f0e1916a9b5b16f956a4670d",
+    "tools/v4/pii_scan.py": "0fd2a33ffa7eb001f7c2614897ce6119371e15e09ee1fd61498c3385f69283e3",
+    "tools/v4/planner.py": "82953a78f8e3344e604f471ce0fd491c1bd8e554cfad80d4dfcb67b9c49669ad",
+    "tools/v4/relock.py": "5fab0d2a4dfe5066fdf760644a3f6a29a1c91ade4963450048f146b2d497ba75",
+    "tools/v4/scrubber.py": "84df203621f764519f6e87a6e206fa906c57b70ca77d38e0dce0e804f5f4c3e9",
+    "v4/gold/label_guide.md": "7951fa03912d27cf763a32aa8089d463af85c0bde3dec2999ef9832c3ed9114f"
+  }
+}

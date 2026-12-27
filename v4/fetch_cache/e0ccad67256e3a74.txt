@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Stripe+Woo+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 28,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 24
+    },
+    "fetch": {
+      "query": 26,
+      "total": 27
+    },
+    "total": 28
+  },
+  "query": "Stripe Woo free open source",
+  "serverTimeMS": 28
+}

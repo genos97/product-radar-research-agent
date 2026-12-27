@@ -1,0 +1,43 @@
+{
+  "topic": "ZUGFeRD",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ZUGFeRD",
+      "date": "2026-03-25",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/79914375/find-extract-and-save-embedded-xml-file-in-pdf",
+      "snippet": "Find, Extract and Save Embedded XML File in PDF"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ZUGFeRD",
+      "date": "2015-12-11",
+      "engagement": 5,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/34218658/convert-pdf-to-pdf-a3-or-pdf-a-1-to-pdf-a-3",
+      "snippet": "Convert PDF to PDF/A3 or PDF/A-1 to PDF/A-3"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ZUGFeRD",
+      "date": "2021-07-07",
+      "engagement": 4,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/68284135/seeking-template-for-the-generation-of-en16931-zugferd-compliant-e-invoice-xml",
+      "snippet": "Seeking template for the generation of EN16931 (ZugFERD) compliant E-invoice xml"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ZUGFeRD",
+      "date": "2014-02-11",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/21698794/extracting-embedded-xml-file-from-pdf-a-3-using-abcpdf-in-c-zugferd",
+      "snippet": "Extracting embedded XML File from PDF A/3 using abcpdf in C# - ZUGFeRD"
+    }
+  ]
+}

@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-21T08:55:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "5.2.15"
+        },
+        "id": {
+          "label": "14941556711"
+        },
+        "title": {
+          "label": "Cannot Paste or copy via Phone"
+        },
+        "content": {
+          "label": "Need resolution",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T08:18:51-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "5.2.15"
+        },
+        "id": {
+          "label": "14875470773"
+        },
+        "title": {
+          "label": "E-Way Bill Printing option not available"
+        },
+        "content": {
+          "label": "We can Generate e-way bill from mobile But can not print option available.\n\nAlso Dispatch from Address editing or mention Invoice is not available\n\nNeed to improve.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T01:03:22-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.15"
+        },
+        "id": {
+          "label": "14869834181"
+        },
+        "title": {
+          "label": "Zoho Books , Irrereplcable"
+        },
+        "content": {
+          "label": "Zoho Books truly an accounting and compliance cloud software, which has edge over it’s competition. This application is strong in integration with third-party tools or its Finance ecosystem that makes a seamless journey in dealing with its customers, vendors and employees.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-23T08:47:42-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.15"
+        },
+        "id": {
+          "label": "14825210420"
+        },
+        "title": {
+          "label": "Very, very good and easy operating"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-12T21:47:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14784175456"
+        },
+        "title": {
+          "label": "Second Language Translation not available"
+        },
+        "content": {
+          "label": "Second language translation not available",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-11T23:23:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.15"
+        },
+        "id": {
+          "label": "14780460789"
+        },
+        "title": {
+          "label": "Whatsapp integration issue"
+        },
+        "content": {
+          "label": "Issue Fixed!\nI can send invoices through the whatsapp integration through android but not on ios. Pls resolve it",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-09T20:18:36-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14772150624"
+        },
+        "title": {
+          "label": "PGM India"
+        },
+        "content": {
+          "label": "It is working very well. Our company has used this software for five years.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-20T10:42:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.9"
+        },
+        "id": {
+          "label": "14690201734"
+        },
+        "title": {
+          "label": "Great App"
+        },
+        "content": {
+          "label": "Need some demo videos to completely utilising this app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-17T05:04:33-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14677214013"
+        },
+        "title": {
+          "label": "Good support for us. Great application for my business"
+        },
+        "content": {
+          "label": "Simple and power-full app for business",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-14T11:45:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14666641927"
+        },
+        "title": {
+          "label": "Awesome"
+        },
+        "content": {
+          "label": "Very helpful",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-13T02:31:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14661016668"
+        },
+        "title": {
+          "label": "Accounting"
+        },
+        "content": {
+          "label": "Best and easy accounts software",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-11T11:37:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14654897014"
+        },
+        "title": {
+          "label": "Vj facade"
+        },
+        "content": {
+          "label": "Best accounting solutions app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-02T08:38:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14619318509"
+        },
+        "title": {
+          "label": "Great for daily accounting"
+        },
+        "content": {
+          "label": "Very nice app , easy for daily accounting",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-01T06:58:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.8"
+        },
+        "id": {
+          "label": "14615048331"
+        },
+        "title": {
+          "label": "Probably the Best Accounting app I’ve Used"
+        },
+        "content": {
+          "label": "Been using Zoho Books for a while now. What I like most is the UI. It’s clean, simple and easy to navigate without feeling cluttered. Finding invoices, reports and customer details is quick even on mobile. Makes managing my business much easier. Great app overall.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-29T06:14:00-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "5.2.7"
+        },
+        "id": {
+          "label": "14607106622"
+        },
+        "title": {
+          "label": "Manual journal needed in app"
+        },
+        "content": {
+          "label": "I’ve been using Zoho books on the web for a long time and recently started using the iOS app. However, I couldn’t find an option to create or post a manual journal entry in the app.\n\nIt would be really helpful if this feature could be added to the iOS app at the earliest. Having the ability to manage manual journals directly from the app would make it much more convenient for regular users.\n\nThanks!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-18T19:49:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.5"
+        },
+        "id": {
+          "label": "14566630697"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "The facility that allows us to submit bills or quotations from anywhere seems very effective.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-10T02:57:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.4"
+        },
+        "id": {
+          "label": "14532479655"
+        },
+        "title": {
+          "label": "Must Use"
+        },
+        "content": {
+          "label": "Simple innovative",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-04T02:48:37-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "5.2.1"
+        },
+        "id": {
+          "label": "14508905978"
+        },
+        "title": {
+          "label": "Missing many thing and mix"
+        },
+        "content": {
+          "label": "1 cash  receipt and bank receipt should be separate \n2.making purchase order manually is difficult \n3 serial no is missing on all vouchers \nMany more things",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-22T04:45:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.3"
+        },
+        "id": {
+          "label": "14458393793"
+        },
+        "title": {
+          "label": "Zoho - Ohhooo"
+        },
+        "content": {
+          "label": "It’s making life so easy and I still keep finding new uses for it . Way to Go",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-03T01:07:51-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.2.0"
+        },
+        "id": {
+          "label": "14381799446"
+        },
+        "title": {
+          "label": "Very Nice app for small and medium scale business and professions."
+        },
+        "content": {
+          "label": "It is easy to use and very useful to maintain your receipts and payments.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-16T22:26:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.39"
+        },
+        "id": {
+          "label": "14312973742"
+        },
+        "title": {
+          "label": "ZOHO BOOKS"
+        },
+        "content": {
+          "label": "Well there is nothing better than Zoho Books when it comes to billing software. Super fast operations, amazing UI & Very reliable in terms of service & data protection.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-15T09:02:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.39"
+        },
+        "id": {
+          "label": "14306712130"
+        },
+        "title": {
+          "label": "Excellent App!"
+        },
+        "content": {
+          "label": "Humne haal hi mein apne e-commerce business ke liye Zoho Books use karna shuru kiya hai aur hum iske features se kaafi impress hain. Iska UI bahut clean aur easy to use hai, jisse bookkeeping kaafi simple ho gayi hai. Already loving it! Highly recommended.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-10T04:15:01-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.38"
+        },
+        "id": {
+          "label": "14285684852"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Before using zoho,  I am doing invoice and quote, dc etc. in ms excel it is very different to tracking. Once started in zoho my account tracking is very very easier thanks for Mr. Founder. \nAnd finally in my lifetime once I want to meet Dr. Sridhar Vembu sir 🙏🙏",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-08T05:52:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.37"
+        },
+        "id": {
+          "label": "14277902632"
+        },
+        "title": {
+          "label": "mjb"
+        },
+        "content": {
+          "label": "very good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-05T16:46:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "5.1.35"
+        },
+        "id": {
+          "label": "14267890714"
+        },
+        "title": {
+          "label": "Reports are too slow"
+        },
+        "content": {
+          "label": "Reports in the Zoho books are too slow to load",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-20T00:08:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "5.1.34"
+        },
+        "id": {
+          "label": "14204242631"
+        },
+        "title": {
+          "label": "Report of bug"
+        },
+        "content": {
+          "label": "Zoho has been simplifying the account related documentation since long for us.\nBut since sometimes recently we’ve been facing an issue where item names have been wiped away in invoices and quotations when we use spreadsheet template on iphone.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-05T05:46:41-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "5.1.30"
+        },
+        "id": {
+          "label": "14146618771"
+        },
+        "title": {
+          "label": "Zoho Sst"
+        },
+        "content": {
+          "label": "I’m using zoho since 1 year it’s user friendly to make invoice eway bill check balance\nAccount s at our finger tips",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-15T22:10:16-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.28"
+        },
+        "id": {
+          "label": "14069719414"
+        },
+        "title": {
+          "label": "Sad"
+        },
+        "content": {
+          "label": "Very user friendly app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-12T18:43:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.26"
+        },
+        "id": {
+          "label": "14058263408"
+        },
+        "title": {
+          "label": "Great"
+        },
+        "content": {
+          "label": "Good.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-11T21:48:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.22"
+        },
+        "id": {
+          "label": "13948880167"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Zoho Books has completely transformed the way I manage my business finances. The interface is clean, intuitive, and very easy to navigate—even for someone without a strong accounting background. Features like invoicing, expense tracking, bank reconciliation, and financial reporting are all seamlessly integrated and save me a lot of time.\n\nWhat I appreciate most is the automation and accuracy it brings to daily tasks. The system reduces manual errors and keeps everything organized in one place. Customer support is also responsive and helpful whenever needed.\n\nOverall, Zoho Books is a reliable, efficient, and cost-effective accounting solution. I highly recommend it to small and medium-sized businesses looking to streamline their financial management.\n\n⭐️⭐️⭐️⭐️⭐️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "2"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-07T23:27:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.21"
+        },
+        "id": {
+          "label": "13934730868"
+        },
+        "title": {
+          "label": "About this application"
+        },
+        "content": {
+          "label": "It’s wound full application it’ll usefull all type of business application",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-06T21:56:14-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.21"
+        },
+        "id": {
+          "label": "13931065294"
+        },
+        "title": {
+          "label": "Easy to use"
+        },
+        "content": {
+          "label": "Highly recommended",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-06T01:35:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.21"
+        },
+        "id": {
+          "label": "13927962261"
+        },
+        "title": {
+          "label": "Zoho Books: A Must-Have for Small Business Owners"
+        },
+        "content": {
+          "label": "Zoho Books: Simple & Professional\nZoho Books is an excellent tool for anyone running a service-based business. It’s intuitive, keeps your finances organized, and takes the headache out of invoicing.\nPros:\n * Easy Invoicing: Professional templates that you can send in seconds.\n * GST Ready: Handles tax compliance and e-invoicing effortlessly.\n * Great Mobile App: Perfect for managing accounts while on the move.\n * Automation: Saves time with automatic payment reminders.\nCons:\n * Requires a bit of time to set up perfectly at the start.\nFinal Thought:\nIt’s a reliable, \"no-nonsense\" software that helps you focus on your work rather than your paperwork. Highly recommended for small to mid-sized businesses.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-10T12:04:05-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.18"
+        },
+        "id": {
+          "label": "13834414298"
+        },
+        "title": {
+          "label": "Best Accounting"
+        },
+        "content": {
+          "label": "I love zoho books. Best service experience",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-05T11:07:22-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "5.1.18"
+        },
+        "id": {
+          "label": "13817161236"
+        },
+        "title": {
+          "label": "needs improvement"
+        },
+        "content": {
+          "label": "Wish the app had the ability to drill down the data. One example would be that I can’t open a customer and look at the outstanding invoices for just the customer or maybe the customer group. The app and even the web app focuses at invoice level drill downs but not customer level drill downs. I’m currently using Biz Analyst which seems no where near Zoho in terms of its build but the depth at which it delivers data is commendable. it definitely isn’t hard for Zoho to do so but I don’t know what’s stopping them.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-23T19:48:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.18"
+        },
+        "id": {
+          "label": "13782713362"
+        },
+        "title": {
+          "label": "Good Professional Billing app"
+        },
+        "content": {
+          "label": "Overall experience is good free version only gives you most of the features no ads love it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-20T03:17:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.18"
+        },
+        "id": {
+          "label": "13769281703"
+        },
+        "title": {
+          "label": "M"
+        },
+        "content": {
+          "label": "It’s very nice app and easy to use friendly , keep updating more new tools and keep going",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-06T23:17:09-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.16"
+        },
+        "id": {
+          "label": "13722050983"
+        },
+        "title": {
+          "label": "Good app"
+        },
+        "content": {
+          "label": "Very useful app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-04T00:55:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.16"
+        },
+        "id": {
+          "label": "13711215974"
+        },
+        "title": {
+          "label": "Best App"
+        },
+        "content": {
+          "label": "So much work can be done through mobile app itself. Excellent UI",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-02T11:47:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.16"
+        },
+        "id": {
+          "label": "13705784784"
+        },
+        "title": {
+          "label": "Very good app"
+        },
+        "content": {
+          "label": "Very good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-21T02:20:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.16"
+        },
+        "id": {
+          "label": "13658497341"
+        },
+        "title": {
+          "label": "No update of 12 percent slab"
+        },
+        "content": {
+          "label": "Please do this",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-18T21:11:16-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "5.1.15"
+        },
+        "id": {
+          "label": "13529875254"
+        },
+        "title": {
+          "label": "Feature request"
+        },
+        "content": {
+          "label": "Not able to create journal entry in Zoho books IOS application",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-13T03:53:58-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.14"
+        },
+        "id": {
+          "label": "13508359596"
+        },
+        "title": {
+          "label": "Exceptional"
+        },
+        "content": {
+          "label": "Just what you need. Its smooth and fast.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-26T03:11:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.12"
+        },
+        "id": {
+          "label": "13442664876"
+        },
+        "title": {
+          "label": "Dhumaado"
+        },
+        "content": {
+          "label": "Aarthic tension no dhumaado",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-17T22:55:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.11"
+        },
+        "id": {
+          "label": "13411782668"
+        },
+        "title": {
+          "label": "Wow"
+        },
+        "content": {
+          "label": "Wow",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-11T08:17:23-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.11"
+        },
+        "id": {
+          "label": "13385257436"
+        },
+        "title": {
+          "label": "बहुत आश्चर्यजनक एप्लीकेशन है"
+        },
+        "content": {
+          "label": "मुझे अंग्रेजी बहुत कम आती है 😁। पिछले १२-१३ वर्षों से जो मुझे चाहिए था फाइनली आज मिला। क्या कहु इसके बारे में। भारतवासियों को इसको अपनाना चाहिए। धन्यवाद 🙏 ZOHO टीम और इनके फ़ाउंडर्स को",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-30T10:34:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.9"
+        },
+        "id": {
+          "label": "13334559760"
+        },
+        "title": {
+          "label": "Most convenient"
+        },
+        "content": {
+          "label": "Easy simple and quick",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-07T18:52:10-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.6"
+        },
+        "id": {
+          "label": "13238002836"
+        },
+        "title": {
+          "label": "Best for business"
+        },
+        "content": {
+          "label": "Scale & professionalism of the business have incredibly increased with zoho books, love it!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-28T07:32:42-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.4"
+        },
+        "id": {
+          "label": "13196327901"
+        },
+        "title": {
+          "label": "Not working in iphone 14"
+        },
+        "content": {
+          "label": "On clicking the creating invoice tab on app . App is closed . This happen when in updated the app. Resolve this asap",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-25T23:28:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "5.1.4"
+        },
+        "id": {
+          "label": "13186035651"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "*******",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=710446064&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:27:39-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=710446064/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=710446064/sortby=mostrecent/xml?urlDesc=/customerreviews/id=710446064/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=6/id=710446064/sortby=mostrecent/xml?urlDesc=/customerreviews/id=710446064/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=710446064/sortby=mostrecent/xml?urlDesc=/customerreviews/id=710446064/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=710446064/sortby=mostrecent/xml?urlDesc=/customerreviews/id=710446064/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=710446064/sortBy=mostRecent/json"
+    }
+  }
+}

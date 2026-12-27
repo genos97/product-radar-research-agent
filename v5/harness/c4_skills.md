@@ -1,0 +1,6 @@
+# Lane Research Playbooks
+- Lane A (Indie B2B): Combine spend/loss anchors ('per month', 'price hike', 'double charged', 'overcharged', 'chargeback', 'willing to pay') with B2B stack terms (Stripe, WooCommerce, QuickBooks, Xero, Jira, n8n, Zapier, Supabase, Vercel, LLM APIs).
+- Lane B (India Consumer/SMB): Mine 1-2 star India iOS reviews + India WP support RSS (`woo-razorpay`, `shiprocket`, `woo-gst`, `paytm-payments`, `cashfree`, `phonepe-payment-solutions`) + India GitHub/SE/HN comments.
+- [v5_run_205] Lane B depth playbook: pair India SMB/payment nouns (`india`, `upi`, `autopay`, `razorpay`, `gstin`, `e-invoice`, `irn`, `tally`, `shiprocket`, `cod remittance`) with loss/spend anchors (`debited`, `refund stuck`, `settlement failed`, `penalty`, `late fine`, `accountant`, `CA`) and always include `india` in HN queries for proper lane routing.
+- [v5_run_205] Lane C (Exploration) playbook: when direct `indie_hackers`/`product_hunt` feeds yield 0 rows, probe creator/indie-SaaS monetization pain (Paddle/LemonSqueezy/Gumroad payout delays, chargebacks, VAT/fee hikes, dunning/churn recovery) across HN, GitHub Issues, and StackExchange.
+- [v5_run_205] Buyer-money hygiene: inspect `loses_money`, `pays_person`, and `would_pay` veins alongside `pays_tool`, and audit basis quotes to reject plugin-feature 'Subscriptions' mentions.

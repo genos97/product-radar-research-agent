@@ -1,0 +1,4 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C14-CAND-05,Jira Test Management API 500s & Missing CI/CD Hooks (Zephyr Essential),REJECT (P0),80.8,High,9,8,9,4.5,9,9,8,7,8,9,"$128,500-$257,000","Atlassian Marketplace (Forge) / Paddle"
+C14-CAND-01,Confluence Cloud Table & Macro Freeze/Failure (Table Filter / Advanced Tables),REJECT (P0),73.6,High,8,8,7,3.5,7,9,8,8,9,8,"$70,600-$141,100","Atlassian Marketplace (Forge 0% <$1M)"
+C14-CAND-11,EU 2026 Regulatory Compliance Tooling Gaps (Pay Transparency 2023/970 & CRA/PPWR),REJECT (P0),60.5,High,6,6,6,5.5,7,3,8,6,7,8,"$44,800-$89,600","Paddle ($299/yr Annual Pass)"

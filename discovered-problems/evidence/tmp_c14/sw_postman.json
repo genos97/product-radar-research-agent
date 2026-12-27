@@ -1,0 +1,151 @@
+{
+  "topic": "Postman",
+  "count": 16,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Postman",
+      "date": "2013-11-17",
+      "engagement": 3369,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20035101/why-does-my-javascript-code-receive-a-no-access-control-allow-origin-header-i",
+      "snippet": "Why does my JavaScript code receive a \"No &#39;Access-Control-Allow-Origin&#39; header is present on the requested resource\" error, while Postman does not?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Postman",
+      "date": "2013-04-15",
+      "engagement": 930,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/16015548/how-to-send-multipart-form-data-request-using-postman",
+      "snippet": "How to send multipart/form-data request using Postman"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Postman",
+      "date": "2018-03-22",
+      "engagement": 812,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/49432735/converting-a-postman-request-to-curl",
+      "snippet": "Converting a Postman request to curl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman would pay for",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51030020",
+      "snippet": "The Autobiography of Benjamin Franklin and The Papers of Benjamin Franklin https:&#x2F;&#x2F;franklinpapers.org&#x2F; . Ben is the genius of geniuses. With most famous people, first you hear the great things that they did; then, as you learn more details about them, their mistakes etc., they get les"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman too expensive",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50928334",
+      "snippet": "That one is easy to answer: because they are mandated by law to do 6-day delivery. They\u2019ve been itching to drop one day (they would drop a weekday, not Saturday) for at least a decade, but it would take an act of Congress. You can imagine approximately zero voters would specifically appreciate that "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman would pay for",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50926995",
+      "snippet": ">I didn't know mail carriers can be on the hook when someone sends you something in the mail but doesn't pay for proper postage. Years ago, I subscribed to an online service that mailed scent cartridges for a car air freshener, but each time it showed up in my mailbox, I had a bill for $1.09 for ins"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman too expensive",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50744403",
+      "snippet": "I've used Postmark and SendGrid and they both work great, but they get way too expensive for a company that's just starting out. At 500k emails a month SendGrid is $499 and Postmark $455, while Amazon SES is $0.10 per 1,000, so about $50. The catch with SES is that you're on your own for bounces and"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman alternative to",
+      "date": "2026-11-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50668041",
+      "snippet": "I think there are multiple things in the \"biggest obstacle\" bucket. I'm a broken record on threads in this area that the one of the best treatments of the headwinds here is Jen Pahlka--blog, book, speaking--she covers the obstacles much better than I could. Pay and retention is significant, but I do"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman would pay for",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50433781",
+      "snippet": "PAEA 2007 required funding of accrued liabilities for the USPS, same as PPA 2006. However, other governments in the US are not required to fund any liabilities for post employment benefits, at all, as they are excluded from both ERISA 1974 and PPA 2006. https:&#x2F;&#x2F;www.congress.gov&#x2F;109&#x"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman would pay for",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50432183",
+      "snippet": "Its heavily regulated to be a universal service. Its funded with the expectation of hypercapitalist efficiency. Somehow they actually run a profit off delivering junk mail annually, but they also have amortized expenses such as pensions etc which are sinking them. Again as per above, as a hyper regu"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman alternative to",
+      "date": "2026-11-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50418022",
+      "snippet": "APIKulture. An alternative to Postman&#x2F;Insomnia&#x2F;Bruno. To be honest, I started this because Postman and Insomnia became forced-corporate-cloud not usable for me anymore, and Bruno lacked a feature I considered fundamental for my workflow. The feature is to remember the JSONPath expressions "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman switched from",
+      "date": "2026-11-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50357570",
+      "snippet": "Switched from Bruno to Voiden, it's more of a postman + notebook. Bruno started adding premium and stuff and I didn't want to wait to migrate again..."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman too expensive",
+      "date": "2026-11-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50350743",
+      "snippet": "> There appears to be a crossing point, which you say has happened already, where China is the greater superpower. I think that point is still approaching. We do not disagree by much. I'm not sure if there's one explicit crossing point. All I see is, as time passes China is gaining on the USA in mor"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman too expensive",
+      "date": "2026-10-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50318661",
+      "snippet": "From the MIT-AI Lab's file \"AI:HUMOR;PDP-* LIST\", the inimitable Mark Crispin weighs in on DEC's PDP's: https:&#x2F;&#x2F;github.com&#x2F;PDP-10&#x2F;its-vault&#x2F;blob&#x2F;master&#x2F;files&#x2F;humor&#x2F;... Date: Wednesday, 20 August 1986 03:42-EDT From: Mark Crispin <MRC%PANDA@SUMEX-AIM.ARPA>"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman switched from",
+      "date": "2026-10-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50261400",
+      "snippet": "I never thought about it like that but I totally agree we are multitasking and working multiple projects more than ever before. At work, we started piloting Copilot inside VSCode in December 2023 and we always were slow to allow new models at work before sign off from security so in the first two ye"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Postman switched from",
+      "date": "2026-06-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48585926",
+      "snippet": "It's really not. When we switched from CVS to SVN I had to show ROI and when I we switched from SVN to git I had to show ROI and when we switched from Ada to Java I had to show ROI. When we switched from Xen to KVM I had to show ROI and when we switched from PAM realtime privileges to rtkit I had to"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "run_id": "v5_run_202",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "V5-CAND-201-01",
+      "b": "V5-CAND-201-02",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "V5-CAND-201-01",
+      "b": "V5-CAND-202-08",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "V5-CAND-201-02",
+      "b": "V5-CAND-202-08",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "V5-CAND-201-01",
+      "state": "PARKED",
+      "reason": "Missing: confirmed_money:2<3",
+      "elo": 1534.37,
+      "missing": [
+        "confirmed_money:2<3"
+      ]
+    },
+    {
+      "cand_id": "V5-CAND-201-02",
+      "state": "KILLED",
+      "reason": "Upheld evidence-backed P0 (1)",
+      "elo": 1489.24,
+      "missing": []
+    },
+    {
+      "cand_id": "V5-CAND-202-08",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:7<15, confirmed_money:0<3",
+      "elo": 1476.39,
+      "missing": [
+        "independent_signals:7<15",
+        "confirmed_money:0<3"
+      ]
+    }
+  ]
+}

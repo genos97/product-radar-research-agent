@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=upi+autopay+mandate+OR+razorpay+refund+india&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 55,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 21
+    },
+    "fetch": {
+      "query": 55,
+      "total": 55
+    },
+    "total": 55
+  },
+  "query": "upi autopay mandate OR razorpay refund india",
+  "serverTimeMS": 56
+}

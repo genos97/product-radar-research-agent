@@ -1,0 +1,164 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "project",
+            "open",
+            "source"
+          ],
+          "value": "Hello, I’m Oscar. I’ve been leading dev teams from Barcelona with my cofounder Uri for a long time. We pushed the use of AI a lot, allowing an increase in the code shipment velocity, but our job as seniors moved from building to just reviewing. We also started to see a lot of drift in how devs were doing the code, less standards, less control, which caused more bugs and differences between what product department asked and what we shipped. It was impossible for us to keep reviewing everything by hand, so we decided to clone how we review as humans into a product: Revix AI.<p>In easy words, Revix main strength is that it extracts from your repo all the good practices and team standards, then on every pull request comments if anything moves from that. That, paired with PR status badges and targeted notifications allowed us to reduce review time by 54% on many teams, while increasing the confidence and reducing bugs on production.<p>We know there are other similar products around and they work fine, but we found that they trust too much on the LLM and focus just on bug hunting. Our philosophy goes further, we created a system that reviews the same as a senior engineer would do, not catching just bugs. We achieved to comment only on things devs actually fix and stop the noise.<p>Revix AI works on GitHub, Gitlab, Bitbucket and can sync with many other tools like Slack, <em>Jira</em>, Linear etc. Please feel free to request any other tool that we still do not support. We offer free reviews for any <em>open</em> <em>source</em> <em>project</em>, and for companies we do price per seat including a 14 days free trial.<p>If you want to see Revix AI working, you can check this example PR:\n <a href=\"https://github.com/revix-app/fastapi-revix/pull/1\" rel=\"nofollow\">https://github.com/revix-app/fastapi-revix/pull/1</a>\nAnd here is one from an <em>open</em> <em>source</em> <em>project</em> that use many other reviewers so you can compare:\n<a href=\"https://github.com/ontogr/ontogr-agent-memory/pull/19\" rel=\"nofollow\">https://github.com/ontogr/ontogr-agent-memory/pull/19</a><p>We want to work very closely with the community, so feel free to try it out and give us feedback, we love to keep improving and listen to all the customers and developers that try our tool."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Revix AI – PR review against the standards your repo follows"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.revix.ai"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_oscarestudillom",
+        "story_50531629",
+        "show_hn"
+      ],
+      "children": [
+        50568604,
+        50581755,
+        50653745
+      ],
+      "created_at": "2026-11-17T14:11:52Z",
+      "created_at_i": 1794924712,
+      "num_comments": 0,
+      "objectID": "50531629",
+      "points": 1,
+      "story_id": 50531629,
+      "story_text": "Hello, I’m Oscar. I’ve been leading dev teams from Barcelona with my cofounder Uri for a long time. We pushed the use of AI a lot, allowing an increase in the code shipment velocity, but our job as seniors moved from building to just reviewing. We also started to see a lot of drift in how devs were doing the code, less standards, less control, which caused more bugs and differences between what product department asked and what we shipped. It was impossible for us to keep reviewing everything by hand, so we decided to clone how we review as humans into a product: Revix AI.<p>In easy words, Revix main strength is that it extracts from your repo all the good practices and team standards, then on every pull request comments if anything moves from that. That, paired with PR status badges and targeted notifications allowed us to reduce review time by 54% on many teams, while increasing the confidence and reducing bugs on production.<p>We know there are other similar products around and they work fine, but we found that they trust too much on the LLM and focus just on bug hunting. Our philosophy goes further, we created a system that reviews the same as a senior engineer would do, not catching just bugs. We achieved to comment only on things devs actually fix and stop the noise.<p>Revix AI works on GitHub, Gitlab, Bitbucket and can sync with many other tools like Slack, Jira, Linear etc. Please feel free to request any other tool that we still do not support. We offer free reviews for any open source project, and for companies we do price per seat including a 14 days free trial.<p>If you want to see Revix AI working, you can check this example PR:\n <a href=\"https:&#x2F;&#x2F;github.com&#x2F;revix-app&#x2F;fastapi-revix&#x2F;pull&#x2F;1\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;revix-app&#x2F;fastapi-revix&#x2F;pull&#x2F;1</a>\nAnd here is one from an open source project that use many other reviewers so you can compare:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;ontogr&#x2F;ontogr-agent-memory&#x2F;pull&#x2F;19\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ontogr&#x2F;ontogr-agent-memory&#x2F;pull&#x2F;19</a><p>We want to work very closely with the community, so feel free to try it out and give us feedback, we love to keep improving and listen to all the customers and developers that try our tool.",
+      "title": "Show HN: Revix AI – PR review against the standards your repo follows",
+      "updated_at": "2026-11-26T10:26:33Z",
+      "url": "https://www.revix.ai"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "project",
+            "open",
+            "source"
+          ],
+          "value": "I started looking into OpenProject as an <em>open</em>-<em>source</em> <em>JIRA</em> alternative for personal <em>project</em>, and wanted a way to have my AI agents pick up tasks and complete them automatically.<p>So I put together this OpenProject Agent Engine. It auto assigns the 'work package' (ticket), then kicks off the agent to do the work.\nOnce complete, the agent opens a PR then leaves a detailed comment on the ticket. The engine then assigns the ticket to a QA code review agent. If it passes, the PR gets merged and and ticket is closed. If it doesn't pass, it gets kicked back to the original agent to fix the issues.<p>Feedback welcome and hope it can help someone.<p>Docker Hub: <a href=\"https://hub.docker.com/r/kookster310/op-agent-engine\" rel=\"nofollow\">https://hub.docker.com/r/kookster310/op-agent-engine</a><p>Github: <a href=\"https://github.com/310networks/openproject-agent-engine\" rel=\"nofollow\">https://github.com/310networks/openproject-agent-engine</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: OpenProject Agent Engine – Automated Workflow and Agent Dispatch"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/310networks/openproject-agent-engine"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_kookster310",
+        "story_50323807",
+        "show_hn"
+      ],
+      "children": [
+        50324194
+      ],
+      "created_at": "2026-11-01T09:06:06Z",
+      "created_at_i": 1793523966,
+      "num_comments": 0,
+      "objectID": "50323807",
+      "points": 2,
+      "story_id": 50323807,
+      "story_text": "I started looking into OpenProject as an open-source JIRA alternative for personal project, and wanted a way to have my AI agents pick up tasks and complete them automatically.<p>So I put together this OpenProject Agent Engine. It auto assigns the &#x27;work package&#x27; (ticket), then kicks off the agent to do the work.\nOnce complete, the agent opens a PR then leaves a detailed comment on the ticket. The engine then assigns the ticket to a QA code review agent. If it passes, the PR gets merged and and ticket is closed. If it doesn&#x27;t pass, it gets kicked back to the original agent to fix the issues.<p>Feedback welcome and hope it can help someone.<p>Docker Hub: <a href=\"https:&#x2F;&#x2F;hub.docker.com&#x2F;r&#x2F;kookster310&#x2F;op-agent-engine\" rel=\"nofollow\">https:&#x2F;&#x2F;hub.docker.com&#x2F;r&#x2F;kookster310&#x2F;op-agent-engine</a><p>Github: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;310networks&#x2F;openproject-agent-engine\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;310networks&#x2F;openproject-agent-engine</a>",
+      "title": "Show HN: OpenProject Agent Engine – Automated Workflow and Agent Dispatch",
+      "updated_at": "2026-11-01T10:59:08Z",
+      "url": "https://github.com/310networks/openproject-agent-engine"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "jira",
+            "project",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN!<p>I shared Optio here back in March. Originally it was focused on getting swarms of coding agents (claude code/codex) to drive PRs towards a merge by automatically resuming them on CI failures or PR comments.<p>Since then, I've reworked the <em>project</em> to be a general platform for running any kind of AI workflow on your infra by allowing users to configure each component of a possible workflow:<p>When: On demand, a cron schedule, or triggered by external events such as a webhook, slack message, ticket (<em>jira</em>/linear/gh), pagerduty/datadog/alertsmanager/pylon/sentry.<p>Where: In a k8s pod or any machine you have installed the optio daemon on (I use my laptop).<p>Who: Any harness you prefer (Claude Code, Codex, Gemini, Pi, etc.)<p>What/Why: You can format parameters from the triggers directly into the prompts and then configure if the agent should exit, be resumed automatically, or be persistent.<p>You can either define workflows in the web ui or as yaml files that get synced to the orchestrator (ai config-as-code).<p>I've also built native iOS and Android apps so you can connect to your cluster and create/manage agents remotely.<p>The marketing page is at <a href=\"https://optio.host\" rel=\"nofollow\">https://optio.host</a> and the code is still <em>open</em> <em>source</em> at <a href=\"https://github.com/jonwiggins/optio\" rel=\"nofollow\">https://github.com/jonwiggins/optio</a><p>Would love feedback or any thoughts you might have on how I could make it better!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Optio – A self-hosted orchestration platform for AI agents"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://optio.host/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_jawiggins",
+        "story_50234643",
+        "show_hn"
+      ],
+      "children": [
+        50234745
+      ],
+      "created_at": "2026-10-25T18:37:48Z",
+      "created_at_i": 1792953468,
+      "num_comments": 0,
+      "objectID": "50234643",
+      "points": 1,
+      "story_id": 50234643,
+      "story_text": "Hey HN!<p>I shared Optio here back in March. Originally it was focused on getting swarms of coding agents (claude code&#x2F;codex) to drive PRs towards a merge by automatically resuming them on CI failures or PR comments.<p>Since then, I&#x27;ve reworked the project to be a general platform for running any kind of AI workflow on your infra by allowing users to configure each component of a possible workflow:<p>When: On demand, a cron schedule, or triggered by external events such as a webhook, slack message, ticket (jira&#x2F;linear&#x2F;gh), pagerduty&#x2F;datadog&#x2F;alertsmanager&#x2F;pylon&#x2F;sentry.<p>Where: In a k8s pod or any machine you have installed the optio daemon on (I use my laptop).<p>Who: Any harness you prefer (Claude Code, Codex, Gemini, Pi, etc.)<p>What&#x2F;Why: You can format parameters from the triggers directly into the prompts and then configure if the agent should exit, be resumed automatically, or be persistent.<p>You can either define workflows in the web ui or as yaml files that get synced to the orchestrator (ai config-as-code).<p>I&#x27;ve also built native iOS and Android apps so you can connect to your cluster and create&#x2F;manage agents remotely.<p>The marketing page is at <a href=\"https:&#x2F;&#x2F;optio.host\" rel=\"nofollow\">https:&#x2F;&#x2F;optio.host</a> and the code is still open source at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;jonwiggins&#x2F;optio\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;jonwiggins&#x2F;optio</a><p>Would love feedback or any thoughts you might have on how I could make it better!",
+      "title": "Show HN: Optio – A self-hosted orchestration platform for AI agents",
+      "updated_at": "2026-10-30T17:26:21Z",
+      "url": "https://optio.host/"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 75,
+  "nbPages": 25,
+  "page": 0,
+  "params": "query=Jira+Project+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 44,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 240,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 12,
+      "scanning": 30,
+      "total": 43
+    },
+    "total": 44
+  },
+  "query": "Jira Project open source",
+  "serverTimeMS": 285
+}

@@ -1,0 +1,88 @@
+{
+  "topic": "Doppler",
+  "count": 9,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Doppler",
+      "date": "2016-03-05",
+      "engagement": 26,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/35815093/sine-calculation-orders-of-magnitude-slower-than-cosine",
+      "snippet": "sine calculation orders of magnitude slower than cosine"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Doppler",
+      "date": "2011-03-28",
+      "engagement": 19,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/5463384/sequentially-number-rows-by-keyed-group-in-sql",
+      "snippet": "Sequentially number rows by keyed group in SQL?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Doppler",
+      "date": "2014-01-07",
+      "engagement": 15,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/20977401/coxph-x-matrix-deemed-to-be-singular",
+      "snippet": "coxph() X matrix deemed to be singular;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler too expensive",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51019738",
+      "snippet": "For hams I believe there is generally more excitement&#x2F;interest in meteor scatter in 2 meter (144mhz) because there aren't many other ways to get long distance in 2m-- basically, lucky troposcatter, aircraft scatter, meteor scatter, earth-moon-earth, and satellites. For 6m (50MHz) sporadic E mea"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler would pay for",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50908899",
+      "snippet": "I think you misunderstand me. It's not that I'm not happy with what we have now, it's that I'm unhappy that people are simply getting used to being slowly boiled like a frog, being contempt with finding workarounds like VPNs and cash to the problem of expanding governmental authoritarianism, while c"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler alternative to",
+      "date": "2026-11-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50340599",
+      "snippet": "Yes, we have! The same kind of RF doesn't work in that form, since it is attenuated strongly over that big of a distance. But the other interesting alternative we tried it mmWave radar, RF at about 60 GHz, the same band as 5G. This is much more similar to conventional radar, in that it would bounce "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler alternative to",
+      "date": "2026-07-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49070277",
+      "snippet": "What exactly is physically accurate here though? Because its not: 1. The relative brightness of different parts of the image 2. The colouring 3. The general relativistic effects of a black hole, other than the most basic disk warping effect 4. The relative colouring or brightness change from doppler"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler alternative to",
+      "date": "2026-04-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47816145",
+      "snippet": "That's all true, but one should not forget why is this happening. The only reason why these homegrown, kitchen-table innovation became so decisive (for both sides, Russians do the same thing) - is that neither side has a viable air force able to work in conditions of strong, multilayered integrated "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Doppler would pay for",
+      "date": "2026-01-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46778026",
+      "snippet": "Lithium grease. Petroleum oils aren't really good for hinges (which I assume is what is squeaking) for a variety of reasons. If you use wd-40, you find that the squeak goes away and quickly returns, sometimes worse. The reason for this is that WD-40 will wash out any grease or oil in the hinge as we"
+    }
+  ]
+}

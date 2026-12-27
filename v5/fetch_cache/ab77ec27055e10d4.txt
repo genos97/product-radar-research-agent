@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "tags": [
+        "backup",
+        "quickbooks"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 3,
+      "is_answered": true,
+      "question_id": 6279494,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1607730616,
+      "creation_date": 1307539815,
+      "body": "Does anybody know if there is a Quickbooks API available that can be used to backup the Quickbooks company file?",
+      "excerpt": "Does anybody know if there is a <span class=\"highlight\">Quickbooks</span> <span class=\"highlight\">API</span> available that can be used to backup the <span class=\"highlight\">Quickbooks</span> company file? &hellip; ",
+      "title": "Quickbooks API for backup"
+    },
+    {
+      "tags": [
+        "python",
+        "quickbooks"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 56697049,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1587816535,
+      "creation_date": 1561092829,
+      "body": "I am wondering if someone has sample code of a working python connection to the Quickbooks API.   From the documentation of Intuit-Oaut, Python-Intuit, or intuit developer docs I cant figure out how to connect.   Would like to connect and then post sample JSON (for example a sales receipt), but cant seem to connect.   \n\nI am new to python and new to quickbooks api so apologies if this seems basic or am missing a step.      \n\nFollowed steps on:\n-https://oauth-pythonclient.readthedocs.io/en/latest/user-guide.html#authorize-your-app\n\n-https://github.com/intuit/oauth-pythonclient\n\n-https://github.com/sidecars/python-quickbooks\n\n-https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization",
+      "excerpt": "I am wondering if someone has sample code of a working python connection to the <span class=\"highlight\">Quickbooks</span> <span class=\"highlight\">API</span>. &hellip; I am new to python and new to <span class=\"highlight\">quickbooks</span> <span class=\"highlight\">api</span> so apologies if this seems basic or am missing a step. &hellip; ",
+      "title": "Python and Quickbooks API"
+    },
+    {
+      "tags": [
+        "vb.net",
+        "quickbooks-online"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 39779673,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1475205587,
+      "creation_date": 1475181906,
+      "body": "Normally, data is imported to QuickBooks with Excel or csv file through the Import Data process.  We are looking for a way to import Customer, Vendor and Accounting data into QuickBooks Online using existing DLLs in QuickBooks API, with VB.NET.\n\nSo my questions are:\nDo such DLLs that enable the import of this data exist in the QuickBooks API?  If so, where are they located?  And does any reference documentation for importing data with VB.NET exist?  Since I personally do not have access to QuickBooks (our client does), I would have to use the QuickBooks Sandbox for development, correct?  As you may have noticed, this QuickBooks API is new to me.\n\nMy searches for information about importing data into QuickBooks has generally returned information about the usual Import Data process with data in Excel spreadsheets.  I have looked through QuickBooks API and SDK documentation, but could not find VB.NET methods or programs for importing data.  Stack Overflow shows questions regarding Python, PHP, C# and Java for importing data, but I really need to see examples or at least instructions for programming the QuickBooks API with VB.NET. ",
+      "excerpt": "We are looking for a way to import Customer, Vendor and Accounting data into <span class=\"highlight\">QuickBooks</span> Online using existing DLLs in <span class=\"highlight\">QuickBooks</span> <span class=\"highlight\">API</span>, with VB.NET. &hellip; As you may have noticed, this <span class=\"highlight\">QuickBooks</span> <span class=\"highlight\">API</span> is new to me. &hellip; ",
+      "title": "import data into QuickBooks Online using QuickBooks API and VB.NET"
+    },
+    {
+      "tags": [
+        "jupyter-notebook",
+        "quickbooks",
+        "quickbooks-online"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 49502616,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1522110565,
+      "creation_date": 1522110325,
+      "body": "I am creating a Jupyter Notebook (http://jupyter.org/) in order to pull financial data from our current accounting software (Quickbooks Online). \n\nI&#39;ve worked through Quickbook&#39;s API explorer, but cannot find any documentation related to authorization for Quickbooks API; each request that I submit via the Jupyter Notebook is an authentication error. \n\nI was wondering if there is a simple command (e.g quickbooks.apikey = [API KEY]) that I can use to pass my API key and authenticate properly.\n\nNOTE: I do not need this to be a production-server so I do not think OAuth is necessary - just need to pass along my API key so that I can pull down a Report locally. \n\nThanks!",
+      "excerpt": "I am creating a Jupyter Notebook (http://jupyter.org/) in order to pull financial data from our current accounting software (<span class=\"highlight\">Quickbooks</span> Online). &hellip; I&#39;ve worked through Quickbook&#39;s <span class=\"highlight\">API</span> explorer, but cannot find any documentation related to authorization for <span class=\"highlight\">Quickbooks</span> <span class=\"highlight\">API</span>; each request that I submit via the Jupyter Notebook is an authentication error &hellip; ",
+      "title": "Quickbooks API + Jupyter Notebook"
+    },
+    {
+      "tags": [
+        "php",
+        "xcode",
+        "swift",
+        "quickbooks",
+        "intuit-partner-platform"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 28751996,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1573302906,
+      "creation_date": 1424982089,
+      "body": "I want to be able to call the Quickbooks API for a test app I&#39;ve made on Intuit Developer. The app is made in Xcode, using Swift, here&#39;s what I have so far:\n\n\n\nThe error says that &quot;The operation couldn&#39;t be completed&quot;. I&#39;m doing this in a Sandbox Company, is this the reason why? If I entered a real company ID would it work? Also, how can I use the API?",
+      "excerpt": "I want to be able to call the <span class=\"highlight\">Quickbooks</span> <span class=\"highlight\">API</span> for a test app I&#39;ve made on Intuit Developer. &hellip; Also, how can I use the <span class=\"highlight\">API</span>? &hellip; ",
+      "title": "Call Quickbooks API"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 292
+}

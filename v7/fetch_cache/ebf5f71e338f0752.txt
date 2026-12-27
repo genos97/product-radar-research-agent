@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-23T10:17:03-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14949987843"
+        },
+        "title": {
+          "label": "Great App"
+        },
+        "content": {
+          "label": "I appreciate how easy it is to use this application! Very well paced and explains what you’re doing in an easy to understand language.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T13:00:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14946439648"
+        },
+        "title": {
+          "label": "Don’t use this app they take a lot of your money every withdrawal"
+        },
+        "content": {
+          "label": "Don’t use this app they take a lot of your money every withdrawal",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T10:18:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14937723663"
+        },
+        "title": {
+          "label": "Up and at ‘em"
+        },
+        "content": {
+          "label": "Haha that’s what me and my friend always hoped to get for our morning greeting! I love Gusto for a payroll account. It’s very user friendly, you can make goals and save money on it, and it’s unique. I used Gusto at another job and am excited to be using it at my current job!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T19:44:32-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14935156928"
+        },
+        "title": {
+          "label": "Gusto advances"
+        },
+        "content": {
+          "label": "The advances are great and come in handy. But what DOESNT come in handy is them taking the money and not giving you the option to redo it. All while not giving you a warning that it would be denied so it leaves you missing money without warning or anything. On top of they keep denying my advance and have been since then corner yet I have been getting paid the same amount I have since I’ve been using gusto. And I’ve paid the advances on time. Gusto won’t let me add my card to Facebook pay. I do not recommend to use this as an employer or personal because it’s going to work agaisnt you.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T16:12:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14934579054"
+        },
+        "title": {
+          "label": "Best business app"
+        },
+        "content": {
+          "label": "First year using this app and I recommend to everyone great service very convenient and reliable",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T10:52:32-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.15.2"
+        },
+        "id": {
+          "label": "14933657308"
+        },
+        "title": {
+          "label": "Clair scam"
+        },
+        "content": {
+          "label": "This app will let you take out money and even though you pay it back in full Everytime they’ll strip you of your ability to get more. So even if you pay them back they can leave you stranded at any moment not being able to access more money when you need it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T08:13:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.1"
+        },
+        "id": {
+          "label": "14924849966"
+        },
+        "title": {
+          "label": "Easy pizzy"
+        },
+        "content": {
+          "label": "So easy and reliable",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T06:08:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.1"
+        },
+        "id": {
+          "label": "14924406744"
+        },
+        "title": {
+          "label": "Stash house nyc"
+        },
+        "content": {
+          "label": "The best app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T14:39:34-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.1"
+        },
+        "id": {
+          "label": "14917763344"
+        },
+        "title": {
+          "label": "Reliable, Convenient, and Highly Recommended"
+        },
+        "content": {
+          "label": "I’ve had the opportunity to use Gusto through multiple companies I’ve worked for, and my experience has been nothing short of excellent. They’ve consistently been reliable, convenient, and easy to work with. The mobile app is by far one of the best I’ve used, making it easy to access everything I need. I only wish I had the opportunity to recommend Gusto to more people and businesses. Definitely a five-star experience!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T15:18:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.15.0"
+        },
+        "id": {
+          "label": "14913768240"
+        },
+        "title": {
+          "label": "I love it"
+        },
+        "content": {
+          "label": "Gusto has been great. I love everything about it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T07:20:19-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.14.0"
+        },
+        "id": {
+          "label": "14904032768"
+        },
+        "title": {
+          "label": "Don’t use this app!"
+        },
+        "content": {
+          "label": "Random push notifications, broken functionality, and support which doesn’t care.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T07:09:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.14.0"
+        },
+        "id": {
+          "label": "14895786831"
+        },
+        "title": {
+          "label": "Access"
+        },
+        "content": {
+          "label": "The card is activated but doesn’t work",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T03:05:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.14.0"
+        },
+        "id": {
+          "label": "14894968959"
+        },
+        "title": {
+          "label": "Can’t get my advance"
+        },
+        "content": {
+          "label": "Why I can’t get my advance",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T08:13:47-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.13.0"
+        },
+        "id": {
+          "label": "14875452205"
+        },
+        "title": {
+          "label": "Unwanting clocking out"
+        },
+        "content": {
+          "label": "I clock in and now when i swipe down the top of my phone or put it in sleep mode it shows my current work time with a big button that says “clock out” and it always thinks im tapping it. It will clock me out without me even noticing when im just trying to check my other notifications. Im tired of explaining to my boss why my hours r not properly recorded.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-03T18:31:01-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.13.0"
+        },
+        "id": {
+          "label": "14868902712"
+        },
+        "title": {
+          "label": "Easy to use"
+        },
+        "content": {
+          "label": "Easy and helpful in many ways",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T17:20:26-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.13.0"
+        },
+        "id": {
+          "label": "14855915365"
+        },
+        "title": {
+          "label": "Stolenyour money this is trash"
+        },
+        "content": {
+          "label": "They enrolled us without our concern and took money for 401k we never requested when I canceled it they said the money can not be refund in a few work they stole my money don’t get this crookers app for your employees.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T03:57:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14853303920"
+        },
+        "title": {
+          "label": "app has me completely unable to get in"
+        },
+        "content": {
+          "label": "for past month or two, everytime i click the app to go in it closes immediately. and now my paycheck hasn’t arrived in my account but it was supposed to by today. i’m very upset and disappointed with this outcome. fix it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-28T15:21:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14847140417"
+        },
+        "title": {
+          "label": "Advance is a hassle"
+        },
+        "content": {
+          "label": "Gusto Advance is more of a hassle than it needs to be. The approval process is overly selective, and it seems like they make it extremely difficult for users to qualify, even when they meet what should be reasonable expectations. The whole point of an advance is to provide convenient access to money when you need it, but Gusto makes the process frustrating and unnecessarily complicated. They really need to simplify the approval process and make this benefit more accessible to their users. As it stands, it’s disappointing and not nearly as helpful as it should be.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-28T06:52:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14845489390"
+        },
+        "title": {
+          "label": "The best app"
+        },
+        "content": {
+          "label": "Always good to have a advance when you need it thanks so much",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-27T11:21:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14842108748"
+        },
+        "title": {
+          "label": "Awesome app!"
+        },
+        "content": {
+          "label": "I love having this for my payroll. So many great features. You can get advance on pay. Such a great app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-25T09:54:57-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14833637096"
+        },
+        "title": {
+          "label": "Unreliable access to your own funds"
+        },
+        "content": {
+          "label": "You will be approved and declined for purchases upon a whim regardless of account balance :) never would recommend keeping money in this account",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-24T20:35:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.12.0"
+        },
+        "id": {
+          "label": "14831315410"
+        },
+        "title": {
+          "label": "Gusto Delight"
+        },
+        "content": {
+          "label": "Fast and easy way to get paid, track status and transfer funds. Great system.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-23T01:33:00-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14823897262"
+        },
+        "title": {
+          "label": "Bad personal experience"
+        },
+        "content": {
+          "label": "The does overall work good, and I’m glad all the information is right here on the app, like tax documents and pay stubs. \n\nThe reason it’s a two stars:\nInstead of doing direct deposit, I opted to use the in app card, and the experience was abysmal. They say you can access your pay check earlier as long as you deposit a certain threshold of money per month, I have always hit the threshold but for some reason only one month for the three years I’ve been using this app have I gotten the benefits. \n\nYou cannot send money through the app you have to transfer it to your actual bank account first \n\nMy biggest gripe with this app: if you get paid on a Friday, and need to transfer funds, it takes 5 whole days. Because transfers don’t take place on weekends. So for 5 days your money is in this limbo that you cannot use. I know this isn’t the only “bank” with a system like this, but it can all be avoided if you direct deposit instead of getting baited by their “premium wallet”.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-21T19:56:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14819131894"
+        },
+        "title": {
+          "label": "Best payroll"
+        },
+        "content": {
+          "label": "I have ever experienced",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-20T04:33:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14812339724"
+        },
+        "title": {
+          "label": "Helpful"
+        },
+        "content": {
+          "label": "It’s amazing app it truly helps when you can’t find no help any where",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-18T12:05:14-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14806060277"
+        },
+        "title": {
+          "label": "change the pig back immediately!!"
+        },
+        "content": {
+          "label": "they massacred my boy 😩😩",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-18T10:03:59-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14805711187"
+        },
+        "title": {
+          "label": "BEST BANKING"
+        },
+        "content": {
+          "label": "Absolutely love the simplicity of the app, the instant transfer features, the pay scheduling and the connectability to other online banking and apps",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-17T05:07:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.11.0"
+        },
+        "id": {
+          "label": "14801429579"
+        },
+        "title": {
+          "label": "App won’t stay open"
+        },
+        "content": {
+          "label": "Crashes left and right",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-15T12:15:51-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14795022927"
+        },
+        "title": {
+          "label": "I’m not savvy."
+        },
+        "content": {
+          "label": "Gastro seems to be a great place to handle some money matters. However, I am not very savvy or technologically adaptable to such gizmos. I am hoping very much to get better at this, and I appreciate the training and ability you’re giving me.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-13T17:09:45-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14787499146"
+        },
+        "title": {
+          "label": "App does not open"
+        },
+        "content": {
+          "label": "Otherwise ill change my review, but until then. It’s a good app, I like the features & navigation, but I have not been able to open it. It immediately closes.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-13T13:28:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14786899804"
+        },
+        "title": {
+          "label": "It’s my money"
+        },
+        "content": {
+          "label": "It’s my money it should not be that much of a cost to change it over to a different account smh",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-13T09:56:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14786281581"
+        },
+        "title": {
+          "label": "Awesome app"
+        },
+        "content": {
+          "label": "I love my gusto app it’s easy to read and navigate I just love it",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-13T08:47:12-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14786056824"
+        },
+        "title": {
+          "label": "Awful"
+        },
+        "content": {
+          "label": "Let me start this off by saying I don’t review anything. Took me a good 15 minutes to verify my identity so I could clock in. Even though I’ve been clocking in and out just fine for weeks now. Truly an awful experience now I’m late thank you Gusto",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-12T16:36:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14783416177"
+        },
+        "title": {
+          "label": "gusto"
+        },
+        "content": {
+          "label": "def takes some trust building and time for them to work with you",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-12T10:16:13-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "4.10.1"
+        },
+        "id": {
+          "label": "14782369892"
+        },
+        "title": {
+          "label": "Crashing"
+        },
+        "content": {
+          "label": "It keeps crashing",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-10T10:05:52-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "4.10.0"
+        },
+        "id": {
+          "label": "14774392800"
+        },
+        "title": {
+          "label": "The interest"
+        },
+        "content": {
+          "label": "The interest on instant transfer is extremely too high in price",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-10T09:34:23-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.10.0"
+        },
+        "id": {
+          "label": "14774293993"
+        },
+        "title": {
+          "label": "Gusto me gusto"
+        },
+        "content": {
+          "label": "It is a pretty cool app works just like I believe Cash App then though, and you can have other tools to figure out your tax information",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-09T15:09:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.10.0"
+        },
+        "id": {
+          "label": "14771361017"
+        },
+        "title": {
+          "label": "Mfa doesn’t work"
+        },
+        "content": {
+          "label": "Don’t use your own app as MFA if you can’t get it to work correctly. On the web it says “open the app to verify” as soon as you open the app you see the prompt for half a second and then in vanishes. This app is just a half baked MVP much like Gusto itself. Look for literally any other platform for your small business. You’ll thank this review later.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-09T12:34:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.10.0"
+        },
+        "id": {
+          "label": "14770949628"
+        },
+        "title": {
+          "label": "Gusto Rocks!"
+        },
+        "content": {
+          "label": "I love using Gusto it’s the best payroll system I know of I ran my own business for 17 years and the flexibility you have with gusto is unparalleled.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-05T13:47:31-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.9.0"
+        },
+        "id": {
+          "label": "14755225718"
+        },
+        "title": {
+          "label": "Scam"
+        },
+        "content": {
+          "label": "Was banking with em had an unauthorized purchase tried to see if I can get my money back they ended up closing my account saying it was flagged for fraud says whatever money I had left will be sent to me with a check in mail not only did I lost 176 dollars I also lost access to whatever money I had left",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-03T16:34:54-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.9.0"
+        },
+        "id": {
+          "label": "14747803449"
+        },
+        "title": {
+          "label": "Not a real bank."
+        },
+        "content": {
+          "label": "Gusto charges you high fees for actually wanting to use YOUR money, when you need it most. Not a real bank. Can’t connect to stripe or Link. Obviously using Zelle is out of the question too.  I wish my employer would offer normal direct deposit into the bank of my choosing instead of trying to save a buck with Gusto.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-03T05:10:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.9.0"
+        },
+        "id": {
+          "label": "14745665905"
+        },
+        "title": {
+          "label": "No accountability"
+        },
+        "content": {
+          "label": "As someone who is employed at a small business that uses gusto I absolutely hate this app. Its pay period is completely unreliable when it comes to getting paid as sometimes I’ve gotten paid 5 days after it says I was supposed to. The “track paycheck” feature in the app doesn’t work and gives employees false information, it’s completely useless. I’d much rather get paid every 2 weeks and at least know 100% that my mobile deposit will be there every other Friday when I check instead of having to guess when it will show up.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-31T10:43:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14734599719"
+        },
+        "title": {
+          "label": "Annoying that my (formerly Guideline) 401k no longer syncs"
+        },
+        "content": {
+          "label": "Happy that Gusto recently acquired Guideline - and all of the retirement portfolio AUM - but you would think the teams behind this integration would have thought through ensuring that Guideline investors had continuity with their 401(k) investments being able to sync with investing platforms before they deprecated Guideline?….",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-31T06:55:10-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14733786761"
+        },
+        "title": {
+          "label": "Would Not Stay Logged In on The App+sick time request keeps zeroing out"
+        },
+        "content": {
+          "label": "No way to save password, everytine you have to input password. No way to ‘Stay Logged in’. You clock out for your 10 min break, come back in after 9 mins its already logged you out, start from inputting the password, see that piggy stroll for some tine then click on the Time button at the bottom then click on the Break Over thing… please fix this. I want to STAY LOGGED IN THE APP FOR AT LEAST 30 days without having to input the password again. It is important esp when clocking and out for 10 minute mandatory breaks!!!!!!! Your rival ON THE CLOCK keeps users logged in always. Requesting Sick Time Off - Inputting Hours is GLITCHY - Will not take in time keeps zeroing out on mobile app. Fix it\n\nNeed an option to select and download Multiple Paystubs in Excel Format.\nNeed Password Save option.\nNeed to be able to stay logged in on the App while clocked in the whole time. \n\nStop changing the piggy cartoon every few weeks and invest in what actually is needed.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-31T00:58:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14732731821"
+        },
+        "title": {
+          "label": "Partial split account payments"
+        },
+        "content": {
+          "label": "I have 2 other accounts with other institutions, I have it set up where 30% goes to one account and 70% stays in my gusto account. This evening the 30% was processed and is available on the other account but unfortunately the 70% that stays in my gusto account is still processing. This is unacceptable and makes no sense when payroll is directly processed through gusto",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-29T17:31:31-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14727673277"
+        },
+        "title": {
+          "label": "Broken FSA reimbursement"
+        },
+        "content": {
+          "label": "Gusto has gone on an acquisition spree, with 401k and FSA management both redirecting out to seemingly acquired mobile websites.  I tried to submit a claim directly for an FSA reimbursement and the submission form is blocked from being able to select a “Service description”.  What good is saving money for medical expenses if you can even submit a claim.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-28T08:37:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14722165737"
+        },
+        "title": {
+          "label": "Review"
+        },
+        "content": {
+          "label": "Gusto is a great app. I love using it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-27T11:12:39-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14718673420"
+        },
+        "title": {
+          "label": "Really bad service"
+        },
+        "content": {
+          "label": "I’ll try to contact support and they never answer and put my money in different accounts with no reason , and for move my money to  my account i have to pay! That is ridiculous.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-26T15:52:52-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.8.0"
+        },
+        "id": {
+          "label": "14715448644"
+        },
+        "title": {
+          "label": "Great stuff"
+        },
+        "content": {
+          "label": "Awesome",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-24T13:10:58-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "4.7.0"
+        },
+        "id": {
+          "label": "14706841604"
+        },
+        "title": {
+          "label": "AMAZING"
+        },
+        "content": {
+          "label": "You guys are awesome i was able to get a portion of my paycheck early!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1478804271&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:27:14-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=us&id=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/id=1478804271/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1478804271/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1478804271/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=1478804271/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1478804271/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1478804271/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1478804271/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=2/id=1478804271/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1478804271/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/id=1478804271/sortBy=mostRecent/json"
+    }
+  }
+}

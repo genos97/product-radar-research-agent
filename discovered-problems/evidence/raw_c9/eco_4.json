@@ -1,0 +1,32 @@
+{
+  "query": "B2BKing Wholesale Suite WooCommerce net terms",
+  "count": 2,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "B2BKing Wholesale Suite WooCommerce net terms",
+      "target_product": "JSU Automation Suite for Jira Workflows",
+      "url": "https://marketplace.atlassian.com/apps/5048/com.googlecode.jira-suite-utilities?tab=reviews",
+      "date": "2025-12-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Since noon today, my workflows have been failing. Is anyone else experiencing this issue?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "B2BKing Wholesale Suite WooCommerce net terms",
+      "target_product": "Rewind Backups for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1226389/rewind-backups?tab=reviews",
+      "date": "2026-04-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After more than a year of using Rewind, I received an email from Atlassian that an item had been accidentally deleted and was unrecoverable. Rewind had not backed it up. Because their onboarding team didn't ensure that it had the proper permissions. So I setup a call with their support team to..."
+    }
+  ]
+}

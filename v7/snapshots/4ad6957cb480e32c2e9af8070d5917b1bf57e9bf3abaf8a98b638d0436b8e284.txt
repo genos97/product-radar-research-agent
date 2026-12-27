@@ -1,0 +1,1 @@
+The same Docker command doesn't measure the same thing everywhere. I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a size cap depends on how you measure it.

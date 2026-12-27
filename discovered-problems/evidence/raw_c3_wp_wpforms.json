@@ -1,0 +1,95 @@
+{
+  "query": "wpforms",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "WPForms \u2013 AI Form Builder for WordPress \u2013 Contact Forms, Payment Forms, Survey Form, Quiz & More (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/security-issues-68/",
+      "date": "Sun, 20 Dec 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz & More] Security issues (2 stars): Replies: 1 Rating: 2 stars WordPress security scans in recent months have kept on flagging the WPForms pro plugin as a critical security problem. If one doesn\u2019t re-buy the pr"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "WPForms \u2013 AI Form Builder for WordPress \u2013 Contact Forms, Payment Forms, Survey Form, Quiz & More (5,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/too-spammy-2/",
+      "date": "Mon, 14 Dec 2026",
+      "installs_or_engagement": "5,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz & More] Too spammy (3 stars): Replies: 1 Rating: 3 stars Weekly emails, basic features like saved submissions are not possible, expensive if you want to upgrade. There are other plugins that provide approximat"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "File Upload Types by WPForms (40,000+ installs)",
+      "url": "https://wordpress.org/support/topic/caused-fatal-errors-in-parts-of-admin/",
+      "date": "Mon, 19 Jan 2026",
+      "installs_or_engagement": "40,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[File Upload Types by WPForms] Caused fatal errors in parts of admin (2 stars): Replies: 1 Rating: 2 stars After installing this plugin to allow SVG uploads, it caused a critical error on my site. The error log shows a fatal PHP error: \u201cUncaught ValueError: Path cannot be empty\u201d coming from the plug"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "File Upload Types by WPForms (40,000+ installs)",
+      "url": "https://wordpress.org/support/topic/doesnt-work-2965/",
+      "date": "Thu, 23 Mar 2023",
+      "installs_or_engagement": "40,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[File Upload Types by WPForms] Doesn\u2019t work (1 star): Replies: 1 Rating: 1 star I think the idea is good if it worked. I can\u2019t use it to upload .ai files, or .cdr even by creating custom filetypes."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "Image CAPTCHA for Contact Form 7 and WPForms by HookAndHook (DSGVO/GDPR) (70,000+ installs)",
+      "url": "https://wordpress.org/support/topic/cannot-change-language-4/",
+      "date": "Fri, 08 Mar 2024",
+      "installs_or_engagement": "70,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Image CAPTCHA for Contact Form 7 and WPForms by HookAndHook (DSGVO/GDPR)] Cannot change language ;( (2 stars): Replies: 1 Rating: 2 stars Poor. The language file is there but it\u2019s not working. Uninstall use a better one."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "Image CAPTCHA for Contact Form 7 and WPForms by HookAndHook (DSGVO/GDPR) (70,000+ installs)",
+      "url": "https://wordpress.org/support/topic/can-not-be-translated/",
+      "date": "Wed, 31 Jan 2024",
+      "installs_or_engagement": "70,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Image CAPTCHA for Contact Form 7 and WPForms by HookAndHook (DSGVO/GDPR)] Penetrateable (1 star): Replies: 3 Rating: 1 star i am still receiving spam messages via contact form. This topic was modified 2 years, 8 months ago by Dreamers . This topic was modified 2 years, 8 months ago by Dreamers ."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "Complianz GDPR/CCPA Cookie Consent Banner (1,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/complicated-to-setup-2/",
+      "date": "Sat, 12 Dec 2026",
+      "installs_or_engagement": "1,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Complianz GDPR/CCPA Cookie Consent Banner] Complicated to setup (1 star): Replies: 1 Rating: 1 star Very complicated to setup"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wpforms",
+      "target_product": "Complianz GDPR/CCPA Cookie Consent Banner (1,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/glitchy-and-complicated-to-set-up/",
+      "date": "Wed, 09 Dec 2026",
+      "installs_or_engagement": "1,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Complianz GDPR/CCPA Cookie Consent Banner] Glitchy and complicated to set up (2 stars): Replies: 1 Rating: 2 stars Multiple issues: keeps warning \u201ccategories are mandatory\u201d for the consent banner but doesn\u2019t put them in the banner; keeps saying there\u2019s a missing folder and file for geocoding, even "
+    }
+  ]
+}

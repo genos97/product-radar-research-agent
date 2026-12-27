@@ -1,0 +1,12 @@
+{
+  "cand_id": "CAND-107-02",
+  "rev": 1,
+  "import_mode": false,
+  "checked_evidence": 27,
+  "quote_in_snapshot_rate": 1.0,
+  "canonical_url_ok": true,
+  "confirmed_money_count": 1,
+  "unverified_claims": [],
+  "failed_evidence": [],
+  "verdict": "pass"
+}

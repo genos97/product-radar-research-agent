@@ -1,0 +1,1 @@
+Resumable File Uploads over HTTP: tus, the IETF Draft, 104 Responses and Nginx Settings. Stop large uploads restarting from zero: how tus and the IETF resumable uploads draft use offsets and 104 responses, a tested curl resume script against tusd, and the Nginx buffering, body size and timeout settings that matter.

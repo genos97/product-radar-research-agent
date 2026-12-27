@@ -1,0 +1,11 @@
+{
+  "eval_version": "2.0",
+  "target": "evidence.jsonl",
+  "n_signals": 418,
+  "real_pain_rate": 1.0,
+  "money_signal_rate": 0.0861,
+  "pr_pull_caught": 0,
+  "pii_findings": 0,
+  "f1_pain": null,
+  "f1_money": null
+}

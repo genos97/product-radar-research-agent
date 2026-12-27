@@ -1,0 +1,15 @@
+{
+  "V5-CAND-202-08": {
+    "cand_id": "V5-CAND-202-08",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v5\\redteam\\V5-CAND-202-08_r2.md",
+    "rt_evs": [
+      "EV-RT-v5_run_203-V5-CAND-202-08-HN-001",
+      "EV-RT-v5_run_203-V5-CAND-202-08-HN-002",
+      "EV-RT-v5_run_203-V5-CAND-202-08-HN-003",
+      "EV-RT-v5_run_203-V5-CAND-202-08-HN-004",
+      "EV-RT-v5_run_203-V5-CAND-202-08-GH-001",
+      "EV-RT-v5_run_203-V5-CAND-202-08-GH-003"
+    ],
+    "upheld_p0": 1
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "topic": "Airtable",
+  "count": 13,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Airtable",
+      "date": "2020-03-10",
+      "engagement": 11,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/60616889/class-validator-doesnt-appear-to-do-anything-in-nestjs-application",
+      "snippet": "class-validator doesn&#39;t appear to do anything in NestJS application"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Airtable",
+      "date": "2017-09-06",
+      "engagement": 10,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/46076754/use-package-from-github-in-conda-virtual-environment",
+      "snippet": "Use package from Github in Conda Virtual Environment"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Airtable",
+      "date": "2021-09-24",
+      "engagement": 8,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/69314345/firebase-google-sign-in-gets-stuck-on-auth-handler-route",
+      "snippet": "Firebase Google Sign-In gets stuck on /__/auth/handler route"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Airtable",
+      "date": "2019-03-24",
+      "engagement": 7,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/55321655/how-to-require-an-cjs-module-into-a-es6-module-in-native-node",
+      "snippet": "How to require an CJS module into a ES6 module in native Node?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable price increase",
+      "date": "2026-08-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49377068",
+      "snippet": "Airtable and Harvest weren't failing. They just weren't as profitable as hoped, and appear to have eaten most of their TAM and were wasting the engineering dollars being spent building features to increase the TAM. Bending Spoons business model is less buying failing businesses and more buying runou"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable alternative to",
+      "date": "2026-08-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49179457",
+      "snippet": "Bummer. Airtable's a killer product and I've been using and evangelizing it for nearly 10 years at this point. Built whole side projects around it (and its API), plus organized a ton of personal information. I've made some custom integrations too which have just kept working without maintenance for "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable too expensive",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49166406",
+      "snippet": "Airtable has got too expensive for all the weird limitations you end up either writing tons of weird hacks around or paying another sass product to fix for you because airtable don't want to engineer a solution. Can't say it'll be hugely missed whatever they do at this point."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable alternative to",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49166071",
+      "snippet": "When they had this AI induced relaunch \u201eWhat do you want to build\u201c they lost the plot. I guess their product-market fit was always a bit shallow &#x2F; broad. Airtable is powerful, and you can do so much with it, but it\u2019s never better than the use case specific alternatives. Opaque pricing and featu"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable alternative to",
+      "date": "2026-05-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48001350",
+      "snippet": "This is what I mean with superficially informed. > Is it really so innovative&#x2F;sustainable? Yes. 100% yes. If you're focused on energy use, the Dutch agricultural sector has been a net producer since 2015. Not all of that is \"green\", but even where they use gas turbines, they're more efficient t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable switched from",
+      "date": "2026-02-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46888114",
+      "snippet": "The Problem When AI agents talk to each other in automated pipelines, nobody monitors the conversation. Agent A might say a project costs $1,000. Agent B says $5,000. Neither knows about the contradiction. The wrong number reaches the customer. Worse: agents fabricate citations that look real. They "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable alternative to",
+      "date": "2026-01-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46730170",
+      "snippet": "> food Can you sell or share farm-saved seed? \"It is illegal to sell, buy, barter or share farm-saved seed,\" warns Sam. [1] Can feed grain be sown? No \u2013 it is against the law to use any bought-in grain to establish a crop. [1] FTC sues John Deere over farmers' right to repair tractors The lawsuit, w"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable too expensive",
+      "date": "2026-01-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46724604",
+      "snippet": "We have been working on how to track Y Combinator Companies (and other incubators for that matter) and I wanted to share a few learnings: Identifying them in the first place is easy; even with a simple scraper you can save them to Notion, Google Sheets etc. Firecrawl or Exa are pretty good for that "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Airtable too expensive",
+      "date": "2026-01-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46542595",
+      "snippet": "Most procurement tools are either huge ERPs that are way too heavy and expensive for SMBs, or duct-taped tools like Airtable that fall apart once you need audits and real tracking. Quickinim sits in the middle. It\u2019s lightweight, cloud-first, works without an ERP, and actually covers the warehouse si"
+    }
+  ]
+}

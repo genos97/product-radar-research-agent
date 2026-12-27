@@ -1,0 +1,279 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "They propably burn something in the order of 50M-100M <em>per</em> <em>month</em> in <em>LLM</em> <em>API</em> <em>costs</em> for models like Sonnet 4.5. So the answer would be: Yes."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Cursor: Past, Present, and Future"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://cursor.com/blog/series-d"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_tuhgdetzhh",
+        "story_45915087"
+      ],
+      "comment_text": "They propably burn something in the order of 50M-100M per month in LLM API costs for models like Sonnet 4.5. So the answer would be: Yes.",
+      "created_at": "2025-11-13T18:00:57Z",
+      "created_at_i": 1763056857,
+      "objectID": "45918191",
+      "parent_id": 45917534,
+      "story_id": 45915087,
+      "story_title": "Cursor: Past, Present, and Future",
+      "story_url": "https://cursor.com/blog/series-d",
+      "updated_at": "2026-03-05T22:58:41Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "My 8 year old son has pretty poor handwriting which is affecting his exams. I bought him handwriting notebooks to practice but I could not really point where / what to improve (&quot;try harder&quot; / &quot;make it neater&quot; didn't help :) )<p>Out of curiosity, I tried using AI for help by scanning the paper and the feedback for improvement was quite good (definitely better than mine). So I created an Android app for this (no iphone for now): you write on paper, take a picture and get feedback on what to improve<p><a href=\"https://play.google.com/store/apps/details?id=com.handwritehq\">https://play.google.com/store/apps/details?id=com.handwriteh...</a> (has 5 free tries <em>per</em> <em>month</em> because the <em>LLM</em> incurs <em>API</em> <em>costs</em>)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: What are you working on? (June 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_handwriting",
+        "story_48528779"
+      ],
+      "comment_text": "My 8 year old son has pretty poor handwriting which is affecting his exams. I bought him handwriting notebooks to practice but I could not really point where &#x2F; what to improve (&quot;try harder&quot; &#x2F; &quot;make it neater&quot; didn&#x27;t help :) )<p>Out of curiosity, I tried using AI for help by scanning the paper and the feedback for improvement was quite good (definitely better than mine). So I created an Android app for this (no iphone for now): you write on paper, take a picture and get feedback on what to improve<p><a href=\"https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id=com.handwritehq\">https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id=com.handwriteh...</a> (has 5 free tries per month because the LLM incurs API costs)",
+      "created_at": "2026-06-15T11:09:22Z",
+      "created_at_i": 1781521762,
+      "objectID": "48539575",
+      "parent_id": 48528779,
+      "story_id": 48528779,
+      "story_title": "Ask HN: What are you working on? (June 2026)",
+      "updated_at": "2026-06-15T11:54:13Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "I believe you are right, but no tin foil hat theory needed just sound pricing strategy. Eg. factor in underutilization but also refunds. For a flat rate, a price point at 70% of total value of included volume still is better bottom line if you set included volume high enough that the average usage is 50%, yet it still feels more generous and less risky from customer point of view. OTOH very granular unit pricing lets everyone underestimate total <em>costs</em> and complicates comparison with competing offers, „bread and butter“ product prices mask more uncommon ones, etc. In IT underutilization is high, also on own infra, that’s something cloud vendors (and hardware and software vendors) can rely on. Paying for it at least incentivizes to improve utilization, autoscaling is better, sometimes the cloud vendor does it for you, sometimes you have to donitnyourself. In IT laziness is rampant, time is often seen as more valuable than cash out. Also someting the vendors can rely on. I‘ve seen a howto for Azure for a scalable <em>LLM</em> <em>API</em> Gateway. It <em>cost</em> me almost 2 hours to get an estimate for min <em>costs</em> - with default values it would have <em>cost</em> almost 10k <em>per</em> <em>month</em>, I could size it down to less than 1k. A simple loadbalanced reverse proxy on vms <em>cost</em> less than 400. Be especially cautious when everyone is in a hurry. The pre-made solutions may try to cash in on that. Over all: Pricing and pricing models are part of the product properties you buy, and looking for and dealing with psychological pricing strategies and tactics is part of doing business."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "I Followed the Official AWS Amplify Guide and Was Charged $1,100"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://elliott-king.github.io/2024/10/amplify-overcharge/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mitjam",
+        "story_42133700"
+      ],
+      "comment_text": "I believe you are right, but no tin foil hat theory needed just sound pricing strategy. Eg. factor in underutilization but also refunds. For a flat rate, a price point at 70% of total value of included volume still is better bottom line if you set included volume high enough that the average usage is 50%, yet it still feels more generous and less risky from customer point of view. OTOH very granular unit pricing lets everyone underestimate total costs and complicates comparison with competing offers, „bread and butter“ product prices mask more uncommon ones, etc. In IT underutilization is high, also on own infra, that’s something cloud vendors (and hardware and software vendors) can rely on. Paying for it at least incentivizes to improve utilization, autoscaling is better, sometimes the cloud vendor does it for you, sometimes you have to donitnyourself. In IT laziness is rampant, time is often seen as more valuable than cash out. Also someting the vendors can rely on. I‘ve seen a howto for Azure for a scalable LLM API Gateway. It cost me almost 2 hours to get an estimate for min costs - with default values it would have cost almost 10k per month, I could size it down to less than 1k. A simple loadbalanced reverse proxy on vms cost less than 400. Be especially cautious when everyone is in a hurry. The pre-made solutions may try to cash in on that. Over all: Pricing and pricing models are part of the product properties you buy, and looking for and dealing with psychological pricing strategies and tactics is part of doing business.",
+      "created_at": "2024-11-14T11:31:26Z",
+      "created_at_i": 1731583886,
+      "objectID": "42135196",
+      "parent_id": 42134037,
+      "story_id": 42133700,
+      "story_title": "I Followed the Official AWS Amplify Guide and Was Charged $1,100",
+      "story_url": "https://elliott-king.github.io/2024/10/amplify-overcharge/",
+      "updated_at": "2024-11-15T16:01:21Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "right now the biggest <em>cost</em> is <em>llm</em> <em>api</em> calls (currently claude haiku) for organising content and making it easily searchable - this is relatively cheap (max 50$ <em>per</em> <em>month</em>).  I use pinecone for search which so far has been very inexpensive, though admittedly traffic has been low, so I'll see how that goes.<p>on feeds - I've built a list over a number of years, a mix of tracking blogs on twitter, hacker news and a few other places. usually the feed url can be lifted quite easily from a blog's header."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Search >34k niche blogs and RSS feeds"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://getblaze.email"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_alastairr",
+        "story_40984160"
+      ],
+      "children": [
+        40984373
+      ],
+      "comment_text": "right now the biggest cost is llm api calls (currently claude haiku) for organising content and making it easily searchable - this is relatively cheap (max 50$ per month).  I use pinecone for search which so far has been very inexpensive, though admittedly traffic has been low, so I&#x27;ll see how that goes.<p>on feeds - I&#x27;ve built a list over a number of years, a mix of tracking blogs on twitter, hacker news and a few other places. usually the feed url can be lifted quite easily from a blog&#x27;s header.",
+      "created_at": "2024-07-17T10:25:02Z",
+      "created_at_i": 1721211902,
+      "objectID": "40984351",
+      "parent_id": 40984197,
+      "story_id": 40984160,
+      "story_title": "Show HN: Search >34k niche blogs and RSS feeds",
+      "story_url": "https://getblaze.email",
+      "updated_at": "2024-09-20T17:30:48Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "Ok. I think I misunderstood. So the idea is to simple set up the <em>LLM</em> service on the server and access it with an <em>API</em> like I would with any <em>LLM</em> provider? This way whatever application I want to use it for stays at home?<p>That's a bit more appealing. How much would it <em>cost</em> <em>per</em> <em>month</em> to have it continually online?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Apple discontinues the Mac Pro"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://9to5mac.com/2026/03/26/apple-discontinues-the-mac-pro/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_BeetleB",
+        "story_47535708"
+      ],
+      "children": [
+        47544714
+      ],
+      "comment_text": "Ok. I think I misunderstood. So the idea is to simple set up the LLM service on the server and access it with an API like I would with any LLM provider? This way whatever application I want to use it for stays at home?<p>That&#x27;s a bit more appealing. How much would it cost per month to have it continually online?",
+      "created_at": "2026-03-27T15:58:51Z",
+      "created_at_i": 1774627131,
+      "objectID": "47544427",
+      "parent_id": 47544222,
+      "story_id": 47535708,
+      "story_title": "Apple discontinues the Mac Pro",
+      "story_url": "https://9to5mac.com/2026/03/26/apple-discontinues-the-mac-pro/",
+      "updated_at": "2026-03-28T21:14:28Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "llm",
+            "api",
+            "cost",
+            "per",
+            "month"
+          ],
+          "value": "Pay as you go is better for all but the heaviest of users. The low <em>cost</em> <em>per</em> task and topping up a balance make it one less thing to think about, one less <em>month</em>ly fee, and will almost certainly result in cheaper <em>cost</em> <em>per</em> <em>month</em>.<p>It's the same reason why I use <em>api</em> keys from all of the <em>LLM</em> providers rather than pay <em>month</em>ly fees to any one individual company. It's $5-10/mo vs. ~$80/mo."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: EnkiTask: Lightweight Project Management for Freelancers"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://enkitask.com/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_internet101010",
+        "story_43386745"
+      ],
+      "comment_text": "Pay as you go is better for all but the heaviest of users. The low cost per task and topping up a balance make it one less thing to think about, one less monthly fee, and will almost certainly result in cheaper cost per month.<p>It&#x27;s the same reason why I use api keys from all of the LLM providers rather than pay monthly fees to any one individual company. It&#x27;s $5-10&#x2F;mo vs. ~$80&#x2F;mo.",
+      "created_at": "2025-03-17T15:14:56Z",
+      "created_at_i": 1742224496,
+      "objectID": "43389436",
+      "parent_id": 43387341,
+      "story_id": 43386745,
+      "story_title": "Show HN: EnkiTask: Lightweight Project Management for Freelancers",
+      "story_url": "https://enkitask.com/",
+      "updated_at": "2025-03-17T15:15:46Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 68,
+  "nbPages": 12,
+  "page": 0,
+  "params": "query=llm+api+cost+per+month&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 32,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 22
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 9,
+      "scanning": 19,
+      "total": 29
+    },
+    "total": 32
+  },
+  "query": "llm api cost per month",
+  "serverTimeMS": 33
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "3.1",
+  "packs": [
+    {
+      "name": "v6_pack_0_shopify_billing_india_upi_remoteops",
+      "shopify_apps": [
+        "klaviyo-email-marketing",
+        "loox",
+        "pagefly",
+        "aftership"
+      ],
+      "google_play_in": [
+        "khatabook",
+        "phonepe",
+        "paytm",
+        "cred"
+      ],
+      "remoteok_tags": [
+        "bookkeep",
+        "billing",
+        "reconcil"
+      ],
+      "devto_tags": [
+        "saas",
+        "stripe"
+      ],
+      "hn_comments": [
+        "\"per month\" invoice OR quickbooks OR stripe",
+        "\"price hike\" OR \"expensive\" saas OR jira",
+        "upi refund india OR razorpay"
+      ],
+      "wp_support_global": [
+        "woocommerce-gateway-stripe"
+      ],
+      "wp_support_india": [
+        "woo-razorpay"
+      ],
+      "github_issues": [
+        "woocommerce stripe webhook"
+      ],
+      "stackexchange": [
+        "razorpay upi"
+      ],
+      "amo": [
+        "ublock-origin"
+      ],
+      "india_ios_apps": [
+        "phonepe",
+        "khatabook"
+      ]
+    },
+    {
+      "name": "v6_pack_1_shopify_ops_india_qcomm_revops",
+      "shopify_apps": [
+        "printful",
+        "tidio-chat",
+        "bold-subscriptions",
+        "loop-returns"
+      ],
+      "google_play_in": [
+        "zomato",
+        "swiggy",
+        "cred",
+        "paytm"
+      ],
+      "remoteok_tags": [
+        "invoice",
+        "shopify",
+        "compliance"
+      ],
+      "devto_tags": [
+        "shopify",
+        "devops"
+      ],
+      "hn_comments": [
+        "\"switched from\" OR \"alternative to\" quickbooks OR xero",
+        "\"paying\" woocommerce OR shopify app",
+        "swiggy OR zomato refund india"
+      ],
+      "wp_support_global": [
+        "wpforms-lite"
+      ],
+      "wp_support_india": [
+        "shiprocket"
+      ],
+      "github_issues": [
+        "n8n webhook retry"
+      ],
+      "stackexchange": [
+        "gstin e-invoice"
+      ],
+      "amo": [
+        "darkreader"
+      ],
+      "india_ios_apps": [
+        "zomato",
+        "swiggy"
+      ]
+    },
+    {
+      "name": "v6_pack_2_shopify_sync_india_fintech_payroll",
+      "shopify_apps": [
+        "smile-io",
+        "recharge-subscriptions",
+        "shipstation",
+        "omnisend"
+      ],
+      "google_play_in": [
+        "makemytrip",
+        "nobroker",
+        "groww",
+        "zerodha"
+      ],
+      "remoteok_tags": [
+        "stripe",
+        "payroll",
+        "accounts"
+      ],
+      "devto_tags": [
+        "fintech",
+        "api"
+      ],
+      "hn_comments": [
+        "invoice software pricing",
+        "llm api cost per month",
+        "zerodha OR groww kyc india"
+      ],
+      "wp_support_global": [
+        "woocommerce-pdf-invoices-packing-slips"
+      ],
+      "wp_support_india": [
+        "cashfree"
+      ],
+      "github_issues": [
+        "quickbooks invoice"
+      ],
+      "stackexchange": [
+        "quickbooks api"
+      ],
+      "amo": [
+        "bitwarden-password-manager"
+      ],
+      "india_ios_apps": [
+        "makemytrip",
+        "zerodha"
+      ]
+    },
+    {
+      "name": "v6_pack_3_shopify_returns_india_merchant_ops",
+      "shopify_apps": [
+        "klaviyo-email-marketing",
+        "aftership",
+        "privy",
+        "mailchimp"
+      ],
+      "google_play_in": [
+        "khatabook",
+        "mygate",
+        "paytm",
+        "swiggy"
+      ],
+      "remoteok_tags": [
+        "billing",
+        "invoice",
+        "shopify"
+      ],
+      "devto_tags": [
+        "ecommerce",
+        "webdev"
+      ],
+      "hn_comments": [
+        "\"chargeback\" OR \"dispute\" stripe OR shopify",
+        "\"per seat\" pricing jira OR linear OR notion",
+        "gst filing india software"
+      ],
+      "wp_support_global": [
+        "wp-mail-smtp"
+      ],
+      "wp_support_india": [
+        "paytm-payments"
+      ],
+      "github_issues": [
+        "stripe webhook chargeback OR pending"
+      ],
+      "stackexchange": [
+        "woocommerce stripe"
+      ],
+      "amo": [
+        "ublock-origin"
+      ],
+      "india_ios_apps": [
+        "paytm",
+        "nobroker"
+      ]
+    }
+  ]
+}

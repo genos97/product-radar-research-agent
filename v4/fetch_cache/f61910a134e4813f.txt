@@ -1,0 +1,183 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vimeo",
+            "studio",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, I make UserLAnd, a popular Android app that runs Linux distributions on phones and tablets without root. ApkStudio is a new app built on it for one job: run Android <em>Studio</em> on an Android phone or tablet, build an app there, then install and debug it on that same phone, with no computer involved.<p><em>Video</em>: <a href=\"https://youtu.be/428e7ydOsws\" rel=\"nofollow\">https://youtu.be/428e7ydOsws</a><p>I built this partly because it sounded like a challenge but also because I heard from people trying to get this to work for themselves but struggling. This will make the process much easier.<p>How it works:<p>- It sets up Ubuntu under proot, with no root needed, and a Linux desktop. On phones with Android's virtualization framework (pKVM), such as the Pixel 8, it can run in a real VM with its own kernel instead.\n- Android <em>Studio</em> and the SDK aren't in the app initially. On the first run, after you accept Google's terms in the app, it downloads Google's own Linux release, about 1.7 GB.\n- Google builds <em>Studio</em>'s native libraries and the SDK's build tools for x86-64 Linux only. On arm64, ApkStudio swaps in aarch64 builds from the same <em>open</em>-<em>source</em> projects (JNA, pty4j, Skiko, IntelliJ's fsnotifier), plus static aarch64 builds of aapt2 and the other build tools from the android-sdk-tools project. <em>Studio</em> runs on JetBrains Runtime 25 for aarch64.\n- To run and debug on the phone itself, you pair once over Wireless debugging, typing the code into ApkStudio's notification. The adb inside Linux then connects to the phone it's running on, so <em>Studio</em>'s Run and Debug work much as they do over USB on a desktop.<p>What doesn't work yet:<p>- The visual layout editor and Compose previews don't render: layoutlib has no linux-arm64 build. Edit layouts as XML and look at them on the phone.\n- Wireless debugging needs Wi-Fi. I'm fixing this so it's only needed for the initial adb setup.<p>Be warned:\n- While just a phone does work, this is, of course, easier to use with a big screen.\n- A keyboard, a mouse and a 2nd display all make using a phone easier.\n- This is big. In the end, plan on using 8 GB or more to set up and run an example project."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "studio"
+          ],
+          "value": "Show HN: ApkStudio – Android <em>Studio</em> running on an Android phone"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://play.google.com/store/apps/details?id=tech.ula.apkstudio&hl=en_US"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_gruesome",
+        "story_50891902",
+        "show_hn"
+      ],
+      "children": [
+        50893750,
+        50901884,
+        50905604
+      ],
+      "created_at": "2026-12-14T16:01:11Z",
+      "created_at_i": 1797264071,
+      "num_comments": 1,
+      "objectID": "50891902",
+      "points": 3,
+      "story_id": 50891902,
+      "story_text": "Hi HN, I make UserLAnd, a popular Android app that runs Linux distributions on phones and tablets without root. ApkStudio is a new app built on it for one job: run Android Studio on an Android phone or tablet, build an app there, then install and debug it on that same phone, with no computer involved.<p>Video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;428e7ydOsws\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;428e7ydOsws</a><p>I built this partly because it sounded like a challenge but also because I heard from people trying to get this to work for themselves but struggling. This will make the process much easier.<p>How it works:<p>- It sets up Ubuntu under proot, with no root needed, and a Linux desktop. On phones with Android&#x27;s virtualization framework (pKVM), such as the Pixel 8, it can run in a real VM with its own kernel instead.\n- Android Studio and the SDK aren&#x27;t in the app initially. On the first run, after you accept Google&#x27;s terms in the app, it downloads Google&#x27;s own Linux release, about 1.7 GB.\n- Google builds Studio&#x27;s native libraries and the SDK&#x27;s build tools for x86-64 Linux only. On arm64, ApkStudio swaps in aarch64 builds from the same open-source projects (JNA, pty4j, Skiko, IntelliJ&#x27;s fsnotifier), plus static aarch64 builds of aapt2 and the other build tools from the android-sdk-tools project. Studio runs on JetBrains Runtime 25 for aarch64.\n- To run and debug on the phone itself, you pair once over Wireless debugging, typing the code into ApkStudio&#x27;s notification. The adb inside Linux then connects to the phone it&#x27;s running on, so Studio&#x27;s Run and Debug work much as they do over USB on a desktop.<p>What doesn&#x27;t work yet:<p>- The visual layout editor and Compose previews don&#x27;t render: layoutlib has no linux-arm64 build. Edit layouts as XML and look at them on the phone.\n- Wireless debugging needs Wi-Fi. I&#x27;m fixing this so it&#x27;s only needed for the initial adb setup.<p>Be warned:\n- While just a phone does work, this is, of course, easier to use with a big screen.\n- A keyboard, a mouse and a 2nd display all make using a phone easier.\n- This is big. In the end, plan on using 8 GB or more to set up and run an example project.",
+      "title": "Show HN: ApkStudio – Android Studio running on an Android phone",
+      "updated_at": "2026-12-16T07:45:25Z",
+      "url": "https://play.google.com/store/apps/details?id=tech.ula.apkstudio&hl=en_US"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vimeo",
+            "studio",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN, I've spent an unreasonable amount of time over the past few days making music with GPT-6.3 Astra.<p>Turns out it's surprisingly good at composing music if you ask it to write it in code.<p>There's an incredible <em>open</em> <em>source</em> project called Strudel [1] that lets you write music in JavaScript. I started experimenting with the two together and eventually decided I wanted an entire DAW built around this workflow.<p>So I built 128.<p>The fundamental idea is that everything in a song is code. The instruments, individual tracks, arrangement, effects, automation, even the plugins themselves.<p>You can give an agent a <em>video</em>, reference tracks and samples, have it compose an original soundtrack, then <em>open</em> that composition in a visual editor and work on it yourself.<p>My favorite little interaction is this guitar amp [2]. Hit play and turn the Drive knob. You'll see it rewriting the underlying JavaScript in real time.<p>You can version control songs, fork them, ask an agent to rewrite a specific section or even have it build an entirely new instrument for a composition.<p>There's also an MCP server, APIs and agent skills.<p>It's free, <em>open</em> <em>source</em> and runs in your browser. No account required.<p>Would love to hear what people make with it!<p>[1] <a href=\"https://strudel.cc\" rel=\"nofollow\">https://strudel.cc</a><p>[2] <a href=\"https://128.computer/s/demo?demo=backline\" rel=\"nofollow\">https://128.computer/s/demo?demo=backline</a><p>[3] <a href=\"https://github.com/128-Computer/studio\" rel=\"nofollow\">https://github.com/128-Computer/<em>studio</em></a>"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "studio",
+            "open",
+            "source"
+          ],
+          "value": "Show HN: <em>Open</em>-<em>source</em> music <em>studio</em> built around Strudel and GPT 6.3 Astra"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://128.computer"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_jameswlepage",
+        "story_50884859",
+        "show_hn"
+      ],
+      "children": [
+        51049028,
+        51022268,
+        51006800,
+        51005490,
+        50990212,
+        50977596,
+        50989373,
+        50966205,
+        50975363,
+        50953235,
+        50921259,
+        50905240,
+        50988541,
+        50884895
+      ],
+      "created_at": "2026-12-14T03:43:25Z",
+      "created_at_i": 1797219805,
+      "num_comments": 0,
+      "objectID": "50884859",
+      "points": 13,
+      "story_id": 50884859,
+      "story_text": "Hey HN, I&#x27;ve spent an unreasonable amount of time over the past few days making music with GPT-6.3 Astra.<p>Turns out it&#x27;s surprisingly good at composing music if you ask it to write it in code.<p>There&#x27;s an incredible open source project called Strudel [1] that lets you write music in JavaScript. I started experimenting with the two together and eventually decided I wanted an entire DAW built around this workflow.<p>So I built 128.<p>The fundamental idea is that everything in a song is code. The instruments, individual tracks, arrangement, effects, automation, even the plugins themselves.<p>You can give an agent a video, reference tracks and samples, have it compose an original soundtrack, then open that composition in a visual editor and work on it yourself.<p>My favorite little interaction is this guitar amp [2]. Hit play and turn the Drive knob. You&#x27;ll see it rewriting the underlying JavaScript in real time.<p>You can version control songs, fork them, ask an agent to rewrite a specific section or even have it build an entirely new instrument for a composition.<p>There&#x27;s also an MCP server, APIs and agent skills.<p>It&#x27;s free, open source and runs in your browser. No account required.<p>Would love to hear what people make with it!<p>[1] <a href=\"https:&#x2F;&#x2F;strudel.cc\" rel=\"nofollow\">https:&#x2F;&#x2F;strudel.cc</a><p>[2] <a href=\"https:&#x2F;&#x2F;128.computer&#x2F;s&#x2F;demo?demo=backline\" rel=\"nofollow\">https:&#x2F;&#x2F;128.computer&#x2F;s&#x2F;demo?demo=backline</a><p>[3] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;128-Computer&#x2F;studio\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;128-Computer&#x2F;studio</a>",
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "updated_at": "2026-12-25T12:56:31Z",
+      "url": "https://128.computer"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "vimeo",
+            "studio",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN,<p>I’m Li, founder and dev behind Minicut AI (minicut.ai),<p>We're trying to make Minicut the FFmpeg for AI-generated media<p>Here's a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of time and maybe there’s something to be taken from my journey.<p>I started building in the AI <em>video</em> space 4 months ago, focused on AI micro-dramas and film<p>Had an infinite canvas app that you could use to make viral videos and short dramas<p>But I quickly realized there were about 100 competitors doing the same thing, ranging from huge startups like HF to small <em>open</em> <em>source</em> projects<p>With all of those options available, it didn’t really make sense for users to pay us or for us to keep iterating on the same thing.<p>My mental health plummeted ATP lmfao<p>1.5 months ago, we pivoted to a CLI and a local browser app that allows you to “vibe-code” or “vibe-create” AI videos from AI agents like Claude Code and Codex because:<p>1. People are increasingly wanting to use apps’ functionalities within their AI sessions, rather than clicking around the UI.\n2. Fast local performance.\n3. It allows for custom production pipelines and mass production for AI <em>studios</em><p>I’m kinda just a non-believer of having to learn an app’s UI to create something lol.<p>A ridiculous example of that is there are literally paid courses to teach creators on how to use an AI drama generation tool to make micro-dramas.<p>Like, isn’t the point of AI, making tools easy to use? Why is an AI tool so hard to use, that people have to pay to learn how to use it to do what it’s meant to do?<p>Anyways, we started gaining some traction from the micro-drama crowd. A couple of  feature they loved was 1. you can just prompt everything, the UI is only for you to check visually, 2. The automated quality check + re-roll for shots.<p>Recently we went a step further, we started CLI-ing everything so that builders, people using AI agents, and autonomous agents can run these AI-generated media functionalities with one command.<p>For example:<p>A few recast/Face swap <em>video</em> ran with one command and some reference assets:<p>cmd: minicut <em>video</em>-recast<p>https://x.com/minicut_ai/status/2131474715126403199?a=7ZxmEKg2d_Kq0ir6dwo&amp;s=20<p>https://x.com/minicut_ai/status/2131493124531011867?a=UIU1pFJtXNiU5F4y-V8&amp;s=20<p>These are some of the functionalities we're working on, some of which are live already:<p>&gt;AI micro-drama production loop → already live<p>&gt;Recast (character replacement)→ already live<p>&gt;Background replacement  → Built, testing<p>&gt;Lens swap → Built, testing<p>&gt;Agentic editor (HyperFrames fork)  → Built, testing<p>&gt;And more<p>I’m also slowly <em>open</em>-sourcing some of these functionalities as runnable skills, recast is already available:<p>https://github.com/minicut-official/skills<p>Our goals for the upcoming year:<p>&gt;Make the CLI tool more refined and more powerful.<p>&gt; Work with <em>studio</em> and enterprise partners so that we can drop the model prices for consumers.<p>&gt; Build a talented team.<p>If you're interested in what we're building, whether you're a creator, a dev, or someone working in the AI <em>video</em>/drama and film space, I'd love to connect.<p>And if you just believe in the direction we're going, any support is appreciated :)<p>Happy to chat and receive any feedback, our discord is https://discord.gg/XJBGxAXQAY<p>My journey is far from smooth and what I’m building is far from perfect, but I believe in fail fast and iterate fast, and that’s all I can do. Everything else is just luck of the draw.<p>Bless.<p>PS: Finally wrote something by hand for once lol."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Building the FFmpeg for AI-generated media"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_lliu56p",
+        "story_50859500",
+        "ask_hn"
+      ],
+      "children": [
+        50945660,
+        50874875,
+        50860730,
+        50894332,
+        50859501
+      ],
+      "created_at": "2026-12-11T21:27:17Z",
+      "created_at_i": 1797024437,
+      "num_comments": 1,
+      "objectID": "50859500",
+      "points": 1,
+      "story_id": 50859500,
+      "story_text": "Hey HN,<p>I’m Li, founder and dev behind Minicut AI (minicut.ai),<p>We&#x27;re trying to make Minicut the FFmpeg for AI-generated media<p>Here&#x27;s a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of time and maybe there’s something to be taken from my journey.<p>I started building in the AI video space 4 months ago, focused on AI micro-dramas and film<p>Had an infinite canvas app that you could use to make viral videos and short dramas<p>But I quickly realized there were about 100 competitors doing the same thing, ranging from huge startups like HF to small open source projects<p>With all of those options available, it didn’t really make sense for users to pay us or for us to keep iterating on the same thing.<p>My mental health plummeted ATP lmfao<p>1.5 months ago, we pivoted to a CLI and a local browser app that allows you to “vibe-code” or “vibe-create” AI videos from AI agents like Claude Code and Codex because:<p>1. People are increasingly wanting to use apps’ functionalities within their AI sessions, rather than clicking around the UI.\n2. Fast local performance.\n3. It allows for custom production pipelines and mass production for AI studios<p>I’m kinda just a non-believer of having to learn an app’s UI to create something lol.<p>A ridiculous example of that is there are literally paid courses to teach creators on how to use an AI drama generation tool to make micro-dramas.<p>Like, isn’t the point of AI, making tools easy to use? Why is an AI tool so hard to use, that people have to pay to learn how to use it to do what it’s meant to do?<p>Anyways, we started gaining some traction from the micro-drama crowd. A couple of  feature they loved was 1. you can just prompt everything, the UI is only for you to check visually, 2. The automated quality check + re-roll for shots.<p>Recently we went a step further, we started CLI-ing everything so that builders, people using AI agents, and autonomous agents can run these AI-generated media functionalities with one command.<p>For example:<p>A few recast&#x2F;Face swap video ran with one command and some reference assets:<p>cmd: minicut video-recast<p>https:&#x2F;&#x2F;x.com&#x2F;minicut_ai&#x2F;status&#x2F;2131474715126403199?a=7ZxmEKg2d_Kq0ir6dwo&amp;s=20<p>https:&#x2F;&#x2F;x.com&#x2F;minicut_ai&#x2F;status&#x2F;2131493124531011867?a=UIU1pFJtXNiU5F4y-V8&amp;s=20<p>These are some of the functionalities we&#x27;re working on, some of which are live already:<p>&gt;AI micro-drama production loop → already live<p>&gt;Recast (character replacement)→ already live<p>&gt;Background replacement  → Built, testing<p>&gt;Lens swap → Built, testing<p>&gt;Agentic editor (HyperFrames fork)  → Built, testing<p>&gt;And more<p>I’m also slowly open-sourcing some of these functionalities as runnable skills, recast is already available:<p>https:&#x2F;&#x2F;github.com&#x2F;minicut-official&#x2F;skills<p>Our goals for the upcoming year:<p>&gt;Make the CLI tool more refined and more powerful.<p>&gt; Work with studio and enterprise partners so that we can drop the model prices for consumers.<p>&gt; Build a talented team.<p>If you&#x27;re interested in what we&#x27;re building, whether you&#x27;re a creator, a dev, or someone working in the AI video&#x2F;drama and film space, I&#x27;d love to connect.<p>And if you just believe in the direction we&#x27;re going, any support is appreciated :)<p>Happy to chat and receive any feedback, our discord is https:&#x2F;&#x2F;discord.gg&#x2F;XJBGxAXQAY<p>My journey is far from smooth and what I’m building is far from perfect, but I believe in fail fast and iterate fast, and that’s all I can do. Everything else is just luck of the draw.<p>Bless.<p>PS: Finally wrote something by hand for once lol.",
+      "title": "Building the FFmpeg for AI-generated media",
+      "updated_at": "2026-12-23T09:38:24Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 75,
+  "nbPages": 25,
+  "page": 0,
+  "params": "query=Vimeo+Studio+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 41,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 66,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 9,
+      "scanning": 30,
+      "total": 40
+    },
+    "total": 41
+  },
+  "query": "Vimeo Studio open source",
+  "serverTimeMS": 108
+}

@@ -1,0 +1,130 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "chargeback",
+            "or",
+            "dispute",
+            "stripe",
+            "or",
+            "shopify"
+          ],
+          "value": "Why would you use a platform like Amazon for high value, high complexity, low volume sales like this? Amazon is for a bunch of sellers competing on the same product used, <em>or</em> for highly similar products like &quot;USB hub&quot; <em>or</em> &quot;guitar picks.&quot;<p>For one, I wouldn't sell it without cash in hand/wire/ACH <em>or</em> something that's <em>chargeback</em>/<em>dispute</em> proof, and for two, I'd use <em>Shopify</em> <em>or</em> something like that only shows your brand and allows you to have the appropriate info re: shipping, delivery time, etc. (<em>or</em> again, if you are one product that costs a hundred grand, you can afford to throw together a custom order UI and add <em>Stripe</em> for payments)."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Amazon sells a kit for a 2600 sqft house"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.amazon.com/ECOHOUSEMART-Laminated-friendly-Building-Engineered/dp/B07PNWFJ49/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_morpheuskafka",
+        "story_21266261"
+      ],
+      "children": [
+        21266833
+      ],
+      "comment_text": "Why would you use a platform like Amazon for high value, high complexity, low volume sales like this? Amazon is for a bunch of sellers competing on the same product used, or for highly similar products like &quot;USB hub&quot; or &quot;guitar picks.&quot;<p>For one, I wouldn&#x27;t sell it without cash in hand&#x2F;wire&#x2F;ACH or something that&#x27;s chargeback&#x2F;dispute proof, and for two, I&#x27;d use Shopify or something like that only shows your brand and allows you to have the appropriate info re: shipping, delivery time, etc. (or again, if you are one product that costs a hundred grand, you can afford to throw together a custom order UI and add Stripe for payments).",
+      "created_at": "2019-10-16T03:12:01Z",
+      "created_at_i": 1571195521,
+      "objectID": "21266701",
+      "parent_id": 21266261,
+      "story_id": 21266261,
+      "story_title": "Amazon sells a kit for a 2600 sqft house",
+      "story_url": "https://www.amazon.com/ECOHOUSEMART-Laminated-friendly-Building-Engineered/dp/B07PNWFJ49/",
+      "updated_at": "2024-09-20T05:01:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "chargeback",
+            "or",
+            "dispute",
+            "stripe",
+            "or",
+            "shopify"
+          ],
+          "value": "Not true. Not according to the terms terms of service of <em>Shopify</em> Payments (<a href=\"https://www.shopify.com/legal/terms-payments-ca\" rel=\"nofollow\">https://www.<em>shopify</em>.com/legal/terms-payments-ca</a>):<p>&quot;<em>Stripe</em>, on behalf of <em>Shopify</em> and/<em>or</em> Wells Fargo reserves the right to change the Payout Schedule <em>or</em> suspend payouts to your Bank Account should we determine it is necessary due to pending disputes, excessive <em>or</em> anticipated excessive Chargebacks <em>or</em> refunds, <em>or</em> other suspicious activity associated with your use of the Service <em>or</em> if required by law <em>or</em> court order.&quot;<p>&quot;Further, if we reasonably believe that a <em>Chargeback</em> is likely with respect to any transaction, we may withhold the amount of the potential <em>Chargeback</em> from payments otherwise due to you under this Agreement until such time that: (a) a <em>Chargeback</em> is assessed due to a customer’s complaint, in which case we will retain the funds; (b) the period of time under applicable law <em>or</em> regulation by which the customer may <em>dispute</em> that the transaction has expired; <em>or</em> (c) we determine that a <em>Chargeback</em> on the transaction will not occur.&quot;<p>&quot;Funds held in reserves are amounts of money set aside to cover Chargebacks, refunds, <em>or</em> other payment obligations under this agreement (a “Reserve Account”). We, in our discretion, will set the terms of your Reserve Account and notify you of such terms, which may require that a certain amount (including the full amount) of the funds received for your transaction is held for a period of time <em>or</em> that additional amounts are held in the Reserve Account&quot;<p>These are the three parts in the <em>Shopify</em> Payments terms that concern the current discussion.<p>The first, I believe to be misleading because the payout was held back but not for none of the listed reasons. That cannot be it.<p>For the second part, to support <em>Shopify</em>'s move, it would means that <em>Shopify</em> Payments believed that 100% of the transactions were going to result in a <em>chargeback</em> since they were freezing 100% of the funds. Again, the terms of the presale mentioned no refunds after September 29th, 2017 making the case for <em>chargeback</em> very easy to win for the payment processor. That cannot be it.<p>Which leaves the third &quot;god&quot; part which I'm sure <em>Shopify</em> would use to defend their move. Which brings me back to the title of this post: don't use this payment processor for presale/crowdfunds...it's asking for trouble. True story. Hope this helps someone in the future."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "or",
+            "or",
+            "shopify"
+          ],
+          "value": "Don't use <em>Shopify</em> to sell pre-order items <em>or</em> to run a crowdfunding campaign"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_divisionfurtive",
+        "story_15183921"
+      ],
+      "comment_text": "Not true. Not according to the terms terms of service of Shopify Payments (<a href=\"https:&#x2F;&#x2F;www.shopify.com&#x2F;legal&#x2F;terms-payments-ca\" rel=\"nofollow\">https:&#x2F;&#x2F;www.shopify.com&#x2F;legal&#x2F;terms-payments-ca</a>):<p>&quot;Stripe, on behalf of Shopify and&#x2F;or Wells Fargo reserves the right to change the Payout Schedule or suspend payouts to your Bank Account should we determine it is necessary due to pending disputes, excessive or anticipated excessive Chargebacks or refunds, or other suspicious activity associated with your use of the Service or if required by law or court order.&quot;<p>&quot;Further, if we reasonably believe that a Chargeback is likely with respect to any transaction, we may withhold the amount of the potential Chargeback from payments otherwise due to you under this Agreement until such time that: (a) a Chargeback is assessed due to a customer’s complaint, in which case we will retain the funds; (b) the period of time under applicable law or regulation by which the customer may dispute that the transaction has expired; or (c) we determine that a Chargeback on the transaction will not occur.&quot;<p>&quot;Funds held in reserves are amounts of money set aside to cover Chargebacks, refunds, or other payment obligations under this agreement (a “Reserve Account”). We, in our discretion, will set the terms of your Reserve Account and notify you of such terms, which may require that a certain amount (including the full amount) of the funds received for your transaction is held for a period of time or that additional amounts are held in the Reserve Account&quot;<p>These are the three parts in the Shopify Payments terms that concern the current discussion.<p>The first, I believe to be misleading because the payout was held back but not for none of the listed reasons. That cannot be it.<p>For the second part, to support Shopify&#x27;s move, it would means that Shopify Payments believed that 100% of the transactions were going to result in a chargeback since they were freezing 100% of the funds. Again, the terms of the presale mentioned no refunds after September 29th, 2017 making the case for chargeback very easy to win for the payment processor. That cannot be it.<p>Which leaves the third &quot;god&quot; part which I&#x27;m sure Shopify would use to defend their move. Which brings me back to the title of this post: don&#x27;t use this payment processor for presale&#x2F;crowdfunds...it&#x27;s asking for trouble. True story. Hope this helps someone in the future.",
+      "created_at": "2017-09-07T18:00:38Z",
+      "created_at_i": 1504807238,
+      "objectID": "15194234",
+      "parent_id": 15185302,
+      "story_id": 15183921,
+      "story_title": "Don't use Shopify to sell pre-order items or to run a crowdfunding campaign",
+      "updated_at": "2024-09-20T01:23:53Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=%22chargeback%22+OR+%22dispute%22+stripe+OR+shopify&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 50,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 148,
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 2
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 27,
+      "total": 28
+    },
+    "getIdx": {
+      "load": {
+        "gens": 16,
+        "total": 17
+      },
+      "total": 17
+    },
+    "total": 50
+  },
+  "query": "\"chargeback\" OR \"dispute\" stripe OR shopify",
+  "serverTimeMS": 200
+}

@@ -1,0 +1,62 @@
+{
+  "run_id": "v7_run_403",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "V7-CAND-401-05",
+      "b": "V7-CAND-402-02",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "V7-CAND-401-05",
+      "b": "V7-CAND-403-13",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "V7-CAND-402-02",
+      "b": "V7-CAND-403-13",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "V7-CAND-401-05",
+      "state": "PARKED",
+      "reason": "Missing: distinct_sources:2<3",
+      "elo": 1545.53,
+      "missing": [
+        "distinct_sources:2<3"
+      ]
+    },
+    {
+      "cand_id": "V7-CAND-402-02",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:12<15, confirmed_money:2<3",
+      "elo": 1476.07,
+      "missing": [
+        "independent_signals:12<15",
+        "confirmed_money:2<3"
+      ]
+    },
+    {
+      "cand_id": "V7-CAND-403-13",
+      "state": "PARKED",
+      "reason": "Missing: distinct_sources:2<3, confirmed_money:2<3",
+      "elo": 1501.16,
+      "missing": [
+        "distinct_sources:2<3",
+        "confirmed_money:2<3"
+      ]
+    }
+  ]
+}

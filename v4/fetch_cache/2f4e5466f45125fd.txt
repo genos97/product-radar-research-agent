@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 3,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+QA-Seat-Only+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 64,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 27
+    },
+    "fetch": {
+      "query": 63,
+      "total": 64
+    },
+    "total": 64
+  },
+  "query": "Jira QA-Seat-Only open source",
+  "serverTimeMS": 65
+}

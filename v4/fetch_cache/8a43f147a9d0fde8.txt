@@ -1,0 +1,26 @@
+{
+  "exhaustive": {
+    "nbHits": true
+  },
+  "exhaustiveNbHits": true,
+  "hits": [],
+  "hitsPerPage": 3,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Upi+Refund+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend&typoTolerance=false&removeWordsIfNoResults=none",
+  "processingTimeMS": 3,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 6,
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 1,
+      "total": 2
+    },
+    "total": 3
+  },
+  "query": "Upi Refund open source",
+  "serverTimeMS": 9
+}

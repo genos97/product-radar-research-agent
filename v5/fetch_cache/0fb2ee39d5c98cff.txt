@@ -1,0 +1,170 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "fatal",
+            "error"
+          ],
+          "value": "<em>Fatal</em> <em>error</em>: Out of memory (allocated 8126464) (tried to allocate 311296 bytes) in /home/ryan/htdocs/wp-content/<em>plugins</em>/falbum/<em>wordpress</em>-falbum-<em>plugin</em>.php on line 433<p>Maybe an article about python should use it to present it on the web?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Emacs as a powerful Python IDE"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.enigmacurry.com/2008/05/09/emacs-as-a-powerful-python-ide/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jlujan",
+        "story_461173"
+      ],
+      "children": [
+        462193,
+        463346
+      ],
+      "comment_text": "Fatal error: Out of memory (allocated 8126464) (tried to allocate 311296 bytes) in /home/ryan/htdocs/wp-content/plugins/falbum/wordpress-falbum-plugin.php on line 433<p>Maybe an article about python should use it to present it on the web?",
+      "created_at": "2009-02-02T03:29:56Z",
+      "created_at_i": 1233545396,
+      "objectID": "461806",
+      "parent_id": 461173,
+      "story_id": 461173,
+      "story_title": "Emacs as a powerful Python IDE",
+      "story_url": "http://www.enigmacurry.com/2008/05/09/emacs-as-a-powerful-python-ide/",
+      "updated_at": "2024-09-19T16:32:37Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "fatal",
+            "error"
+          ],
+          "value": "This affected two of my sites (<a href=\"https://librevideo.org\" rel=\"nofollow\">https://librevideo.org</a> and <a href=\"https://amd-now.com\" rel=\"nofollow\">https://amd-now.com</a>).  I discovered the problem after scanning my logs and finding this entry:<p><pre><code>    PHP <em>Fatal</em> <em>error</em>:  Uncaught <em>Error</em>: Failed opening required '/home/amdnowcom/amd-now.com/wp-content/<em>plugins</em>/wp-crontrol/vendor/autoload.php'\n</code></pre>\nSearching the <em>plugin</em>'s name lead me to the support forum I linked above.  Once I discovered that, I just deleted the <em>plugin</em>'s files and it resolved the issue for me for now.  Not sure if I want to reinstall it until I hear the postmortem.  Seems the deployment to <em>WordPress</em>.org's <em>plugin</em> site missed a step (including the /vendors directory).<p>The <em>plugin</em> maintainer is aware of the issue and is working on it from what I could see in multiple posts.  I can only imagine how stressed he must be, so he has my sympathies, but at the same time, it's a pretty major <em>error</em>, so hopefully in the future <em>WordPress</em> can provide some better guardrails against an <em>error</em> <em>plugin</em> breaking so catastrophically like this after an update."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wordpress",
+            "plugin"
+          ],
+          "value": "Latest update to WP-Crontol <em>plugin</em> breaks <em>WordPress</em> sites"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wordpress"
+          ],
+          "value": "https://<em>wordpress</em>.org/support/topic/version-1-13-2-missing-vendor-subdirectory/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_basilgohar",
+        "story_32051484"
+      ],
+      "comment_text": "This affected two of my sites (<a href=\"https:&#x2F;&#x2F;librevideo.org\" rel=\"nofollow\">https:&#x2F;&#x2F;librevideo.org</a> and <a href=\"https:&#x2F;&#x2F;amd-now.com\" rel=\"nofollow\">https:&#x2F;&#x2F;amd-now.com</a>).  I discovered the problem after scanning my logs and finding this entry:<p><pre><code>    PHP Fatal error:  Uncaught Error: Failed opening required &#x27;&#x2F;home&#x2F;amdnowcom&#x2F;amd-now.com&#x2F;wp-content&#x2F;plugins&#x2F;wp-crontrol&#x2F;vendor&#x2F;autoload.php&#x27;\n</code></pre>\nSearching the plugin&#x27;s name lead me to the support forum I linked above.  Once I discovered that, I just deleted the plugin&#x27;s files and it resolved the issue for me for now.  Not sure if I want to reinstall it until I hear the postmortem.  Seems the deployment to WordPress.org&#x27;s plugin site missed a step (including the &#x2F;vendors directory).<p>The plugin maintainer is aware of the issue and is working on it from what I could see in multiple posts.  I can only imagine how stressed he must be, so he has my sympathies, but at the same time, it&#x27;s a pretty major error, so hopefully in the future WordPress can provide some better guardrails against an error plugin breaking so catastrophically like this after an update.",
+      "created_at": "2022-07-11T02:29:58Z",
+      "created_at_i": 1657506598,
+      "objectID": "32051508",
+      "parent_id": 32051484,
+      "story_id": 32051484,
+      "story_title": "Latest update to WP-Crontol plugin breaks WordPress sites",
+      "story_url": "https://wordpress.org/support/topic/version-1-13-2-missing-vendor-subdirectory/",
+      "updated_at": "2024-09-20T11:32:14Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "fatal",
+            "error"
+          ],
+          "value": "<em>Fatal</em> <em>error</em>: Call to a member function set_defaults() on a non-object in /home/noeltock/public_html/wp-content/<em>plugins</em>/google-analytics-for-<em>wordpress</em>/googleanalytics.php on line 1517<p>Hope they're not paying for <em>WordPress</em> consulting."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ten paying clients later."
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.noeltock.com/startups/ten-paying-clients-later/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_psylence519",
+        "story_3419552"
+      ],
+      "children": [
+        3419807
+      ],
+      "comment_text": "Fatal error: Call to a member function set_defaults() on a non-object in /home/noeltock/public_html/wp-content/plugins/google-analytics-for-wordpress/googleanalytics.php on line 1517<p>Hope they're not paying for WordPress consulting.",
+      "created_at": "2012-01-03T15:02:20Z",
+      "created_at_i": 1325602940,
+      "objectID": "3419797",
+      "parent_id": 3419552,
+      "story_id": 3419552,
+      "story_title": "Ten paying clients later.",
+      "story_url": "http://www.noeltock.com/startups/ten-paying-clients-later/",
+      "updated_at": "2024-09-19T18:11:41Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 3,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=wordpress+plugin+fatal+error&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 117,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 81,
+      "scanning": 33,
+      "total": 115
+    },
+    "total": 117
+  },
+  "query": "wordpress plugin fatal error",
+  "serverTimeMS": 118
+}

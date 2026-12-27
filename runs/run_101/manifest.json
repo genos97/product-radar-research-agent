@@ -1,0 +1,17 @@
+{
+  "run_id": "run_101",
+  "seed": 42,
+  "status": "completed",
+  "current_step": null,
+  "completed_steps": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "started_at": "2026-12-26T09:05:17.227365+00:00",
+  "updated_at": "2026-12-26T09:05:34.318908+00:00",
+  "halt_reason": null
+}

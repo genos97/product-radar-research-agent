@@ -1,0 +1,245 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "Wordpress processes $500k/year using <em>WooCommerce</em> + <em>Stripe</em> for my business. So, uh, interesting definition of &quot;terrible&quot; considering it gets great GTMetrix/YSlow/Google PageSpeed scores, scales well, I can hire developers to extend it easily, and makes me a ton of money.<p>But OK. You don't like the source code. That matters more, I guess."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Why has nobody built a better Wordpress?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_icelancer",
+        "story_9813921"
+      ],
+      "comment_text": "Wordpress processes $500k&#x2F;year using WooCommerce + Stripe for my business. So, uh, interesting definition of &quot;terrible&quot; considering it gets great GTMetrix&#x2F;YSlow&#x2F;Google PageSpeed scores, scales well, I can hire developers to extend it easily, and makes me a ton of money.<p>But OK. You don&#x27;t like the source code. That matters more, I guess.",
+      "created_at": "2015-07-02T06:44:42Z",
+      "created_at_i": 1435819482,
+      "objectID": "9817226",
+      "parent_id": 9813921,
+      "points": null,
+      "story_id": 9813921,
+      "story_title": "Ask HN: Why has nobody built a better Wordpress?",
+      "updated_at": "2023-09-07T03:06:42Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "Location: Miami, FL, USA\nRemote: Yes\nWilling to relocate: No\nTechnologies: TypeScript, React, Next.js, React Native (Expo), Node.js, Shopify (Liquid), <em>WooCommerce</em>, <em>Stripe</em>, RevenueCat, n8n, Claude API, OpenAI API, MCP, Cloudflare Workers, PostgreSQL, Pinecone\nRésumé/CV: <a href=\"https://www.linkedin.com/in/daniel-pena-90834b255/\" rel=\"nofollow\">https://www.linkedin.com/in/daniel-pena-90834b255/</a>\nEmail: contact through <a href=\"https://aesthiq.com\" rel=\"nofollow\">https://aesthiq.com</a><p>Full-stack developer, looking for contract work. I build mobile apps, web apps, Shopify stores, AI bots and automations, solo and remote.<p>- Acento: my own app, live on the App Store and Google Play. Accent coaching for Spanish speakers, built solo with Expo, React Native, RevenueCat and Azure Speech.\n- LoyHQ: multi-tenant loyalty platform for med spas, salons and barbers. The rewards card lives in Apple Wallet. Astro, React, <em>Stripe</em>, Neon Postgres.\n- ScriptingLab: co-built a platform that studies competitor social content and turns it into filming plans with scripts and hooks. Next.js, Anthropic API, OpenAI API.\n- OutrchAI: website chat widget that trains on a business's site to capture leads. Claude API, Pinecone, 27 KB shadow-DOM embed.\n- WP Glance: read-only MCP reporting connector across four live <em>WooCommerce</em> stores, sales match to the cent.\n- Vera: AI bot that answers Instagram comments and DMs.\n- A Miami med spa pays me monthly for their site, local SEO and Google Ads.<p>Site: <a href=\"https://aesthiq.com\" rel=\"nofollow\">https://aesthiq.com</a>\nGitHub: <a href=\"https://github.com/Daniell-pena\" rel=\"nofollow\">https://github.com/Daniell-pena</a>\nEnglish and Spanish."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (December 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_0612332",
+        "story_50716605"
+      ],
+      "comment_text": "Location: Miami, FL, USA\nRemote: Yes\nWilling to relocate: No\nTechnologies: TypeScript, React, Next.js, React Native (Expo), Node.js, Shopify (Liquid), WooCommerce, Stripe, RevenueCat, n8n, Claude API, OpenAI API, MCP, Cloudflare Workers, PostgreSQL, Pinecone\nRésumé&#x2F;CV: <a href=\"https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;daniel-pena-90834b255&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;daniel-pena-90834b255&#x2F;</a>\nEmail: contact through <a href=\"https:&#x2F;&#x2F;aesthiq.com\" rel=\"nofollow\">https:&#x2F;&#x2F;aesthiq.com</a><p>Full-stack developer, looking for contract work. I build mobile apps, web apps, Shopify stores, AI bots and automations, solo and remote.<p>- Acento: my own app, live on the App Store and Google Play. Accent coaching for Spanish speakers, built solo with Expo, React Native, RevenueCat and Azure Speech.\n- LoyHQ: multi-tenant loyalty platform for med spas, salons and barbers. The rewards card lives in Apple Wallet. Astro, React, Stripe, Neon Postgres.\n- ScriptingLab: co-built a platform that studies competitor social content and turns it into filming plans with scripts and hooks. Next.js, Anthropic API, OpenAI API.\n- OutrchAI: website chat widget that trains on a business&#x27;s site to capture leads. Claude API, Pinecone, 27 KB shadow-DOM embed.\n- WP Glance: read-only MCP reporting connector across four live WooCommerce stores, sales match to the cent.\n- Vera: AI bot that answers Instagram comments and DMs.\n- A Miami med spa pays me monthly for their site, local SEO and Google Ads.<p>Site: <a href=\"https:&#x2F;&#x2F;aesthiq.com\" rel=\"nofollow\">https:&#x2F;&#x2F;aesthiq.com</a>\nGitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;Daniell-pena\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;Daniell-pena</a>\nEnglish and Spanish.",
+      "created_at": "2026-12-06T04:19:06Z",
+      "created_at_i": 1796530746,
+      "objectID": "50780912",
+      "parent_id": 50716605,
+      "story_id": 50716605,
+      "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+      "updated_at": "2026-12-06T04:22:24Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "Location: Poltava, Ukraine (UTC+2)<p>Remote: Yes<p>Willing to relocate: No<p>Technologies: PHP, Laravel, Filament, Livewire, Next.js,"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (November 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_vitaliihura",
+        "story_50338726"
+      ],
+      "comment_text": "Location: Poltava, Ukraine (UTC+2)<p>Remote: Yes<p>Willing to relocate: No<p>Technologies: PHP, Laravel, Filament, Livewire, Next.js,",
+      "created_at": "2026-11-10T15:15:02Z",
+      "created_at_i": 1794323702,
+      "objectID": "50441567",
+      "parent_id": 50338726,
+      "story_id": 50338726,
+      "story_title": "Ask HN: Who wants to be hired? (November 2026)",
+      "updated_at": "2026-11-10T15:19:42Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "&quot; ... where they change the code to disable ... &quot;<p>This is blatantly untrue. WPEngine have repeatedly said they launch WordPress code that is bit for bit identical to the zip file published on wordpress.org. That's a claim that could _very_ easily be disproven if it were not true.<p>I don't think WPEngine are entirely blameless with regard to the <em>WooCommerce</em> <em>Stripe</em> plugin stuff. But I have two thoughts about that, firstly I think it's sleazy of Matt/Automattic to have slipped in referral monetisation codes into a payment plugin in the first place, and secondly the GPL explicitly allows WPEngine to change the code however they choose anyway. And the &quot;nuclear war&quot; Matt's declared and is fighting is all around WordPress trademarks, not <em>WooCommerce</em> or the <em>Stripe</em> plugin code anyway. Both sides come out looking sleazy over <em>Stripe</em> commisions here though.<p>The ElasticSearch/Redis/MongoDB vs AWS things are quite different in my opinion. They weren't purely relying on trademarks to &quot;Al Capone&quot; Amazon into handing over money they're not entitled to. Instead they all relicensed their code using something the OSF no longer considers &quot;Open Source&quot; using instead things like &quot;Business Source Licenses&quot;, which they could do because they owned all the copyright to all the code, either having written it themselves or having contributors assign copyright to them. Matt/WordPress/Automattic _cannot_ do this, because they do not own copyright in all the code. WordPress itself was a fork of previously existing B2 code who's authors still own copyright but granted anybody (including WordPress) a license to use it under GPL2+ terms. I am almost certain (but do not know for sure) that WordPress does not have a copyright assignment agreement from everybody that's written new code that's made it's way into WP core (and that wouldn't have helped anyway since it was all built on &quot;viral&quot; GPL code so any changes also needed to be GPL2+). I'm 100% certain WordPress have no copyright ownership over almost all of the 60 thousand odd plugins on wordpress.org."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Regarding our Cease and Desist letter to Automattic"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_bigiain",
+        "story_41891799"
+      ],
+      "comment_text": "&quot; ... where they change the code to disable ... &quot;<p>This is blatantly untrue. WPEngine have repeatedly said they launch WordPress code that is bit for bit identical to the zip file published on wordpress.org. That&#x27;s a claim that could _very_ easily be disproven if it were not true.<p>I don&#x27;t think WPEngine are entirely blameless with regard to the WooCommerce Stripe plugin stuff. But I have two thoughts about that, firstly I think it&#x27;s sleazy of Matt&#x2F;Automattic to have slipped in referral monetisation codes into a payment plugin in the first place, and secondly the GPL explicitly allows WPEngine to change the code however they choose anyway. And the &quot;nuclear war&quot; Matt&#x27;s declared and is fighting is all around WordPress trademarks, not WooCommerce or the Stripe plugin code anyway. Both sides come out looking sleazy over Stripe commisions here though.<p>The ElasticSearch&#x2F;Redis&#x2F;MongoDB vs AWS things are quite different in my opinion. They weren&#x27;t purely relying on trademarks to &quot;Al Capone&quot; Amazon into handing over money they&#x27;re not entitled to. Instead they all relicensed their code using something the OSF no longer considers &quot;Open Source&quot; using instead things like &quot;Business Source Licenses&quot;, which they could do because they owned all the copyright to all the code, either having written it themselves or having contributors assign copyright to them. Matt&#x2F;WordPress&#x2F;Automattic _cannot_ do this, because they do not own copyright in all the code. WordPress itself was a fork of previously existing B2 code who&#x27;s authors still own copyright but granted anybody (including WordPress) a license to use it under GPL2+ terms. I am almost certain (but do not know for sure) that WordPress does not have a copyright assignment agreement from everybody that&#x27;s written new code that&#x27;s made it&#x27;s way into WP core (and that wouldn&#x27;t have helped anyway since it was all built on &quot;viral&quot; GPL code so any changes also needed to be GPL2+). I&#x27;m 100% certain WordPress have no copyright ownership over almost all of the 60 thousand odd plugins on wordpress.org.",
+      "created_at": "2024-10-20T04:42:52Z",
+      "created_at_i": 1729399372,
+      "objectID": "41892917",
+      "parent_id": 41892698,
+      "story_id": 41891799,
+      "story_title": "Regarding our Cease and Desist letter to Automattic",
+      "story_url": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/",
+      "updated_at": "2024-10-28T21:31:13Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "&gt; A WordPress fork is also something Automattic fears, as it was oddly mentioned in a term sheet...<p>Matt has explained that that language was actually addressing allegations that WP Engine forked the <em>WooCommerce</em> <em>Stripe</em> extension and replacing attribution. For whatever Matt's explanations are worth these days.<p>The language of the term sheet certainly could have been read as preventing them from forking WordPress as well, so it's possible that was an ulterior motive.<p><a href=\"https://news.ycombinator.com/item?id=41726622\">https://news.ycombinator.com/item?id=41726622</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Why World War WordPress Will End with a Zombie Fork"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://darnell.day/why-world-war-wordpress-will-end-with-a-zombie-fork"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_lolinder",
+        "story_41841744"
+      ],
+      "comment_text": "&gt; A WordPress fork is also something Automattic fears, as it was oddly mentioned in a term sheet...<p>Matt has explained that that language was actually addressing allegations that WP Engine forked the WooCommerce Stripe extension and replacing attribution. For whatever Matt&#x27;s explanations are worth these days.<p>The language of the term sheet certainly could have been read as preventing them from forking WordPress as well, so it&#x27;s possible that was an ulterior motive.<p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41726622\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41726622</a>",
+      "created_at": "2024-10-14T22:29:25Z",
+      "created_at_i": 1728944965,
+      "objectID": "41842815",
+      "parent_id": 41841744,
+      "story_id": 41841744,
+      "story_title": "Why World War WordPress Will End with a Zombie Fork",
+      "story_url": "https://darnell.day/why-world-war-wordpress-will-end-with-a-zombie-fork",
+      "updated_at": "2024-10-16T18:08:39Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "woocommerce",
+            "stripe"
+          ],
+          "value": "One of Matt's complaints was that WPE disabled revisions...which JetPack (owned by Automattic) suggests to do in order to improve performance. <a href=\"https://jetpack.com/blog/wordpress-revisions/\" rel=\"nofollow\">https://jetpack.com/blog/wordpress-revisions/</a><p>I ran servers for an agency with ~1200 WordPress installs on Azure VMs, and I disabled revisions on every one of the sites. How is that different? Did I fiddle too much, despite it being in official documentation on how to do so? Even despite it being actually recommended by Automattic itself for performance improvements? Many of his complaints don't add up. The copyright and WP confusion, I get...but the rest is largely non-sense. Even his <em>Stripe</em>/<em>Woocommerce</em> complaint is largely bunk.<p>The best outcome is for Matt to step down, Wordpress.org/WP Foundation gets sold to multiple hosting providers (WordPress.com, WPE, 1&amp;1, GoDaddy, etc) and they all commit x amount of money to the project (given it is a very important platform for all of them) and in exchange WPE drops its suit. Unfortunately, I doubt that will happen, because some of this seems very ego driven."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "WordPress.org's latest move involves taking control of a WP Engine plugin"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.theverge.com/2024/10/12/24268637/wordpress-org-matt-mullenweg-acf-fork-secure-custom-fields-wp-engine"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_partiallypro",
+        "story_41826082"
+      ],
+      "comment_text": "One of Matt&#x27;s complaints was that WPE disabled revisions...which JetPack (owned by Automattic) suggests to do in order to improve performance. <a href=\"https:&#x2F;&#x2F;jetpack.com&#x2F;blog&#x2F;wordpress-revisions&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;jetpack.com&#x2F;blog&#x2F;wordpress-revisions&#x2F;</a><p>I ran servers for an agency with ~1200 WordPress installs on Azure VMs, and I disabled revisions on every one of the sites. How is that different? Did I fiddle too much, despite it being in official documentation on how to do so? Even despite it being actually recommended by Automattic itself for performance improvements? Many of his complaints don&#x27;t add up. The copyright and WP confusion, I get...but the rest is largely non-sense. Even his Stripe&#x2F;Woocommerce complaint is largely bunk.<p>The best outcome is for Matt to step down, Wordpress.org&#x2F;WP Foundation gets sold to multiple hosting providers (WordPress.com, WPE, 1&amp;1, GoDaddy, etc) and they all commit x amount of money to the project (given it is a very important platform for all of them) and in exchange WPE drops its suit. Unfortunately, I doubt that will happen, because some of this seems very ego driven.",
+      "created_at": "2024-10-14T00:29:38Z",
+      "created_at_i": 1728865778,
+      "objectID": "41833006",
+      "parent_id": 41826498,
+      "story_id": 41826082,
+      "story_title": "WordPress.org's latest move involves taking control of a WP Engine plugin",
+      "story_url": "https://www.theverge.com/2024/10/12/24268637/wordpress-org-matt-mullenweg-acf-fork-secure-custom-fields-wp-engine",
+      "updated_at": "2024-10-14T01:30:46Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 100,
+  "nbPages": 17,
+  "page": 0,
+  "params": "query=woocommerce+stripe&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 12,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 140,
+      "roundTrip": 22
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 7,
+      "scanning": 1,
+      "total": 9
+    },
+    "total": 12
+  },
+  "query": "woocommerce stripe",
+  "serverTimeMS": 153
+}

@@ -1,0 +1,16 @@
+{
+  "topic": "docparser",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "docparser alternative to",
+      "date": "2025-08-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=44989710",
+      "snippet": "This is actually a great point. I was checking for XSLTProcessor out of curiosity, and most of the top sites seem to be all using Flarum as a software? Found it a nice fun fact: https:&#x2F;&#x2F;chromestatus.com&#x2F;metrics&#x2F;feature&#x2F;timeline&#x2F;popularity... If you check it though what "
+    }
+  ]
+}

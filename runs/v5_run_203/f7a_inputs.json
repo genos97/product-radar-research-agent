@@ -1,0 +1,24 @@
+[
+  {
+    "cand_id": "V5-CAND-202-08",
+    "problem_statement": "and Bank transfer appear and payments work fine (a live Apple Pay test order was successful and refunded). As a temporary workaround I added a small script that calls that action after page load, but customers still wait",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-v5_run_201-WPG1-005",
+      "EV-v5_run_201-SE2-002",
+      "EV-v5_run_201-SE2-003",
+      "EV-v5_run_201-SE2-004",
+      "EV-v5_run_202-WPI1-004",
+      "EV-v5_run_202-WPI1-005",
+      "EV-v5_run_202-V5-CAND-202-08-WP2-004",
+      "EV-v5_run_202-V5-CAND-202-08-WP2-005",
+      "EV-v5_run_203-WPI2-005",
+      "EV-v5_run_203-V5-CAND-202-08-WP2-004",
+      "EV-v5_run_203-V5-CAND-202-08-WP2-005"
+    ],
+    "claim_ids": [
+      "CL-v5_run_202-V5-CAND-202-08-01",
+      "CL-v5_run_203-V5-CAND-202-08-01"
+    ]
+  }
+]

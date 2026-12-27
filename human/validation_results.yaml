@@ -1,0 +1,17 @@
+# Human Validation Results Ledger (Product Radar v4)
+# Agents NEVER write to this file in production.
+# Only the human owner records real-world validation test outcomes here.
+#
+# Schema:
+# results:
+#   - experiment_id: "EXP-001"
+#     candidate_id: "CAND-001"
+#     test_type: "paid_preorder" | "deposit" | "paid_pilot" | "signed_loi" | "waitlist_page" | "concierge_free" | "community_post" | "free_micro_tool" | "outreach"
+#     date: "YYYY-MM-DD"
+#     contacts_reached: 0
+#     conversions: 0
+#     revenue_inr_or_usd: 0
+#     outcome: "passed" | "failed" | "inconclusive"
+#     notes: ""
+
+results: []

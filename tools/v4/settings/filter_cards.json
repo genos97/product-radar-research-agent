@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "filters": [
+    {
+      "id": "FLT-001",
+      "description": "Drop GitHub /pull/ PR URLs and release-tag URLs",
+      "experiment_id": "BASELINE",
+      "precision_on_gold": 1.0,
+      "false_drop_rate": 0.0,
+      "active": true
+    },
+    {
+      "id": "FLT-002",
+      "description": "Drop /pull/ PRs and Show HN self-promo",
+      "experiment_id": "EXP-STEP8-GOOD-FIX",
+      "precision_on_gold": 1.0,
+      "false_drop_rate": 0.0,
+      "active": true
+    }
+  ]
+}

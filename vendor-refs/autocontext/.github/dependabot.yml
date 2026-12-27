@@ -1,0 +1,147 @@
+version: 2
+
+# Ignore entries below suppress Dependabot for dependencies this repository pins
+# deliberately. Suppressing them does not reduce advisory coverage: the
+# dependency-security job audits the full graph on every pull request and on
+# main (pip-audit over --all-groups --all-extras, plus npm and bun audit), so a
+# new advisory against any pinned package still fails CI.
+#
+# Cooldowns hold version updates until a release is seven days old, the age
+# NPM_CONFIG_MIN_RELEASE_AGE sets in ci.yml and the npm publish workflows;
+# change them together. The github-actions and Python entries use the same age.
+# For npm, Dependabot also passes the cooldown to npm as --min-release-age when
+# it regenerates a lockfile, which holds newly locked transitive packages to
+# the same age. Cooldowns never apply to security updates.
+#
+# Batch all eligible version updates per ecosystem and directory, including
+# major versions, so merging a batch does not refill five individual PR slots.
+# Keep security updates in their own groups; the version PR limit does not
+# limit security updates. Every batch still requires review and passing CI.
+
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      actions-versions:
+        applies-to: version-updates
+        patterns: ["*"]
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: npm
+    directory: /ts
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      typescript-versions:
+        applies-to: version-updates
+        patterns: ["*"]
+      typescript-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
+    ignore:
+      # 0.2 removes NodeRuntime and the driver factories used by both sandbox
+      # boundaries. Keep the reviewed 0.1 API until a dedicated migration proves
+      # filesystem/network denial, timeouts, memory limits and disposal again.
+      - dependency-name: secure-exec
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # tree-sitter is capped at 0.21.x by upstream, not by choice.
+      # tree-sitter-typescript's newest release (0.23.2) still peers
+      # tree-sitter ^0.21.0, which for a 0.x version resolves to
+      # >=0.21.0 <0.22.0, while tree-sitter-javascript 0.25.0 and
+      # tree-sitter-python 0.25.0 peer tree-sitter ^0.25.0. The two cannot
+      # coexist, and the instrument scanner needs the TypeScript grammar for
+      # its typescript and tsx languages
+      # (ts/src/control-plane/instrument/scanner/tree-sitter-loader.ts).
+      # Revisit when tree-sitter-typescript publishes a 0.25-compatible
+      # release; all four packages must then move in one pull request.
+      - dependency-name: tree-sitter
+      - dependency-name: tree-sitter-javascript
+      - dependency-name: tree-sitter-python
+      - dependency-name: tree-sitter-typescript
+
+  - package-ecosystem: npm
+    directory: /pi
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      pi-versions:
+        applies-to: version-updates
+        patterns: ["*"]
+      pi-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
+
+  # Use the native updater so manifest changes also update uv.lock.
+  - package-ecosystem: uv
+    directory: /autocontext
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      python-versions:
+        applies-to: version-updates
+        patterns: ["*"]
+      python-security:
+        applies-to: security-updates
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
+    ignore:
+      # Anthropic 1.x replaces HTTPX with HTTPX2. Our instrumented clients,
+      # routed wire receipts and parity fixtures require a dedicated migration.
+      - dependency-name: anthropic
+        update-types: ["version-update:semver-major"]
+      # MCP 2 removes FastMCP. Migrate the server API in a dedicated PR.
+      - dependency-name: mcp
+        update-types: ["version-update:semver-major"]
+      # Monty 0.0.18 is exercised in real-runtime CI. Later releases replace
+      # the interpreter/snapshot API; migrate that API separately.
+      - dependency-name: pydantic-monty
+        versions: [">=0.0.19"]
+      # Newer Prime SDK lines remove the VM request field used to guarantee
+      # accelerator isolation. Migrate that request contract separately.
+      - dependency-name: prime-sandboxes
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # The CUDA stack includes a reproducibly built checkpoint security patch.
+      # Upgrade its upstream base and validate the patch as one reviewed change.
+      - dependency-name: accelerate
+      - dependency-name: transformers
+      - dependency-name: peft
+      - dependency-name: trl
+
+  - package-ecosystem: docker
+    directory: /infra/docker
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    groups:
+      docker-versions:
+        applies-to: version-updates
+        patterns: ["*"]
+    # No cooldown override: Dependabot's three-day default applies. Docker gets
+    # no Dependabot security updates, so version updates are the only automated
+    # route for base-image fixes, and a digest refresh waits until the tag's
+    # newest digest is older than the window. A tag rebuilt more often than
+    # every seven days would never refresh under a seven-day cooldown.
+    ignore:
+      # Keep the image on Python 3.11, which every workflow runs and
+      # test_container_build_uses_immutable_and_hash_verified_inputs requires.
+      # For a tag like 3.11-slim, Dependabot proposes the newest X.Y-slim tag
+      # (3.14-slim in #1429) before a digest refresh, so ignoring minor and major
+      # updates leaves only python:3.11-slim digest refreshes, which carry the
+      # base image's OS fixes. Moving to a newer Python is a separate change.
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

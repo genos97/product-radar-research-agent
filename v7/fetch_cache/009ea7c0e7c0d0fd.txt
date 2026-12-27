@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T10:28:24-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14957726399"
+        },
+        "title": {
+          "label": "Too Much Animation"
+        },
+        "content": {
+          "label": "Please please add a skip animation button, sometimes it’s too much to deal with",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T03:08:46-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14956385532"
+        },
+        "title": {
+          "label": "Very good"
+        },
+        "content": {
+          "label": "Best",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T00:46:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14956049204"
+        },
+        "title": {
+          "label": "Ok"
+        },
+        "content": {
+          "label": "Everything is ok just update auto fetch credit card from beuro",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T22:17:47-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14955730647"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "The application is good but the there delivery agency is pathetic. They kept the parcel in the lift and told me to collect from the lift as if they were physically challenged.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T20:53:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14955552174"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T20:04:20-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14955443073"
+        },
+        "title": {
+          "label": "Qr Scan"
+        },
+        "content": {
+          "label": "You need to work on QR code scanning not responding fast need to switch to Gpay sometimes",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T00:57:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14952245553"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "V good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T23:58:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14952111085"
+        },
+        "title": {
+          "label": "Not good support and service"
+        },
+        "content": {
+          "label": "So many times inhave trying to connect support team but no use , no solutions",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T19:54:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14951562884"
+        },
+        "title": {
+          "label": "Fakeeee"
+        },
+        "content": {
+          "label": "Such a fake app, nothing’s guaranteed here",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T07:43:32-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14949466883"
+        },
+        "title": {
+          "label": "Quality product at cheaper rate"
+        },
+        "content": {
+          "label": "Every thing seems alright but sometimes you fail to deliver the order and then cancel after waiting for a week or update delivery without delivering.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T03:26:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14948610871"
+        },
+        "title": {
+          "label": "False rewards"
+        },
+        "content": {
+          "label": "They lure you into false claim of cashback and give nothing",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T02:25:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14948444715"
+        },
+        "title": {
+          "label": "Very helpful"
+        },
+        "content": {
+          "label": "Gud",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T07:53:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14945444139"
+        },
+        "title": {
+          "label": "No knowledge and unsupportive call staff / customer care"
+        },
+        "content": {
+          "label": "Unable to order items in the Cred and the team was not able to guide the right point of contact , and there is no proper knowledge base . Worst application I would say without proper customer care .",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T07:21:03-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14945329253"
+        },
+        "title": {
+          "label": "Laxmi"
+        },
+        "content": {
+          "label": "Laxmi",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T03:48:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14944612768"
+        },
+        "title": {
+          "label": "Becoming useless day by day."
+        },
+        "content": {
+          "label": "Unable to fetch statements. Keeps asking to reverify email.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T02:31:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14944402510"
+        },
+        "title": {
+          "label": "App turning out to be useless"
+        },
+        "content": {
+          "label": "The only reason i keep this app is know how much category spends have been made. Any refund reflecting in statement is not calculated towards category spends resulting in wrong amount shown for category spends. No point in raising ticket with customer care as they come up with useless reasons to justify something which is not working properly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T09:29:48-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14941674946"
+        },
+        "title": {
+          "label": "Cashback"
+        },
+        "content": {
+          "label": "Low cashback..guyz i useed to pay bill on cheq and will get 100 cashback the same amount pay on cred i will get zero cashback back..very bad app is this…",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T05:16:59-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14940769728"
+        },
+        "title": {
+          "label": "Cash back"
+        },
+        "content": {
+          "label": "Earlier used to get cash",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T11:06:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14937883023"
+        },
+        "title": {
+          "label": "Thanks cred I am loving this application"
+        },
+        "content": {
+          "label": "Thanks",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T07:05:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14937040319"
+        },
+        "title": {
+          "label": "Worst experience with Cred Indusind credit card"
+        },
+        "content": {
+          "label": "5K Cred indusind rewards points lost, it’s not credited even after 1 week of statement date. Have raised complaint but eta is of 20 days. Worst customer service ever",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T07:01:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14937024447"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Overall very good Application for your all thing",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T05:02:03-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14936607764"
+        },
+        "title": {
+          "label": "Extremely Disappointing Experience!"
+        },
+        "content": {
+          "label": "CRED showed me an option to apply for an IndusInd Bank credit card with a tentative limit of ₹60,000. Trusting this offer, I completed the entire application process, including VKYC, only to see “Join the Waitlist” at the end.\n\nWhy waste customers’ valuable time if the card isn’t actually available? Both CRED and IndusInd Bank should be transparent about eligibility and availability BEFORE making customers complete the entire process.\n\nShowing a tentative limit, collecting details, and completing KYC just to put applicants on a waitlist is extremely frustrating and unprofessional.\n\nVery disappointed with both CRED and IndusInd Bank. They need to respect customers’ time and set clear expectations upfront.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T01:22:58-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14935984780"
+        },
+        "title": {
+          "label": "Great app with benefits...useful for me"
+        },
+        "content": {
+          "label": "I use this app for a few years and experience is good helpful and effective esy to use and no bugs...Great app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T21:41:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14935448759"
+        },
+        "title": {
+          "label": "Good one"
+        },
+        "content": {
+          "label": "👍",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-19T21:19:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14935395567"
+        },
+        "title": {
+          "label": "Amazing"
+        },
+        "content": {
+          "label": "Its amazing",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T23:53:09-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14931520219"
+        },
+        "title": {
+          "label": "Heating issue"
+        },
+        "content": {
+          "label": "My phone heats up a lot after making the credit card payments and when claiming rewards.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T22:26:12-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14931313345"
+        },
+        "title": {
+          "label": "CRED is losing its Cashback & Rewards Identity"
+        },
+        "content": {
+          "label": "CRED was once known for its excellent cashback and rewards, which is why we chose this app. However, despite regular payments, transactions and UPI usage, meaningful rewards have almost disappeared. Instead, we only receive useless coupons that often expire without being used. CRED is gradually losing the very identity that made it popular. Please bring back valuable cashback and rewarding offers, or loyal users will be forced to look for better alternatives.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T19:01:33-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14930805224"
+        },
+        "title": {
+          "label": "Worst Technical Team"
+        },
+        "content": {
+          "label": "I'm extremely disappointed with the Word support and technical teams. Despite my sharing multiple screen recordings that clearly demonstrate the issue, neither team was able to offer a resolution. I received no meaningful troubleshooting, no clear explanation, and no follow-up. After repeated attempts to get help, the problem remains unresolved. This level of support is unacceptable for a product so widely relied upon, and I expected far better.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T18:11:59-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14930668872"
+        },
+        "title": {
+          "label": "One of the finest"
+        },
+        "content": {
+          "label": "Best in the business",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T08:24:06-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14928937008"
+        },
+        "title": {
+          "label": "Classics with Cred"
+        },
+        "content": {
+          "label": "Simply fantabulous experience. Happy and delighted to be associated.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T12:16:53-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14925627160"
+        },
+        "title": {
+          "label": "Review"
+        },
+        "content": {
+          "label": "For payments application is good but rewards are not worth- we always need to spend more to get benefits- it’s trap",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T07:21:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14924667242"
+        },
+        "title": {
+          "label": "I like this app"
+        },
+        "content": {
+          "label": "This app is so workfull app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T04:23:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14924045868"
+        },
+        "title": {
+          "label": "Intentionally driving away there customer base with sudden expiry dates"
+        },
+        "content": {
+          "label": "I bought a gift card worth 2000 and used it 3-4 times within a month and all of sudden it expired before 45 days ( valid till 180 days) on purchase . Anyways I am not using CRED again",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T01:17:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14923535934"
+        },
+        "title": {
+          "label": "Great app"
+        },
+        "content": {
+          "label": "Great app to get cash back as well",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T22:13:34-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14923111868"
+        },
+        "title": {
+          "label": "Thank you Cred"
+        },
+        "content": {
+          "label": "Thank you Cred, this has been incredible interesting and surprising journey so far. Looking forward to continue.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T21:21:52-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14922997027"
+        },
+        "title": {
+          "label": "Rewards points"
+        },
+        "content": {
+          "label": "Need cash reward point instead of coupons I told it earlier also",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T20:11:19-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14922834012"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T07:40:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14920643455"
+        },
+        "title": {
+          "label": "Very helpful"
+        },
+        "content": {
+          "label": "Amazing app grate rewards",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T21:34:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14918855978"
+        },
+        "title": {
+          "label": "Das"
+        },
+        "content": {
+          "label": "Excellent service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T09:51:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14916900772"
+        },
+        "title": {
+          "label": "Awesome platform"
+        },
+        "content": {
+          "label": "To pay any thing",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T08:47:23-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14916680977"
+        },
+        "title": {
+          "label": "Cred"
+        },
+        "content": {
+          "label": "Nice aap",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T06:02:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14916092890"
+        },
+        "title": {
+          "label": "Super fast"
+        },
+        "content": {
+          "label": "Super convenient",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T00:01:50-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14915064399"
+        },
+        "title": {
+          "label": "Need to update for i phone duo"
+        },
+        "content": {
+          "label": "Need to redesign",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T19:50:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14914496826"
+        },
+        "title": {
+          "label": "No support"
+        },
+        "content": {
+          "label": "This is very disheartening that there is no proper customer on this app,,, if customer face any problem they don’t have customer support services,, they have only AI support problem can’t resolved then customer suffers only.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T03:09:14-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14911478670"
+        },
+        "title": {
+          "label": "Horrible experience"
+        },
+        "content": {
+          "label": "They give nothing in the name of cashback…..\nIn the beginning they gave me some cashback like 30/40 rupees \nBut from past 2 months I paid lakhs of credit card bill and they gave me nothing (0 cash back)\nAlso cred coins are the most useless thing on the earth.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T23:47:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14910994440"
+        },
+        "title": {
+          "label": "Worst app fraud"
+        },
+        "content": {
+          "label": "Do not use this app for any kind of loan. There staff is worst and didnt resolve your query within 20 days as well. I foreclosed my 20 days before and still active status is showing . I called multiple times but they didnt resolve it and just delay the process snd deduce my EMI as well.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T23:04:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14910897241"
+        },
+        "title": {
+          "label": "Subscription scame"
+        },
+        "content": {
+          "label": "I purchased the 1-year CIBIL subscription by mistake and realised it within moments. I contacted the support team immediately, but they refused a refund, saying the transaction was complete. When I asked for the specific guidelines or terms and conditions supporting this, they said they have no such statement.\n\nI also checked the app for Terms and Conditions and found none available. Despite my clear request not to proceed with the service, I received misleading answers and no resolution. The support experience was extremely poor.\n\nWithout transparent terms or a fair refund process, I felt scammed. I strongly recommend avoiding this application.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T22:11:59-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14910776118"
+        },
+        "title": {
+          "label": "Bad upi"
+        },
+        "content": {
+          "label": "Not given cash back \nAnyone don’t add cred wallet don’t deposit cred wallet",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-13T02:51:32-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14907314441"
+        },
+        "title": {
+          "label": "Reward no use"
+        },
+        "content": {
+          "label": "I’ve been using it for 4 years, but I’ve never been able to use any of the rewards. I’ve also never received more than 3–4 rupees in cashback. It’s honestly rubbish, but I’m forced to keep using it; if I found an alternative, I’d switch today.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-12T22:29:18-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.2.0"
+        },
+        "id": {
+          "label": "14906657516"
+        },
+        "title": {
+          "label": "Extremely Disappointing Experience with CRED – Absolutely Pathetic Service!"
+        },
+        "content": {
+          "label": "I had one of the worst customer experiences with CRED regarding my car insurance policy.\n\nI purchased my car insurance on 7 December and completed the self-inspection video process as instructed. The application clearly stated that the policy would be issued within 1 hour. However, even after several days, my policy was still not issued.\n\nToday is 13 December, and I am left chasing customer support for something I have already paid for. I had planned to travel to my hometown, but this unnecessary delay has disrupted my travel plans.\n\nThe biggest concern is accountability. If I get stopped by the police or receive a challan because my policy has not been issued, who will take responsibility? CRED certainly isn’t providing any assurance.\n\nThis is completely unacceptable. A platform that takes payments instantly should also take responsibility for delivering the promised service on time.\n\nMy recommendation: Think twice before purchasing insurance through CRED. Their service and accountability have been extremely disappointing. Trust is earned through service, not advertisements and promises.\n\nVery poor experience. Extremely frustrating. Zero accountability.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1428580080&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:26:32-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=1428580080/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1428580080/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1428580080/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=10/id=1428580080/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1428580080/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1428580080/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1428580080/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=1428580080/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1428580080/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=1428580080/sortBy=mostRecent/json"
+    }
+  }
+}

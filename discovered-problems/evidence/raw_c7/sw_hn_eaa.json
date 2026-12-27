@@ -1,0 +1,16 @@
+{
+  "topic": "european accessibility act",
+  "count": 1,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "european accessibility act would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51046075",
+      "snippet": "Pooling health and maternity-related costs makes sense, but why would that require removing employer responsibility or anti-discrimination laws? Germany pools maternity-related wage costs through its U2 scheme while maintaining disability employment quotas and strong worker protections. Dutch employ"
+    }
+  ]
+}

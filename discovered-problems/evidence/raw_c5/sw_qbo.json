@@ -1,0 +1,187 @@
+{
+  "topic": "quickbooks",
+  "count": 20,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-06-25",
+      "engagement": 6,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=48677045",
+      "snippet": "All businesses run on Quickbooks. And so the company keeps massively raising its prices each renewal cycle even though functionally nothing has changed. I am tired of this and looking to move to another provider. I am comfortable self hosting but my CPA and tax team will need access to all the files"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-12-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50891514",
+      "snippet": "An open source alternative to QuickBooks&#x2F;Xero. Rastrata is self-hostable, formally verified double-entry bookkeeping with a native CLI. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https:&#x2F;&#x2F;rastrata.com&#x2F"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-12-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50801509",
+      "snippet": "QBO has gone up in price more over the last 6 years than gas, groceries, housing and higher ed!! its a total racket LazyBooks is a qb alternative at $19 a month. It imports from QuickBooks Online, so you don't start over. and it uses AI to pick a category for each transaction, but you approve every "
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-12-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50799701",
+      "snippet": "Formally verified double-entry bookkeeping with a native CLI. It's an open source alternative to QuickBooks&#x2F;Xero. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https:&#x2F;&#x2F;rastrata.com&#x2F;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50421089",
+      "snippet": "I started with mercury recently and absolutely love it. The Books stuff seems to be OK, which is a huuuuge improvement over QuickBooks Online which is now an unwieldy pile of crap that nobody should use. As of Jan 1 Mercury says they will start charging $30&#x2F;month, which is cheaper than other al"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-11-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50332329",
+      "snippet": "Hah, glad I wasn't the only one that had this idea. Been chewing on it ever since malus.sh or whatever that joke clean room reimplementation of FOSS software project was. I noticed that others are taking a shot at the big boys like Photoshop, but I don't think that makes sense since 1. Jesus Christ "
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-09-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49661312",
+      "snippet": "You spend more time saying you're interested than on discussing the topic of interest! And if you care about respect, don't start by trivializing the the argument > but I\u2019m not going to accuse you of \u201cconveniently ignoring\u201d the question. You just have, though in a worse \"passive aggressive\" way that"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks would pay for",
+      "date": "2026-08-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49207350",
+      "snippet": "An outage is not the same thing. A similar thing would be if Outlook 365 started sending emails on your behalf or changing around words in them, or if SAP &#x2F; Quickbooks said: \"No guarantee that the numbers you type in match the results of the annual statement we produce\", or if Tesla was like \"Y"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49176807",
+      "snippet": "I have some recent experience with this, as I used a couple Windows computers as daily drivers for a few years after my Intel MacBook broke, before switching back to Mac (via Apple Silicon) a couple years ago. I still use my Windows desktop for gaming and cross platform testing, since I can't use Li"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks switched from",
+      "date": "2026-04-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47902612",
+      "snippet": "It's fun to see a plaintext accounting view as the example... I just switched from QuickBooks to Beancount+Fava for my sole proprietorship, and couldn't be happier. I've added a text-based simple invoice system, a text-based vehicle mileage tracker, and have validators that ensure that every expense"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2026-04-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47905563",
+      "snippet": "That escape plan was my entire motivation. When I first started using QuickBooks I did a data export and it seemed like maybe it had everything. After a year with a disastrous UI change, spammy ads everywhere throughout the UI and by email for a product a pay a ton of money, I started to investigate"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks too expensive",
+      "date": "2026-03-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47547703",
+      "snippet": "> unless intuit is also rewriting quickbooks They already have. You can't buy QuickBooks for desktop anymore unless you want Enterprise, the expensive $4k+&#x2F;year subscription. They dumped the Pro&#x2F;Pro Plus and moved all those users to QuickBooks online. And now they've launched Intuit Enterp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks alternative to",
+      "date": "2025-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46362576",
+      "snippet": "Before starting I would recommend getting a good idea about what the software needs to do. That means spending time in urban, and rural fire stations observing what they use the software for. Pay special attention to integrations with other systems etc. (Assume that, if for example your test site in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks would pay for",
+      "date": "2025-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46349152",
+      "snippet": "What kills me is there seems to be no option for accounting that is acceptable to CPAs besides being held captive paying whatever QuickBooks cloud demands. It's not like dual entry accounting has changed much in 500 years. There are bank integrations and service contracts (notably Apple Card wasn't "
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks too expensive",
+      "date": "2025-11-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=45824509",
+      "snippet": "I\u2019m not sure why you\u2019re going down to the mat for hanging onto redundant people putting numbers in spreadsheets. At large companies in particular, there are far too many people who simply turn their widgets - this was the entire point of the tech revolution. Think about how many bookkeepers were nee"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks too expensive",
+      "date": "2025-04-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43840865",
+      "snippet": "Hey HN, and I run a 12-person e-commerce business. Like many of you, I was drowning in SaaS subscriptions\u2014Salesforce for CRM, QuickBooks for accounting, Trello for projects, Zendesk for support, plus a patchwork of spreadsheets and half-baked integrations. It was expensive, messy, and worst of all, "
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks would pay for",
+      "date": "2025-04-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43633872",
+      "snippet": "> Advertising isn't child labor. If there was something immoral about telling people about your product, you'd have a point. It wasn't a moral argument, though I can see how you read it that way. I'm just saying, we change the market via regulation (or at least, used to) all the time, and businesses"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks switched from",
+      "date": "2025-03-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43419649",
+      "snippet": "> Here's what I'd want from accounting software; a credible exit strategy that if you go bankrupt or decide that you need to tweak your pricing too much, I can take my data and run it on my own infrastructure. This is so, so critical, that I hope the founders consider it their number one priority. W"
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks price increase",
+      "date": "2025-03-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43414888",
+      "snippet": "Watching QuickBooks increase in price while decreasing in quality year by year, I keep wondering when the market will finally start to break. I hope this is your break, good luck! I think \"QuickBooks, without the popup ads\" is already a good enough pitch to me."
+    },
+    {
+      "source": "hacker_news",
+      "query": "quickbooks would pay for",
+      "date": "2024-12-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=42526474",
+      "snippet": "For others reading along, one huge difference is that bookkeeping tends to be vastly cheaper per hour. It would get very expensive to pay a CPA to transcribe your credit card statement into Quickbooks (or previously Bench, or whatever else you're using for your ledgers). Bookkeeping is sufficiently "
+    }
+  ]
+}

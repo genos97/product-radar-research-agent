@@ -1,0 +1,97 @@
+{
+  "topic": "Webflow",
+  "count": 10,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Webflow",
+      "date": "2009-02-17",
+      "engagement": 84,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/559155/how-do-i-get-a-httpservletrequest-in-my-spring-beans",
+      "snippet": "How do I get a HttpServletRequest in my spring beans?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Webflow",
+      "date": "2013-03-20",
+      "engagement": 59,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15526140/how-to-add-source-code-comments-in-thymeleaf-templates-that-dont-get-included-i",
+      "snippet": "How to add source code comments in Thymeleaf templates that don&#39;t get included in generated HTML?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Webflow",
+      "date": "2011-07-07",
+      "engagement": 55,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/6610563/spring-async-not-working",
+      "snippet": "Spring @Async Not Working"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Webflow",
+      "date": "2013-02-14",
+      "engagement": 47,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/14876447/what-could-cause-global-tomcat-jvm-slowdown",
+      "snippet": "What could cause global Tomcat/JVM slowdown?"
+    },
+    {
+      "source": "github_issues",
+      "query": "Webflow alternative OR expensive",
+      "date": "2026-10-12",
+      "engagement": 43,
+      "scope": "issue",
+      "url": "https://github.com/storytold/artcraft/issues/2220",
+      "snippet": "[App Request] Adobe Dreamweaver Alternative - I was thinking would I find Adobe Dreamweaver Alternative when I installed the launcher that I would see a alternative to Adobe Dreamweaver. It's just that I'd like to try the Adobe Dreamweaver. It would be great if you added it. Thanks!"
+    },
+    {
+      "source": "github_issues",
+      "query": "Webflow alternative OR expensive",
+      "date": "2026-10-11",
+      "engagement": 2,
+      "scope": "issue",
+      "url": "https://github.com/storytold/artcraft/issues/2133",
+      "snippet": "[App Request] SiteCraft \u2013 an open-source Webflow/Framer alternative - [![Status: Proposed](https://img.shields.io/badge/status-proposed-blue.svg?style=flat-square)](https://github.com/storytold/artcraft) [![Type: App Request](https://img.shields.io/badge/type-app_request-blueviolet.svg?style=flat-sq"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Webflow alternative to",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50582936",
+      "snippet": ">An open-source alternative to Figma, V0, Replit Agent, Base 44, Webflow, etc. An absolutely great idea!!! (We've needed open-source alternatives to those for quite a while!)"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Webflow alternative to",
+      "date": "2026-10-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50272399",
+      "snippet": "> There's no shortage of alternatives. Webflow, Wix, Squarespace, Ghost, Craft, Statamic That I like about wordpress is that it is free and has no subscription costs. I run it on my cheap host and pay $0&#x2F;month (patching myself, etc etc). I don\u2019t think stuff like Wix and SquareSpace are valid co"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Webflow alternative to",
+      "date": "2026-10-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50009678",
+      "snippet": "Extremely tangential but I'm feeling a bit rambley today. Pretty early in my software career I had a job at a very awful company [0]. They wanted me to use the software \"Weblog Analyzer\" to analyze Apache logs and create reports that no one actually read. I was to do this twice a week. It wasn't har"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Webflow alternative to",
+      "date": "2026-05-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48297383",
+      "snippet": "I couldnt get through the corpo-speak and AI slop But I am a webflow customer looking at ripping it out of our stack and just having it maintained by our team with alternative tools, powered by Claude&#x2F;Codex. I planned to follow some flavor of this - https:&#x2F;&#x2F;x.com&#x2F;anitakirkovska&#"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "topic": "cin7",
+  "count": 10,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "cin7 alternative to",
+      "date": "2026-10-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49923061",
+      "snippet": "Nah, the only reason is lack of tooling. Instead of Go, you could have reached out to complex languages with fast compilation times like D, OCaml, Haskell, Ada, Delphi, C++. All of them have alternative implementations with fast compilation times. D, use dmd for fast development workflows, gdc or ld"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 alternative to",
+      "date": "2026-02-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46942703",
+      "snippet": "I'm making a suite of simple Windows tray apps that do just one thing. They often have existing equivalents but I think my version is better and&#x2F;or simpler ;-) All work starting with Win7. The first three are: - miniWake: keeps the computer awake Alternatives: Powertools; USB mouse jigglers Fea"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 price increase",
+      "date": "2026-02-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46926252",
+      "snippet": "IT perspective here. Simon hits the nail on the head as to what I'm genuinely looking forward to: > How do you clone the important parts of Okta, Jira, Slack and more? With coding agents! This is what's going to gut-punch most SaaS companies repeatedly over the next decade, even if this whole build-"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 alternative to",
+      "date": "2026-01-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46808918",
+      "snippet": "> so I know what I\u2019m talking about Your arguments don't show it and if you have to tell me you know what you're talking about, you don't. It's tiresome to keep shooting down your cherry picked arguments. > Vista peaked at around 25% market share and then declined. Then IE was the absolute best brows"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 switched from",
+      "date": "2025-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=45987182",
+      "snippet": "In practice this doesn't affect the overwhelming majority of people as they're either not going to be compromised (the most likely case) or, in the tiny chance they're compromised, they're not going to notice (in which case from their perspective it still \"isn't broken\"). It isn't like this is the o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 switched from",
+      "date": "2025-10-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=45559370",
+      "snippet": "Windows 10 was indeed offered free worldwide to users already using older licenced versions of Windows. Microsoft even touted Windows 10 as last version of Windows. But it was typical bait-and-switch gambit by Micro$oft, and support for Windows 10 is ending in Oct 2025 (rejecting the pleas from thou"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 switched from",
+      "date": "2025-09-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=45259917",
+      "snippet": "After years with Xfce and GNOME, I recently switched to distro that by default prefers KDE, and I'm overall satisfied - Qogir theme, little customization and I'm as good as I was with Win7. Plasma 6.4.5 feels way more stable than line 5 that would crash during stupidest things. As for what happen at"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 alternative to",
+      "date": "2025-05-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=44009355",
+      "snippet": "Thanks :) I create the tools that our researchers use to run the experiments. I typically don't run the experiments themselves. I wouldn't want to mis-speak or say something non-public and have it be picked up in the press, so I'll only respond at a very high level. In quantitative research (which i"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 would pay for",
+      "date": "2025-04-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43626296",
+      "snippet": "i've wanted a de-bayered sensor camera for a decade and a half; but i'm not willing to pay Red or Arri prices for a real monochrome cine camera. I had an Huawei Honor 8 that had a real-honest-to-goodness monochrome sensor on it. It used it for focusing, but one could take images straight from that s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "cin7 alternative to",
+      "date": "2025-03-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43526279",
+      "snippet": "> Have you even seen the new Win11 taskbar and the shitty Start Menu - they ruined something which they perfected in Win7. Yes, one of the biggest visible downgrade of a core feature with W11! It's is awful and buggy, but then Windhawk mods and menu alternatives and app launchers exist, so it can tw"
+    }
+  ]
+}

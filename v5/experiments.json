@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "experiments": [
+    {
+      "exp_id": "EXP-201-01",
+      "timestamp": "2026-12-26T14:03:10.158183+00:00",
+      "hypothesis": "Drop neutral GitHub/StackOverflow Q&A or praise lacking explicit pain/cost terms",
+      "component": "v5_filter",
+      "target_metric": "precision_pain",
+      "offline_result": {
+        "dataset_size": 253,
+        "removed": 60,
+        "tp_noise": 60,
+        "fp_on_topic": 0,
+        "precision": 1.0,
+        "false_drop_rate": 0.0
+      },
+      "decision": "adopt",
+      "reason": "Adopted: precision=1.000, false_drop=0.0%",
+      "evaluator_version": "3.0",
+      "lesson_id": "LES-EXP-201-01"
+    },
+    {
+      "exp_id": "EXP-202-01",
+      "timestamp": "2026-12-26T14:04:40.602633+00:00",
+      "hypothesis": "Drop every row containing $ to test rollback guardrail",
+      "component": "v5_filter",
+      "target_metric": "precision_pain",
+      "offline_result": {
+        "dataset_size": 253,
+        "removed": 12,
+        "tp_noise": 12,
+        "fp_on_topic": 0,
+        "precision": 1.0,
+        "false_drop_rate": 0.0
+      },
+      "decision": "adopt",
+      "reason": "Adopted: precision=1.000, false_drop=0.0%",
+      "evaluator_version": "3.0",
+      "lesson_id": "LES-EXP-202-01"
+    }
+  ]
+}

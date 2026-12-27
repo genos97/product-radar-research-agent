@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "woo-razorpay",
+    "feed_url": "https://wordpress.org/support/plugin/woo-razorpay/feed/"
+  },
+  {
+    "slug": "paytm-payments",
+    "feed_url": "https://wordpress.org/support/plugin/paytm-payments/feed/"
+  },
+  {
+    "slug": "cashfree",
+    "feed_url": "https://wordpress.org/support/plugin/cashfree/feed/"
+  },
+  {
+    "slug": "shiprocket",
+    "feed_url": "https://wordpress.org/support/plugin/shiprocket/feed/"
+  },
+  {
+    "slug": "phonepe-payment-solutions",
+    "feed_url": "https://wordpress.org/support/plugin/phonepe-payment-solutions/feed/"
+  },
+  {
+    "slug": "woo-gst",
+    "feed_url": "https://wordpress.org/support/plugin/woo-gst/feed/"
+  }
+]

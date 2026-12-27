@@ -1,0 +1,221 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Hey Hacker News community!<p>I'm thrilled to share with you my latest creation <em>Email</em> <em>Marketing</em> &amp; Lead Management app with OpenAI! Send personalized and scheduled emails to your leads effortlessly.<p><em>Free</em> and <em>open</em> <em>source</em>, so you can customize and add your own features to it using our Github repo. Improve your <em>email</em> <em>marketing</em> strategy and engage with your customers in a more relevant and engaging way.<p>Sample lead form: <a href=\"https://ai-email-marketing.vercel.app\" rel=\"nofollow\">https://ai-<em>email</em>-<em>marketing</em>.vercel.app</a><p>* Be informed, you'll receive an <em>email</em> after you submit the form!"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "marketing"
+          ],
+          "value": "Show HN: AI Powered <em>Email</em> <em>Marketing</em> and Lead Management"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "marketing"
+          ],
+          "value": "https://github.com/zinedkaloc/ai-lead-<em>email</em>-<em>marketing</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_zinedkaloc",
+        "story_35166295"
+      ],
+      "comment_text": "Hey Hacker News community!<p>I&#x27;m thrilled to share with you my latest creation Email Marketing &amp; Lead Management app with OpenAI! Send personalized and scheduled emails to your leads effortlessly.<p>Free and open source, so you can customize and add your own features to it using our Github repo. Improve your email marketing strategy and engage with your customers in a more relevant and engaging way.<p>Sample lead form: <a href=\"https:&#x2F;&#x2F;ai-email-marketing.vercel.app\" rel=\"nofollow\">https:&#x2F;&#x2F;ai-email-marketing.vercel.app</a><p>* Be informed, you&#x27;ll receive an email after you submit the form!",
+      "created_at": "2023-03-15T10:54:41Z",
+      "created_at_i": 1678877681,
+      "objectID": "35166296",
+      "parent_id": 35166295,
+      "story_id": 35166295,
+      "story_title": "Show HN: AI Powered Email Marketing and Lead Management",
+      "story_url": "https://github.com/zinedkaloc/ai-lead-email-marketing",
+      "updated_at": "2024-09-20T13:38:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "I’ve actually had good experience using AWS SES for <em>marketing</em> <em>emails</em>. I’ve worked with clients who use it to send hundreds of thousands of <em>emails</em>, and SES is probably by far the best deal you can get price-wise. You just have to make sure that your <em>email</em> list is legit and you don’t get too many bounces or complaints.<p>By the way: Sending <em>marketing</em> <em>emails</em> is one of the official use-cases for SES:\n&gt; You can configure Amazon SES quickly to support\n&gt; several <em>email</em> use cases, including transactional,\n&gt; <em>marketing</em>, or mass <em>email</em> communications.\n&gt; -(<a href=\"https://aws.amazon.com/ses/\" rel=\"nofollow\">https://aws.amazon.com/ses/</a>)<p>Shameless plug: I’m building an <em>Open</em> <em>Source</em> <em>email</em> <em>marketing</em> tool that allows you to use SES (or plain SMTP, Sendgrid, Mailgun, …) to send mass <em>emails</em>. You can find the repo on GitHub: <a href=\"https://github.com/pentacent/keila\" rel=\"nofollow\">https://github.com/pentacent/keila</a>\nThere’s also a hosted version available … and if you’re interested, feel <em>free</em> to drop me a line :-)"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "marketing"
+          ],
+          "value": "Ask HN: What service are you using to send <em>marketing</em> <em>emails</em>?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_pentacent_hq",
+        "story_32535397"
+      ],
+      "comment_text": "I’ve actually had good experience using AWS SES for marketing emails. I’ve worked with clients who use it to send hundreds of thousands of emails, and SES is probably by far the best deal you can get price-wise. You just have to make sure that your email list is legit and you don’t get too many bounces or complaints.<p>By the way: Sending marketing emails is one of the official use-cases for SES:\n&gt; You can configure Amazon SES quickly to support\n&gt; several email use cases, including transactional,\n&gt; marketing, or mass email communications.\n&gt; -(<a href=\"https:&#x2F;&#x2F;aws.amazon.com&#x2F;ses&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;aws.amazon.com&#x2F;ses&#x2F;</a>)<p>Shameless plug: I’m building an Open Source email marketing tool that allows you to use SES (or plain SMTP, Sendgrid, Mailgun, …) to send mass emails. You can find the repo on GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;pentacent&#x2F;keila\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;pentacent&#x2F;keila</a>\nThere’s also a hosted version available … and if you’re interested, feel free to drop me a line :-)",
+      "created_at": "2022-08-21T13:57:35Z",
+      "created_at_i": 1661090255,
+      "objectID": "32540238",
+      "parent_id": 32535397,
+      "story_id": 32535397,
+      "story_title": "Ask HN: What service are you using to send marketing emails?",
+      "updated_at": "2024-09-20T11:50:46Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "&gt; a spam-based company like Sentry<p>Sorry, I think you might have them confused with another company, perhaps something that is related to <em>email</em> <em>marketing</em>?<p>Sentry is a crash reporting system, and their <em>open</em> <em>source</em> self-hosted version is both <em>free</em> and 100% compatible with their hosted/paid version.<p>They (so far) have been good stewards of <em>open</em> <em>source</em> and they deserve to be marketed a bit better than others in the space.<p>FD: happy sentry hosted user here."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Tarsnap has given 2^18 dollars to <em>open</em> <em>source</em>"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "https://www.daemonology.net/blog/2023-10-25-2%5E18-dollars-to-<em>open</em>-<em>source</em>.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dijit",
+        "story_38010244"
+      ],
+      "children": [
+        38011614,
+        38011676
+      ],
+      "comment_text": "&gt; a spam-based company like Sentry<p>Sorry, I think you might have them confused with another company, perhaps something that is related to email marketing?<p>Sentry is a crash reporting system, and their open source self-hosted version is both free and 100% compatible with their hosted&#x2F;paid version.<p>They (so far) have been good stewards of open source and they deserve to be marketed a bit better than others in the space.<p>FD: happy sentry hosted user here.",
+      "created_at": "2023-10-25T10:58:27Z",
+      "created_at_i": 1698231507,
+      "objectID": "38011468",
+      "parent_id": 38011336,
+      "story_id": 38010244,
+      "story_title": "Tarsnap has given 2^18 dollars to open source",
+      "story_url": "https://www.daemonology.net/blog/2023-10-25-2%5E18-dollars-to-open-source.html",
+      "updated_at": "2024-09-20T15:24:23Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "marketing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "It's not necessarily better for the users. I'm one of the founders of a <em>free</em> and <em>open</em> <em>source</em> service which simplifies the process of sending CCPA/GDPR data deletion requests. A common request from our users is to give them good recommendation on who to opt out from.<p>A new compatitor has implemented a feature where they use the Gmail API to analyse a user's <em>email</em> exchange (from their servers) in order to recommend who to opt out from. It's very effective, and even though I would never give a 3rd party access to my <em>email</em> account most people do.<p>Now we thought of implementing a similar feature, but from the client side (which is a bit less effective but much more privacy respecting). Now I'm not sure from what I read if we need a security audit or not, but the risk and the extra work isn't worth it for us. We're a nonprofit.<p>Our compatitors on the other hand are a VC backed commercial organization. They make money buy providing a service to the companies they help people opt out of. The whole opt out side is just a way of manufacturing demand, so you can guess where their loyalty lies. But because they are well funded and because sending opt out emails is basically <em>marketing</em> for them, it makes sense for them to pay for an audit.<p>At the end of the day, the user suffers."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Oauth2 support for GMail"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://www.pmail.com/newsflash.htm"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_yoaviram",
+        "story_31420433"
+      ],
+      "children": [
+        31428722,
+        31429112
+      ],
+      "comment_text": "It&#x27;s not necessarily better for the users. I&#x27;m one of the founders of a free and open source service which simplifies the process of sending CCPA&#x2F;GDPR data deletion requests. A common request from our users is to give them good recommendation on who to opt out from.<p>A new compatitor has implemented a feature where they use the Gmail API to analyse a user&#x27;s email exchange (from their servers) in order to recommend who to opt out from. It&#x27;s very effective, and even though I would never give a 3rd party access to my email account most people do.<p>Now we thought of implementing a similar feature, but from the client side (which is a bit less effective but much more privacy respecting). Now I&#x27;m not sure from what I read if we need a security audit or not, but the risk and the extra work isn&#x27;t worth it for us. We&#x27;re a nonprofit.<p>Our compatitors on the other hand are a VC backed commercial organization. They make money buy providing a service to the companies they help people opt out of. The whole opt out side is just a way of manufacturing demand, so you can guess where their loyalty lies. But because they are well funded and because sending opt out emails is basically marketing for them, it makes sense for them to pay for an audit.<p>At the end of the day, the user suffers.",
+      "created_at": "2022-05-18T22:30:25Z",
+      "created_at_i": 1652913025,
+      "objectID": "31428449",
+      "parent_id": 31424385,
+      "story_id": 31420433,
+      "story_title": "Oauth2 support for GMail",
+      "story_url": "http://www.pmail.com/newsflash.htm",
+      "updated_at": "2024-09-20T11:08:07Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 123,
+  "nbPages": 31,
+  "page": 0,
+  "params": "query=Email+Marketing+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 148,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 16
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 54,
+      "scanning": 89,
+      "total": 144
+    },
+    "total": 148
+  },
+  "query": "Email Marketing open source free",
+  "serverTimeMS": 149
+}

@@ -1,0 +1,254 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "<em>Open</em>-<em>source</em> <em>FREE</em> <em>AI</em> coding <em>agent</em> for VS Code with automatic API key rotation, Project Intelligence, MCP support, and local Ollama - no <em>AI</em> rate limits so that you can do unlimited <em>AI</em> coding."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Cline Alternative After Replit Acquisition Why Developers Switching to VdevAI"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.vdevai.com/blog/best-independent-cline-alternative-after-the-replit-acquisition-why-developers-a/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mvendev",
+        "story_50955078"
+      ],
+      "children": [
+        50966116
+      ],
+      "comment_text": "Open-source FREE AI coding agent for VS Code with automatic API key rotation, Project Intelligence, MCP support, and local Ollama - no AI rate limits so that you can do unlimited AI coding.",
+      "created_at": "2026-12-18T18:12:06Z",
+      "created_at_i": 1797617526,
+      "objectID": "50955093",
+      "parent_id": 50955078,
+      "story_id": 50955078,
+      "story_title": "Cline Alternative After Replit Acquisition Why Developers Switching to VdevAI",
+      "story_url": "https://www.vdevai.com/blog/best-independent-cline-alternative-after-the-replit-acquisition-why-developers-a/",
+      "updated_at": "2026-12-19T15:42:36Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I didn't know, guessing some others don't either:<p>&quot;The <em>open</em> <em>source</em> <em>AI</em> coding <em>agent</em><p><em>Free</em> models included or connect any model from any provider, including Claude, GPT, Gemini and more.&quot;"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Anthropic Explicitly Blocking OpenCode"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://gist.github.com/R44VC0RP/bd391f6a23185c0fed6c6b5fb2bac50e"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_bagels",
+        "story_46625918"
+      ],
+      "comment_text": "I didn&#x27;t know, guessing some others don&#x27;t either:<p>&quot;The open source AI coding agent<p>Free models included or connect any model from any provider, including Claude, GPT, Gemini and more.&quot;",
+      "created_at": "2026-01-15T01:51:05Z",
+      "created_at_i": 1768441865,
+      "objectID": "46626903",
+      "parent_id": 46625918,
+      "story_id": 46625918,
+      "story_title": "Anthropic Explicitly Blocking OpenCode",
+      "story_url": "https://gist.github.com/R44VC0RP/bd391f6a23185c0fed6c6b5fb2bac50e",
+      "updated_at": "2026-03-05T23:24:29Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Journalists don't need to eat though. They can be replaced by fully automated <em>open</em> <em>source</em> and <em>free</em> <em>AI</em> news <em>agent</em> self loops run by volunteer computation resources.<p>If they're going to exploit our attention and refused implement <em>free</em> and <em>open</em> <em>source</em> newsagents on their own, but instead extort us for subscriptions and steal our attention with unwanted ads, then we have no choice but to displace them with our own <em>free</em> and liberated solutions to the news problem.<p>Their time is marked."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Cockpit mishap seen as likely cause of plunge on Latam Boeing 787"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.wsj.com/business/airlines/cockpit-mishap-might-have-caused-plunge-on-latam-boeing-787-ee3dd7b4"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_barfbagginus",
+        "story_39711968"
+      ],
+      "comment_text": "Journalists don&#x27;t need to eat though. They can be replaced by fully automated open source and free AI news agent self loops run by volunteer computation resources.<p>If they&#x27;re going to exploit our attention and refused implement free and open source newsagents on their own, but instead extort us for subscriptions and steal our attention with unwanted ads, then we have no choice but to displace them with our own free and liberated solutions to the news problem.<p>Their time is marked.",
+      "created_at": "2024-03-15T11:37:50Z",
+      "created_at_i": 1710502670,
+      "objectID": "39714386",
+      "parent_id": 39714168,
+      "story_id": 39711968,
+      "story_title": "Cockpit mishap seen as likely cause of plunge on Latam Boeing 787",
+      "story_url": "https://www.wsj.com/business/airlines/cockpit-mishap-might-have-caused-plunge-on-latam-boeing-787-ee3dd7b4",
+      "updated_at": "2024-09-20T16:34:42Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I'm not okay with paying with news. If I have to pay with news by losing attention, it is far better to simply have no news.<p>Who the heck cares what Boeing did this or that if it requires guzzling a hot steamy load of ads or purchasing a subscription. I definitely don't want that.<p>This is part of why user operated independent and <em>free</em> and <em>open</em> <em>source</em> <em>AI</em> news <em>agents</em> are going to make things a lot better."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Cockpit mishap seen as likely cause of plunge on Latam Boeing 787"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.wsj.com/business/airlines/cockpit-mishap-might-have-caused-plunge-on-latam-boeing-787-ee3dd7b4"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_barfbagginus",
+        "story_39711968"
+      ],
+      "comment_text": "I&#x27;m not okay with paying with news. If I have to pay with news by losing attention, it is far better to simply have no news.<p>Who the heck cares what Boeing did this or that if it requires guzzling a hot steamy load of ads or purchasing a subscription. I definitely don&#x27;t want that.<p>This is part of why user operated independent and free and open source AI news agents are going to make things a lot better.",
+      "created_at": "2024-03-15T11:36:12Z",
+      "created_at_i": 1710502572,
+      "objectID": "39714374",
+      "parent_id": 39714341,
+      "story_id": 39711968,
+      "story_title": "Cockpit mishap seen as likely cause of plunge on Latam Boeing 787",
+      "story_url": "https://www.wsj.com/business/airlines/cockpit-mishap-might-have-caused-plunge-on-latam-boeing-787-ee3dd7b4",
+      "updated_at": "2024-09-20T16:34:42Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, I'm Max, I built this.<p>I co-founded a startup this year and as a super small team, couldn't do everything it needed, so I built a set of <em>AI</em> <em>agents</em> to run sales, marketing, support, dev and more. Over time it got to 40+ <em>agents</em>. The bottlenecks I kept hitting tho weren't the models, it was the human work around them: connecting every tool, signing up for every account, fixing every failure, solving captchas. So I built the system to handle almost all of that itself (except the captchas) so it could be almost completely human-out-of-the-loop except for me checking in from time to time to make sure it was still up and running. The funny part is tho, when chatting with customers somehow all our conversations diverted from being about what the startup actually sold to my <em>AI</em> agency.<p>So this is that system, packaged as a <em>free</em> and <em>open</em>-<em>source</em> desktop app (Windows, Mac, Linux, AGPL-3.0). It's Node and React in Electron, and everything runs on your own machine:<p>- Each <em>agent</em> is a few plain files: a charter, the tools it holds, and what counts as its output.<p>- When an <em>agent</em> needs a tool it doesn't have, a built-in engineer <em>agent</em> finds or builds it (HTTP, MCP, or a sandboxed plugin that gets an independent review), tests it, and asks you once to approve it.<p>- <em>Agents</em> sign up for the sites they need in their own browser and keep the logins in the agency's password store. The only thing they wait on a person for is a CAPTCHA.<p>- Every tool can be set to either be silent, logged, or waits for your approval, (goal is to set basically everything to silent eventually) but anything that reaches outside the business (an email, a post, a payment) starts on waiting for approval.<p>- It runs on any <em>AI</em> plan or API or Ollama: Claude, ChatGPT or Copilot plan, an API key, or a local model through Ollama. Each <em>agent</em> has up to three models and falls back if one fails.<p>- A doctor <em>agent</em> checks the fleet every couple of hours for loops, busywork and repeated errors.<p>- You can drive it from Claude Desktop or any <em>AI</em> assistant that uses MCP (tbh this is the only way I interact with it, i hate using UIs).<p>There's a demo at: <a href=\"https://extremely.agency/demo/\" rel=\"nofollow\">https://extremely.agency/demo/</a><p>The app is <em>free</em>, <em>open</em>-<em>source</em> and self-hostable and right now I'm really looking for feedback so I'd love to personally help anyone onboard and hear everything anyone wants to honestly say."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "open",
+            "source"
+          ],
+          "value": "Show HN: EXTREMELY Autonomous <em>Agents</em> – an <em>open</em>-<em>source</em> <em>AI</em> agency on your desktop"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "agent"
+          ],
+          "value": "https://github.com/maxkxd/extremely-autonomous-<em>agents</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_maxkxd1",
+        "story_50744631"
+      ],
+      "children": [
+        50751024
+      ],
+      "comment_text": "Hi HN, I&#x27;m Max, I built this.<p>I co-founded a startup this year and as a super small team, couldn&#x27;t do everything it needed, so I built a set of AI agents to run sales, marketing, support, dev and more. Over time it got to 40+ agents. The bottlenecks I kept hitting tho weren&#x27;t the models, it was the human work around them: connecting every tool, signing up for every account, fixing every failure, solving captchas. So I built the system to handle almost all of that itself (except the captchas) so it could be almost completely human-out-of-the-loop except for me checking in from time to time to make sure it was still up and running. The funny part is tho, when chatting with customers somehow all our conversations diverted from being about what the startup actually sold to my AI agency.<p>So this is that system, packaged as a free and open-source desktop app (Windows, Mac, Linux, AGPL-3.0). It&#x27;s Node and React in Electron, and everything runs on your own machine:<p>- Each agent is a few plain files: a charter, the tools it holds, and what counts as its output.<p>- When an agent needs a tool it doesn&#x27;t have, a built-in engineer agent finds or builds it (HTTP, MCP, or a sandboxed plugin that gets an independent review), tests it, and asks you once to approve it.<p>- Agents sign up for the sites they need in their own browser and keep the logins in the agency&#x27;s password store. The only thing they wait on a person for is a CAPTCHA.<p>- Every tool can be set to either be silent, logged, or waits for your approval, (goal is to set basically everything to silent eventually) but anything that reaches outside the business (an email, a post, a payment) starts on waiting for approval.<p>- It runs on any AI plan or API or Ollama: Claude, ChatGPT or Copilot plan, an API key, or a local model through Ollama. Each agent has up to three models and falls back if one fails.<p>- A doctor agent checks the fleet every couple of hours for loops, busywork and repeated errors.<p>- You can drive it from Claude Desktop or any AI assistant that uses MCP (tbh this is the only way I interact with it, i hate using UIs).<p>There&#x27;s a demo at: <a href=\"https:&#x2F;&#x2F;extremely.agency&#x2F;demo&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;extremely.agency&#x2F;demo&#x2F;</a><p>The app is free, open-source and self-hostable and right now I&#x27;m really looking for feedback so I&#x27;d love to personally help anyone onboard and hear everything anyone wants to honestly say.",
+      "created_at": "2026-12-03T12:29:26Z",
+      "created_at_i": 1796300966,
+      "objectID": "50744638",
+      "parent_id": 50744631,
+      "story_id": 50744631,
+      "story_title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+      "story_url": "https://github.com/maxkxd/extremely-autonomous-agents",
+      "updated_at": "2026-12-03T19:21:56Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 646,
+  "nbPages": 130,
+  "page": 0,
+  "params": "query=Ai+Agent+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 40,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 165,
+      "roundTrip": 25
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "total": 1
+        },
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 8,
+      "scanning": 30,
+      "total": 39
+    },
+    "total": 41
+  },
+  "query": "Ai Agent free open source",
+  "serverTimeMS": 206
+}

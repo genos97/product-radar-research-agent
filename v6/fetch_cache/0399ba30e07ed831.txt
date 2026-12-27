@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "tags": [
+        "wordpress",
+        "woocommerce",
+        "stripe-payments",
+        "fee"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 73638758,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1665519619,
+      "creation_date": 1662567584,
+      "body": "I need some info. I have a WordPress website using Hivepress theme + Woocommerce extension with Stripe integration. Everything is working as this:\n\nuser book the hotel and pay\nwe get the money and hold it\nusers release the payment by clicking on a button. The payments go directly from our stripe account to the hotel one.\n\nI want to add a commission to it. It&#39;s actually easy from woocommerce so I can see everything in the cart 100$ hotel + 15% commission and I get the total amount to my stripe. The problem is that the payouts I mentioned before will contain also this commission (so the hotel is getting the total + my commission).\nI can&#39;t split this amount and fees in my stripe.\nI should be able to see those 18$ in &quot;Collected fee&quot; in Stripe.\nAnyone one can help?",
+      "excerpt": "I have a WordPress website using Hivepress theme + <span class=\"highlight\">Woocommerce</span> extension with <span class=\"highlight\">Stripe</span> integration. &hellip; It&#39;s actually easy from <span class=\"highlight\">woocommerce</span> so I can see everything in the cart 100$ hotel + 15% commission and I get the total amount to my <span class=\"highlight\">stripe</span>. &hellip; ",
+      "title": "Woocommerce + Stripe issue"
+    },
+    {
+      "tags": [
+        "wordpress",
+        "stripe-payments",
+        "locale"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 51559343,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1533183820,
+      "creation_date": 1532699180,
+      "body": "Hello\nmy locale setting work everywhere except in stripe geteway plugin ( have asked stripe and woocommerce support : no solution )\ndetail of the probleme/bug here\nhttps://github.com/woocommerce/woocommerce-gateway-stripe/issues/701\nnew info for this\ntesting this morning with the hook &quot;wc_stripe_localized_messages&quot;\n\nthis ouput at the top of the checkout page\nhttps://www.support-rack.com/sr_2018/ca/eng/checkout/\nthis :\n\ntheme locale = en_CA\nwp locale = en_CA\neng\nLe num&#233;ro de la carte de paiement n’est pas un num&#233;ro de carte de paiement valide.\nLe num&#233;ro de la carte de paiement n’est pas un num&#233;ro de carte de paiement valide.\n\nthe wordpress locale is en_CA\nbut the __() ouput is french ?\nhelp !",
+      "excerpt": "Hello\nmy locale setting work everywhere except in <span class=\"highlight\">stripe</span> geteway plugin ( have asked <span class=\"highlight\">stripe</span> and <span class=\"highlight\">woocommerce</span> support : no solution )\ndetail of the probleme/bug here\nhttps://github.com/<span class=\"highlight\">woocommerce</span>/<span class=\"highlight\">woocommerce</span>-gateway-<span class=\"highlight\">stripe</span> &hellip; &quot;\\n&quot;;\nprint  $arr_def[&quot;invalid_number&quot;]; \n\nprint &quot;\\n&quot;;\nprint __( &#39;The card number is not a valid credit card number.&#39;, &#39;<span class=\"highlight\">woocommerce</span>-gateway-<span class=\"highlight\">stripe</span>&#39; );    \n\nprint &quot;&lt;/pre&gt;&quot;;   \nreturn $arr_def;\n});\n\nthis &hellip; ",
+      "title": "set_locale in wordpress - woocommerce - stripe"
+    },
+    {
+      "tags": [
+        "php",
+        "wordpress",
+        "woocommerce",
+        "stripe-payments"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 39982463,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1724029646,
+      "creation_date": 1476204386,
+      "body": "I have a site that&#39;s using WooCommerce &amp; the WooCommerce Stripe Gateway plugin to handle payments through Stripe.\n\nCurrently when Stripe is selected at the checkout stage a message shows saying &quot;Pay with your credit card via Stripe&quot;, is there a way of changing this message? I basically want it to say &quot;Pay with your debit or credit card via Stripe&quot; so it&#39;s clear it&#39;s not just credit card payments that are taken.\n\nThe best way I&#39;ve come up with is to add an if statement into the  file that will output  for all payment methods except Stripe &amp; hard code the output for Stripe instead.\n\nIs there anyway of just altering the output of  instead? As that would be a &#39;cleaner&#39; way of doing it. I&#39;ve tried storing  to a variable then outputting it using a  but it appears  just echos out its contents rather than returns it.",
+      "excerpt": "I have a site that&#39;s using <span class=\"highlight\">WooCommerce</span> &amp; the <span class=\"highlight\">WooCommerce</span> <span class=\"highlight\">Stripe</span> Gateway plugin to handle payments through <span class=\"highlight\">Stripe</span>. &hellip; for <span class=\"highlight\">Stripe</span> instead. &hellip; ",
+      "title": "Change WooCommerce Stripe Gateway description text"
+    },
+    {
+      "tags": [
+        "php",
+        "wordpress",
+        "woocommerce",
+        "stripe-payments",
+        "hook-woocommerce"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 77352977,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1698163616,
+      "creation_date": 1698157535,
+      "body": "I am using WooCommerce Stripe Payment Plugin and cannot get any answers from the support so hoping to try on here.\nI am basically modifying a few setting to make a Stripe Direct Charge on a connected account.\nHere are my changes:\n\nadded the connected account id in the header\n\n\n\nModified the stripe.js file to include the connected account id\n\n\n\nAdded the application_fee in the stripe request body\n\n\nThen when I put through a test order I receive the following error response.\n\nNo such PaymentMethod: &#39;pm_&#39;; OAuth key or Stripe-Account header was used but API request was provided with a platform-owned payment method ID. Please ensure that the provided payment method matches the specified account.\n\nI read that I need to clone the payment method https://stripe.com/docs/payments/payment-methods/connect#cloning-payment-methods but not sure how to add this part in the code? Also i am not 100% sure if this is the solution either?\nAny help would be appreciated.\nI tried modifying a few different hooks in the Stripe API but with no luck.",
+      "excerpt": "I am using <span class=\"highlight\">WooCommerce</span> <span class=\"highlight\">Stripe</span> Payment Plugin and cannot get any answers from the support so hoping to try on here. &hellip; I tried modifying a few different hooks in the <span class=\"highlight\">Stripe</span> API but with no luck. &hellip; ",
+      "title": "WooCommerce Stripe Payment - Cloning PaymentMethod Issue"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 286
+}

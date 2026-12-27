@@ -1,0 +1,869 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [All-in-One WP Migration and Backup] Reviews</title>
+		<atom:link href="https://wordpress.org/support/plugin/all-in-one-wp-migration/reviews/feed/?filter=1" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/all-in-one-wp-migration/reviews/feed/?filter=1</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:14:40 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/very-sneaky/</guid>
+					<title>[All-in-One WP Migration and Backup] Very sneaky (1 star)</title>
+					<link>https://wordpress.org/support/topic/very-sneaky/</link>
+					<pubDate>Thu, 17 Dec 2026 00:27:16 +0000</pubDate>
+					<dc:creator>ferrydb</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin prays that the new hosting has an upload limit of 250 MB, because if your site is bigger than that, you can forget about using this plugin for free, because you have to pay to avoid the upload limit. Even uploading the backup through FTP into the right folder does not work: it sees the backup, but clicking on import prompts you to pay. So yeah, it took me an entire installation to find this out. It was much faster for me just to copy the files, export the DB, and change the wp-config.php file to the correct DB settings. So either your site is under 250 MB, or you have to pay.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/too-much-for-unlimited/</guid>
+					<title>[All-in-One WP Migration and Backup] Too Much for Unlimited.. (1 star)</title>
+					<link>https://wordpress.org/support/topic/too-much-for-unlimited/</link>
+					<pubDate>Fri, 04 Dec 2026 20:55:20 +0000</pubDate>
+					<dc:creator>Mic</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">If you need to backup a site larger than 512MB, you will not be able to upload (restore) unless you purchase their additional plug-in for unlimited file size subscription price $69/yr or so.</p>
+
+
+
+<p class="wp-block-paragraph">There are free options that do the same thing better, no limitations, no subscriptions.</p>
+
+
+<ul id="bbp-topic-revision-log-19089790" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19089790-item-19089793" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19089790-item-19089794" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/unable-to-import-my-data/</guid>
+					<title>[All-in-One WP Migration and Backup] Unable to Import my data (1 star)</title>
+					<link>https://wordpress.org/support/topic/unable-to-import-my-data/</link>
+					<pubDate>Sun, 29 Nov 2026 07:20:54 +0000</pubDate>
+					<dc:creator>solidwebin</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I have my website data exported from all-in-one wp migration and the size is around 712000 KB, but when I am trying to Import the data it is giving an error and it gets stuck. Can someone please tell me what can be done here.</p>
+
+
+
+<pre class="wp-block-code"><code></code></pre>
+
+
+
+<p class="wp-block-paragraph"> </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/terrible-324/</guid>
+					<title>[All-in-One WP Migration and Backup] Terrible (1 star)</title>
+					<link>https://wordpress.org/support/topic/terrible-324/</link>
+					<pubDate>Tue, 17 Nov 2026 18:16:36 +0000</pubDate>
+					<dc:creator>sashnet</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">They made restoring from a server backup a paid service. If I&#8217;d known, I would have found another truly free plugin. Uninstall and forget.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/disappointing-restrictions-and-hidden-paywalls-for-basic-features/</guid>
+					<title>[All-in-One WP Migration and Backup] Disappointing restrictions and hidden paywalls for basic features (1 star)</title>
+					<link>https://wordpress.org/support/topic/disappointing-restrictions-and-hidden-paywalls-for-basic-features/</link>
+					<pubDate>Fri, 06 Nov 2026 20:17:43 +0000</pubDate>
+					<dc:creator>John Brown</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I have a 563 MB backup file and my server has a 1 GB upload limit, which should be more than enough. However, when I try to upload the backup through the plugin interface, the import process consistently gets stuck at 1% or 1.3% due to chunking/timeout issues on standard hosting environments.</p>
+
+
+
+<p class="wp-block-paragraph">To bypass this, I followed the standard troubleshooting steps and uploaded my backup directly to the <code>ai1wm-backups</code> folder via FTP. But when I went to the Backups tab to restore it, the plugin blocked me with a message saying: <em>&#8220;Restore functionality is available in our Unlimited Extension.&#8221;</em></p>
+
+
+
+<p class="wp-block-paragraph">It is extremely frustrating that the plugin locks a basic restoration feature behind a heavy paywall, especially when the browser-based import is unstable and constantly freezes on mid-sized backups. Forcing users to buy an expensive extension just to restore a file that is already on their own server is unacceptable. I am very disappointed and cannot recommend this plugin anymore. 1 star.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/very-disappointing-and-misleading/</guid>
+					<title>[All-in-One WP Migration and Backup] Very Disappointing and Misleading (1 star)</title>
+					<link>https://wordpress.org/support/topic/very-disappointing-and-misleading/</link>
+					<pubDate>Mon, 26 Oct 2026 02:05:27 +0000</pubDate>
+					<dc:creator>elightener</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin is extremely frustrating to use. When I tried to upload my backup through the File Manager, the restore process failed, and I was asked to pay for the Unlimited Extension to restore my own backup. These limitations should be clearly communicated upfront instead of wasting users&#8217; time. I created a backup expecting a straightforward migration, only to discover that restoring it requires a paid extension. Very disappointing experience. I would not recommend this plugin to anyone looking for a free migration solution.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/scam-renewals/</guid>
+					<title>[All-in-One WP Migration and Backup] SCAM Renewals (1 star)</title>
+					<link>https://wordpress.org/support/topic/scam-renewals/</link>
+					<pubDate>Thu, 22 Oct 2026 19:07:51 +0000</pubDate>
+					<dc:creator>alfrules</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Absolutely horrible experience. You sign up to try their plugin, only to discover it doesn&#8217;t even accomplish what you need it to do. Fine, lesson learned. Or so you think.</p>
+
+
+
+<p class="wp-block-paragraph">Fast-forward a year, and suddenly you&#8217;re being charged for another subscription through PayPal. They claim they sent a renewal notice, but funny enough, there&#8217;s absolutely no record of it. My email is hosted on Microsoft 365, and I&#8217;ve checked everything, including quarantine. <strong>Nothing.</strong></p>
+
+
+
+<p class="wp-block-paragraph">When I tried to discuss the charge, I was met with nothing but references to their &#8220;terms and conditions.&#8221; No attempt to resolve the issue, no understanding, no customer service whatsoever.</p>
+
+
+
+<p class="wp-block-paragraph">Then, to add insult to injury, I followed their link to cancel the subscription, and <strong>THE CANCELLATION FORM DOESN&#8217;T EVEN WORK!</strong> How convenient.</p>
+
+
+
+<p class="wp-block-paragraph">Somehow, PayPal ruled the dispute in their favor, so now I&#8217;m stuck paying for another year of a 50-site license for a product that is completely useless to me.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>A useless plugin, questionable renewal practices, a broken cancellation process, and absolutely atrocious customer service.</strong></p>
+
+
+
+<p class="wp-block-paragraph">I feel completely ripped off. This has been one of the worst customer experiences I&#8217;ve had, and I&#8217;m furious that a company can operate this way and still get away with keeping my money.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Buyer beware. I wouldn&#8217;t recommend this product or this company to anyone.</strong></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/i-dont-recommend-using-this-plugin-for-back-up-or-migrating-your-site/</guid>
+					<title>[All-in-One WP Migration and Backup] I don&#8217;t recommend using this plugin for back up or migrating your site (1 star)</title>
+					<link>https://wordpress.org/support/topic/i-dont-recommend-using-this-plugin-for-back-up-or-migrating-your-site/</link>
+					<pubDate>Thu, 22 Oct 2026 07:00:28 +0000</pubDate>
+					<dc:creator>akrmkma</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I wasted my time trying to use this plugin to migrate my site </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/lets-play-fair/</guid>
+					<title>[All-in-One WP Migration and Backup] Let&#8217;s play fair? (1 star)</title>
+					<link>https://wordpress.org/support/topic/lets-play-fair/</link>
+					<pubDate>Tue, 20 Oct 2026 10:33:29 +0000</pubDate>
+					<dc:creator>Holraven</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">So there&#8217;s a size limit for backups. But why on earth won&#8217;t you warn me about that when doing the BACKUP instead of informing and requiring payment for the full version on RESTORE? That&#8217;s a bit too late to reconsider, isn&#8217;t it? This is borderline scam. Save yourself time and frustration and skip this one.</p>
+
+
+<ul id="bbp-topic-revision-log-19049717" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19049717-item-19049751" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19049717-item-19049759" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-good-39/</guid>
+					<title>[All-in-One WP Migration and Backup] No good (1 star)</title>
+					<link>https://wordpress.org/support/topic/no-good-39/</link>
+					<pubDate>Tue, 13 Oct 2026 19:00:45 +0000</pubDate>
+					<dc:creator>ted0brewster</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Didn&#8217;t work.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-backups-paid-restores/</guid>
+					<title>[All-in-One WP Migration and Backup] Free backups, paid restores (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-backups-paid-restores/</link>
+					<pubDate>Mon, 05 Oct 2026 06:05:23 +0000</pubDate>
+					<dc:creator>Sofia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">You can create a backup for free. But to restore it from the plugin’s backup list, <strong>you have to pay</strong>. Even when it’s your own backup on the same website. The suggested free workaround is to download the backup and upload it again. But if the file is too big for your host’s upload limit, you’re stuck again. To get past that limit, <strong>you have to pay</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">That’s what happened to me. I bought the paid version because I was stuck and urgently needed the restore to work. It is how the plugin makes its money: backups are free, but when you’re in trouble and need to restore one, you’re pushed into paying. <br /><br />One star for holding users’ backups hostage.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/deceptive-advertising-this-is-not-a-free-product/</guid>
+					<title>[All-in-One WP Migration and Backup] Deceptive advertising &#8211; This is not a free product (1 star)</title>
+					<link>https://wordpress.org/support/topic/deceptive-advertising-this-is-not-a-free-product/</link>
+					<pubDate>Thu, 24 Sep 2026 16:15:29 +0000</pubDate>
+					<dc:creator>Paul Hodara</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This is not a free product. Though backup is free if your site is over 300MB you have to pay to restore. If they just came out and said that and not promote this is a free product I would have no criticism of the product. I don&#8217;t believe in supporting companies that are not honest about their products or services. There are better backup products out there including free and paid for, you just have to search for them.</p>
+
+
+<ul id="bbp-topic-revision-log-19028583" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19028583-item-19028584" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-backup-but-paid-restore-absolute-rip-off/</guid>
+					<title>[All-in-One WP Migration and Backup] Free backup, but paid restore – absolute rip-off! (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-backup-but-paid-restore-absolute-rip-off/</link>
+					<pubDate>Sun, 13 Sep 2026 11:04:10 +0000</pubDate>
+					<dc:creator>dieterbitz</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">With the free version, the data volume doesn&#8217;t matter when creating a backup – in my case, it was 550 MB. However, when you want to use the exact same file to restore your site, you are forced to upgrade to the paid version. In my opinion, this is an absolute rip-off and highly misleading.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/corrupted-file-scam/</guid>
+					<title>[All-in-One WP Migration and Backup] Corrupted File Scam (1 star)</title>
+					<link>https://wordpress.org/support/topic/corrupted-file-scam/</link>
+					<pubDate>Mon, 31 Aug 2026 15:31:41 +0000</pubDate>
+					<dc:creator>nick0488</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I have tried to use this plugin over several years and I get the same error, everytime, no matter the filesize.<br /><br />Each time I use this regardless if its 2GB or a few megabytes. When importing from file it says Corrupted File. Now ofcourse this can be fixed if you select FTP and pay for a license. But, theres another way apparently, you can FTP it yourself. Take the downloaded file and put it in the plugin directory and it will be available as a backup.<br /><br />But when you try to restore that backup&#8230;you guessed it &#8211; I need to pay.<br /><br />Why promote this plugin as free if somehow in this day and age &#8211; a download can become corrupted. That the advancement in browsers they somehow corrupted the download on every try&#8230; <br /><br />Its an utter disgrace and if WordPress.org had any sense they would boot your fraudulent plugin off their platform and into the bin where it deserves to be</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/you-can-use-it-if-you-pay/</guid>
+					<title>[All-in-One WP Migration and Backup] You can use it if you pay (1 star)</title>
+					<link>https://wordpress.org/support/topic/you-can-use-it-if-you-pay/</link>
+					<pubDate>Mon, 24 Aug 2026 18:54:09 +0000</pubDate>
+					<dc:creator>Muhamed Ožegović</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Avoid this app, you can not upload anything, you will need to pay 69$. Just dont!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/exported-but-will-not-import/</guid>
+					<title>[All-in-One WP Migration and Backup] Exported, but will not import. (1 star)</title>
+					<link>https://wordpress.org/support/topic/exported-but-will-not-import/</link>
+					<pubDate>Fri, 21 Aug 2026 17:41:02 +0000</pubDate>
+					<dc:creator>Das Capitolin</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p>I was able to export/import to a staging domain on my server, but then I could not export/import a smaller backup file back to the original domain. Ultimately, this plugin has pay-walled very basic import features, such as importing from the backup file it created or a local backup file. Even after using advanced options to exclude media, this still failed to import a 4MB file with &#8220;Could not open file for reading.&#8221;</p>
+<p>Useless plugin, and not even worth the 1-star rating.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-plugin-is-useless/</guid>
+					<title>[All-in-One WP Migration and Backup] Free plugin is useless (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-plugin-is-useless/</link>
+					<pubDate>Wed, 19 Aug 2026 17:48:29 +0000</pubDate>
+					<dc:creator>jason1999</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Don&#8217;t waste time to install this plugin</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/absolutely-rubbish-4/</guid>
+					<title>[All-in-One WP Migration and Backup] Absolutely rubbish (1 star)</title>
+					<link>https://wordpress.org/support/topic/absolutely-rubbish-4/</link>
+					<pubDate>Tue, 04 Aug 2026 22:49:53 +0000</pubDate>
+					<dc:creator>sparkleandsuds</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Just a terrible backup, as you cant import it, you have to got your host. So it is pointless. Just another terrible, and I mean terrible, pay bot site. Just back up and restore from your provider so much easier. Get rid of these disgraceful plugins.</p>
+
+
+<ul id="bbp-topic-revision-log-18984073" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18984073-item-18984074" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/does-not-work-keeps-asking-to-pay-even-when-limit-increased/</guid>
+					<title>[All-in-One WP Migration and Backup] Does not work &#8211; Keeps asking to Pay even when limit increased (1 star)</title>
+					<link>https://wordpress.org/support/topic/does-not-work-keeps-asking-to-pay-even-when-limit-increased/</link>
+					<pubDate>Tue, 14 Jul 2026 10:38:47 +0000</pubDate>
+					<dc:creator>chinnailu</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I had high hopes on this plugin, but it does not work. They say we should set the limit to 512MB. I have increased to 1 GB, still same issue. I updated all the parameters for more execution time, everything, still it keeps asking to pay money to get over it. Avoid this.  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/useless-without-payinh/</guid>
+					<title>[All-in-One WP Migration and Backup] Useless without paying (1 star)</title>
+					<link>https://wordpress.org/support/topic/useless-without-payinh/</link>
+					<pubDate>Thu, 09 Jul 2026 09:32:37 +0000</pubDate>
+					<dc:creator>zeezuiper</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">In the latest version you can&#8217;t use local backup files anymore so you must upload your webfile via the browser, which aint working because the file size.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/to-avoid-at-all-costs/</guid>
+					<title>[All-in-One WP Migration and Backup] Avoid at all costs (1 star)</title>
+					<link>https://wordpress.org/support/topic/to-avoid-at-all-costs/</link>
+					<pubDate>Mon, 08 Jun 2026 13:00:24 +0000</pubDate>
+					<dc:creator>nowaythis</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Greedy company with poor values and horrid customer service. Their yearly subscription email warning landed in my spam, I contacted them ON THE DAY of the payment to cancel my subscription and get a refund and was met only with poor manners and a terrible service. </p>
+
+
+
+<p class="wp-block-paragraph">Avoid this plugin and company at all costs, just do a simple search and you will find better FREE alternatives. Do not throw your money at them.</p>
+
+
+<ul id="bbp-topic-revision-log-18932231" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18932231-item-18932236" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/piece-of-junk-8/</guid>
+					<title>[All-in-One WP Migration and Backup] piece of junk (1 star)</title>
+					<link>https://wordpress.org/support/topic/piece-of-junk-8/</link>
+					<pubDate>Thu, 04 Jun 2026 00:54:46 +0000</pubDate>
+					<dc:creator>ddzc</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This piece of crap exports np but then gives a ton of issues when trying to import, constantly failing.  Piece of garbage!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/inner-file-size-limit-that-will-block-your-backup/</guid>
+					<title>[All-in-One WP Migration and Backup] Inner file size limit that will block your backup (1 star)</title>
+					<link>https://wordpress.org/support/topic/inner-file-size-limit-that-will-block-your-backup/</link>
+					<pubDate>Fri, 29 May 2026 14:15:21 +0000</pubDate>
+					<dc:creator>kryllyn</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Current version of the plugin have inner (hidden) limit for file size &#8211; you can&#8217;t upload the backup even with limits on the server that exceeds backup&#8217;s file size.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/scamming-plugin-that-need-extansion-to-restore-files/</guid>
+					<title>[All-in-One WP Migration and Backup] Scamming plugin that need extansion to restore files (1 star)</title>
+					<link>https://wordpress.org/support/topic/scamming-plugin-that-need-extansion-to-restore-files/</link>
+					<pubDate>Sat, 23 May 2026 02:27:05 +0000</pubDate>
+					<dc:creator>paoloeuvrard</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The scam is simple. You download a backup file with the plugin. You keep it on your computer.</p>
+
+
+
+<p class="wp-block-paragraph">Once you need it, it turns out you cannot restore your backup without the &#8220;Unlimited Extension&#8221; plugin, which costs 69 USD. Simply put, they keep your data hostage, as you can&#8217;t raise your WP memory enough for a large backup.</p>
+
+
+
+<p class="wp-block-paragraph">My take on it: warn the customers BEFORE you let them use the plugin. It is dishonest, at best. Other than that, it seems to work well, I suppose. I will never know for sure.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/i-have-the-backup-but-no-use-my-site-is-gone/</guid>
+					<title>[All-in-One WP Migration and Backup] I have the backup but no use my site is gone (1 star)</title>
+					<link>https://wordpress.org/support/topic/i-have-the-backup-but-no-use-my-site-is-gone/</link>
+					<pubDate>Thu, 30 Apr 2026 03:04:23 +0000</pubDate>
+					<dc:creator>royalbluegraphics</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Now they’re asking me to pay $69 just to restore my own website. Please avoid this plugin—it feels like blatant daylight robbery.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/documented-feature-not-available/</guid>
+					<title>[All-in-One WP Migration and Backup] documented feature not available (1 star)</title>
+					<link>https://wordpress.org/support/topic/documented-feature-not-available/</link>
+					<pubDate>Mon, 27 Apr 2026 14:22:40 +0000</pubDate>
+					<dc:creator>zabarabab</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Documentation says: &#8220;All-in-One WP Migration includes full WP-CLI support for command-line automation. Use <code>wp ai1wm backup</code> to create a backup&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">If you try it, you get:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;This feature is available in Unlimited Extension.<br />You can purchase it from &#8230;&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Waste of time</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/absolutely-hopless/</guid>
+					<title>[All-in-One WP Migration and Backup] Absolutely hopeless (1 star)</title>
+					<link>https://wordpress.org/support/topic/absolutely-hopless/</link>
+					<pubDate>Tue, 14 Apr 2026 20:18:54 +0000</pubDate>
+					<dc:creator>loukir47</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Trying to download and re-upload a basic site. Doesn&#8217;t work, constant errors, corrupted downloads, won&#8217;t upload, barred by different payment gates when you get so far into the process. Advertise as free, but the free version doesn&#8217;t work. That would be fine if they said that you had to pay from the outset rather than waste hours of time. <br />Just a frustrating waste of time. </p>
+
+
+<ul id="bbp-topic-revision-log-18880383" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18880383-item-18880386" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-version-is-useless-112/</guid>
+					<title>[All-in-One WP Migration and Backup] Free version is useless (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-version-is-useless-112/</link>
+					<pubDate>Thu, 09 Apr 2026 01:19:11 +0000</pubDate>
+					<dc:creator>vtoadgames</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I attempted to use this tool to migrate a WordPress site from one host provider to another. I was able to create an export of the original host, but when I attempted to import it on the new host, it reached 100% an failed with a 504 error.<br /><br />I followed all of the instructions (modify the .htaccess file, wp-config.php, etc.) as well as PHP settings in cpanel, but it continued to error after timing out at 100%.<br /><br />I saw video where someone recommended uploading the export file to the &#8220;AI1WM backups&#8221; folder, which I did, but then when I attempted to restore from it, I was prompted by the author that this feature wasn&#8217;t available on the free version.<br /><br />In the end, I had to backup the WordPress site files and database, then import them on the new host and troubleshoot a few issues/host limitations. What a waste of time! Absolutely worthless. #WouldNotRecommend</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/severe-architectural-flaws-dark-ux-patterns/</guid>
+					<title>[All-in-One WP Migration and Backup] Severe Architectural Flaws &#038; Dark UX Patterns (1 star)</title>
+					<link>https://wordpress.org/support/topic/severe-architectural-flaws-dark-ux-patterns/</link>
+					<pubDate>Wed, 25 Mar 2026 22:27:10 +0000</pubDate>
+					<dc:creator>dispersionsaas</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">As a full-stack developer, I strongly advise against implementing this plugin on any production environment due to severe architectural flaws and intentional UX dark patterns.</p>
+
+
+
+<p class="wp-block-paragraph">While the core migration script functions, the developers have intentionally omitted basic user account architecture. If you interact with their premium tier, you will immediately discover there is no functional client dashboard or account portal.</p>
+
+
+
+<p class="wp-block-paragraph">Worse, their subscription lifecycle API is fundamentally broken. When users attempt to trigger account termination or cancellation webhooks via the unauthenticated links they provide, the payload intentionally fails to pass the termination state to the payment gateway. This traps users in a persistent, unmanageable state and forces you to execute hard chargebacks at the bank level just to sever the connection.</p>
+
+
+
+<p class="wp-block-paragraph">This is not a bug; it is a documented, premeditated dark pattern designed to lock users in. There is an active, independent technical investigation documenting exactly how this API manipulation works. I highly recommend any developer search Google for <strong>&#8220;all in one migration fraud&#8221;</strong> to read the full architectural teardown before installing this on a client site.</p>
+
+
+
+<p class="wp-block-paragraph">There are plenty of modern migration tools that don&#8217;t rely on deceptive UI practices. Avoid this one.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/alright-heres-whats-up-with-the-ratings/</guid>
+					<title>[All-in-One WP Migration and Backup] Alright. Here&#8217;s what&#8217;s up with the Ratings. (1 star)</title>
+					<link>https://wordpress.org/support/topic/alright-heres-whats-up-with-the-ratings/</link>
+					<pubDate>Thu, 19 Mar 2026 01:23:43 +0000</pubDate>
+					<dc:creator>mac1083</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">So this thing works if you pay. But they cleverly block all real functionality (can&#8217;t upload a site above 300mb&#8230; which is lolz&#8230; every real site). And then you get a pay wall, but it gaslights you like you&#8217;re an idiot and they are trying to help you, but mean old wordpress and your cheap server just have limitations. SUPER annoying. Enjoy your 1 star review for wasting everyone&#8217;s time.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

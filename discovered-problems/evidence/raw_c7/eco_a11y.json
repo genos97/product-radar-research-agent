@@ -1,0 +1,29 @@
+{
+  "query": "accessibility",
+  "count": 2,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "accessibility",
+      "target_product": "Equalize Digital Accessibility Checker \u2013 WCAG, ADA, EAA and Section 508 compliance (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/thumbs-down-to-the-bait-and-switch-approach/",
+      "date": "2026-06-19",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Equalize Digital Accessibility Checker - WCAG, ADA, EAA and Section 508 compliance] Thumbs Down to the Bait-and-switch approach (1 star): Replies: 1 Rating: 1 star I did not choose to install this plugin on my WordPress site\u2014it appeared one day without my consent. While it was functional, it provid"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "accessibility",
+      "target_product": "Ally \u2013 WCAG Scanning, Guided Fixes, Usability Widget (500,000+ installs)",
+      "url": "https://wordpress.org/support/topic/not-impressed-59/",
+      "date": "2026-06-09",
+      "installs_or_engagement": "500,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Ally - WCAG Scanning, Guided Fixes, Usability Widget] Not impressed (2 stars): Replies: 0 Rating: 2 stars After you manually fix the errors, they immediately come back unless you are willing to pay for the pro version, this is just another money maker for Elementor, we spend hundreds of dollars on "
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [UpdraftPlus: WP Backup &amp; Migration Plugin] Reviews</title>
+		<atom:link href="https://wordpress.org/support/plugin/updraftplus/reviews/feed/?filter=1" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/updraftplus/reviews/feed/?filter=1</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:14:40 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/this-plugin-doesnt-work-properly/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] This plugin doesn&#8217;t work properly (1 star)</title>
+					<link>https://wordpress.org/support/topic/this-plugin-doesnt-work-properly/</link>
+					<pubDate>Sat, 14 Nov 2026 15:16:59 +0000</pubDate>
+					<dc:creator>asahichang</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Bad experience: connected with Google Drive sucdessfully and it uploaded backup, but when I tried to restore suet and DB it just doesn&#8217;t work: Remote fetch failed.</p>
+
+
+
+<p class="wp-block-paragraph">I advise programmers to learn some basic UI design; as for me, I have no intention of using this plugin or relying on it ever again. I ended up spending an hour restoring my site through my hosting provider. Learn how to build software properly!!!<br />Perhaps my server is slow—I don’t know—but that’s something the developers should warn users about. Furthermore, I couldn’t find any setting to create both a local and a remote backup. In short, it was an awful, time-wasting experience.</p>
+
+
+
+<p class="wp-block-paragraph">I later discovered that the issue was most likely on Google’s end—which is, of course, surprising—but you really ought to inform users about such things if you value their time.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/just-plain-dangerous/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Just plain dangerous (1 star)</title>
+					<link>https://wordpress.org/support/topic/just-plain-dangerous/</link>
+					<pubDate>Tue, 20 Oct 2026 08:53:10 +0000</pubDate>
+					<dc:creator>Gordan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p>I&#8217;ve been using both the free and pro plugins for almost 10 years. Not perfect, but certainly a decent backup plugin. However, over the last year, UpDraft has caused several security incidents on my 50+ sites. Each has cost tens of hours to clean the sites. I can write that off as &#8220;part of the business&#8221;. However, yesterday&#8217;s breach, and more importantly, how they responded to it, is absolutely NOT &#8220;part of the business&#8221;. UpDraft&#8217;s security is nonexistent, not managed, and it just happens if it happens. Thousands of sites were compromised, including my own, and I&#8217;m never using this plugin again.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/security-issue-with-this-plugin/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Security Issue with this plugin (1 star)</title>
+					<link>https://wordpress.org/support/topic/security-issue-with-this-plugin/</link>
+					<pubDate>Mon, 19 Oct 2026 20:18:44 +0000</pubDate>
+					<dc:creator>salvat59</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">An attacker sent an UpdraftCentral command—<code>plugin.upload_plugin</code>—which was accepted and executed. I uninstalled this plugin right away. Not good!!!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/vulnerable-module-security-lite/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] vulnerable module, security lite. (1 star)</title>
+					<link>https://wordpress.org/support/topic/vulnerable-module-security-lite/</link>
+					<pubDate>Mon, 19 Oct 2026 20:02:57 +0000</pubDate>
+					<dc:creator>BoutiquePcLanD</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">vulnerable module, security flaw exposed, data corruption …</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/long-time-satisfied-user-but-my-trust-has-taken-a-hit/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Long-time satisfied user, but my trust has taken a hit (1 star)</title>
+					<link>https://wordpress.org/support/topic/long-time-satisfied-user-but-my-trust-has-taken-a-hit/</link>
+					<pubDate>Mon, 19 Oct 2026 16:18:21 +0000</pubDate>
+					<dc:creator>masdemas</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I&#8217;ve been a Pro user for years and the backups have always worked well for me. But this isn&#8217;t the first security problem, and after the October breach I&#8217;m honestly losing trust. I also couldn&#8217;t change my account password because the site kept timing out. I hope this gets fixed properly, then I&#8217;m happy to update my rating.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/terrible-plugin-have-no-control-over-it-once-downloaded/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Terrible plugin. Have no control over it once downloaded. (1 star)</title>
+					<link>https://wordpress.org/support/topic/terrible-plugin-have-no-control-over-it-once-downloaded/</link>
+					<pubDate>Fri, 08 May 2026 19:38:52 +0000</pubDate>
+					<dc:creator>tloftis</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">you cannot delete the last backup unless you buy premium.  Everything is tied to buying more or else.  It sucks.  No support.  Don&#8217;t get this.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/failing-restore-every-time-for-every-hosting-and-every-site-i-have/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Failing restore every time for every hosting and every site i have (1 star)</title>
+					<link>https://wordpress.org/support/topic/failing-restore-every-time-for-every-hosting-and-every-site-i-have/</link>
+					<pubDate>Wed, 21 Jan 2026 09:30:59 +0000</pubDate>
+					<dc:creator>hrizvi</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Failing restore every time for every hosting and every site i have. Fix the plugin ASAP!. This is not why I am paying you every year.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/useless-605/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Useless (1 star)</title>
+					<link>https://wordpress.org/support/topic/useless-605/</link>
+					<pubDate>Tue, 13 Jan 2026 06:30:39 +0000</pubDate>
+					<dc:creator>veldana</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Latest saved back up is 3 months old, totally useless</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-version-doesnt-create-a-useable-backup/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Free version might not create a useable backup (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-version-doesnt-create-a-useable-backup/</link>
+					<pubDate>Mon, 03 Nov 2025 13:38:01 +0000</pubDate>
+					<dc:creator>Systasis Computer Systems</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Free version excludes database tables not in Core. <br />This means any backup using the free version will produce an unusable restore if your sites uses plugins outside of Core.<br />If your site uses plugins outside of Core, you shouldn&#8217;t use the free plugin version.<br /></p>
+
+
+<ul id="bbp-topic-revision-log-18705099" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18705099-item-18705103" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/all-source-and-db-contents-are-pushed-to-authors-remote/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] All source and db contents are pushed to authors remote (1 star)</title>
+					<link>https://wordpress.org/support/topic/all-source-and-db-contents-are-pushed-to-authors-remote/</link>
+					<pubDate>Fri, 04 Jul 2025 11:15:12 +0000</pubDate>
+					<dc:creator>enkss</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin contains functionality, that will do the following things:</p>
+
+
+
+<ul>
+<li>Move all of your source, of all themes and plugins to their servers, accessible by them.</li>
+
+
+
+<li>Move all of your database contents to their servers, accessible by them.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">This plugin is pure data farm, where behind &#8220;backup&#8221; functionality is just plain &#8220;transfer everything to their servers for them to look at&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph">There is nothing to prevent them from gathering all your custom code, or exploiting the site, or selling your sites data.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pointless-trying-to-use-google-drive-to-authenticate/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Pointless trying to use Google Drive to authenticate (1 star)</title>
+					<link>https://wordpress.org/support/topic/pointless-trying-to-use-google-drive-to-authenticate/</link>
+					<pubDate>Fri, 02 May 2025 11:52:16 +0000</pubDate>
+					<dc:creator>camelcasedbags</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This appears to be a common issue for a commonly used app? How isnt there a fix for this now<br /><a href="https://wordpress.org/search/Google+Drive+intext%3A%22Plugin%3A+UpdraftPlus%3A+WP+Backup+%26+Migration+Plugin%22/" rel="ugc">https://wordpress.org/search/Google+Drive+intext%3A%22Plugin%3A+UpdraftPlus%3A+WP+Backup+%26+Migration+Plugin%22/</a></p>
+
+
+<ul id="bbp-topic-revision-log-18446675" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18446675-item-18446678" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/darf-in-keiner-meiner-wp-installationen-fehlen/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Darf in keiner meiner WP-Installationen fehlen! (1 star)</title>
+					<link>https://wordpress.org/support/topic/darf-in-keiner-meiner-wp-installationen-fehlen/</link>
+					<pubDate>Tue, 25 Mar 2025 08:57:33 +0000</pubDate>
+					<dc:creator>olemedien</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Eigentlich ein tolles Plugin für automatische Backups und das Umziehen/ Klonen/ Duplizieren von WordPress Installationen! </p>
+
+
+
+<p class="wp-block-paragraph">ABER &#8211; seit mehreren (!) Wochen verliert es immer wieder die Info, dass ich eine PREMIUM Version habe und/oder den FTP Zugang als Speicherplatz. Nach jedem Update muss ich händisch eine alte Version drüber installieren. (bei ca. 50 Kunden-Projekten) <br /><br />Mag sein, dass es am Zusammenspiel mit WordFence und/oder WP Rocket liegt aber das muss man doch nach so langer zeit mal in den Griff bekommen!  <br /><br />TOTAL NERVIG! </p>
+
+
+<ul id="bbp-topic-revision-log-18380530" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18380530-item-18547855" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/didnt-work-when-needed/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Didnt work when needed (1 star)</title>
+					<link>https://wordpress.org/support/topic/didnt-work-when-needed/</link>
+					<pubDate>Mon, 10 Feb 2025 14:18:51 +0000</pubDate>
+					<dc:creator>siliconlife</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I tried to restore my plugins several times now. It didnt work and there is no support whatsoever for non-premium subscribers. Im very annoyed right now.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/doesnt-do-what-its-supposed-to-2/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Doesn&#8217;t do what it&#8217;s supposed to (1 star)</title>
+					<link>https://wordpress.org/support/topic/doesnt-do-what-its-supposed-to-2/</link>
+					<pubDate>Tue, 19 Nov 2024 18:23:30 +0000</pubDate>
+					<dc:creator>bazelldragonfly</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Let&#8217;s be honest. If you offer a free version of your app, people should be able to use it. With this app, I have the feeling that the developer doesn&#8217;t really want that. Then be honest and don&#8217;t offer anything for free. In this case we both save time and effort.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/the-plugin-does-not-work-74/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] the plugin does not work (1 star)</title>
+					<link>https://wordpress.org/support/topic/the-plugin-does-not-work-74/</link>
+					<pubDate>Mon, 04 Nov 2024 10:29:18 +0000</pubDate>
+					<dc:creator>tchernaev</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Unfortunately the plugin does not work for one of my websites. </p>
+
+
+
+<p class="wp-block-paragraph">Due to this the website has no backups for 1 week. I asked the support for help and for week I did not receive any working solution of the problem. I received general suggestions and also I received a fix that I need to install, but this does not solve the problem. The support answers very slow.  </p>
+
+
+
+<p class="wp-block-paragraph">My support request is: #64516</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-label-name-available-in-new-version/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] No Label Name Available in new version (1 star)</title>
+					<link>https://wordpress.org/support/topic/no-label-name-available-in-new-version/</link>
+					<pubDate>Tue, 03 Sep 2024 03:04:13 +0000</pubDate>
+					<dc:creator>ezeetech21</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph"><strong>Disappointed with Recent Updates</strong></p>
+
+
+
+<p class="wp-block-paragraph">I used to love UpdraftPlus, especially the ability to add custom labels to each backup, which was incredibly useful for organizing and remembering the purpose of specific backups. Unfortunately, the recent updates have removed this feature, which was available in Version<strong> 2.23.14.26</strong> as the option &#8220;Your label for this backup (optional):&#8221; Now, I&#8217;m left with generic backup names, making it much harder to manage my backups effectively. I&#8217;m really disappointed that this helpful feature has been taken away, and it has significantly impacted my workflow. Please bring back the label option!</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-free-202/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] not free (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-free-202/</link>
+					<pubDate>Mon, 15 Jul 2024 20:10:21 +0000</pubDate>
+					<dc:creator>Muga</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I do not recommend, does not migrate safely</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/failed-schedules/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Creating a folder in Public_html/wp-content (1 star)</title>
+					<link>https://wordpress.org/support/topic/failed-schedules/</link>
+					<pubDate>Fri, 21 Jun 2024 17:50:56 +0000</pubDate>
+					<dc:creator>Livingstone</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Why is this plugin creating a folder named &#8220;Updraft&#8221; in Public_html/wp-content and creaating backups there automatically yet I have configured Google drive for the same. This is eating alot of hosting space. Even if I delete the folder, it again recreates iteself in a minute. What is going on?</p>
+
+
+<ul id="bbp-topic-revision-log-17842297" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17842297-item-17842302" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-17842297-item-17960818" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/i-would-not-recommend-this-plugin-2/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] I would not recommend this plugin (1 star)</title>
+					<link>https://wordpress.org/support/topic/i-would-not-recommend-this-plugin-2/</link>
+					<pubDate>Thu, 13 Jun 2024 20:19:06 +0000</pubDate>
+					<dc:creator>Jason Damisch</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">At one time I used to recommend your plugin to people for whom I install WordPress websites for.  No longer will I recommend it.  </p>
+
+
+
+<p class="wp-block-paragraph">The last time that I tried to restore a WordPress website using your plugin I lost all of the pages and posts.  Also many settings such as menu selections were also lost.</p>
+
+
+
+<p class="wp-block-paragraph">Now I strongly recommend to everyone using WordPress to backup on the hosting account backend.  If your hosting does not provide this feature upgrade or change your hosting.  There may be no way to build a plugin that will reliably backup and restore a WordPress website.  I will assume now that it is a fundamental flaw of WordPress and its underlying components, including the internet itself. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/crashes-the-site-and-has-many-flaws/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Crashes the site and has many flaws (1 star)</title>
+					<link>https://wordpress.org/support/topic/crashes-the-site-and-has-many-flaws/</link>
+					<pubDate>Thu, 23 May 2024 10:31:31 +0000</pubDate>
+					<dc:creator>mpia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Bought the premium add-on. After hours of tries I gave up. Doesn&#8217;t work for me. Crashes the site and gives endless alerts forcing you to access via FTP in order to delete folders that the plugin is creating itself. Crazy.<br />The best part? No refunds. Great</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stop-admin-bloat/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Stop admin bloat (1 star)</title>
+					<link>https://wordpress.org/support/topic/stop-admin-bloat/</link>
+					<pubDate>Thu, 23 May 2024 04:48:45 +0000</pubDate>
+					<dc:creator>rvscc</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Can&#8217;t see my WordPress through the admin bloat</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/zero-star-3/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Zero star (1 star)</title>
+					<link>https://wordpress.org/support/topic/zero-star-3/</link>
+					<pubDate>Thu, 14 Mar 2024 23:48:39 +0000</pubDate>
+					<dc:creator>hassanko</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I lost my page because of this motherf..ker plugin</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-great-for-large-sites/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Not great for large sites (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-great-for-large-sites/</link>
+					<pubDate>Mon, 04 Mar 2024 11:41:17 +0000</pubDate>
+					<dc:creator>CalumMacleod</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Might work well on small sites but even the paid version struggles with big ones.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/dont-waste-your-time-124/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Don&#8217;t waste your time (1 star)</title>
+					<link>https://wordpress.org/support/topic/dont-waste-your-time-124/</link>
+					<pubDate>Fri, 23 Feb 2024 15:40:28 +0000</pubDate>
+					<dc:creator>ron441241</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Installed and could not get plugin to work properly. Emailed pre-sales dept and received a generic answer directing me to a message board. I had every intention of making a purchase and all I wanted to see was the plugin performing properly. Ran for several hours and only 1/4 of the way completed. Website speed was so poor I had to remove the plugin. Pre sales person stated website resources were a problem. Really?? Never in 15 years have I had ecommerce software deplete server resources. Sounded like a lame excuse to me!</p>
+
+
+
+<p class="wp-block-paragraph">My opinion support is for purchases only. They have no interest in solving issues so purchases can be made. Horrible way to run a business! Don&#8217;t waste your time or money, there are plenty of other plugins to choose from that offer customer service! Obviously a sub standard company!!</p>
+
+
+<ul id="bbp-topic-revision-log-17449049" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17449049-item-17449061" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cannot-migrate-to-new-hosting/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] cannot migrate to new hosting (1 star)</title>
+					<link>https://wordpress.org/support/topic/cannot-migrate-to-new-hosting/</link>
+					<pubDate>Thu, 21 Dec 2023 18:53:40 +0000</pubDate>
+					<dc:creator>Emre O.</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin did not work for me. I couldn&#8217;t move my site to new hosting.</p>
+
+
+<ul id="bbp-topic-revision-log-17295083" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17295083-item-17295086" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/can-not-recommend-the-pro/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Can NOT recommend the PREMIUM version (1 star)</title>
+					<link>https://wordpress.org/support/topic/can-not-recommend-the-pro/</link>
+					<pubDate>Thu, 07 Dec 2023 19:43:08 +0000</pubDate>
+					<dc:creator>mattmai</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I am really frustrated with the Premium Version of UpdraftPlus plugin. On each possibility they want to upsell you and sell you other stuff, even though I bought the premium and am logged in. Then the plugin is not easy to use at all. You have to deinstall the free version and upload the pro version manually and activate premium by login to your account inside the plugin. But still you get a lot of advertisment to upgrade to premium &#8211; which you already did so far at this point!<br />Then to send and complete the support request message is really a pain in the &#8230; and you always have to fill out over 5 useless fields before you can send the message (I mean for what the heck are you logged in with your personal details and sitll you have to complete fields like name, email, order number etc). <br />The support request then gets answered by email and you can reply over mail to them&#8230; but the support is not helpful, so even though they answer within some hours the first time, you have to follow up with questions to understand what they want you to do and then it takes time until they get back to you. I literally spend now over a day to understand what the support wanted me to say, but still no clear answer. They answer not very polite and really short. It is useless that I send you the log files of the backup error if you answer just I need to update the plugin because in the logs they saw I am not on the current version.<br />Now I am waiting for their reply to explain further&#8230; but nothing resolved yet.<br />From other plugins such as WPallimport, YITH, ACF, WPML etc. I can say, this is BY FAR the worst support I&#8217;ve ever experienced.<br /><br />I already bought a lot of premium plugins&#8230; I would rec you, to choose another plugin such as Duplicator or Migrate Guru or whatever solution if you prefer to migrate your site to another server, this is just a waste of money, a waste of time and energy. <br />Sorry guys, I do not want to give you such a 1 star review, but please level up your quality!</p>
+
+
+<ul id="bbp-topic-revision-log-17261179" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17261179-item-17261195" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/great-plugin-38083/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] pCloud upload stops functioning as soon as subscription ends (1 star)</title>
+					<link>https://wordpress.org/support/topic/great-plugin-38083/</link>
+					<pubDate>Tue, 05 Dec 2023 23:03:05 +0000</pubDate>
+					<dc:creator>pol</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Too bad that I cannot backup anymore, as soon as my subscription is ending. </p>
+
+
+
+<p class="wp-block-paragraph">I understand not receiving new &#8220;Pro&#8221; updates, but it&#8217;s not fair to prevent uploads.</p>
+
+
+
+<p class="wp-block-paragraph">Will look into other solutions,</p>
+
+
+
+<p class="wp-block-paragraph">Pascal.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+<ul id="bbp-topic-revision-log-17255385" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17255385-item-17255961" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-17255385-item-17255962" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/clunky-unreliable-didnt-work-for-me/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Clunky, Unreliable, Didn&#8217;t Work For Me (1 star)</title>
+					<link>https://wordpress.org/support/topic/clunky-unreliable-didnt-work-for-me/</link>
+					<pubDate>Mon, 27 Nov 2023 21:37:51 +0000</pubDate>
+					<dc:creator>mikeybayer</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I made the mistake of paying for an annual subscription without trying it first just based on all the positive reviews. That was a mistake. With my site (about 9G size), even the manual backups rarely completed &#8211; they always froze. As for scheduled backups, they never happened. At the beginning, after first launching the site, I was told this was because I didn&#8217;t have enough traffic (huh?) but even with traffic later on, it never kicked in. The one thing that worked well were the auto updates of the plugins and database files before a plugin updated in WordPress. I opened a couple of support tickets, but then I just got tired of the headaches and the anxiety of always wondering if it was going to work. Backing up should not be hard. So, I have since installed WPvivid, and the first backup just went perfectly and took 15 minutes. I&#8217;m glad Updraft seems to work for so many users, but it didn&#8217;t work for me.  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/requires-deprecated-mysql-extension-now-removed-from-php-7/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] Requires deprecated &#8220;mysql&#8221; extension (now removed from PHP 7) (1 star)</title>
+					<link>https://wordpress.org/support/topic/requires-deprecated-mysql-extension-now-removed-from-php-7/</link>
+					<pubDate>Wed, 08 Nov 2023 12:13:28 +0000</pubDate>
+					<dc:creator>slipperdre</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">When trying to restore I experience the following fatal error:</p>
+
+
+
+<pre class="wp-block-code"><code>PHP fatal error (Error) har oppstått: Call to undefined function mysql_query()</code></pre>
+
+
+
+<p class="wp-block-paragraph">mysql_query() is a function from the deprecated and now removed PHP extension &#8220;mysql&#8221; which has been replaced by &#8220;mysqli&#8221; and &#8220;PDO&#8221; for many, many, years by now. The &#8220;mysql&#8221; PHP extension has been deprecated for at least 10 years!</p>
+
+
+
+<p class="wp-block-paragraph">With current technical standards, with PHP 7 and now PHP 8 out and about, it&#8217;s shocking that you require this old and removed-for-a-good-reason extension.</p>
+
+
+
+<p class="wp-block-paragraph">1/100 stars</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/doesnt-work-3040/</guid>
+					<title>[UpdraftPlus: WP Backup &#038; Migration Plugin] doesn&#8217;t work &#8211; don&#8217;t download it (1 star)</title>
+					<link>https://wordpress.org/support/topic/doesnt-work-3040/</link>
+					<pubDate>Thu, 05 Oct 2023 09:43:08 +0000</pubDate>
+					<dc:creator>SherryBlue</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I downloaded the free version to try it, mainly for the automatic backup functionality, but it doesn&#8217;t do anything they promise. It only worked once (as soon as it was installed) and nothing since then. In almost 2 years it has only done one usable backup (dated 2023, so you understand that using it today can be a huge waste of work), because for all other backups it would crash and give me problems with the website. Despite being up to date and compatible with the WP version, it does not perform the backup function.</p>
+
+
+
+<p class="wp-block-paragraph">I am really disappointed.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Apparently they closed me off from replying to my previous review, so I&#8217;m forced to edit this one and here&#8217;s the reply.</p>
+
+
+
+<p class="wp-block-paragraph">I didn&#8217;t open a ticket before, because I always got the email confirming the backup, and I stupidly trusted them and never checked until today whether the backups were actually there. Only today I went to check and discovered that the backups were damaged or without files inside. The only good one is the first one from 2023.</p>
+
+
+
+<p class="wp-block-paragraph">I would say it is now too late for a solution, but not for a review.</p>
+
+
+<ul id="bbp-topic-revision-log-17102011" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17102011-item-17102012" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-17102011-item-18288571" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-17102011-item-18288871" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

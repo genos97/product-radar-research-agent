@@ -1,0 +1,259 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, author here.<p>Agents can now do real work on their own: they review pull requests, draft <em>emails</em>, write documents and generate images. The hard part is no longer getting the work done, but reviewing it well before it is used.<p>Pinrail is a desktop app for that review. The agent submits what it made and waits. You see it in a view made for that kind of content, such as comments on a diff, a set of draft <em>emails</em> or an image you can mark up, and you decide item by item. The agent then continues with your decision.<p>I built it because I kept approving agent work in the worst possible place: a terminal scrollback. When the agent drafted twelve review comments for a pull request, I either let it post all of them or argued about them one by one in chat. Neither worked well, so I had the agent write its comments into a custom <em>HTML</em> page that showed them on the diff. There I could accept some, reject others with a reason, edit one, and hand the whole decision back at once. That page worked so well that I wanted the same for everything else my agents asked me about, and that is how Pinrail started.<p>It works like this. In the agent's instructions you name the steps that need a person, for example &quot;before posting review comments, submit them to Pinrail and wait&quot;. When the agent reaches that step, it runs:<p><pre><code>    pinrail submit code-review --title &quot;Dedup tickets on save&quot; --data proposals.json --wait\n</code></pre>\nThe review appears in the app's inbox and you get a notification. You decide in a view made for that kind of content. The command then prints your decision as markdown, or as JSON with `--json`, and exits with a code that says how the review ended. If you ask for changes, the agent sends a new round with `--revises`, and the app shows your previous verdicts next to it. If you discard a review, the command exits 5 and the agent stops the work the review was gating.<p>Some details:<p>- It works with any agent that can run a command: Claude Code, Codex, Cursor, OpenCode, Gemini CLI, or a CI job. The app can install a skill that teaches the agent how to submit and wait.\n- Each kind of review is a plugin: a manifest, two JSON Schemas (what the agent sends and what comes back) and an <em>HTML</em> view, which runs in a sandboxed iframe. The app comes with plugins for lists, questions, code review, images and markdown documents. Others cover <em>emails</em>, calendars, <em>HTML</em> pages, logos and 3D models. `pinrail plugins new` creates your own.\n- Everything is local. The app runs its server on 127.0.0.1, stores reviews in SQLite, and has no account and no telemetry. \n- It is built with a Rust core, Tauri and React. It runs on macOS and Linux. Windows is planned.\n- It is <em>free</em> and <em>open</em> <em>source</em> under Apache 2.0.<p>It is early, and I expect rough edges.<p>Site and downloads: <a href=\"https://pinrail.dev\" rel=\"nofollow\">https://pinrail.dev</a>\nDocs: <a href=\"https://pinrail.dev/docs/\" rel=\"nofollow\">https://pinrail.dev/docs/</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Pinrail – A desktop inbox where coding agents wait for your review"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/forgeplane/pinrail"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_pnezis",
+        "story_49995778"
+      ],
+      "children": [
+        50001147,
+        50005109
+      ],
+      "comment_text": "Hi HN, author here.<p>Agents can now do real work on their own: they review pull requests, draft emails, write documents and generate images. The hard part is no longer getting the work done, but reviewing it well before it is used.<p>Pinrail is a desktop app for that review. The agent submits what it made and waits. You see it in a view made for that kind of content, such as comments on a diff, a set of draft emails or an image you can mark up, and you decide item by item. The agent then continues with your decision.<p>I built it because I kept approving agent work in the worst possible place: a terminal scrollback. When the agent drafted twelve review comments for a pull request, I either let it post all of them or argued about them one by one in chat. Neither worked well, so I had the agent write its comments into a custom HTML page that showed them on the diff. There I could accept some, reject others with a reason, edit one, and hand the whole decision back at once. That page worked so well that I wanted the same for everything else my agents asked me about, and that is how Pinrail started.<p>It works like this. In the agent&#x27;s instructions you name the steps that need a person, for example &quot;before posting review comments, submit them to Pinrail and wait&quot;. When the agent reaches that step, it runs:<p><pre><code>    pinrail submit code-review --title &quot;Dedup tickets on save&quot; --data proposals.json --wait\n</code></pre>\nThe review appears in the app&#x27;s inbox and you get a notification. You decide in a view made for that kind of content. The command then prints your decision as markdown, or as JSON with `--json`, and exits with a code that says how the review ended. If you ask for changes, the agent sends a new round with `--revises`, and the app shows your previous verdicts next to it. If you discard a review, the command exits 5 and the agent stops the work the review was gating.<p>Some details:<p>- It works with any agent that can run a command: Claude Code, Codex, Cursor, OpenCode, Gemini CLI, or a CI job. The app can install a skill that teaches the agent how to submit and wait.\n- Each kind of review is a plugin: a manifest, two JSON Schemas (what the agent sends and what comes back) and an HTML view, which runs in a sandboxed iframe. The app comes with plugins for lists, questions, code review, images and markdown documents. Others cover emails, calendars, HTML pages, logos and 3D models. `pinrail plugins new` creates your own.\n- Everything is local. The app runs its server on 127.0.0.1, stores reviews in SQLite, and has no account and no telemetry. \n- It is built with a Rust core, Tauri and React. It runs on macOS and Linux. Windows is planned.\n- It is free and open source under Apache 2.0.<p>It is early, and I expect rough edges.<p>Site and downloads: <a href=\"https:&#x2F;&#x2F;pinrail.dev\" rel=\"nofollow\">https:&#x2F;&#x2F;pinrail.dev</a>\nDocs: <a href=\"https:&#x2F;&#x2F;pinrail.dev&#x2F;docs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;pinrail.dev&#x2F;docs&#x2F;</a>",
+      "created_at": "2026-10-07T17:19:23Z",
+      "created_at_i": 1791393563,
+      "objectID": "49995844",
+      "parent_id": 49995778,
+      "story_id": 49995778,
+      "story_title": "Show HN: Pinrail – A desktop inbox where coding agents wait for your review",
+      "story_url": "https://github.com/forgeplane/pinrail",
+      "updated_at": "2026-10-08T18:31:12Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Location: Poland<p>Remote: Ok<p>Willing to relocate: Maybe<p>Technologies: would love to learn something new, something exotic would be interesting; recent experience in TypeScript, JavaScript (React + Redux) on the frontend, Scala (Spring, Akka, Play), Java on the backend<p>Résumé/CV: <a href=\"https://djedr.github.io/resume.html\" rel=\"nofollow\">https://djedr.github.io/resume.<em>html</em></a><p><em>Email</em>: darius.j.chuck (gmail)<p>Software engineer with full-stack experience.<p>Dabbling in minimal syntax, programming language design. Notable original project: Jevko[0] -- a minimal, general-purpose syntax.<p>Would love to work on something connected to <em>free</em> and <em>open</em>-<em>source</em> software, research, especially programming language R&amp;D. Would love something stable, interesting, that pays the bills, and allows me to freely work on my projects.<p>My adventures in reverse-chronological order: doing independent original work on my own, before that explored my entrepreneurial impulse, before that tried my luck at a startup working remotely on a productivity app, experiencing turbulence, before that worked part remote part onsite for a nice location technology corporation, and some more corporations onsite before that, one doing outsourcing for the automotive industry, one R&amp;D for healthcare.<p>My interests include syntax, data formats, structured communication, functional programming languages, web applications and frameworks, and interactive applications, such as simulations or computer games. I am <em>open</em> to exploring new areas, especially at the intersection of art, science, and spirit, such as the AI/machine learning space.<p>[0] <a href=\"https://jevko.org\" rel=\"nofollow\">https://jevko.org</a> | recently on the front page of HN: <a href=\"https://news.ycombinator.com/item?id=33287620\" rel=\"nofollow\">https://news.ycombinator.com/item?id=33287620</a> | see also <a href=\"https://xtao.org\" rel=\"nofollow\">https://xtao.org</a> for related writing and djedr.github.io -- my home page"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (November 2022)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_djedr",
+        "story_33422127"
+      ],
+      "comment_text": "Location: Poland<p>Remote: Ok<p>Willing to relocate: Maybe<p>Technologies: would love to learn something new, something exotic would be interesting; recent experience in TypeScript, JavaScript (React + Redux) on the frontend, Scala (Spring, Akka, Play), Java on the backend<p>Résumé&#x2F;CV: <a href=\"https:&#x2F;&#x2F;djedr.github.io&#x2F;resume.html\" rel=\"nofollow\">https:&#x2F;&#x2F;djedr.github.io&#x2F;resume.html</a><p>Email: darius.j.chuck (gmail)<p>Software engineer with full-stack experience.<p>Dabbling in minimal syntax, programming language design. Notable original project: Jevko[0] -- a minimal, general-purpose syntax.<p>Would love to work on something connected to free and open-source software, research, especially programming language R&amp;D. Would love something stable, interesting, that pays the bills, and allows me to freely work on my projects.<p>My adventures in reverse-chronological order: doing independent original work on my own, before that explored my entrepreneurial impulse, before that tried my luck at a startup working remotely on a productivity app, experiencing turbulence, before that worked part remote part onsite for a nice location technology corporation, and some more corporations onsite before that, one doing outsourcing for the automotive industry, one R&amp;D for healthcare.<p>My interests include syntax, data formats, structured communication, functional programming languages, web applications and frameworks, and interactive applications, such as simulations or computer games. I am open to exploring new areas, especially at the intersection of art, science, and spirit, such as the AI&#x2F;machine learning space.<p>[0] <a href=\"https:&#x2F;&#x2F;jevko.org\" rel=\"nofollow\">https:&#x2F;&#x2F;jevko.org</a> | recently on the front page of HN: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=33287620\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=33287620</a> | see also <a href=\"https:&#x2F;&#x2F;xtao.org\" rel=\"nofollow\">https:&#x2F;&#x2F;xtao.org</a> for related writing and djedr.github.io -- my home page",
+      "created_at": "2022-11-02T01:14:02Z",
+      "created_at_i": 1667351642,
+      "objectID": "33430230",
+      "parent_id": 33422127,
+      "story_id": 33422127,
+      "story_title": "Ask HN: Who wants to be hired? (November 2022)",
+      "updated_at": "2024-09-20T12:23:25Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "$50 for 8 templates. There's nothing <em>free</em> or <em>open</em>-<em>source</em> on this site. Nothing wrong with that but just setting expectations. I supposed it's not a bad price if you're making money off the marketing campaign.<p>Can someone point to a &quot;<em>free</em>&quot;, basic template that I can use instead of sending plaintext <em>emails</em>? <em>HTML</em> in <em>emails</em> is simply a PITA. If I can make my daily crons looks pretty then I'm all for that.<p>Even a nice css table similar to bootstrap would solve 99% of all my needs."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email",
+            "html"
+          ],
+          "value": "Responsive <em>HTML</em> <em>Email</em> Templates"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://htmlemail.io/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_matt_wulfeck",
+        "story_12270232"
+      ],
+      "children": [
+        12270687,
+        12270699,
+        12270707,
+        12270820,
+        12271753
+      ],
+      "comment_text": "$50 for 8 templates. There&#x27;s nothing free or open-source on this site. Nothing wrong with that but just setting expectations. I supposed it&#x27;s not a bad price if you&#x27;re making money off the marketing campaign.<p>Can someone point to a &quot;free&quot;, basic template that I can use instead of sending plaintext emails? HTML in emails is simply a PITA. If I can make my daily crons looks pretty then I&#x27;m all for that.<p>Even a nice css table similar to bootstrap would solve 99% of all my needs.",
+      "created_at": "2016-08-11T18:41:43Z",
+      "created_at_i": 1470940903,
+      "objectID": "12270663",
+      "parent_id": 12270232,
+      "story_id": 12270232,
+      "story_title": "Responsive HTML Email Templates",
+      "story_url": "http://htmlemail.io/",
+      "updated_at": "2024-09-19T23:35:35Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "It's a little late for that no? <em>HTML</em> is already supported on almost every <em>email</em> client. And while I'm annoyed at every one liner <em>email</em> that's using <em>html</em> for text colors and backgrounds, there are very nice looking things you can do with <em>html</em> (duh) and I'm all for not limiting <em>email</em> communication to be plain text.<p>Our <em>email</em> system is outdated and kludgey, people try to use it for file transfers, document management, instant messaging, photo sharing, etc. Spam is constantly an annoyance that despite wonderful filtering, probably can't be designed out of smtp. There's no easy way to have verifications of sender identity, or even have control over who's allowed to send mail for your domain. (domain keys, and spf records work, but most mail server will accept your mail anyway - We had a dns/ip change forced upon us and the tech forgot to update our spf records and we didn't notice a problem for a week. Some mail servers just tagged us as \"possible\" spam. The sad situation seems to be that a lot of spf records are wrong.)<p>What I would really like to see is a way to federate Facebook messaging. I'm picking them for no reason other then a large user base, real names (mostly), built in spam protection and controls, video messaging, the ability to share content and have it highlighted in special ways. (It would then need file transfer support and maybe voice chat.) Oh and it shouldn't be Facebook it should be an <em>open</em> protocol.<p>I guess what I'm describing isn't <em>email</em>, I just want it to replace <em>email</em>. Also ever since I saw the google tech demo, every message lately is looking like a \"wave\". That kind of rich messaging is what users look for. The reason something hasn't taken over <em>email</em> yet (I'm willing to guess) is that we don't all want one company being in charge of it. Jabber (the core tech behind wave) is <em>free</em> and <em>open</em> <em>source</em> and a known protocol that solves a lot if not all my gripes. And most importantly anyone can run it."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Microsoft: Outlook is Not “Broken”"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://technologizer.com/2009/06/24/microsoft-outlook-is-not-broken/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_wizard_2",
+        "story_673274"
+      ],
+      "comment_text": "It's a little late for that no? HTML is already supported on almost every email client. And while I'm annoyed at every one liner email that's using html for text colors and backgrounds, there are very nice looking things you can do with html (duh) and I'm all for not limiting email communication to be plain text.<p>Our email system is outdated and kludgey, people try to use it for file transfers, document management, instant messaging, photo sharing, etc. Spam is constantly an annoyance that despite wonderful filtering, probably can't be designed out of smtp. There's no easy way to have verifications of sender identity, or even have control over who's allowed to send mail for your domain. (domain keys, and spf records work, but most mail server will accept your mail anyway - We had a dns/ip change forced upon us and the tech forgot to update our spf records and we didn't notice a problem for a week. Some mail servers just tagged us as \"possible\" spam. The sad situation seems to be that a lot of spf records are wrong.)<p>What I would really like to see is a way to federate Facebook messaging. I'm picking them for no reason other then a large user base, real names (mostly), built in spam protection and controls, video messaging, the ability to share content and have it highlighted in special ways. (It would then need file transfer support and maybe voice chat.) Oh and it shouldn't be Facebook it should be an open protocol.<p>I guess what I'm describing isn't email, I just want it to replace email. Also ever since I saw the google tech demo, every message lately is looking like a \"wave\". That kind of rich messaging is what users look for. The reason something hasn't taken over email yet (I'm willing to guess) is that we don't all want one company being in charge of it. Jabber (the core tech behind wave) is free and open source and a known protocol that solves a lot if not all my gripes. And most importantly anyone can run it.",
+      "created_at": "2009-06-25T13:28:37Z",
+      "created_at_i": 1245936517,
+      "objectID": "673584",
+      "parent_id": 673483,
+      "story_id": 673274,
+      "story_title": "Microsoft: Outlook is Not “Broken”",
+      "story_url": "http://technologizer.com/2009/06/24/microsoft-outlook-is-not-broken/",
+      "updated_at": "2024-09-19T16:42:18Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "email",
+            "html",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Stallman isn't interested in practical/useful technology. I doubt the guy who has a panic attack at the thought of his browser executing javascript without his permission and uses an <em>email</em> client to download raw <em>HTML</em> has a good alternative to suggest. His main concern is shaming technology that isn't <em>free</em> and <em>open</em> <em>source</em>.<p><a href=\"https://stallman.org/stallman-computing.html\" rel=\"nofollow\">https://stallman.org/stallman-computing.<em>html</em></a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Reasons Not to Use Google (2015)"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "html"
+          ],
+          "value": "https://stallman.org/google.<em>html</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_NERD_ALERT",
+        "story_35252755"
+      ],
+      "children": [
+        35254733
+      ],
+      "comment_text": "Stallman isn&#x27;t interested in practical&#x2F;useful technology. I doubt the guy who has a panic attack at the thought of his browser executing javascript without his permission and uses an email client to download raw HTML has a good alternative to suggest. His main concern is shaming technology that isn&#x27;t free and open source.<p><a href=\"https:&#x2F;&#x2F;stallman.org&#x2F;stallman-computing.html\" rel=\"nofollow\">https:&#x2F;&#x2F;stallman.org&#x2F;stallman-computing.html</a>",
+      "created_at": "2023-03-21T23:59:00Z",
+      "created_at_i": 1679443140,
+      "objectID": "35254619",
+      "parent_id": 35254531,
+      "story_id": 35252755,
+      "story_title": "Reasons Not to Use Google (2015)",
+      "story_url": "https://stallman.org/google.html",
+      "updated_at": "2024-09-20T13:38:57Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 188,
+  "nbPages": 38,
+  "page": 0,
+  "params": "query=Email+Html+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 85,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 132,
+      "roundTrip": 22
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 2
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 25,
+      "scanning": 56,
+      "total": 82
+    },
+    "total": 85
+  },
+  "query": "Email Html free open source",
+  "serverTimeMS": 218
+}

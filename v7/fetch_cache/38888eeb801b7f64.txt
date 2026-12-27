@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=shiprocket+OR+razorpay+india+rto+OR+settlement&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 55,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 54,
+      "total": 54
+    },
+    "total": 55
+  },
+  "query": "shiprocket OR razorpay india rto OR settlement",
+  "serverTimeMS": 56
+}

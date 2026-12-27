@@ -1,0 +1,554 @@
+[
+  {
+    "query": "WooCommerce wholesale",
+    "id": "46572544",
+    "date": "2026-01-11",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=46572544",
+    "text": "Odd story. If you strip out the \"Amazon\" and \"AI\" stuff, the core seems to be that there's a tech company offering a service called Buy For Me which crawls various merchants who operate their own storefronts, lists the products they find for Buy For Me's users, and have a button the users can press which...buys the product. Which is a little odd, a"
+  },
+  {
+    "query": "WooCommerce wholesale",
+    "id": "20549414",
+    "date": "2019-07-28",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=20549414",
+    "text": "I'm in this space. There are just so many ways to reach potential customers nowadays each with their own audiences. Although marketplaces still rule, I\u2019m beginning to see the trend that savvy long-term businesses who want to protect their upside and own their customers are beginning to focus more of their efforts on their own properties (\u00e0 la Shopi"
+  },
+  {
+    "query": "WooCommerce wholesale",
+    "id": "16921326",
+    "date": "2018-04-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=16921326",
+    "text": "All You Need to Know about WooCommerce Wholesale and Role Based Pricing"
+  },
+  {
+    "query": "WooCommerce wholesale",
+    "id": "15506489",
+    "date": "2017-10-19",
+    "points": 3,
+    "url": "https://news.ycombinator.com/item?id=15506489",
+    "text": "A complete guide to WooCommerce Wholesale strategies"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51053637",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51053637",
+    "text": "I've been vying that people use Certificates to identify themselves on web sites. This would allow for seamless integration and you'd never need to log in anywhere. Different certificates could be used. For example your government could issue one which you could use on sites where verified identity is important (i.e. banking sites, government servi"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51053120",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51053120",
+    "text": "To me, the analogy for analytic versus synthetic is make_request(type=booking) make_booking() or make_booking(is_vip=True) make_vip_booking() which is another interesting decision. I've noticed that Rust APIs are more often synthetic, while Python has a culture of very analytic interfaces."
+  },
+  {
+    "query": "B2BKing",
+    "id": "51052880",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51052880",
+    "text": "This is actually a great example of how this is all some weird fever dream. Think about the ingredients here. First off, we need terrorists. They want to make a dirty bomb, and surely this is a tiny subset of terrorists, not a huge group to begin with. They need explosives (easy) and radioactive material (not _as_ easy), and.... Now we sprinkle som"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51052578",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51052578",
+    "text": "Here is Locutus' take on its differences with Hyphanet (using those terms to prevent confusion): https://freenet.org/about/faq/#how-do-the-previous-and-curre... It includes: \"Anonymity: While the previous version was designed with a focus on anonymity, the current version does not offer built-in anonymity. Instead, anonymity systems can be implemen"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51052501",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51052501",
+    "text": "My previous startup (I'm not there anymore) was built over 3 years by a top technical guy from Siemens. It was about designing water, fire safety and other systems for whole buildings. And I'm already afraid that what AI can do now makes even projects like that irrelevant. So a voice product, if there is nothing really serious behind it, is a waste"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51051985",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51051985",
+    "text": "Sort of with you on this. I'm not necessarily opposed to it in an OS ... but what scares the fuck out of me on a mundane level is that the OSes offering these are essentially all big-tech cloud vendors, with vast service scopes and documented habits of banning your entire account for even perceived ToS violations in any one area. And even for a bro"
+  },
+  {
+    "query": "B2BKing",
+    "id": "51051579",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51051579",
+    "text": "If you used traces in RL like the thread starter suggested, could you get away with booking subscription subsidies as a research expense?"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "50755373",
+    "date": "2026-12-04",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50755373",
+    "text": "Location: Portland, Oregon Remote: Yes Willing to relocate: Maybe. Depends on where you are, and on the package. ;) Technologies: Claude Code, spec-driven development, MCP, multi-agent workflows, Playwright end-to-end tests, automated unit test suites, CI quality gates, Atlassian Forge, Google Workspace add-ons, Microsoft 365, SQL R\u00e9sum\u00e9/CV: https:"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "50737034",
+    "date": "2026-12-02",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50737034",
+    "text": "I made the perfect project management system\u2026 for me. And maybe you'll like it too! I'm super excited to announce the launch of Sidequest, my first solo commercial app! I've used just about every project management system out there, from simple to-do lists and Todoist to the entire Atlassian ecosystem. Seriously, I used Trello faithfully for nearly"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "50688206",
+    "date": "2026-11-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50688206",
+    "text": "Don't forget about Bitbucket that Atlassian has now turned into an Atlassian product. And SourceForge before that!"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "50466850",
+    "date": "2026-11-12",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=50466850",
+    "text": "Five Atlassian Forge traps the docs don't mention"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "49187724",
+    "date": "2026-08-05",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=49187724",
+    "text": "if you track their 5 year stock price you'll find the market fully agrees with you. It was $458 in 2021 and is $112 now. The market caught on quickly that Atlassian's software fits into the group of software like Oracle or SAP that no one uses by choice and only uses because it was forced on them."
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "49057937",
+    "date": "2026-07-26",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=49057937",
+    "text": "I never met anyone who likes Oracle ($331bn mkt cap), SAP (\u20ac187bn) or Salesforce ($134bn) either. However as businesses they sell, they know how to sell and know what they customers need. They need a lot of compliance and IT maturity for sure. Enterprise (and even SME) customers don't want to fuck around with Claude and use hero shadow IT. They wan"
+  },
+  {
+    "query": "Atlassian Forge",
+    "id": "48866099",
+    "date": "2026-07-10",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=48866099",
+    "text": "Unlikely it was the person's direct manager who made the call to fire them. I would normally assume this person won't be up for a promotion for a long time. And they'd need to do everything by the book going forward. On the other hand they've shown everyone they have backbone and that Atlassian ss petty and engages in illegal retaliation. So the co"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "51007671",
+    "date": "2026-12-22",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51007671",
+    "text": "The pumps aren't overly expensive (it would pay for itself with the cost savings of a single DIY install), and I have two friends who already own them that I could borrow from with a phone call. They can probably be rented too, I haven't looked. The refrigerant handling certificate (section 608 type II for most systems) is like $35 and never expire"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50976324",
+    "date": "2026-12-20",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50976324",
+    "text": "And they are moving forward with their agenda. One year ago, all noscript/basic HTML browsers were banned to use their search engine (a basic HTML form to submit the prompt then get a paginated list as result). Since I am such user, I am now using alternatives (is there still an anonymous and public google search API?). It seems we are going toward"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50943945",
+    "date": "2026-12-17",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50943945",
+    "text": "> Or can your key hold this information itself? Sort of: it is the OpenPGP certificate (public key and metadata) that includes signatures. You can distribute those via key servers, but you can use multiple ones, and they are not the only way for distribution: there also are, for instance, WKD, DANE, manual distribution. So there is not much of cent"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50919556",
+    "date": "2026-12-16",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50919556",
+    "text": "The way Lean works is that it exports a proof term (this is the low-level certificate of a proof, written in a language that has a very small surface area compared to Lean itself) and the proof term is then validated by a proof checker, which is a separate component. The proof checker itself is quite simple compared to Lean itself (usually just a f"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50912808",
+    "date": "2026-12-16",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50912808",
+    "text": "In short, modern server CPUs come with a built-in private key that the user cannot access, but the CPU itself will use to sign a certificate naming the hash of the code it's running. These services use that to provide a cryptographic proof to the user (subject to the assumption that Intel/AMD haven't added a backdoor or bug) that they are running t"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50842904",
+    "date": "2026-12-10",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50842904",
+    "text": "NATS core is extremely performant and scalable. It's simple if you're a developer using the fully managed cloud offering, or has someone very competent managing the infrastructure, security etc. There's very little to go wrong with NATS Core. I've sent 20 million messages in one go through a tiny cluster, t4g.small instances. However, managing a re"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50776577",
+    "date": "2026-12-05",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50776577",
+    "text": "> Also... It sounds like this isn't an immediate problem, or they'd be calling for zero day type patching. It's just worrying, so get there soon, but they didn't (say) prove P=NP. Still looks like a pretty tight timeline, for instance https://blog.google/security/keeping-https-connections-safe-... (when you take into account ~3 month validity of se"
+  },
+  {
+    "query": "certificate of insurance",
+    "id": "50663542",
+    "date": "2026-11-27",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50663542",
+    "text": "As you say, they can rent a place. Plus there are options between renting a P/O box and renting an office. A virtual office costs as little as $20/m, and can be used as a company's legal address. I realise that's a high bar for some side project, but that's kinda the crux \u2013 if you're making money off people you have to take it seriously, you can't "
+  },
+  {
+    "query": "vendor risk",
+    "id": "51041662",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51041662",
+    "text": "> Does this mean AWS, Azure, GCP, etc will need to run their inference workloads in NvidiaCloud because Nvidia won\u2019t sell them the hardware to put in their data centers? No, at least not with the current state of this initiative: a big part of the point is to address the export control issue, but they will continue selling to \u201ctrusted partners\u201d. Be"
+  },
+  {
+    "query": "vendor risk",
+    "id": "51008477",
+    "date": "2026-12-22",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51008477",
+    "text": "> dude I could do that. BS. You would never be able to do that. Did you risk being bankruptcy to get Falcon 1 to work? Were you able to convince NASA to give you COTS? Were you able to launch 150+ times a year, at a fractional price point of other vendors's? Then people would listen to you. No customers signing up for Starship based on what Musk sa"
+  },
+  {
+    "query": "vendor risk",
+    "id": "51003934",
+    "date": "2026-12-22",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51003934",
+    "text": "> It seemed justifiable then, is it by now proven to be a valid concern. Except it turns out that the real risk wasn't the Chinese government using a singular vendor to spy on you, it's every ad network on the planet using every device manufacturer at once to spy on you..."
+  },
+  {
+    "query": "vendor risk",
+    "id": "51002942",
+    "date": "2026-12-22",
+    "points": 6,
+    "url": "https://news.ycombinator.com/item?id=51002942",
+    "text": "Ask HN: Has anyone found a decent way of immortalising 'chats' alongside code?"
+  },
+  {
+    "query": "vendor risk",
+    "id": "50991453",
+    "date": "2026-12-21",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50991453",
+    "text": "> From January 1, 2027, every ZeroSSL plan includes one total number for each certificates and wildcards. I don't see the date this was posted, but if it was basically any time this month then this kind of turnaround time means that you're trying to upsell people at the exact same time as you've demonstrated yourself to be a massive operational ris"
+  },
+  {
+    "query": "vendor risk",
+    "id": "50991174",
+    "date": "2026-12-21",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50991174",
+    "text": "> Yeah yubico even removed the firmware update function halfway during the yubikey neo timeline so no chance for existing models. That's a good thing. A firmware update route is also a potential route for an attacker too. Either through exploits or making use of vendors lost release keys (as we have sadly seen too often in recent months... so it do"
+  },
+  {
+    "query": "vendor risk",
+    "id": "50985487",
+    "date": "2026-12-21",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50985487",
+    "text": "> you'll pay a shit-ton of IT overhead Modern MDM solutions are stupid simple to get decent policies in place and trivial to manage in the grand scheme of things. They're also pretty cheap. Not perfect, but nothing is. Defense in depth. Don't just assume the next layer is going to catch the intrusion, because it too isn't perfect. > your engineers "
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51054381",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51054381",
+    "text": "> either have full free speech and no anonymity, or full anonymity but no free speech. > The moment you have both you also get CP. I think this is a poor conclusion. Having \"full free speech\" does not mean \"no one gets to set rules about what you can say or can't say on a specific forum .\" In fact, to have \"full free speech\" such rules need to be a"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51047865",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51047865",
+    "text": "I have stopped using Opus agents for tasks, and only use Fable now. I unfortunately can't trust Opus anymore. Just two things from the last week: - An Opus task agent had apparently silently started a web server on my local machine and it was running 4 days before discovery (by another Fable instance) - Opus agents had apparently spun up 8 100% cpu"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51046591",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51046591",
+    "text": "Yes -- probably on the M3 and up this might be a more viable general choice because MLX evidently performs much better on the newer GPU/ANE designs. On the older M1/M2 machines, llama.cpp's GGUF support seems to have the edge for me, but YMMV."
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51046119",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51046119",
+    "text": "I've also done it. It's hard. I once had a laptop shipped to me to debug an opengl problem that only exists on one specific version of one line of intel integrated graphics chips that interprets the opengl standard too literally. Took me a week, for one graphics chip . This is consumer software, there's thousands of chips. Some more gems: * signing"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51045787",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51045787",
+    "text": "You can\u2019t threaten me with a good time. I\u2019ve been wanting more people to play Warcraft 2 with. In some seriousness, though, it would be hard for them to regulate such a generic piece of technology. It\u2019s not quite as general as a CPU but are they really going to say no PS6 and want to survive the next election?"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51045133",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51045133",
+    "text": "Apple dumped PowerPC because APPLE was shite at developing support chips--the Northbridge equivalent, especially. Their Northbridge-equivalent burned more power than the PowerPC CPU AND it never throttled down even in sleep AND its performance was abysmal. By switching to x86, Apple effectively sidestepped needing to do any VLSI design at all for y"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51042498",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51042498",
+    "text": "Nice. Regarding the \"local\" stuff: I would say that Mac users with recent (M3-M5) Pro/Max/Ultra Macs should be looking at Inco AI's Splash as an inference server for the major models: https://github.com/incoai/splash Or Erik Paperniuk's M1/M2 port of it: https://github.com/paperniuk/splash Both of which put the two main dense models (Qwen 3.8 27B a"
+  },
+  {
+    "query": "CPQ renewal",
+    "id": "51041192",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51041192",
+    "text": "Maybe 2027 will be the year I reliably maintain a place to write this stuff...:| I can run dense models with at reading speed and context length (32 - 64k) up to about 14b, or sparse up to around 30b (a3b). This good enough to have the model build its own small agentic harness which can then fairly reliably write short scripts, test suites, find an"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "51045468",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51045468",
+    "text": "There are varying levels of 'paranoid' when it comes to security. Some use cases find AWS to be an unmitigatedly lax approach, with headlines over the years that use blaming the user for 'misconfiguration' which very much doesn't count as a security success for many levels of 'Paranoid'. But we've already covered this in [ https://news.ycombinator."
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50902270",
+    "date": "2026-12-15",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50902270",
+    "text": "Location: Bratislava, Slovakia (CET) Remote: Yes. EU or US; 4\u20135 h overlap with US East Willing to relocate: No Technologies: Python, FastAPI, SQLAlchemy, Pydantic, PostgreSQL, Docker, LLMs/RAG, Azure OpenAI, embeddings & vector search, TypeScript, React, Next.js, React Native (Expo), WordPress (PHP, Twig, ACF), Tailwind, WCAG accessibility R\u00e9sum\u00e9/C"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50725301",
+    "date": "2026-12-02",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50725301",
+    "text": "Location: Multan, Pakistan (UTC+5) Remote: Yes (remote only, or remote-first; good overlap with US and Europe, the Gulf, and Asia) Willing to relocate: Open to the right role Technologies: Go, C++ (11/14/17), Java (17/21), PostgreSQL, Redis (Streams, Pub/Sub), Kafka, NATS, gRPC, WebSockets, FIX, ISO 8583, Thales HSM, Kubernetes, AWS. Profiling and "
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50702963",
+    "date": "2026-11-30",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50702963",
+    "text": "My view is that understanding the system won\u2019t be important, just understanding its externalities and blast radius. There is no way of creating a human understanding of codebases that run into the millions of lines of code in a few hours or days since inception. The incentive to simplify and understand codebases are just not there anymore as LLMs c"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50475643",
+    "date": "2026-11-12",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50475643",
+    "text": ">\"What Ginux is not o It is not User-Mode Linux: UML runs a complete Linux kernel as a host process over paravirtual hardware; Ginux implements a deliberately incomplete contract and uses host Linux for native execution services. o It is not a mature gVisor alternative: gVisor ( https://github.com/google/gvisor ) is the closest established architec"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50397071",
+    "date": "2026-11-06",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50397071",
+    "text": "Location: Cairo, Egypt Remote: No Willing to relocate: Yes (Germany, Netherlands, Belgium) [EU Blue Card eligible] Technologies: AWS, Kubernetes/EKS, ECS, Terraform, Crossplane, GitOps, ArgoCD, Argo Workflows, ACK & KRO, Helm, Backstage, Prometheus, Grafana, ELK, GitHub Actions, GitLab CI/CD, Istio, Vault, Python, Go Node.js, TypeScript, SQL, Mongo"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50372966",
+    "date": "2026-11-04",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50372966",
+    "text": "Furtim Modus | Hiring Java Developer (Full-Time) | NYC (HYBRID) | $150K-$300K + equity | https://www.furtimmodus.com/software-engineer We are seeking a talented and driven Java Developer to join our team full-time. This is an exciting opportunity to contribute your skills and expertise to help build high-performance technology for a U.S. equities t"
+  },
+  {
+    "query": "contract lifecycle",
+    "id": "50349223",
+    "date": "2026-11-03",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50349223",
+    "text": "SEEKING WORK | Germany | Remote or Hybrid (Germany for onsites) CV: Full CV and details on request Email: hackernews (at) eugengeist.com LinkedIn: https://www.linkedin.com/in/eugen-geist/ Technologies & Skills: Software Engineering, Requirements Engineering, Data Modelling & Pipeline Design, Python, Golang, SQL, AWS, Azure, Kafka, DuckDB, Postgres,"
+  },
+  {
+    "query": "PPWR",
+    "id": "51044421",
+    "date": "2026-12-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51044421",
+    "text": "The G4 ran relatively cool, and approached 2 GHz on the 90nm node at reasonable TDP, but it was bandwidth-starved. By the 90nm era, PCs were transitioning from DDR to DDR2, while the G4's processor bus could only transfer data at SDR rates. The G5 had excellent memory bandwidth, but it ran hot. It was derived from IBM's POWER4 mainframe processor, "
+  },
+  {
+    "query": "PPWR",
+    "id": "51043216",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51043216",
+    "text": "Even if we accept that the process is the only reason, which I truly don\u2019t, that doesn\u2019t explain why older Apple chips on process X-1 or X-2 aren\u2019t getting creamed by the \u201cbetter\u201d companies \u201conly\u201d held back by lack of the newest process. I know there are other chips that are more powerful because they have many more cores. And there are other chips"
+  },
+  {
+    "query": "PPWR",
+    "id": "51042919",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51042919",
+    "text": "> 52% of Americans say they are more concerned than excited about the increased use of AI in daily life \u2013 up from 37% in 2021 > https://www.pewresearch.org/short-reads/2026/08/18/young-adu..."
+  },
+  {
+    "query": "PPWR",
+    "id": "51042117",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51042117",
+    "text": "https://www.pewresearch.org/internet/2026/12/09/americans-vi... That\u2019s one sample poll. Overall the public\u2019s sentiment towards AI is - maybe overwhelmingly is too strong a word, but significantly more negative than positive. That extends to a strong majority of people expecting it to harm humanity, and wanting the government to exert more control o"
+  },
+  {
+    "query": "PPWR",
+    "id": "51039907",
+    "date": "2026-12-24",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51039907",
+    "text": "I'd be a little worried regardless about a PPARdelta agonist in any case and this is about fifteen fold selective for it over gamma. Cardarine is a notable selective delta agonist you may have seen if you do bodybuilding or certain sports and it's pretty well known for producing some pretty nasty carcinogenesis in animal models."
+  },
+  {
+    "query": "PPWR",
+    "id": "51020484",
+    "date": "2026-12-23",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51020484",
+    "text": "How can you be so sure? For all we know, future models could develop great taste. Why not?"
+  },
+  {
+    "query": "PPWR",
+    "id": "51017843",
+    "date": "2026-12-23",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=51017843",
+    "text": "Look at the intersection of countries with high PPP per capita [0] and countries with a low Gini coefficient [1]. Do you see a pattern where countries that ranks well in both areas are places where people trust each other more [2]. In your experience, is there \"much more antisocial behavior (gang activity, etc)\" in the areas of Baltimore where \"peo"
+  },
+  {
+    "query": "PPWR",
+    "id": "50997537",
+    "date": "2026-12-21",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50997537",
+    "text": "In fact most people do like their job: https://www.pewresearch.org/social-trends/2024/12/10/job-sat... Obviously they might like it even more if you paid them more or fired the annoying coworker, but the baseless claim that people don't like their job needs to die."
+  },
+  {
+    "query": "Factur-X",
+    "id": "50782963",
+    "date": "2026-12-06",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=50782963",
+    "text": "RentnerPDF 1.1.0 adds Factur-X and XRechnung from one invoice model"
+  },
+  {
+    "query": "Factur-X",
+    "id": "50642796",
+    "date": "2026-11-25",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50642796",
+    "text": "> and I'm not sure how we get out of the mess. A catastrophic crash, that is the only way to deflate the markets. Infinite growth was not possible from the start, population decline makes achieving even \"normal\" permanent growth impossible, and all the money artificially injected into the markets in 2007ff, Covid and following the recent war-relate"
+  },
+  {
+    "query": "Factur-X",
+    "id": "50477949",
+    "date": "2026-11-13",
+    "points": 5,
+    "url": "https://news.ycombinator.com/item?id=50477949",
+    "text": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke"
+  },
+  {
+    "query": "Factur-X",
+    "id": "50450500",
+    "date": "2026-11-11",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50450500",
+    "text": "There absolutely is nuance here, but you have to consider the pressures operating on newsrooms, which are already a shadow of their former selves after the internet hit. The pressure is intense to save money, there have been decades of cuts, and they\u2019re now operating on trimmed budgets and rarely do real journalism any more. So for most newspapers "
+  },
+  {
+    "query": "Factur-X",
+    "id": "50380042",
+    "date": "2026-11-05",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50380042",
+    "text": "Klik/MMF/Games Factory were a godsend. Daily Click and other websites (Pixel-nation?), super active forums. Lots of personalities. Nice to see the list of people included on here, including FAIND (Fallen Angel Industries). Furry, Factor X, Tango Strike, the list goes on. So many great, fun games to come out of that crew. Joakim \"Konjak\" Sandberg is"
+  },
+  {
+    "query": "Factur-X",
+    "id": "50331703",
+    "date": "2026-11-02",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50331703",
+    "text": "Try a worked example. Alice has nothing, Elon has $1T and we give them each a UBI of, lets say, $50k. Your \"instant inflation\" means now their effective buying power is diluted by some fixed factor X. You claim this somehow leaves both Alice and Elon in \"the same place they started from\" 100000005 X == 100000000 but 5 X = 0, if you've done high sch"
+  },
+  {
+    "query": "Factur-X",
+    "id": "50137555",
+    "date": "2026-10-18",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50137555",
+    "text": ">There is another plausible causal mechanism: weight gain flowing from hunger/metabolic dysregulation. This dysregulation being caused by some \"factor X\" which also causes other problems. GLP-1s are being promoted to and used by the general public, who aren't even obese, because GLP boosters push the magical properties of GLP-1s. Even most obese pe"
+  },
+  {
+    "query": "France e-invoicing",
+    "id": "49222690",
+    "date": "2026-08-08",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=49222690",
+    "text": "Location: France (Geneva border), relocating to SE Asia Remote: Yes, any timezone Willing to relocate: Yes, moving to UTC+7/+8 within ~3 months Technologies: TypeScript, Node.js, NestJS, Next.js, React, PHP, PostgreSQL, Prisma, REST, OAuth 2.0, Stripe Connect, EVM/web3. Microsoft 365, Entra ID, Graph API, PowerShell, Azure. R\u00e9sum\u00e9/CV: https://built"
+  },
+  {
+    "query": "France e-invoicing",
+    "id": "46250291",
+    "date": "2025-12-12",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=46250291",
+    "text": "What was unclear in that article is that the XML is usually embedded in the invoice. For instance, Factur-X is the mandatory format in Germany, and it's a PDF which contains a metadata block with a XML EN16931 content. This XML will usually not be read by the companies that pay the invoice. For instance, in France by the end of 2027, every business"
+  },
+  {
+    "query": "France e-invoicing",
+    "id": "42790588",
+    "date": "2025-01-22",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=42790588",
+    "text": "Germany and France, at least, don\u2019t have the issues mentioned here, as our e-invoicing standard is XML based (apparently now also compatible with PEPPOL XML) and doesn\u2019t require an extra network with service fees or certifications."
+  },
+  {
+    "query": "France e-invoicing",
+    "id": "39566112",
+    "date": "2024-03-01",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=39566112",
+    "text": "On personal data, meaning data I control, I have most of my digital life in org-mode, from videos (clickable links running mplayer against the relevant files) to mails (notmuch:/notmuch-search: links) passing from pdfs and mere text notes. For data I do not really control I simply suffer. My banks offer horrible MANUAL ways to export transactions, "
+  },
+  {
+    "query": "France e-invoicing",
+    "id": "32604720",
+    "date": "2022-08-26",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=32604720",
+    "text": "I don't know if it's related (but the goal is clearly the same : more transparency and state agency over money exchanges, probably genuine side bonus : less paperwork for everyone ) but France is currently rolling out mandatory digital invoicing. Today when producing/receiving a bill (wish is mandatory and heavily regulated) either paper or digital"
+  }
+]

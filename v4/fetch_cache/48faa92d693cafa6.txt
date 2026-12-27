@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 3,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=MailPatch+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 12,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 18,
+      "roundTrip": 15
+    },
+    "fetch": {
+      "query": 11,
+      "total": 12
+    },
+    "total": 12
+  },
+  "query": "MailPatch open source",
+  "serverTimeMS": 31
+}

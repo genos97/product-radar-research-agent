@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Wp+Ecommerce+Store+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 29,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 3,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 28,
+      "total": 28
+    },
+    "total": 29
+  },
+  "query": "Wp Ecommerce Store pricing OR manual",
+  "serverTimeMS": 32
+}

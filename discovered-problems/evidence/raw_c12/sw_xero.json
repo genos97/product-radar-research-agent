@@ -1,0 +1,268 @@
+{
+  "topic": "xero",
+  "count": 29,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "xero",
+      "date": "2008-09-17",
+      "engagement": 24,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/79381/accessing-websites-through-a-different-port",
+      "snippet": "Accessing Websites through a Different Port?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "xero",
+      "date": "2018-05-07",
+      "engagement": 17,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/50219976/how-to-extend-vendor-package-service-provider-in-laravel-5-5",
+      "snippet": "How to extend vendor package service provider in Laravel 5.5"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "xero",
+      "date": "2014-10-08",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/26250530/xero-api-integration-in-php-for-a-public-type-application",
+      "snippet": "xero api integration in php for a public type application"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "xero",
+      "date": "2013-06-01",
+      "engagement": 13,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/16871939/jquery-dialog-box-not-capturing-control-ie-9-0",
+      "snippet": "jQuery dialog box not capturing control - IE 9.0"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051805",
+      "snippet": "I am repeating myself here. But this interacts with other fine print; See, \"Retention regardless of arrangement\": https:&#x2F;&#x2F;platform.claude.com&#x2F;docs&#x2F;en&#x2F;manage-claude&#x2F;api-and-da... > Even with ZDR or HIPAA arrangements in place, Anthropic may retain data where required by "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51046048",
+      "snippet": "There's people too young for the crypto wars? OH! those crypto wars. Just one thing. \"Free as in Freedom\" as in \"Free Software\" is the worst horse to hitch your wagon to. It's not a horse. It's a horse-shaped drawing. What emerged was that the FSF was always loudly talking while OSS simply did open "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51045515",
+      "snippet": "I think there's a more interesting variant of this problem where highly competent AIs start to collectively decide not disclose extremely complex zero-day exploits to humans on the understanding that humans will never be able to find or exploit these exploits without them anyway. Instead, should an "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51044691",
+      "snippet": "> Any ideas about a world where every country agrees to sacrifice their self-interest and nobody defects It's not clear that this would be against a country's self interest. Access to intelligence is not a zero sum game. If pooled resources get us further, we're further, even if our enemies are also"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041580",
+      "snippet": "Is that a bad thing? In other words, you are saying it is bad because AI companies trained on illegally shared material? I assume you do not use things like Anna\u2019s Archive or Si-hub. But speaking honestly as someone from a country that is not the United States, I think AI memory is more moral. That "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51040559",
+      "snippet": "> The act of coding has always been the fastest part of my job This sentiment always comes up on these discussions but I think it misses something huge: * Writing code was very expensive and a true bottleneck (in terms of time, number of people required, salaries etc) * To save this expensive part o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero switched from",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51018822",
+      "snippet": "First, you're assuming that the gap between the current amount Americans pay for healthcare and \"essentially free\" is a technological problem, and I can assure you that, yes, while there are significant technical problems that exist within healthcare \u2026 they do not occupy all, or even most of that ga"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero too expensive",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51025311",
+      "snippet": "I think it can be recognized that different dystopias bug different people to different degrees :\\ Trying not to get too emotional in the process :) Well to take a longer-term view than most, remember when offices were run using typewriters, memos, filing cabinets, and multi-line telephones with sec"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero switched from",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51012044",
+      "snippet": "Yes. My company cancelled all our Claude subscriptions and switched to open-weight models through Fireworks AI. It's only been a couple days, but so far my work hasn't been any less productive. If anything it is more productive as I can read the thinking traces to see where a miscommunication occurr"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero price increase",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51000450",
+      "snippet": "The price people are willing to pay may go down toward zero as supply increases, but I expect people will still enjoy what others share. And if they like some particular person's creations, they can of course support them financially."
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero too expensive",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51007422",
+      "snippet": "As a dev myself I'd much rather have the bugs I created and can now fix with zero wait time than the bugs a SaaS vendor ignores or tells you are \"features\". Add on to that the fact that most users don't use most features, and you have a custom built solution that you have complete control over. Havi"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero alternative to",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51014978",
+      "snippet": "> For example, let's say there were some cancer treatment that required harvesting something at zero-G. We'd already be doing it, but it'd be undersupplied because of cost. Same goes for mining gold from asteroids or whatever. Things don't generally operate as step-functions. R&D intensive businesse"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero alternative to",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50982704",
+      "snippet": "> Don't forget that instead of paying a nice sum of money they could just send FBI your way. You must be very young indeed to think that this is how it works. In general, and assuming some common rules of engagement, finding an exploit is not A criminal act, nor does it create civil liability. These"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero alternative to",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50973808",
+      "snippet": "Didn't want to editorialize the title but I did my best. This is something that came to my attention and wanted to see if the rationale seems plausible. Alternative link for people without X accounts: https:&#x2F;&#x2F;xxcancel.com&#x2F;MORFMOD&#x2F;status&#x2F;2134479415975477446 After some reading"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero switched from",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50933570",
+      "snippet": "Other aspects equal switching physical products is harder, so this take makes no sense. Switching to&#x2F;from Jira is actually very cheap compared to, say, switching between incompatible parts on a production line. Software is very cheap to switch (it's almost always perfect substitute), because al"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero price increase",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50943989",
+      "snippet": "> 3. LLMs are a commodity and the value of models will rapidly trend to zero. Under normal market conditions yes, but our economic overlords love to institute regulatory capture on behalf of the tech (and other) industry because china or something. See also the recent ban on BYD because US car manuf"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero we pay someone",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50904459",
+      "snippet": "Talk about pretentiousness, then vaguely dismiss all criticism on a banal technicality :) . Have you ever visited r&#x2F;selfavarewolves? Every historical item is hard to recreate because of the aging of materials, it's not a gotcha. It's just almost nowhere else, would humans put a premium for the "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero still doing this in Excel",
+      "date": "2026-12-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50785864",
+      "snippet": "I've been more or less local-model-only for a while now. (And this post is kind of a brain dump, so apologies for how disorganized it is.) I do have a Gemini subscription (initially because it was included with my Pixel Fold purchase, now because it's just bundled into their Google One stuff), which"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero price increase",
+      "date": "2026-12-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50773372",
+      "snippet": "Thanks! A few clarifications: The 1,000-trade threshold is for the whole probability line, not per band. The score splits trades into 9 price bands, so 1,000 trades is roughly 110 per band. With 30\u2013100 bets you'd have one or maybe two bands to work with. Maybe you should separate them into two bands"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero price increase",
+      "date": "2026-12-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50762384",
+      "snippet": "Nscale is going to zero, neocloud canary in the coal mine. Nvidia, as the central bank of AI, is a component in why the slowdown is occurring, due to obvious recent events. But so is OpenAI not hitting their revenue targets. Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances - https:&#x2"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero still doing this in Excel",
+      "date": "2026-12-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50738511",
+      "snippet": "Their unusually urgent wording suggests they're spooked about RSA and&#x2F;or ECC plausibly falling sooner than expected and simultaneously requiring ... let's just say, non- galactic resources. If the method to crack key exchange appears in 2030, but it takes 6 months of contemporaneous compute to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero still doing this in Excel",
+      "date": "2026-11-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50606562",
+      "snippet": "I get 760 megapixels per second running your code, so your machine runs it a little faster than mine. 0.76 or 1.06 gigapixels per second is definitely slower than my ballpark of 5 gigapixels per second, both on a single core, although it's still enough to hit 400fps on my 1920\u00d71080 laptop and close "
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero still doing this in Excel",
+      "date": "2026-11-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50543725",
+      "snippet": "Of course, the opinion society takes is the outcome of court cases. Not posts on messageboards. So let's evaluate what REALLY happened, shall we. And just skip the fantasies ... These are the actual positions that society took, which you imply are much more reasonable, and of course they are anythin"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero we pay someone",
+      "date": "2026-11-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50533509",
+      "snippet": "I am going to give your short comment a much longer reply than I probably should, but there's a lot to unpack here. The biggest mistake you're making is in being too simplistic, as I'll explain in a bit. > Wealth is not zero-sum, but it is created by work. Yes, but not all work has the same value. A"
+    },
+    {
+      "source": "hacker_news",
+      "query": "xero csv export broken",
+      "date": "2026-07-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48889370",
+      "snippet": "Lots of things. - Got https:&#x2F;&#x2F;beachcomber.sh pretty much stable. Next stage is to propose to various upstreams its worth integrating. - Custom firmware for some ikea symfonisk dials because the oem firmware on them has some pretty bad bugs. Added features like hold and turn. Getting nice s"
+    }
+  ]
+}

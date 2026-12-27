@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=indiamart+OR+justdial+leads+india&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 36,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 35,
+      "total": 35
+    },
+    "total": 36
+  },
+  "query": "indiamart OR justdial leads india",
+  "serverTimeMS": 37
+}

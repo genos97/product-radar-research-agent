@@ -1,0 +1,166 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "browser",
+            "dev",
+            "open",
+            "source"
+          ],
+          "value": "Mobaide is a free, <em>open</em> <em>source</em> app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop <em>browser</em>. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to <em>open</em> SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own git worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone/<em>browser</em> (built-in git management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can <em>open</em> your localhost <em>dev</em> server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added git management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is <em>open</em> <em>source</em>, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents' reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on GitHub (Apache-2.0). The apps and demos are here: <a href=\"https://mobaide.com\" rel=\"nofollow\">https://mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Mobaide – Use coding agents on all your computers without SSH"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/syrax90/mobaide"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_syrax90",
+        "story_51048820",
+        "show_hn"
+      ],
+      "children": [
+        51049725
+      ],
+      "created_at": "2026-12-25T12:30:32Z",
+      "created_at_i": 1798201832,
+      "num_comments": 0,
+      "objectID": "51048820",
+      "points": 4,
+      "story_id": 51048820,
+      "story_text": "Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to open SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own git worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone&#x2F;browser (built-in git management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can open your localhost dev server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added git management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is open source, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents&#x27; reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on GitHub (Apache-2.0). The apps and demos are here: <a href=\"https:&#x2F;&#x2F;mobaide.com\" rel=\"nofollow\">https:&#x2F;&#x2F;mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions.",
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "updated_at": "2026-12-25T16:02:46Z",
+      "url": "https://github.com/syrax90/mobaide"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "browser",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN and fellow engineers!<p>There isn’t a truly lightweight way to do real glass refraction in the <em>browser</em>, so I built this zero webgl optical engine and <em>open</em> <em>source</em>d it.<p>- real light refraction over live, selectable HTML (plain SVG &amp; CSS)\n- ~25KB gzip, zero dependencies\n- Cross <em>browser</em> support (Chrome, Safari, Firefox)\n- Display p3 immune<p>Would love to know what you think!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Zero WebGL optical engine for the web"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "dev"
+          ],
+          "value": "https://glascii.<em>dev</em>/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_alyyu",
+        "story_51029514",
+        "show_hn"
+      ],
+      "created_at": "2026-12-23T22:00:02Z",
+      "created_at_i": 1798063202,
+      "num_comments": 0,
+      "objectID": "51029514",
+      "points": 1,
+      "story_id": 51029514,
+      "story_text": "Hey HN and fellow engineers!<p>There isn’t a truly lightweight way to do real glass refraction in the browser, so I built this zero webgl optical engine and open sourced it.<p>- real light refraction over live, selectable HTML (plain SVG &amp; CSS)\n- ~25KB gzip, zero dependencies\n- Cross browser support (Chrome, Safari, Firefox)\n- Display p3 immune<p>Would love to know what you think!",
+      "title": "Show HN: Zero WebGL optical engine for the web",
+      "updated_at": "2026-12-23T22:03:12Z",
+      "url": "https://glascii.dev/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "browser"
+          ],
+          "value": "I've been building Cryzo for about a month using Rust and Tauri, based on OpenCode.<p>I wanted an all in one experience that had Lovable's ease of use for building while having the power of Cursor.<p>Cryzo lets you build apps with db,auth, and hosting no integrations needed you can test them with its built in <em>browser</em> and deploy directly to Cloudflare.\nWhat works today: Workers, Static Assets, D1, R2, Cron Triggers, native computer use, BYOK and remote control from your phone.<p>Projects remain yours and can also be deployed to your own Cloudflare account.\nI'd love feedback any feedback moving forward<p>GitHub: jlois552-ui/cryzo-desktop"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: <em>Open</em>-<em>source</em> Cursor alternative with one click Cloudflare deployments"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "dev"
+          ],
+          "value": "https://cryzo.<em>dev</em>/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Lloyd56ebone",
+        "story_51012165",
+        "show_hn"
+      ],
+      "children": [
+        51048935,
+        51022090
+      ],
+      "created_at": "2026-12-22T19:47:18Z",
+      "created_at_i": 1797968838,
+      "num_comments": 0,
+      "objectID": "51012165",
+      "points": 4,
+      "story_id": 51012165,
+      "story_text": "I&#x27;ve been building Cryzo for about a month using Rust and Tauri, based on OpenCode.<p>I wanted an all in one experience that had Lovable&#x27;s ease of use for building while having the power of Cursor.<p>Cryzo lets you build apps with db,auth, and hosting no integrations needed you can test them with its built in browser and deploy directly to Cloudflare.\nWhat works today: Workers, Static Assets, D1, R2, Cron Triggers, native computer use, BYOK and remote control from your phone.<p>Projects remain yours and can also be deployed to your own Cloudflare account.\nI&#x27;d love feedback any feedback moving forward<p>GitHub: jlois552-ui&#x2F;cryzo-desktop",
+      "title": "Show HN: Open-source Cursor alternative with one click Cloudflare deployments",
+      "updated_at": "2026-12-25T12:45:45Z",
+      "url": "https://cryzo.dev/"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 382,
+  "nbPages": 128,
+  "page": 0,
+  "params": "query=Browser+Dev+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 41,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 63,
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 30,
+      "total": 41
+    },
+    "total": 41
+  },
+  "query": "Browser Dev open source",
+  "serverTimeMS": 105
+}

@@ -1,0 +1,4 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C10-CAND-09,Shopify High-Volume Shipping Rules Predatory Re-Pricing & Feed Conflicts,INVESTIGATE FURTHER (Pre-Code Validation Required),74.6,High,8.0,5.0,7.5,7.5,8.5,9.0,7.0,7.0,9.0,7.5,$60.2k-$120.4k,Shopify App Store (0% <$1M + 2.9% proc.)
+C10-CAND-04,Shopify Custom Bundle Builder Paywalled Essentials & Workflow Lockout,REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,$59.9k-$119.3k,Shopify App Store (0% <$1M + 2.9% proc.)
+C10-CAND-08,Shopify Dimensional Box-Packing Rate Inaccuracy & Idle Plan Billing,REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$23.9k-$47.7k,Shopify App Store (0% <$1M + 2.9% proc.)

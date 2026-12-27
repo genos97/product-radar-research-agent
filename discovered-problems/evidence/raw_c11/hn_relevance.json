@@ -1,0 +1,940 @@
+[
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=49339102",
+    "date": "2026-08-17",
+    "points": 0,
+    "quote": "Here you go > Sentry processes 594 trillion events a year across 200,000 organizations.[1] That translates to an average of 18.8M events/sec , peak is likely 3-5x of that rather than evenly distributed 365dx24h. Even in 2019/2020 they were doing 500B events a year[2]. There are few single applicatio"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=43047674",
+    "date": "2025-02-14",
+    "points": 0,
+    "quote": "This type of arguments come up often here on HN, and I would guess many developers including myself will agree that things are bloated and bloated is not good. But the solution to this problem has to be in small actionable steps, not built on assuming (or shaming) everyone to put nice principles abo"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=41949634",
+    "date": "2024-10-25",
+    "points": 0,
+    "quote": "My girlfriend owns one so to share our experience, the cybertruck is an unreliable POS. She's had it three, four months now & we have had it in the shop for suspension repair, an ECU computer which fried itself at a charging station (2k), a coolant leak part replacement from the cyberbeast rear engi"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=39355647",
+    "date": "2024-02-13",
+    "points": 0,
+    "quote": "At least for us, we made the switch in preparation for the release of the M1 Mac machines. It took about a year for things to simplify - originally we had to use qemu for dependencies and had to hack and compile a few other bits along the way. We have more gnarly deps than your average web app thoug"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=44799106",
+    "date": "2025-08-05",
+    "points": 0,
+    "quote": "I don't believe it's a fork, but https://gitlab.com/glitchtip/glitchtip-backend is MIT and aims to be the actual Open Source replacement for Sentry Given that it's almost been 2 years since the FSL change[1], I would imagine it's possible to set up a rolling mirror into https://gitlab.com/glitchtip/"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=43726082",
+    "date": "2025-04-18",
+    "points": 0,
+    "quote": "FOSS Sentry fork GlitchTip keeps things more simple and self-hosting friendly. https://glitchtip.com/"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=42183730",
+    "date": "2024-11-19",
+    "points": 0,
+    "quote": "Interesting read, I was comparing some of these tools earlier for small web shop use while I didn't proceed to setup any of them just yet. Demoed Elastic, SigNoz and Grafana Loki, of which Alloy+Loki seemed to make most sense for my needs and didn't cause too much headache setting up on a tiny VM, s"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=42663017",
+    "date": "2025-01-11",
+    "points": 0,
+    "quote": "Likely only a handful of people care, but Sentry hasn't been open source in quite a while https://github.com/getsentry/sentry/blob/24.12.1/LICENSE.md (I'd have to do tag-spelunking to find the last Apache 2 version) Glitchtip is the Sentry compatible open source (MIT) one https://gitlab.com/glitchti"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=43728899",
+    "date": "2025-04-18",
+    "points": 0,
+    "quote": "GlitchTip had replaced our Sentry (9.x, pre-Clickhouse madness). It was just a matter of updating DSN in a few Configmaps/Secrets, good to go from day one. The UI is a bit buggy and \"resolve\" doesn't always work, but it does 99% of what Sentry did with 10% of the effort to maintain a modern Sentry s"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=39406034",
+    "date": "2024-02-17",
+    "points": 0,
+    "quote": "Popularity is absolutely part of the triumphs I had in mind. It is often a very good thing in open source. It meant Internet Explorer 6 being less popular, as well as Windows on servers. As far as the pathway to being compensated and rewarded - I want the community to be compensated and rewarded, no"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=43726116",
+    "date": "2025-04-18",
+    "points": 0,
+    "quote": "+1 for Glitchtip. We also found the same problem as OP with self hosting sentry. Each release would unleash more containers and consume more memory until we couldn't run anything on the 32gb server except Sentry. We looked at both GlitchTip and BugSink and only settled on GlitchTip as it was maintai"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=40684948",
+    "date": "2024-06-14",
+    "points": 0,
+    "quote": "I've been using GlitchTip https://glitchtip.com with the Sentry SDKs and I couldn't be happier. Completely self-hosted, literally just the container and a db, requires zero attention."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=39059146",
+    "date": "2024-01-19",
+    "points": 0,
+    "quote": "linky: https://gitlab.com/passit/passit-frontend https://gitlab.com/passit/passit-backend (AGPLv3) and last commits 5 months ago and 2 months ago respectively Interestingly enough, it seems to be from the same developer as Glitchtip, the actual open source Sentry replacement based on https://gitlab."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=39503356",
+    "date": "2024-02-25",
+    "points": 0,
+    "quote": "I hope this tone comes across correctly as just a suggestion: I get a lot of mileage out of the \"Send Feedback\" option in DDG, which they claim actual humans do read. It can help move bug reports out of these HN threads into a more context-aware flow, and also makes me feel like any bad outcome has "
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=48122697",
+    "date": "2026-05-13",
+    "points": 0,
+    "quote": "> Bugsink Huh! Interesting to see another one of these. I helped get GlitchTip off the ground awhile back. Might be worth evaluating as another self-hosted, drop-in Sentry replacement."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=46286523",
+    "date": "2025-12-16",
+    "points": 0,
+    "quote": "If you need less scale/features go for glitchtip. If you’re not going for k8s, the self-hosted docker-compose version of sentry works fine including proper releases and support by the sentry team etc. Just experimental newly introduced features can be a bit wonky. They are doing much more than just "
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=44289913",
+    "date": "2025-06-16",
+    "points": 0,
+    "quote": "I'd say \"track errors first\" [0] and focus on APM later (if at all). If you're worried about Sentry's lock-in, know that there are API-compatible drop-in replacements[1][2] though they are less feature-complete on the APM/observability side. [0] https://www.bugsink.com/blog/track-errors-first/ [1] h"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=44191294",
+    "date": "2025-06-05",
+    "points": 0,
+    "quote": "I love Sentry but it has become a bit over-the-top complicated as of late (for my taste). Glad to see one more on the market. I only knew about GlitchTip prior to today."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=43963258",
+    "date": "2025-05-12",
+    "points": 0,
+    "quote": "Sponsored content via a justfucking website. Bold move Anyway, I am firmly in the \"self-hosting modern Sentry is crazypants\" camp, but https://telebugs.com/alternatives/glitchtip reads like a hit piece, and not a serious \"but, why?\" I'll keep my Rails commentary to myself"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=49752024",
+    "date": "2026-09-18",
+    "points": 0,
+    "quote": "Yeah, recent events have clarified how much Israel and Saudi (and Bahrain, Jordan etc) are real defense priorities for the US. Expended a lot of Patriot interceptors and lost several aircraft on the ground including an incredibly expensive E-3 Sentry."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=50735960",
+    "date": "2026-12-02",
+    "points": 0,
+    "quote": "Location: Potsdam area, Germany (Berlin is in reach) Remote: Yes. Berlin hybrid also fine Willing to relocate: No Technologies: Go, TypeScript, Rust, C, Swift, Objective-C, Python; Claude Code (hooks, subagents, worktrees), MCP, sandboxing (gVisor, VMs, Landlock, seccomp); crash reporting, profilers"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=50434077",
+    "date": "2026-11-09",
+    "points": 0,
+    "quote": "Hey all, a little while ago I set up Openpanel in some of my projects but very quickly hit the limits and was starting to have to pay $50 to keep the events flowing in. I thought this was crazy, as I really wasnt sending that many events. I was thinking, surely it can't be that expensive to store ev"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=49813875",
+    "date": "2026-09-23",
+    "points": 0,
+    "quote": "This sounds like a great improvement actually, but Porsche should maybe first work on their own Porsche chargers at the Porsche dealerships to be working, make sure that their card / mobile app work with all chargers from all charger companies (I don't care if some contracts they have are more expen"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=49763222",
+    "date": "2026-09-19",
+    "points": 0,
+    "quote": "I've built an i18n system that I started coding last year. Engineering it was cool : it's an i18n systems with no keys (because I hate looking at my codebase with keys everywhere) and designed in a way that, by design, there can not be any hole in translation. Of course I use it for all my projects,"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=49252348",
+    "date": "2026-08-11",
+    "points": 0,
+    "quote": "A few years ago I was part of a national-level rescue chain, the chain that starts with a phonecall and snakes it way up through different first responders. The group I worked with were at pretty much the far end of the chain. I am all for people doing great things, but for every great-thing-doing l"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=48313451",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "If you want you can self-host open replay. Open replay is really really advanced and is prob the most advanced session replay too for all platforms there is. If you want something hosted, look into either one of these: > Sentry: David Cramer promised on X today to not pull off something like this wi"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=48130592",
+    "date": "2026-05-14",
+    "points": 0,
+    "quote": "Hi, creator of Traceway here. Sorry for the late response, I didn't know this got posted and then my account was rate limiting on comments. A lot of tools in this space, most pretty good. The goals when I started Traceway were: - simple to host and reason about - cheap to host - comes pre configured"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=47911135",
+    "date": "2026-04-26",
+    "points": 0,
+    "quote": "OP here. Check out the new https://knock-knock.net . v1 got 40,000+ visits from HN alone, hoping you'll find v2 worth checking out too. Watch bots trying to break into my honeypots, gain access to my files, place expensive VOIP calls, attack my HTTP server, and relay SPAM email. The new knock-knock."
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=47820231",
+    "date": "2026-04-18",
+    "points": 0,
+    "quote": "Are you asking about other 3rd party solutions, or thinking of DIY? AFAIK, Datadog is still the best/most expensive. Any provider offering AI analysis is just going to add to your cost. > I love putting time into this stuff > like the reason for using Heroku - I have a lot of other stuff I need to f"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=47621873",
+    "date": "2026-04-03",
+    "points": 0,
+    "quote": "This is indeed to save on more expensive missiles. A very cheap missile, the APKWS, is augmented with a cheap laser guidance kit to make the APKWS II, a cheap short range air-to-air missile. APKWS II isn't useful for counter-manoeuvring targets like fighter jets, but it is perfect for one way drones"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=47056593",
+    "date": "2026-02-18",
+    "points": 0,
+    "quote": "interesting. yeah the only reason it’s on cron is because the sentry-github integration didnt work for this (can’t remember why), and i didnt want to maintain another webhook. the timing is not a huge issue though because the type of bugs being caught at this stage are rarely so critical they need t"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=46897575",
+    "date": "2026-02-05",
+    "points": 0,
+    "quote": "Because sentry.io is a commercial application monitoring tool which has zero incentive to any kind of application monitoring on non-paying customers. That's just costs without benefits. You now have to argue that a random third party is using and therefore paying sentry.io to do monitoring of random"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=44251033",
+    "date": "2025-06-11",
+    "points": 0,
+    "quote": "I want to start with - this is incredibly lean, and is super impressive to see such an extensive breakdown. I think that even the most savvy and frugal people would struggle to make large savings here. A few thoughts/ideas still - have you asked Sentry [0] or Grafana (no link) for support? They migh"
+  },
+  {
+    "topic": "Sentry",
+    "url": "https://news.ycombinator.com/item?id=44193385",
+    "date": "2025-06-05",
+    "points": 0,
+    "quote": "I left this comment originally on lobsters: While I understand the fear, I don’t really share it. And if I where to go to the root of it, I think I really most take issue with this: > My experiences of genAI are all extremely bad, but that is barely even anecdata. Their experiences are neutral-to-po"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=46788721",
+    "date": "2026-01-27",
+    "points": 0,
+    "quote": "Hey HN! I'm excited to share CodePhreak v4.0 – an open-source autonomous pentesting platform that uses multi-agent AI to find security vulnerabilities in your infrastructure. *The Problem:* Two years ago, I was paying $8K-15K per pentest for my SaaS company. At quarterly testing (required for SOC2),"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=45311309",
+    "date": "2025-09-20",
+    "points": 0,
+    "quote": "Exactly. If you can avoid having to do _any_ patches except those that have a security purpose you've already reduced your risk to supply chain attacks considerably. This isn't trivial to organise though since semver by it's self doesn't denote when a patch is security related or not. Of course, you"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=48004713",
+    "date": "2026-05-04",
+    "points": 0,
+    "quote": "Location: Brasília, Brazil Remote: Yes (global remote) Willing to relocate: Yes (for senior/staff/principal roles) Technologies: Kubernetes (CKS, CKA, CKAD, KCNA, KCSA), Platform Engineering, Internal Developer Platforms (Backstage), GitOps (ArgoCD, Flux), CI/CD (Tekton, GitHub Actions), Terraform, "
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=44966778",
+    "date": "2025-08-20",
+    "points": 0,
+    "quote": "You're absolutely right about CVE inflation. I deal with the same Snyk/Trivy noise daily where a prototype pollution in some deep dependency gets marked CRITICAL. Our distribution (71% High, 18% Critical) is definitely skewed compared to normal CVEs. Part of this is selection bias: nobody reports wh"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=44964720",
+    "date": "2025-08-20",
+    "points": 0,
+    "quote": "What is the overall severity distribution, including human code? Based on the churn I have fixing security vulnerabilities reported by Snyk and Trivy, I have a feeling that issues have a tendency to be labeled mostly as HIGH or CRITICAL when they are assigned a CVE, for better or worse."
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=39704853",
+    "date": "2024-03-14",
+    "points": 0,
+    "quote": "I work at Chainguard. In a nutshell we produce minimal container images with a low CVE count. In many cases they should be drop in replacements for the containers you are currently using. This is particularly useful if your team uses a scanner like trivy/snyk/grype/Docker Scout and spends time inves"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=49067594",
+    "date": "2026-07-27",
+    "points": 0,
+    "quote": "I’ve been comparing several software composition analysis tools, including Vulert, to understand how differently they identify and prioritize vulnerable dependencies. Most SCA products appear similar at first glance, but the results can vary significantly depending on features such as: Detection of "
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=39104212",
+    "date": "2024-01-23",
+    "points": 0,
+    "quote": "\"Various tools are in use already which can report a software bill of materials (SBOM) - Trivy, Syft, Snyk, even GitHub - but whilst these can list dependencies installed by various package managers, none currently report the runtime/s when directed towards a code repository or container.\" I'd be al"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=38885789",
+    "date": "2024-01-05",
+    "points": 0,
+    "quote": "Nice and simple interface! Congrats! There are a number of web/SaaS based vulnerability scanners out there actually :) Snyk's SaaS does it, for example. Free to sign up, free to use. My company's SaaS also provides container scanning with Grype and Trivy. There was another free web-based tool I foun"
+  },
+  {
+    "topic": "Snyk",
+    "url": "https://news.ycombinator.com/item?id=45998406",
+    "date": "2025-11-20",
+    "points": 0,
+    "quote": "This is hard for lots of companies. Some ignore the problem entirely until there's a fire drill (which can be a huge risk if you end up on an old major version that won't get patched). Some keep everything up to date, and then taking a new security patch is trivial. It's always risk/reward tradeoff "
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=48024609",
+    "date": "2026-05-05",
+    "points": 0,
+    "quote": "The current support for backends include AWS SSM Parameter Store / AWS Secrets Manager / GCP Secrets Manager / Azure Key Vault / Hashicorp Vault / OpenBao / Cyberark Conjur / 1Password / Doppler / Infisical / Keeper / Cloudflare Workers KV / macOS Keychain / Local File"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=47336995",
+    "date": "2026-03-11",
+    "points": 0,
+    "quote": "Working on https://dataraven.io/ – a low-cost, cloud-agnostic data movement platform focused on object storage. In the past month I've added API keys, audit logs, and rclone.conf import for rapid onboarding. RClone is doing the heavy lifting of reliable & fast cloud to cloud transfer. I'm wrapping i"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=47149772",
+    "date": "2026-02-25",
+    "points": 0,
+    "quote": "Fair question. A few differentiators: On open source: tools like Vault, Doppler, or Infisical are excellent but require setup, maintenance, and infra (or their hosted tier). KeyEnv's value prop is zero infra — install the CLI, run `keyenv run -- your-command`, done. For small teams that don't want t"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=47138951",
+    "date": "2026-02-24",
+    "points": 0,
+    "quote": "This is a great breakdown. Particularly the point about Docker ARG/ENV baking secrets into images — that catches so many teams. On the \"read from secret managers directly\" option — that's the ideal but the friction is what kills adoption. Most small teams look at Vault's setup guide and go back to ."
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=46941251",
+    "date": "2026-02-09",
+    "points": 0,
+    "quote": "Working on https://dataraven.io/ – a low-cost, cloud-native data movement platform focused on object storage. RClone is doing the heavy lifting (amazing project). I'm wrapping it with the operational features clients have asked me for over the years: - Team workspaces with role-based access control "
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=46897272",
+    "date": "2026-02-05",
+    "points": 0,
+    "quote": "Working on https://dataraven.io/ - a low-cost cloud native data movement platform, focusing on object storage initially RClone is doing the heavy lifting (amazing project). I'm adding some bells and whistles clients have asked me for over the years - Team workspaces with role-based access control - "
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=47152141",
+    "date": "2026-02-25",
+    "points": 0,
+    "quote": "If the main use case is shared team secrets (API keys, tokens, .env equivalents), there are team-secrets-specific tools worth considering as alternatives: - KeyEnv (keyenv.dev) — CLI-first secrets manager, syncs across team via CLI. Works like .env but centralized and access-controlled. No per-seat "
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=49189847",
+    "date": "2026-08-05",
+    "points": 0,
+    "quote": "Absolutely. Doppler custodies the credentials entirely themselves, and Infisical ditched zero-trust earlier on citing complexity and UX concerns - IMO they just didn't try hard enough ;) I also decided to embrace .env because that's how humans (and apparently agents -- for now) like to work when bui"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=50410013",
+    "date": "2026-11-08",
+    "points": 0,
+    "quote": "This could easily be prevented with credential management tools built specifically for ai agents. Tools like AgentSecrets, infiscal, Doppler. People just don't want to invest in securing their credentials, maybe because the majority don't realize that credentials are the crux of inter software commu"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=40615787",
+    "date": "2024-06-08",
+    "points": 0,
+    "quote": "They only list agents and the agents don't list prices and few feature the doppler weather radar on ther website .. That said, I'd guess $10,000 US < price < $50,000 US for that product given the pricing of $8K US for smaller commercial fishing radars from the same company. More on the two compact w"
+  },
+  {
+    "topic": "Doppler",
+    "url": "https://news.ycombinator.com/item?id=49638110",
+    "date": "2026-09-10",
+    "points": 0,
+    "quote": "From further back, https://gamelab.mit.edu/games/a-slower-speed-of-light/ and https://theandelope.itch.io/a-slower-speed-of-light ( https://news.ycombinator.com/item?id=4731749 284 points by po on Nov 2, 2012 with 106 comments and in 2024 https://news.ycombinator.com/item?id=40332586 with 60 comment"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=47265980",
+    "date": "2026-03-05",
+    "points": 0,
+    "quote": "Hmm, interesting. I wonder what their security email looks like. The email is on their Vanta-powered trust center. https://trust.cline.bot/ He seems to have tried quite a few times to let them know."
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=41968040",
+    "date": "2024-10-28",
+    "points": 0,
+    "quote": "I am working on the Vanta for sustainability and climate disclosures. Climate and sustainability disclosures are starting to come online in many sectors and parts of the world. We offer compliance-as-a-service so that startups and covered entities can fulfill their compliance requirements in a mostl"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=47462896",
+    "date": "2026-03-21",
+    "points": 0,
+    "quote": "I had a pretty poor experience as a startup on Vanta. Maybe this is my own ignorance, but I told them when our contract was to renew that we do NOT want to renew. We were an early-stage startup soon to shut down and didn't need it. We never touched Vanta for 10 months before this, we never got SOC-2"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=43426310",
+    "date": "2025-03-20",
+    "points": 0,
+    "quote": "I’ve been working on Vanta, a scalable AI hardware solution powered by 2–8 NVIDIA RTX 4090s, delivering up to 1.32 petaflops FP32 in a compact form factor. It’s built for startups, developers and researchers to prototype, fine-tune and run models up to 70B parameters locally. So you can own your com"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=43014713",
+    "date": "2025-02-11",
+    "points": 0,
+    "quote": "I did plenty of user interviews to understand user pains with Vanta & like for Probo. Obviously, one of the question was \"How much are you paying?\" and most of the time, the answer was not the same (at all). With Vanta, the price depends on several factor: - Employee count - Number of framework - Ye"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=44362665",
+    "date": "2025-06-24",
+    "points": 0,
+    "quote": "Former Head of Security GRC at Meta FinTech, and ex-CISO at Motorola. Now, Technical Founder at a compliance remediation engineering startup. Some minor nits. One can't be SOC 2 \"certified\". You can only receive an attestation that the controls are designed (for the Type 1) and operating effectively"
+  },
+  {
+    "topic": "Drata / Vanta",
+    "url": "https://news.ycombinator.com/item?id=41616492",
+    "date": "2024-09-22",
+    "points": 0,
+    "quote": "Eventually it becomes a requirement for closing deals with companies who have compliance requirements with their own customers. But it’s expensive and time consuming, so only worth it if it’s actually blocking large contracts. You can use something like Vanta when you’re ready."
+  },
+  {
+    "topic": "Atlassian Guard / SSO",
+    "url": "https://news.ycombinator.com/item?id=47273373",
+    "date": "2026-03-06",
+    "points": 0,
+    "quote": "The SCIM provisioning piece is usually where it falls apart first. Even when both sides have Atlassian Access, the external org's IdP doesn't cleanly federate, so you end up with manually provisioned guest accounts that nobody deactivates when the contractor rolls off. Infosec says no to that, and t"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=42902745",
+    "date": "2025-02-01",
+    "points": 0,
+    "quote": "I have found feature flagged rollouts to be one of the biggest advances in fairly recent software development. Probably too much to say about it in a comment, but they massively de-risk launches in a number of important ways, both in being able to quickly turn a feature off if it has unintended cons"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=39328110",
+    "date": "2024-02-10",
+    "points": 0,
+    "quote": "If you’re interested in a good flag system that’s not LaunchDarkly or Split (which have gotten really expensive) Statsig has a really good offering. Their original thing was analytical feature flags for testing the impact of rollouts, but they basically offer the full suite that the others do."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=41100742",
+    "date": "2024-07-29",
+    "points": 0,
+    "quote": "I just finished evaluating a bunch of feature flag platforms for my employer this past week. Self-hosting and having a .Net SDK was important to us. Below are the results. Best options: ----------------- Flagsmith: has UI and can be self-hosted for free (BSD-3 license). GO Feature Flag: Completely f"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50391642",
+    "date": "2026-11-06",
+    "points": 0,
+    "quote": "A million monthly active users, even free ones, would cost you ~$10K/month on LaunchDarkly. A million sounds like a lot, but \"active\" can mean one visit, even anonymous users. ~$120K/year for feature flags is a ridiculous line item. These SaaS companies are only valued this much because they charge "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=49227875",
+    "date": "2026-08-09",
+    "points": 0,
+    "quote": "I agree with the entire premise but I do think the cost argument is a bit overblown. Adding \"unnecessary\" feature flags isn't really that big of a deal imo, feature flags are cheap to add and maintain. Also sometimes flipping feature flags can be faster than doing a rollback, especially if multiple "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=48291868",
+    "date": "2026-05-27",
+    "points": 0,
+    "quote": "Anybody and everybody could use a mature LaunchDarkly alternative."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=42901594",
+    "date": "2025-02-01",
+    "points": 0,
+    "quote": "> if you're not just listing the nines on your system as a whole At scale the nines of your feature flagging system become the nines of your company. We have a massive distributed systems architecture handling billions in daily payment volume, and flags are critical infra. Teams use flags for differ"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=42260786",
+    "date": "2024-11-27",
+    "points": 0,
+    "quote": "I wonder if this means they migrated away from Honeycomb, which often lists Stripe as a prominent customer (e.g. \"HelloFresh, Stripe, Slack, Fender, Vanguard, LaunchDarkly, and many more rely on Honeycomb\" in most blog entries)."
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=49543137",
+    "date": "2026-09-02",
+    "points": 0,
+    "quote": "I explained: they’re all doing different things, they have different behaviours, they have different performance and uptime characteristics. The reason that the values change are completely different, so how that information is set and read will be completely different. Who sets it, who reads it. An"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50393708",
+    "date": "2026-11-06",
+    "points": 0,
+    "quote": "Ex-LaunchDarkly engineer here. Feature management goes well beyond an env var. Sure an env var change is fine on it's own, but a change of the feature flag (essentially a release) requires a deployment. Feature management separates these two. You can deploy without releasing. Because the code is the"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=43557679",
+    "date": "2025-04-02",
+    "points": 0,
+    "quote": "Prequel | Staff Frontend / Full Stack Engineer / SWE Intern | ONSITE in New York City | Full Time | https://prequel.co - Prequel is the customer data access platform. We enable SaaS companies like LaunchDarkly, Gong, and LogRocket to make data accessible to their customers. - Transferring trillions "
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=44438999",
+    "date": "2025-07-01",
+    "points": 0,
+    "quote": "Nooks ( https://nooks.ai ) | Software Engineers (full-stack & backend/applied ML) | Full-time | Onsite in SF (hybrid) Hi, I'm on the recruiting team at Nooks — we’re a Series B co using AI to reimagine the future of work for sales teams. - What: Our AI Sales Assistant Platform (ASAP) automates the b"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=40931514",
+    "date": "2024-07-10",
+    "points": 0,
+    "quote": "OTel made sense because there were multiple observability vendors eager to lock you in with proprietary formats and SDKs. The motivation behind OTel is to instrument once and ship anywhere, whether your vendor is Datadog, Splunk, Sentry, or whatever. This seems to be the same thing for feature flags"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50530952",
+    "date": "2026-11-17",
+    "points": 0,
+    "quote": "Optimizely is widely used within many large Saas companies. Including those with literal legal security requirements (soc 2, iso 27001, etc). So are equivalent companies that recommend similar strategies. Sprig, segment, amplitude, launchdarkly, heap, full story, etc... It's a very long list. They a"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50399405",
+    "date": "2026-11-06",
+    "points": 0,
+    "quote": "Lots of tools work like that: You can get to 80% of the value with 20% of the work. I kid, it's even better than that! Sometimes, 80% of the value comes from 2% of the effort to build what they built. But over time, you realize that half of the remaining 20% matters to you, and it turns out that the"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50393185",
+    "date": "2026-11-06",
+    "points": 0,
+    "quote": "We had a weird constellation of these things at a previous job of mine. In addition to our env variables, we had a config table for more business-side stuff (ie percent of margin to include in bids and quotes for work on the platform) that our business team would upload new values to on our admin GU"
+  },
+  {
+    "topic": "LaunchDarkly",
+    "url": "https://news.ycombinator.com/item?id=50010775",
+    "date": "2026-10-08",
+    "points": 0,
+    "quote": "Yes depending on which connector you chose to connect. There could be a new PR on GitHub, a rollback in CircleCI or a feature flag switch on LaunchDarkly. All waits for a human to chime in by default. These are all becoming tablestakes, imo for any AI SRE. The real moat is to build the data layer in"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=42795444",
+    "date": "2025-01-22",
+    "points": 0,
+    "quote": "OpenTofu with v1.9 [0] has for_each for providers, something that HashiCorp blocked me on their GitHub, because I kept insisting for them to implement it and they kept giving excuses! One of my points there they didn't like is that instead of improving Terraform and Terraform Cloud so that it can AT"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=40150767",
+    "date": "2024-04-24",
+    "points": 0,
+    "quote": "Also you should know that while the terraform language is okay (albeit a little too dogmatic in a functional programming sense for my tastes), the terraform cloud product (runners for terraform executions) is pretty terrible, slow, and overpriced, snatching defeat from the jaws of victory based on t"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=50828750",
+    "date": "2026-12-09",
+    "points": 0,
+    "quote": "I say this as a fan of terraform itself — Hashicorp Cloud Platform / HCP had already seemed creaky, and due to this incident and the way it has been handled, we are now urgently leaving as customers. For Vault, we will switch to AWS Secrets Manager (long overdue, just hadn't been a priority.) For Te"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=51052758",
+    "date": "2026-12-25",
+    "points": 0,
+    "quote": "A note on backups. - Backups should be run offsite (separate storage/server than source) - Run backups with multiple frequencies (daily vs hourly vs both) - Keep backup of backups (be paranoid) - Verify that they ran successfully for every period. Add monitoring/notification for failures - Verify th"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=50891719",
+    "date": "2026-12-14",
+    "points": 0,
+    "quote": "If it's running on Github actions or any other cloud CI, it's basically the same thing as Terraform Cloud. Terraform Cloud is basically just a cloud based CI tailored to Terraform."
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=50829217",
+    "date": "2026-12-09",
+    "points": 0,
+    "quote": "Why do you need to switch from one SaaS to another? Terraform Cloud (I refuse to call it HCP Terraform) came out to be cheaper than Spacelift. Both are super expensive, but in 2026 you don't need either, because there are plenty of options: - Terrapod ( https://github.com/mattrobinsonsre/terrapod ) "
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=46747543",
+    "date": "2026-01-24",
+    "points": 0,
+    "quote": "There is the code, the recorded state of the infra when you applied the code and the actual state at some point in the future (which may have drifted) . You store the code in git, the recorded state (which contains unique IDs, ARNs etc) in a bucket and you read the \"actual state\" next time you run a"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=45361875",
+    "date": "2025-09-24",
+    "points": 0,
+    "quote": "Hi HN - one of the founders of Digger here, the company behind Project OpenTaco. Allow me to explain the initiative. Under per-run and resources-under-management pricing models many organizations have adopted workarounds and shortcuts that slow the growth of IaC adoption, and are incredibly frustrat"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=45055791",
+    "date": "2025-08-28",
+    "points": 0,
+    "quote": ">This is such a naive take. Bitnami images were a sign of goodwill, a foot in the door at places were the hardened images were actually needed. They just couldn't compete with the better options on the market. This isn't a way to fix it, it's extortion. This is the same thing Terraform Cloud did, an"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=43068483",
+    "date": "2025-02-16",
+    "points": 0,
+    "quote": "The client I'm contracted to is all-in on Terraform Cloud. (TFC) TFC uses workspaces, which annoyingly aren't the same thing as terraform workspaces. I've divided up our workspaces into dev, qa, staging, and prod, and each group of workspaces has the OIDC setup to allow management of a specific clou"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=42557955",
+    "date": "2024-12-31",
+    "points": 0,
+    "quote": "Provider iteration is a really nice one - I had a big monorepo that would deploy some baseline services in many AWS accounts, across multiple regions, generating tf.json files for each provider to match all accounts that were created. However, what really broke this model at some point was the fact "
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=42411637",
+    "date": "2024-12-13",
+    "points": 0,
+    "quote": "I once met with NEC who was wanted to hire some consultants to help them on your cloud journey. They wanted to become a cloud managed services and hosting provider - but had never done anything in 'cloud' before, this seemed odd to me and as I dug deeper things got weirder. They demanded that their "
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=40231016",
+    "date": "2024-05-01",
+    "points": 0,
+    "quote": "None of these are a replacement of Terraform Cloud (recently rebranded to HCP Terraform). For example, when you create a PR, it could affect multiple workspaces. The new experimental version of TFC/TFE (I refuse to call it HCP!) implements Stacks, which is something like a workflow, and links one wo"
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=40161605",
+    "date": "2024-04-25",
+    "points": 0,
+    "quote": "Just because they’re failing doesn’t mean switching licenses will help. HashiCorp did not increase the popularity of Terraform Cloud by clamping down on the ability of other companies to host Terraform services. There were any number of things HashiCorp could have done to improve revenue generation "
+  },
+  {
+    "topic": "HCP Terraform",
+    "url": "https://news.ycombinator.com/item?id=39323602",
+    "date": "2024-02-10",
+    "points": 0,
+    "quote": "I mostly agreed with OP's article, but you basically nailed all of the points of disagreement I did have. Jira: Its overhyped and overpriced. Most HATE jira. I guess I don't care enough. I've never met a ticket system that I loved. Jira is fine. Its overly complex sure. But once you set it up, you d"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=46372178",
+    "date": "2025-12-24",
+    "points": 0,
+    "quote": "> what is it that SBOM is used for that lockfiles aren’t? Compliance. The article mentions \"the EU’s Cyber Resilience Act will push vendors toward providing SBOMs\", and having package managers generate SBOMs directly would certainly be convenient for that."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48918983",
+    "date": "2026-07-15",
+    "points": 0,
+    "quote": "In Europe, the Cyber Resilience Act mandates the manufacturer to: * Report any security breaches within 72 hours to a public body (country's CSIRT + ENISA). * for \"all products with digital elements [...] including those already placed on the market before 11 December 2027\" Products must be sold wit"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48640900",
+    "date": "2026-06-23",
+    "points": 0,
+    "quote": "This sounds like fun, but I'm not sure how changing build systems fixes the vendor problem. They will just ship their proprietary blobs built on top of this new build system instead of the old one, and will not change other behavior. Buying from vendors who upstream or minimally open source their wo"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=47759091",
+    "date": "2026-04-13",
+    "points": 0,
+    "quote": "The EU Cyber Resilience Act (CRA) is the European regulation that imposes cybersecurity requirements on every product with digital elements sold in the EU. It entered into force on December 10, 2024, and becomes fully binding on December 11, 2027 — but the 24-hour vulnerability reporting obligation "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=41509295",
+    "date": "2024-09-11",
+    "points": 0,
+    "quote": "I don't know where you reside and what kind of software you build. With the European Cyber Resilience Act coming into full effect late 2027/early 2028 (depends on when it's finally signed) this will not always be an option anymore for a lot of people. a) You'll have to provide SBOMs so you can't (le"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=40198853",
+    "date": "2024-04-29",
+    "points": 0,
+    "quote": "Well, you can start by taking a look at regulations that start mentioning SBOMs, at first recommending their existence and use and then moving to mandating them. Without looking things up, I can mention White House Executive Order 14028 (2021) and National Cybersecurity Strategy Implementation Plan "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=39229656",
+    "date": "2024-02-02",
+    "points": 0,
+    "quote": "The legislation (Cyber Resilience Act) aims to enforce some standards and add liability around software products, to enforce that vendors don't just throw something out, never touch it again and it becomes a problem (customers stuck with paperweights, security holes exploited). The problem is that i"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45874040",
+    "date": "2025-11-10",
+    "points": 0,
+    "quote": "It would be great to use this moment and do something like Cyber Resilience Act CRA to force companies to deal with the cybersecurity issues."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=42989586",
+    "date": "2025-02-09",
+    "points": 0,
+    "quote": "Bye bye FOSS. The EU has something like this, the Cyber Resilience Act, and it has an exception for FOSS."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50619657",
+    "date": "2026-11-23",
+    "points": 0,
+    "quote": "If it's free none of that should apply, if you're an individual, no? Or at least that was my understanding with the DSA when I was considering releasing some experimental slop on the JetBrains marketplace. Not that I've not seen plenty of plugins (around May/June) over there with commercial tiers an"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50083262",
+    "date": "2026-10-14",
+    "points": 0,
+    "quote": "Isn't the EU about to roll out the Cyber Resilience Act? Incidents like this only stress the necessity. And while it might be inconvenient, at least the EU is doing something . The US just let the cyberterrorists run wild, \"because it's OK when it's our guy\"."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50057099",
+    "date": "2026-10-12",
+    "points": 0,
+    "quote": "> Of course its \"possible\" for it to be secure, but the people involved are not experts. They're selling network-accessible equipment so it's their duty to make it secure within some well-defined envelope. How's that any different from any other part of engineering and product development? > \"Projec"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=49942833",
+    "date": "2026-10-03",
+    "points": 0,
+    "quote": "It's not about veto power, it's about consulting technical experts to evaluate whether the legal proposal even makes sense. The EU Cyber Resilience Act is a good example: experts stepped in and made sure that the term \"supplier\" was accurately defined so some random Joe Shmoe could not be held liabl"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48793284",
+    "date": "2026-07-05",
+    "points": 0,
+    "quote": "Europe has the Cyber Resilience Act and of course the more well known General Data Protection Regulation. They do not mandate licensing but they do establish liability when something goes wrong"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48320527",
+    "date": "2026-05-29",
+    "points": 0,
+    "quote": "Some may criticize regulations, but the EU-mandated cyber-resilience act (CRA) actually forced companies to have a clear contact point for vulnerabilities reporting, and to act upon it."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45821430",
+    "date": "2025-11-05",
+    "points": 0,
+    "quote": "The Public Sector and anyone concerned with compliance under the Cyber Resilience Act should really use their own private image store. Some do, some don't."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50915477",
+    "date": "2026-12-16",
+    "points": 0,
+    "quote": "> you can 1 click implement: FIPS 140-2/140-3, DISA-STIG, CIS, NIST 800-53, FedRAMP, CMMC, PCI-DSS, HIPAA, NIS2, the EU Cyber Resilience Act, UK Cyber Essentials, and UK NCSC Software Security Code of Practice compliance for your ubuntu server. “…compliance for your Ubuntu server” is doing a lot of "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50915081",
+    "date": "2026-12-16",
+    "points": 0,
+    "quote": ">How are small frys supposed to protect their software here? Deploy it properly? What a weird question. Security standards are published freely? If you pay Canonical a few bucks, you can 1 click implement: FIPS 140-2/140-3, DISA-STIG, CIS, NIST 800-53, FedRAMP, CMMC, PCI-DSS, HIPAA, NIS2, the EU Cyb"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50789661",
+    "date": "2026-12-07",
+    "points": 0,
+    "quote": "No, the opposite is true. The EU's 'Cyber Resilience Act' is coming into full force over the next year or two, and it requires secure boot processes and signed firmware updates. No one who sells a product will want to lose access to the European market, so you can expect CRA compliance to be effecti"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50177962",
+    "date": "2026-10-21",
+    "points": 0,
+    "quote": "I mean for just the EU you have: Digital Operational Resilience Act (DORA) and Cyber Resilience Act (CRA) which enforce mandatory governance and processes like resilience testing and cybersecurity lifecycle requirements. GDPR & Data Protection frameworks which requires architecture to support CRUD o"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45286270",
+    "date": "2025-09-18",
+    "points": 0,
+    "quote": "Isn't this what the european Cyber Resilience Act (CRA) is about? See https://orcwg.org/cra/ and the work of the Open Regulatory Compliance Working Group in general."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=43265397",
+    "date": "2025-03-05",
+    "points": 0,
+    "quote": "If you hire a consultancy offering compliance services (e.g. https://www.tuv.com/world/en/cyber-resilience-act.html ) they can probably tell you? Maybe they'll even offer to be your Authorised Representative, though I couldn't find information on that."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=41002661",
+    "date": "2024-07-19",
+    "points": 0,
+    "quote": "> .. more than a third of NGI programs involve supporting compliance with the EU's GDPR law and its Cyber Resilience Act, while a further 23 percent are involved with implementation of Digital Services Act and Digital Markets Act rules.. some of it's important for helping the EU implement laws aroun"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=40274505",
+    "date": "2024-05-06",
+    "points": 0,
+    "quote": "It's about models' ability to unlearn information or to configure their training environment so that something is never learned in the first place... is not exactly the same as \"oups, we logged your IP in a log by accident\". A company is liable even if they have accidentally retained / failed to del"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=49492307",
+    "date": "2026-08-29",
+    "points": 0,
+    "quote": "So I've been spending a lot of time in the financial services/payment space and might be able to answer some of your questions. The EU activated the Digital Online Resiliency Act (DORA) last year (passed in 2023) which, amongst other things, mandates that financial services providers who run their c"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=47170391",
+    "date": "2026-02-26",
+    "points": 0,
+    "quote": "We're building in this space so I'll share what we've learned rather than what we sell. The fundamental problem with Article 50 compliance isn't knowing the obligations — it's operationalizing them continuously. You can read Article 50 once and understand you need to: (1) notify users they're intera"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45875856",
+    "date": "2025-11-10",
+    "points": 0,
+    "quote": "MastarRec | SOC Analyst | London, UK | Onsite | 65,000 - 85,000 GBP / year | Startup | Full-Time Tech used: Support, Security, ServiceNow, AWS, Azure, GCP We are seeking an experienced GRC Consultant to support and advise clients in managing cyber risks, ensuring compliance with industry standards, "
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=49983684",
+    "date": "2026-10-06",
+    "points": 0,
+    "quote": "I think Bun is still all the rage in some areas. For us the fact that it makes it easy to work with compliance, means it's often what we pick in place of Node when we work with typescript. Being able to build an API without using anything but the Bun runtime, the Microsoft Azure and our own internal"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48958705",
+    "date": "2026-07-18",
+    "points": 0,
+    "quote": "We're also at the point where you can roll out context to your entire organisation. I created an app for our m365 Cowork and deployed it to everyone who develops software. It does a couple of things, but it main knows our compliance policies and can guide developers through writing the documentation"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48655348",
+    "date": "2026-06-24",
+    "points": 0,
+    "quote": "Working in the EU energy sector where we have to work with NIS2 compliance, I'd argue that your security team rightly pointed it out. I suspect that's what you mean though, and the rightly is just there because you agree with it but don't like it. We work with even more tight dependencies policies t"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48566235",
+    "date": "2026-06-17",
+    "points": 0,
+    "quote": "Microsoft quietly won the AI race in enterprise with the addition of cowork to their copilot app. Being in the energy sector in Europe we're quite limited in what we can do because of things like NIS2 compliance. We have access to corporate AI tool though the equity fund which owns part of us, and w"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48436905",
+    "date": "2026-06-07",
+    "points": 0,
+    "quote": "With opus 4.8 we're frankly aproaching the 100% of the work, but only if tasked by the right people. A decade ago I worked as an enterprise architect and left it because I preffered coding. Now I'm an enterprise architect again, and we're at the point where I've setup a Microsoft Fabric and integrat"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=48380297",
+    "date": "2026-06-03",
+    "points": 0,
+    "quote": "I heard that Zed came with a lot of integrated AI and team sharing features that phone home, so that's an issue for anyone working with stuff like NIS2 compliance. Not that VSCode isn't a compliance nightmare as well."
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=47591094",
+    "date": "2026-03-31",
+    "points": 0,
+    "quote": "I work in a NIS2 compliance sector, and we basically use Go and Python for everything. Go is awesome, Python isn't as such. Go didn't always come with the awesome stllib that it does today, which is likely partly why a lot of people still use things like Gin for web frameworks rather than simply usi"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=46341766",
+    "date": "2025-12-21",
+    "points": 0,
+    "quote": "Hi! I'm one of the founders of dotMeow, and it's been a long road to get to the point that we're willing to stake our reputations on a crowdfunding campaign. From applying to the applicant support program (we believe we were one of the first, if not the first organization accepted) to working out fi"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45827023",
+    "date": "2025-11-05",
+    "points": 0,
+    "quote": "So put 70% anti dumping duties (tariffs) on CRCC trains like they did with ebikes? This will probably get fixed with software audits necessary for compliance under the NIS2 directive. The EU fixed the problem with more regulation and bureaucracy, ensuring that only the big boys can comply. Protect u"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=45733282",
+    "date": "2025-10-28",
+    "points": 0,
+    "quote": "Good, but this needs to happen on a much larger scale. These are \"just\" 1200 employees, but throughout Europe there are hundreds of millions of people working with Microsoft services and they all need to be torn out and replaced. >As for the reasoning behind this move, it was prompted by a risk anal"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=50096672",
+    "date": "2026-10-14",
+    "points": 0,
+    "quote": "Even more in this case: The business Starlink is operating is classified as critical infrastructure (in both EU and US) As providers in the business of critical infrastructure they need to comply to the HIGHEST physical and digital security requirements, which includes taking preventive measures aga"
+  },
+  {
+    "topic": "CRA / NIS2 / DORA / SBOM",
+    "url": "https://news.ycombinator.com/item?id=44041808",
+    "date": "2025-05-20",
+    "points": 0,
+    "quote": "Heh, such an American response. Sue everyone and everything, lawyers gets paid. But at the end of day, nothing changes. Meanwhile in EU, we have laws like NIS2, where if negligent in non-compliance. Fines are 10mil. EUR or 2% of global annual revenue. Eg.: If Apple gets $8bil. fine, yep that changes"
+  }
+]

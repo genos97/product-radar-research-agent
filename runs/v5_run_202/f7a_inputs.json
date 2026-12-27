@@ -1,0 +1,91 @@
+[
+  {
+    "cand_id": "V5-CAND-201-01",
+    "problem_statement": "[WooCommerce Stripe Payment Gateway] Checkout fails when billing country is collected by Stripe following WooCommerce: Replies: 3 Hi, We’re experiencing an issue with the Stripe payment gateway following a recent WooComm",
+    "who_pays": "WooCommerce & Shopify store owners",
+    "evidence_ids": [
+      "EV-v5_run_201-WPG1-003",
+      "EV-v5_run_201-WPI1-002",
+      "EV-v5_run_201-WPI1-005",
+      "EV-v5_run_201-WPI2-001",
+      "EV-v5_run_201-SE1-002",
+      "EV-v5_run_201-SE1-005",
+      "EV-v5_run_201-V5-CAND-201-01-HN-008",
+      "EV-v5_run_201-V5-CAND-201-01-SE-003",
+      "EV-v5_run_201-V5-CAND-201-01-SE-005",
+      "EV-v5_run_201-V5-CAND-201-01-SE-006",
+      "EV-v5_run_201-V5-CAND-201-01-WP-003",
+      "EV-v5_run_202-V5-CAND-201-01-HN-008",
+      "EV-v5_run_202-V5-CAND-201-01-SE-003",
+      "EV-v5_run_202-V5-CAND-201-01-SE-005",
+      "EV-v5_run_202-V5-CAND-201-01-SE-006",
+      "EV-v5_run_202-V5-CAND-201-01-WP-003"
+    ],
+    "claim_ids": [
+      "CL-v5_run_201-V5-CAND-201-01-01",
+      "CL-v5_run_201-V5-CAND-201-01-02",
+      "CL-v5_run_202-V5-CAND-201-01-01",
+      "CL-v5_run_202-V5-CAND-201-01-02"
+    ]
+  },
+  {
+    "cand_id": "V5-CAND-201-02",
+    "problem_statement": "Emacs as a powerful Python IDE: Fatal error: Out of memory (allocated 8126464) (tried to allocate 311296 bytes) in /home/ryan/htdocs/wp-content/plugins/falbum/wordpress-falbum-plugin.php on line 433 Maybe an article abou",
+    "who_pays": "WordPress agencies & site owners",
+    "evidence_ids": [
+      "EV-v5_run_201-HN2-001",
+      "EV-v5_run_201-HN2-002",
+      "EV-v5_run_201-HN2-003",
+      "EV-v5_run_201-WPG2-001",
+      "EV-v5_run_201-WPG2-002",
+      "EV-v5_run_201-WPG2-004",
+      "EV-v5_run_201-WPI1-001",
+      "EV-v5_run_201-V5-CAND-201-02-HN-001",
+      "EV-v5_run_201-V5-CAND-201-02-HN-002",
+      "EV-v5_run_201-V5-CAND-201-02-HN-003",
+      "EV-v5_run_201-V5-CAND-201-02-SE-001",
+      "EV-v5_run_201-V5-CAND-201-02-SE-002",
+      "EV-v5_run_201-V5-CAND-201-02-SE-003",
+      "EV-v5_run_201-V5-CAND-201-02-SE-004",
+      "EV-v5_run_201-V5-CAND-201-02-SE-005",
+      "EV-v5_run_201-V5-CAND-201-02-SE-006",
+      "EV-v5_run_201-V5-CAND-201-02-WP-004",
+      "EV-v5_run_201-V5-CAND-201-02-WP-005",
+      "EV-v5_run_202-WPG2-004",
+      "EV-v5_run_202-WPI1-002",
+      "EV-v5_run_202-V5-CAND-201-02-HN-001",
+      "EV-v5_run_202-V5-CAND-201-02-HN-002",
+      "EV-v5_run_202-V5-CAND-201-02-HN-003",
+      "EV-v5_run_202-V5-CAND-201-02-SE-001",
+      "EV-v5_run_202-V5-CAND-201-02-SE-002",
+      "EV-v5_run_202-V5-CAND-201-02-SE-003",
+      "EV-v5_run_202-V5-CAND-201-02-SE-004",
+      "EV-v5_run_202-V5-CAND-201-02-SE-005",
+      "EV-v5_run_202-V5-CAND-201-02-SE-006",
+      "EV-v5_run_202-V5-CAND-201-02-WP-004",
+      "EV-v5_run_202-V5-CAND-201-02-WP-005"
+    ],
+    "claim_ids": [
+      "CL-v5_run_201-V5-CAND-201-02-01",
+      "CL-v5_run_202-V5-CAND-201-02-01"
+    ]
+  },
+  {
+    "cand_id": "V5-CAND-202-08",
+    "problem_statement": "and Bank transfer appear and payments work fine (a live Apple Pay test order was successful and refunded). As a temporary workaround I added a small script that calls that action after page load, but customers still wait",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-v5_run_201-WPG1-005",
+      "EV-v5_run_201-SE2-002",
+      "EV-v5_run_201-SE2-003",
+      "EV-v5_run_201-SE2-004",
+      "EV-v5_run_202-WPI1-004",
+      "EV-v5_run_202-WPI1-005",
+      "EV-v5_run_202-V5-CAND-202-08-WP2-004",
+      "EV-v5_run_202-V5-CAND-202-08-WP2-005"
+    ],
+    "claim_ids": [
+      "CL-v5_run_202-V5-CAND-202-08-01"
+    ]
+  }
+]

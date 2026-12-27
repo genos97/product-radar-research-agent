@@ -1,0 +1,276 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "What are the best alternatives to Stripe that offer better quality service, the same ease of integration especially with <em>Wordpress</em> based <em>plugins</em>, good <em>pricing</em>, and much better customer support?"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Tell HN: Stripe killed my music locker service, so I'm open sourcing it"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_rexreed",
+        "story_36403607"
+      ],
+      "children": [
+        36424046
+      ],
+      "comment_text": "What are the best alternatives to Stripe that offer better quality service, the same ease of integration especially with Wordpress based plugins, good pricing, and much better customer support?",
+      "created_at": "2023-06-20T18:52:14Z",
+      "created_at_i": 1687287134,
+      "objectID": "36408741",
+      "parent_id": 36404500,
+      "story_id": 36403607,
+      "story_title": "Tell HN: Stripe killed my music locker service, so I'm open sourcing it",
+      "updated_at": "2024-09-20T14:22:04Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "I was just searching for a contact form last spring and was researching this area.<p>My <em>Wordpress</em> site is for a non-profit, and I am volunteer, but they were willing to give some cash for it. In the end, I went with Contact7, a free <em>Wordpress</em> <em>Plugin</em> and Flamingo (another <em>plugin</em>) that lets you export the data that people enter into the forms, as an excel file.<p>My use case was that we wanted to have people register, and we knew we would only have 10 people register, per year! So immediately, paying a fee for this was not really worth it since the volume is not there, and my client said there were happy  not paying, and just making the people print a PDF to email back. I said let's just do these as forms.<p>As for feedback, I echo what some people said about adding what happens to the information once it's submitted, and can it be exported into a friendly CSV. Even for someone like me that only had 10 entries, it was helpful. If you are hitting 100s and 1000s, you definitely want to track all of that.<p>You should also have a look at the <em>pricing</em> of WPForms (<a href=\"https://wpforms.com/pricing/\" rel=\"nofollow\">https://wpforms.com/<em>pricing</em>/</a>), which is a paid <em>Wordpress</em> <em>Plugin</em>, obviously with a crazy amount of features, but it's still good to look at them to see how they differentiate.<p>In addition, is your $15 just for one site, or can I use your service on say, 2 sites if I run 2 (or more). I would add that to the front page."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Contact Form Delivery"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://sendfly.io"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_unfocused",
+        "story_33301483"
+      ],
+      "children": [
+        33304219
+      ],
+      "comment_text": "I was just searching for a contact form last spring and was researching this area.<p>My Wordpress site is for a non-profit, and I am volunteer, but they were willing to give some cash for it. In the end, I went with Contact7, a free Wordpress Plugin and Flamingo (another plugin) that lets you export the data that people enter into the forms, as an excel file.<p>My use case was that we wanted to have people register, and we knew we would only have 10 people register, per year! So immediately, paying a fee for this was not really worth it since the volume is not there, and my client said there were happy  not paying, and just making the people print a PDF to email back. I said let&#x27;s just do these as forms.<p>As for feedback, I echo what some people said about adding what happens to the information once it&#x27;s submitted, and can it be exported into a friendly CSV. Even for someone like me that only had 10 entries, it was helpful. If you are hitting 100s and 1000s, you definitely want to track all of that.<p>You should also have a look at the pricing of WPForms (<a href=\"https:&#x2F;&#x2F;wpforms.com&#x2F;pricing&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;wpforms.com&#x2F;pricing&#x2F;</a>), which is a paid Wordpress Plugin, obviously with a crazy amount of features, but it&#x27;s still good to look at them to see how they differentiate.<p>In addition, is your $15 just for one site, or can I use your service on say, 2 sites if I run 2 (or more). I would add that to the front page.",
+      "created_at": "2022-10-23T02:39:45Z",
+      "created_at_i": 1666492785,
+      "objectID": "33304090",
+      "parent_id": 33301483,
+      "story_id": 33301483,
+      "story_title": "Show HN: Contact Form Delivery",
+      "story_url": "https://sendfly.io",
+      "updated_at": "2024-09-20T12:19:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "These lessons won't apply to 99% of startups, but they're what I've learned work for me:<p>Sell to small businesses. Not consumers (too hard to convince them to spend money), not enterprise (too much work for me; I hate sales).<p>Make something that will earn the customer money, or save them money. If it can earn or save them more than you charge, it's easy to sell, and they'll be happy to pay for it. That covers a surprisingly large number of potential business ideas any developer could create on their own. One of my first successful ones was just a <em>WordPress</em> <em>plugin</em> to add Amazon-style review/rating capabilities to any site, before anyone else had commoditized that. It saved money (versus hiring a developer) and earned money (most of the customers were affiliate marketers building product review/comparison sites, and their sites earned them more commissions when they had good-looking user reviews on the product pages). I made $250K from that <em>plugin</em> before selling the business on Flippa.<p>Make it easy to get that value out of your product as soon as possible. I do a free trial. I expect users to at least &quot;get&quot; how they can earn or save money using the product before that trial's over. The most important aspect to that is to get onboarding right: good lifecycle e-mails, a good first-login experience, and walkthroughs or something else that guides new users through the product. That's also what minimizes the customer service load.<p>If you have a good product, the customers will come. Well, maybe you'll need some AdWords ads to get the first ones; that's what I did. Now there's 2-3 signups a day that are just referrals from existing customers. It's enough to stay ahead of subscription churn.<p>Oh, and <em>pricing</em> is important. I doubled W3Counter's MRR by changing the plans around and adding annual billing. Improvely's MRR grows as the customers' businesses grow since <em>pricing</em> is tied to the level of traffic their sites get. The value they get out of the product grows with that too, so everyone's growing together and happy about it."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Founders, what's your lifestyle like?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dangrossman",
+        "story_9086475"
+      ],
+      "children": [
+        9086922,
+        9086968,
+        9090372,
+        9092516
+      ],
+      "comment_text": "These lessons won&#x27;t apply to 99% of startups, but they&#x27;re what I&#x27;ve learned work for me:<p>Sell to small businesses. Not consumers (too hard to convince them to spend money), not enterprise (too much work for me; I hate sales).<p>Make something that will earn the customer money, or save them money. If it can earn or save them more than you charge, it&#x27;s easy to sell, and they&#x27;ll be happy to pay for it. That covers a surprisingly large number of potential business ideas any developer could create on their own. One of my first successful ones was just a WordPress plugin to add Amazon-style review&#x2F;rating capabilities to any site, before anyone else had commoditized that. It saved money (versus hiring a developer) and earned money (most of the customers were affiliate marketers building product review&#x2F;comparison sites, and their sites earned them more commissions when they had good-looking user reviews on the product pages). I made $250K from that plugin before selling the business on Flippa.<p>Make it easy to get that value out of your product as soon as possible. I do a free trial. I expect users to at least &quot;get&quot; how they can earn or save money using the product before that trial&#x27;s over. The most important aspect to that is to get onboarding right: good lifecycle e-mails, a good first-login experience, and walkthroughs or something else that guides new users through the product. That&#x27;s also what minimizes the customer service load.<p>If you have a good product, the customers will come. Well, maybe you&#x27;ll need some AdWords ads to get the first ones; that&#x27;s what I did. Now there&#x27;s 2-3 signups a day that are just referrals from existing customers. It&#x27;s enough to stay ahead of subscription churn.<p>Oh, and pricing is important. I doubled W3Counter&#x27;s MRR by changing the plans around and adding annual billing. Improvely&#x27;s MRR grows as the customers&#x27; businesses grow since pricing is tied to the level of traffic their sites get. The value they get out of the product grows with that too, so everyone&#x27;s growing together and happy about it.",
+      "created_at": "2015-02-21T20:45:31Z",
+      "created_at_i": 1424551531,
+      "objectID": "9086853",
+      "parent_id": 9086786,
+      "points": null,
+      "story_id": 9086475,
+      "story_title": "Ask HN: Founders, what's your lifestyle like?",
+      "updated_at": "2023-09-07T02:08:56Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "No Revenue for me yet, but I've been inspired by patio11 and Amy Hoy to build a product.  I'm starting very small with a premium <em>wordpress</em> <em>plugin</em> focused on food bloggers.<p>Progress has been slower than I'd hoped due to personal distractions.<p>My plan is to spend equal parts on marketing and development.  I have released a free version of the <em>plugin</em> in order to get it listed on the <em>wordpress</em> repository and to start seeding my mailing list.  So far I have 20 people that signed up for &quot;product updates and early release <em>pricing</em>&quot;."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "What was your best passive income in 2014?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_seestheday",
+        "story_8107588"
+      ],
+      "comment_text": "No Revenue for me yet, but I&#x27;ve been inspired by patio11 and Amy Hoy to build a product.  I&#x27;m starting very small with a premium wordpress plugin focused on food bloggers.<p>Progress has been slower than I&#x27;d hoped due to personal distractions.<p>My plan is to spend equal parts on marketing and development.  I have released a free version of the plugin in order to get it listed on the wordpress repository and to start seeding my mailing list.  So far I have 20 people that signed up for &quot;product updates and early release pricing&quot;.",
+      "created_at": "2014-07-30T20:35:02Z",
+      "created_at_i": 1406752502,
+      "objectID": "8110763",
+      "parent_id": 8107588,
+      "points": null,
+      "story_id": 8107588,
+      "story_title": "What was your best passive income in 2014?",
+      "updated_at": "2023-09-06T22:05:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "I agree with you – <em>WordPress</em> is often criticised within the tech community. That's because its philosophy has always been to optimise for end-user happiness first and developer happiness second. If you think something in <em>WordPress</em> is crazy – such as supporting PHP 5.2 – the reason is normally that it may be worse for developers, but it is much better for end-users. As soon as I understood and accepted that, I had much more fun with <em>WordPress</em>.<p>But I think the criticism in the tech community is also a cry for a strong alternative. And we have so few good ones today. That's why I'm happy to champion and celebrate anyone taking on an entrenched platform. If nothing else, Ghost and competing platforms will encourage <em>WordPress</em> to become something even better.<p>Some responses to your comments:<p><i>Right, so what happens when your needs grow and you need functionality that extends outside of the envelope of Ghost?</i><p>You'll install Ghost apps, just as you install <em>WordPress</em> <em>plugins</em> like Advanced Custom Fields if you want to bend <em>WordPress</em> into a more feature-complete CMS. It's too early to say whether Ghost will succeed at creating a better add-on system, so perhaps this particular debate is premature. The challenge will be in creating an API that allows developers to bolt-on features without also enabling UI cruft and the sort of performance headaches and conflicts you see with WP <em>plugins</em>, which don't enforce sane practises like namespacing (thanks, PHP 5.2!).<p><i>Ghost may be &quot;easier to use&quot; but one thing that is difficult with it over <em>WordPress</em> is it's a lot harder to install - requires Node.JS which doesn't run on most shared accounts (where most people host blogs). The average non-technical person shouldn't be trying to manage a VPS or server.</i><p>I agree with you – at the moment the install process is too hard for non-technical users and a burden for technical ones. But the official Ghost hosting platform is inexpensive, easy to get started with, and happy to accept custom themes, so there is little reason for most users to look elsewhere. Those who want to host a blog themselves already have several alternatives that don't require sysadmin skills – WebFaction has a Ghost installer, for example, and they charge shared-hosting prices ($9.95/month). I suspect we'll see other suppliers who offer Ghost-only hosting to bloggers with lots of traffic, just as WP Engine and others have done with <em>WordPress</em>.<p><i>Most <em>plugins</em> don't abuse the addition of menu items - most of the ones that create a new root-level menu item do so because they have sophisticated/deep enough configuration that requires it. I'm not sure that added menu items makes <em>WordPress</em> particularly &quot;difficult to use&quot; especially if the alternative is that functionality isn't available in the first place.</i><p>The problem is that these menu items can be created in at least three different areas – under Settings, under Tools, and at the top level. This makes things harder for users because they have to remember where the menu item of the configuration page for that <em>plugin</em> they installed four months ago is. I use <em>WordPress</em> every day and the menu system is a giant game of hunt-and-peck.<p>The menu setup also makes things harder for developers because they have to make the right choice of where their menu item will live. A great many get it wrong. (They will frequently place items at the top level that should have been under Settings or Tools.)<p>Additionally, the menus API invites games of Competitive Menu Trumping, where developers fight to get their menu item above those of other developers. Automattic are guilty of this – install their Jetpack <em>plugin</em> and you'll find a new &quot;Jetpack&quot; menu item right at the top of the menu bar, just below Dashboard: <a href=\"http://d.pr/i/AZyt\" rel=\"nofollow\">http://d.pr/i/AZyt</a> This is either a desperate call for attention or an admission that the menu system is broken – that if it was placed under the Settings header instead, the Jetpack settings page might never be found.<p><em>Plugin</em> author &quot;WingerSpeed&quot; has even created a <em>plugin</em> named &quot;Slim Jetpack&quot; that functions almost exactly like Jetpack, but removes the menu item and banners from the top of the page. It's been downloaded almost 50,000 times – nowhere near the 10 million or so downloads that Jetpack itself has, but still a sign that menu bar bloat, dashboard adverts, and enforced sign-ins are complications and annoyances that many users would prefer not to have.<p><i><em>WordPress</em>'s /wp-admin/ can be super fast - that's down to where you are running it.</i><p>I don't think it's just down to hardware – <em>WordPress</em> is not yet a full MVC-style JavaScript app. Side-by-side, it does not feel as fast as Ghost on the front or back end. I just logged into an account I managed with one of the big WP hosts, and it's a huge improvement over how it feels with shared hosting, but if you compare it side-by-side with a Ghost blog it feels slower. Perhaps that's a little unscientific and anecdotal, but raw perception matters. To be fairer, Ghost's perceived speed is largely because it got a fresh start and doesn't carry 10 years of baggage, but also because it does less and makes fewer requests (11 vs 18 for the basic admin page). But the upshot is that it behaves more like a modern front-end JS app than <em>WordPress</em> currently does (even though that's changing) – the perceived performance mirrors the underlying architectural choices.<p><i>Drafts are saved automatically and with browsable history so the need for Command-S is removed.</i><p>Auto-save is great. I agree that this is better for users. My point was that, for writers and users with muscle-memory Command+S twitches like me, the fact that the shortcut triggers a save action instead of a browser menu shows that the app's been developed to feel more like a desktop one. It's a nice touch. (I believe the WP post editor disables Command+S when the box has focus, so it's not like they haven't thought of it – it's just a different approach.)<p><i>Materially, that's no different to the <em>WordPress</em> Foundation.</i><p>Absolutely. Except that the Ghost Foundation is just the Ghost Foundation. There is no commercial arm like with Automattic – no for-profit company feeding from the work of open source contributors (and giving a lot back, to be fair). Most won't care or appreciate the difference, but it's an important distinction for some.<p><i><em>Pricing</em> for official <em>WordPress</em> hosting is even more reasonable - free.</i><p>Sure, it's free if you want to use a modified version of <em>WordPress</em>. It's free if you don't need to add <em>plugins</em> or themes. It's free if you don't need to edit CSS. It's free if you don't want to use your own domain. Once you add the various upgrades or one of their (very decently priced) bundles, and once you pay for separate email hosting (which WP.com doesn't include), you'll soon be looking at shared hosting <em>pricing</em> or the headache of migration to a self-hosted setup. It's great that there's a free entry point, but perhaps sometimes that can turn into more of a burden than a benefit. Ghost Pro has a free full-featured trial, for what it's worth.<p><i>But also has a clear path to scalability via various Managed <em>WordPress</em> Providers if needs be.</i><p>Ghost Pro offers a clear upgrade path that scales based on traffic, just as managed providers like WP Engine do: <a href=\"http://d.pr/i/SWHO\" rel=\"nofollow\">http://d.pr/i/SWHO</a> If you start with them you can grow with them too.<p><i>The &quot;Upgrade to Pro&quot; part is a bit of a straw-man argument. I'm sure there must be some WP <em>plugins</em> that do that but not many, and any widget on the Dashboard can be easily moved or removed. Users can customize their dashbord with what they want, and a reasonable counter-perspective would be that a small RSS feed of <em>WordPress</em> news and articles isn't a negative.</i><p>It's not a straw-man argument – it's a genuine problem. I started collecting screen shots of the Dashboards and various intrusive banners from Dashboards I've logged into over several years of web consulting and it paints an ugly picture. (I'll try to publish them in the future if I can strip identifying features.)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "A Year to The Day"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://blog.ghost.org/a-year-to-the-day/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_modernerd",
+        "story_7673529"
+      ],
+      "children": [
+        7676652
+      ],
+      "comment_text": "I agree with you – WordPress is often criticised within the tech community. That&#x27;s because its philosophy has always been to optimise for end-user happiness first and developer happiness second. If you think something in WordPress is crazy – such as supporting PHP 5.2 – the reason is normally that it may be worse for developers, but it is much better for end-users. As soon as I understood and accepted that, I had much more fun with WordPress.<p>But I think the criticism in the tech community is also a cry for a strong alternative. And we have so few good ones today. That&#x27;s why I&#x27;m happy to champion and celebrate anyone taking on an entrenched platform. If nothing else, Ghost and competing platforms will encourage WordPress to become something even better.<p>Some responses to your comments:<p><i>Right, so what happens when your needs grow and you need functionality that extends outside of the envelope of Ghost?</i><p>You&#x27;ll install Ghost apps, just as you install WordPress plugins like Advanced Custom Fields if you want to bend WordPress into a more feature-complete CMS. It&#x27;s too early to say whether Ghost will succeed at creating a better add-on system, so perhaps this particular debate is premature. The challenge will be in creating an API that allows developers to bolt-on features without also enabling UI cruft and the sort of performance headaches and conflicts you see with WP plugins, which don&#x27;t enforce sane practises like namespacing (thanks, PHP 5.2!).<p><i>Ghost may be &quot;easier to use&quot; but one thing that is difficult with it over WordPress is it&#x27;s a lot harder to install - requires Node.JS which doesn&#x27;t run on most shared accounts (where most people host blogs). The average non-technical person shouldn&#x27;t be trying to manage a VPS or server.</i><p>I agree with you – at the moment the install process is too hard for non-technical users and a burden for technical ones. But the official Ghost hosting platform is inexpensive, easy to get started with, and happy to accept custom themes, so there is little reason for most users to look elsewhere. Those who want to host a blog themselves already have several alternatives that don&#x27;t require sysadmin skills – WebFaction has a Ghost installer, for example, and they charge shared-hosting prices ($9.95&#x2F;month). I suspect we&#x27;ll see other suppliers who offer Ghost-only hosting to bloggers with lots of traffic, just as WP Engine and others have done with WordPress.<p><i>Most plugins don&#x27;t abuse the addition of menu items - most of the ones that create a new root-level menu item do so because they have sophisticated&#x2F;deep enough configuration that requires it. I&#x27;m not sure that added menu items makes WordPress particularly &quot;difficult to use&quot; especially if the alternative is that functionality isn&#x27;t available in the first place.</i><p>The problem is that these menu items can be created in at least three different areas – under Settings, under Tools, and at the top level. This makes things harder for users because they have to remember where the menu item of the configuration page for that plugin they installed four months ago is. I use WordPress every day and the menu system is a giant game of hunt-and-peck.<p>The menu setup also makes things harder for developers because they have to make the right choice of where their menu item will live. A great many get it wrong. (They will frequently place items at the top level that should have been under Settings or Tools.)<p>Additionally, the menus API invites games of Competitive Menu Trumping, where developers fight to get their menu item above those of other developers. Automattic are guilty of this – install their Jetpack plugin and you&#x27;ll find a new &quot;Jetpack&quot; menu item right at the top of the menu bar, just below Dashboard: <a href=\"http://d.pr/i/AZyt\" rel=\"nofollow\">http:&#x2F;&#x2F;d.pr&#x2F;i&#x2F;AZyt</a> This is either a desperate call for attention or an admission that the menu system is broken – that if it was placed under the Settings header instead, the Jetpack settings page might never be found.<p>Plugin author &quot;WingerSpeed&quot; has even created a plugin named &quot;Slim Jetpack&quot; that functions almost exactly like Jetpack, but removes the menu item and banners from the top of the page. It&#x27;s been downloaded almost 50,000 times – nowhere near the 10 million or so downloads that Jetpack itself has, but still a sign that menu bar bloat, dashboard adverts, and enforced sign-ins are complications and annoyances that many users would prefer not to have.<p><i>WordPress&#x27;s &#x2F;wp-admin&#x2F; can be super fast - that&#x27;s down to where you are running it.</i><p>I don&#x27;t think it&#x27;s just down to hardware – WordPress is not yet a full MVC-style JavaScript app. Side-by-side, it does not feel as fast as Ghost on the front or back end. I just logged into an account I managed with one of the big WP hosts, and it&#x27;s a huge improvement over how it feels with shared hosting, but if you compare it side-by-side with a Ghost blog it feels slower. Perhaps that&#x27;s a little unscientific and anecdotal, but raw perception matters. To be fairer, Ghost&#x27;s perceived speed is largely because it got a fresh start and doesn&#x27;t carry 10 years of baggage, but also because it does less and makes fewer requests (11 vs 18 for the basic admin page). But the upshot is that it behaves more like a modern front-end JS app than WordPress currently does (even though that&#x27;s changing) – the perceived performance mirrors the underlying architectural choices.<p><i>Drafts are saved automatically and with browsable history so the need for Command-S is removed.</i><p>Auto-save is great. I agree that this is better for users. My point was that, for writers and users with muscle-memory Command+S twitches like me, the fact that the shortcut triggers a save action instead of a browser menu shows that the app&#x27;s been developed to feel more like a desktop one. It&#x27;s a nice touch. (I believe the WP post editor disables Command+S when the box has focus, so it&#x27;s not like they haven&#x27;t thought of it – it&#x27;s just a different approach.)<p><i>Materially, that&#x27;s no different to the WordPress Foundation.</i><p>Absolutely. Except that the Ghost Foundation is just the Ghost Foundation. There is no commercial arm like with Automattic – no for-profit company feeding from the work of open source contributors (and giving a lot back, to be fair). Most won&#x27;t care or appreciate the difference, but it&#x27;s an important distinction for some.<p><i>Pricing for official WordPress hosting is even more reasonable - free.</i><p>Sure, it&#x27;s free if you want to use a modified version of WordPress. It&#x27;s free if you don&#x27;t need to add plugins or themes. It&#x27;s free if you don&#x27;t need to edit CSS. It&#x27;s free if you don&#x27;t want to use your own domain. Once you add the various upgrades or one of their (very decently priced) bundles, and once you pay for separate email hosting (which WP.com doesn&#x27;t include), you&#x27;ll soon be looking at shared hosting pricing or the headache of migration to a self-hosted setup. It&#x27;s great that there&#x27;s a free entry point, but perhaps sometimes that can turn into more of a burden than a benefit. Ghost Pro has a free full-featured trial, for what it&#x27;s worth.<p><i>But also has a clear path to scalability via various Managed WordPress Providers if needs be.</i><p>Ghost Pro offers a clear upgrade path that scales based on traffic, just as managed providers like WP Engine do: <a href=\"http://d.pr/i/SWHO\" rel=\"nofollow\">http:&#x2F;&#x2F;d.pr&#x2F;i&#x2F;SWHO</a> If you start with them you can grow with them too.<p><i>The &quot;Upgrade to Pro&quot; part is a bit of a straw-man argument. I&#x27;m sure there must be some WP plugins that do that but not many, and any widget on the Dashboard can be easily moved or removed. Users can customize their dashbord with what they want, and a reasonable counter-perspective would be that a small RSS feed of WordPress news and articles isn&#x27;t a negative.</i><p>It&#x27;s not a straw-man argument – it&#x27;s a genuine problem. I started collecting screen shots of the Dashboards and various intrusive banners from Dashboards I&#x27;ve logged into over several years of web consulting and it paints an ugly picture. (I&#x27;ll try to publish them in the future if I can strip identifying features.)",
+      "created_at": "2014-04-30T20:39:48Z",
+      "created_at_i": 1398890388,
+      "objectID": "7676260",
+      "parent_id": 7675262,
+      "story_id": 7673529,
+      "story_title": "A Year to The Day",
+      "story_url": "http://blog.ghost.org/a-year-to-the-day/",
+      "updated_at": "2024-09-19T20:48:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wordpress",
+            "plugin",
+            "pricing"
+          ],
+          "value": "Took me a moment to realize this was another two factor provider similar to Google Authenticator but only commercial in nature: <a href=\"https://www.authy.com/pricing\" rel=\"nofollow\">https://www.authy.com/<em>pricing</em></a><p>They have a free level for 500 authentications a month which might work for a single user but I could see that used up with a few active contributors posting often.<p>There is already a nice <em>Wordpress</em> <em>plugin</em> that adds Google Authenticator: <a href=\"http://henrik.schack.dk/google-authenticator-for-wordpress/\" rel=\"nofollow\">http://henrik.schack.dk/google-authenticator-for-<em>wordpress</em>/</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wordpress"
+          ],
+          "value": "Protect your <em>WordPress</em> site from attackers in 2 minutes with Authy"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wordpress"
+          ],
+          "value": "http://blog.authy.com/<em>wordpress</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_msumpter",
+        "story_5145948"
+      ],
+      "comment_text": "Took me a moment to realize this was another two factor provider similar to Google Authenticator but only commercial in nature: <a href=\"https://www.authy.com/pricing\" rel=\"nofollow\">https://www.authy.com/pricing</a><p>They have a free level for 500 authentications a month which might work for a single user but I could see that used up with a few active contributors posting often.<p>There is already a nice Wordpress plugin that adds Google Authenticator: <a href=\"http://henrik.schack.dk/google-authenticator-for-wordpress/\" rel=\"nofollow\">http://henrik.schack.dk/google-authenticator-for-wordpress/</a>",
+      "created_at": "2013-01-31T17:31:16Z",
+      "created_at_i": 1359653476,
+      "objectID": "5146077",
+      "parent_id": 5145948,
+      "story_id": 5145948,
+      "story_title": "Protect your WordPress site from attackers in 2 minutes with Authy",
+      "story_url": "http://blog.authy.com/wordpress",
+      "updated_at": "2024-09-19T19:16:50Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 63,
+  "nbPages": 11,
+  "page": 0,
+  "params": "query=wordpress+plugin+pricing&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 53,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 2,
+          "total": 2
+        },
+        "total": 5
+      },
+      "total": 5
+    },
+    "fetch": {
+      "query": 17,
+      "scanning": 29,
+      "total": 47
+    },
+    "total": 53
+  },
+  "query": "wordpress plugin pricing",
+  "serverTimeMS": 55
+}

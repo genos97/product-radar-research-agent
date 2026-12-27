@@ -1,0 +1,1952 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [WooCommerce Stripe Payment Gateway] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/woocommerce-gateway-stripe/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woocommerce-gateway-stripe/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:23:37 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-managed-payments-merchant-of-record-compatibility/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Stripe Managed Payments (Merchant of Record) Compatibility</title>
+					<link>https://wordpress.org/support/topic/stripe-managed-payments-merchant-of-record-compatibility/</link>
+					<pubDate>Sat, 19 Dec 2026 22:28:58 +0000</pubDate>
+					<dc:creator>muslimtrading</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello WooCommerce Stripe Support,</p>
+
+
+
+<p class="wp-block-paragraph">We operate an Australian digital publishing business selling downloadable e-books, PDF workbooks and Excel templates through WooCommerce.</p>
+
+
+
+<p class="wp-block-paragraph">We have contacted Stripe regarding its Managed Payments Merchant of Record service to simplify international tax compliance.</p>
+
+
+
+<p class="wp-block-paragraph">Stripe has advised that our existing Stripe account is a platform-connected account and that Managed Payments requires a direct Stripe integration using Stripe Checkout or Payment Links.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please clarify:</p>
+
+
+
+<ol start="1">
+<li>Does the official WooCommerce Stripe Payment Gateway currently support Stripe Managed Payments?</li>
+
+
+
+<li>Can our existing Stripe account be converted to an eligible direct account without disrupting our WooCommerce integration?</li>
+
+
+
+<li>Is there an official or recommended integration that supports Stripe Managed Payments while preserving WooCommerce customer accounts, orders, refunds and downloadable product permissions?</li>
+
+
+
+<li>If it is not currently supported, is support planned for a future release?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We would prefer to retain our existing WooCommerce store and secure downloadable product infrastructure.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/intermittent-duplicate-order-processing-duplicate-gift-vouchers-being-issued/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Intermittent duplicate order processing &#8211; duplicate gift vouchers being issued</title>
+					<link>https://wordpress.org/support/topic/intermittent-duplicate-order-processing-duplicate-gift-vouchers-being-issued/</link>
+					<pubDate>Sat, 19 Dec 2026 16:15:44 +0000</pubDate>
+					<dc:creator>CyberMama</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I&#8217;m seeing an intermittent issue with WooCommerce Stripe Gateway, whereby a single successful payment appears to trigger duplicate WooCommerce order processing actions.</p>
+
+
+
+<p class="wp-block-paragraph">The website exclusively sells virtual gift vouchers. Affected orders are generating two unique, independently redeemable gift voucher codes despite the customer only purchasing and paying for one voucher.</p>
+
+
+
+<p class="wp-block-paragraph">The first known occurrence was in November 2026, with numerous subsequent occurrences throughout December, most recently on 18 December.</p>
+
+
+
+<p class="wp-block-paragraph">When comparing affected and unaffected orders, there are significant differences in the WooCommerce order notes.</p>
+
+
+
+<p class="wp-block-paragraph">An unaffected order from 16 December shows:</p>
+
+
+
+<ul>
+<li>One Completed Order email sent.</li>
+
+
+
+<li>Order status changed directly from Pending Payment to Completed.</li>
+
+
+
+<li>One New Order email sent.</li>
+
+
+
+<li>Correct number of gift vouchers generated.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">An affected order from 18 December shows:</p>
+
+
+
+<ul>
+<li>Stripe payment intent created.</li>
+
+
+
+<li>Payment via Credit / Debit Card, with Stripe charge ID.</li>
+
+
+
+<li>Completed Order email sent.</li>
+
+
+
+<li>Order status changed from Pending Payment to Completed.</li>
+
+
+
+<li>New Order email sent.</li>
+
+
+
+<li>A second New Order email sent.</li>
+
+
+
+<li>Processing Order email sent.</li>
+
+
+
+<li>Stripe charge complete (via webhook), referencing the same charge ID as the original payment confirmation.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">All of these events occurred within the same minute (07:20 GMT).</p>
+
+
+
+<p class="wp-block-paragraph">Two independently redeemable gift vouchers were generated against this single order.</p>
+
+
+
+<p class="wp-block-paragraph">Both the affected and unaffected orders show Credit / Debit Card as the payment method. However, the affected order additionally displays the Stripe charge ID alongside the payment method and contains Stripe-related order notes that are absent from the unaffected example.</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m concerned that the original checkout payment confirmation and subsequent Stripe webhook confirmation may be triggering overlapping or repeated WooCommerce order processing actions.</p>
+
+
+
+<p class="wp-block-paragraph">Is this a known issue? Anyone got any ideas of how we can fix?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/checkout-fails-when-billing-country-is-collected-by-stripe-following-woocommerce/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Checkout fails when billing country is collected by Stripe following WooCommerce</title>
+					<link>https://wordpress.org/support/topic/checkout-fails-when-billing-country-is-collected-by-stripe-following-woocommerce/</link>
+					<pubDate>Fri, 18 Dec 2026 09:36:01 +0000</pubDate>
+					<dc:creator>evancollinsyih</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;re experiencing an issue with the Stripe payment gateway following a recent WooCommerce update.</p>
+
+
+
+<p class="wp-block-paragraph">We sell digital products using WooCommerce and CartFlows, with an embedded two-step checkout configured as follows:</p>
+
+
+
+<ul>
+<li>Step 1 – Email address only.</li>
+
+
+
+<li>Step 2 – Stripe payment details, including the country dropdown provided by Stripe.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">This configuration has worked successfully for a long time. However, customers are now receiving the following error when attempting to complete their purchase, despite selecting their country within the Stripe payment form:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">This store cannot accept your order without a billing country.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph"><strong>Troubleshooting carried out</strong></p>
+
+
+
+<ul>
+<li>Rolling back CartFlows did not resolve the issue.</li>
+
+
+
+<li>Enabling the native WooCommerce billing country field through the CartFlows field editor resolves the issue.</li>
+
+
+
+<li>When the native billing country field is enabled, Stripe automatically removes its own country dropdown from the payment form.</li>
+
+
+
+<li>When the native billing country field is disabled, Stripe displays its own country dropdown, but the selected country appears to be unavailable to WooCommerce during checkout validation.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We suspect this may be related to the following change introduced in WooCommerce 11.3.1:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Refuse checkout when the billing country is missing or outside the store&#8217;s selling locations.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph"><strong>Steps to reproduce</strong></p>
+
+
+
+<ol start="1">
+<li>Create a checkout for a virtual, downloadable product.</li>
+
+
+
+<li>Disable the native WooCommerce billing country field using the CartFlows checkout field editor.</li>
+
+
+
+<li>Enable Stripe card payments.</li>
+
+
+
+<li>Enter an email address and proceed to payment.</li>
+
+
+
+<li>Enter card details and select a country within the Stripe payment form.</li>
+
+
+
+<li>Attempt to place the order.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Expected behaviour</strong></p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce should recognise the billing country collected through Stripe and allow the order to proceed.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Actual behaviour</strong></p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce rejects the order because the billing country is missing.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Example pages</strong></p>
+
+
+
+<p class="wp-block-paragraph">Original checkout configuration:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.aletterfromireland.com/step/thankyou-checkout-meta-timeline-3/" rel="ugc">https://www.aletterfromireland.com/step/thankyou-checkout-meta-timeline-3/</a></p>
+
+
+
+<p class="wp-block-paragraph">Working configuration with the native billing country field enabled:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.aletterfromireland.com/step/thankyou-checkout-meta-timeline-5/" rel="ugc">https://www.aletterfromireland.com/step/thankyou-checkout-meta-timeline-5/</a></p>
+
+
+
+<p class="wp-block-paragraph">Both are live checkout pages, so please do not submit a payment.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Questions</strong></p>
+
+
+
+<ol start="1">
+<li>Is this a known compatibility issue following the stricter billing country validation introduced in WooCommerce 11.3.1?</li>
+
+
+
+<li>Is the Stripe gateway designed to pass the country collected through the Stripe Payment Element back to WooCommerce before checkout validation takes place?</li>
+
+
+
+<li>Can this be addressed within the Stripe gateway plugin, or does it require a change from CartFlows?</li>
+
+
+
+<li>Is there a supported way to retain our original checkout configuration without custom code?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We&#8217;d like to continue collecting the billing country alongside the card details, keeping the first step of our checkout as simple as possible.</p>
+
+
+
+<p class="wp-block-paragraph">This affects multiple live sales funnels receiving paid traffic, so we&#8217;d appreciate your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/missing-express-checkout-translations/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Missing Express Checkout Translations</title>
+					<link>https://wordpress.org/support/topic/missing-express-checkout-translations/</link>
+					<pubDate>Thu, 17 Dec 2026 08:28:49 +0000</pubDate>
+					<dc:creator>Mike Miler</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">When express checkout is enabled and I checkout with it, the following message appears:</p>
+
+
+
+<pre class="wp-block-code"><code>Final taxes charged can differ based on your actual billing address when using Express Checkout buttons (Link, Google Pay or Apple Pay).</code></pre>
+
+
+
+<p class="wp-block-paragraph">I created the translations with Loco Translate. But the translations were not shown.</p>
+
+
+
+<p class="wp-block-paragraph">It took me a while to figure out that the JS translation file for this is not loading on the checkout page. I fixed it by adding this for now:</p>
+
+
+
+<pre class="wp-block-code"><code>$posf_fix_stripe_ece_i18n = function () {<br />	$scripts = wp_scripts();<br />	if ( ! $scripts || empty( $scripts-&gt;registered ) ) {<br />		return;<br />	}<br />	foreach ( $scripts-&gt;registered as $handle =&gt; $script ) {<br />		if ( is_string( $script-&gt;src ) &amp;&amp; false !== strpos( $script-&gt;src, 'woocommerce-gateway-stripe/build/express-checkout.js' ) ) {<br />			wp_set_script_translations( $handle, 'woocommerce-gateway-stripe' );<br />		}<br />	}<br />};<br />add_action( 'wp_enqueue_scripts', $posf_fix_stripe_ece_i18n, 99 );<br />add_action( 'wp_print_footer_scripts', $posf_fix_stripe_<br /><br /></code></pre>
+
+
+
+<p class="wp-block-paragraph">Now I get the translated message. Is this a bug and you fix this in one of the next releases?</p>
+
+
+
+<p class="wp-block-paragraph">Best,<br />Mike</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/checkout-block-payment-methods-never-load-when-stripe-gateway-is-enabled/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Checkout block: payment methods never load when Stripe gateway is enabled</title>
+					<link>https://wordpress.org/support/topic/checkout-block-payment-methods-never-load-when-stripe-gateway-is-enabled/</link>
+					<pubDate>Tue, 08 Dec 2026 12:33:00 +0000</pubDate>
+					<dc:creator>jjgalanne</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">On my store (<em>[ redundant link deleted ]</em>), when the Stripe gateway is enabled, the &#8220;Payment options&#8221; section of the Checkout block stays as a loading skeleton forever and no payment method is shown (not even Bank transfer). If I disable Stripe, the other method appears immediately.</p>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>WordPress 7.1.5</li>
+
+
+
+<li>WooCommerce 11.3.1 (block-based Checkout page)</li>
+
+
+
+<li>WooCommerce Stripe Gateway 11.2.0 (live mode, new checkout experience / UPE enabled)</li>
+
+
+
+<li>Express checkout enabled (Apple Pay, Google Pay, Link, Amazon Pay)</li>
+
+
+
+<li>Other plugins: Meta for WooCommerce 3.7.9, PDF Invoices &amp; Packing Slips 6.0.1, Code Snippets, Contact Form 7</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">What I found:</p>
+
+
+
+<ul>
+<li>No errors in the browser console.</li>
+
+
+
+<li>wp.data.select(&#8216;wc/store/payment&#8217;).paymentMethodsInitialized() stays false indefinitely, although the cart data has finished resolving and canMakePayment for all registered methods returns true.</li>
+
+
+
+<li>Manually calling wp.data.dispatch(&#8216;wc/store/payment&#8217;).__internalUpdateAvailablePaymentMethods() initializes them (it takes 3–10 seconds) and then Card and Bank transfer appear and payments work fine (a live Apple Pay test order was successful and refunded).</li>
+
+
+
+<li>As a temporary workaround I added a small script that calls that action after page load, but customers still wait several seconds to see the payment options.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Could you tell me what might be preventing the payment methods from initializing, and how to fix it without the workaround?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks,<br />Juanjo Galán<br />Ovejas Eléctricas</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-hay-metodos-de-pago-disponibles-con-stripe-en-modo-de-prueba/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] No hay métodos de pago disponibles con Stripe en modo de prueba</title>
+					<link>https://wordpress.org/support/topic/no-hay-metodos-de-pago-disponibles-con-stripe-en-modo-de-prueba/</link>
+					<pubDate>Sun, 06 Dec 2026 08:57:09 +0000</pubDate>
+					<dc:creator>lutorimayi8683</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Con WooCommerce Stripe Gateway 11.2.0, WooCommerce 11.2.1 y WordPress 7.1.5, el pago con tarjeta no aparece ni en la página de finalizar compra ni en la página de pago directo de un pedido de prueba.</p>
+
+
+
+<p class="wp-block-paragraph">Stripe y Tarjeta de crédito/débito están habilitados en WooCommerce. Stripe confirma que la configuración de prueba de WooCommerce Inc. está activa y que su simulador ofrece Tarjetas para 1,00 EUR. El registro de WooCommerce muestra que la consulta de métodos obtuvo respuesta, pero no se creó ningún intento de pago. La tienda está en «Próximamente» y el error también aparece al probar con sesión de administrador.</p>
+
+
+
+<p class="wp-block-paragraph">¿Qué comprobación recomiendan para identificar por qué la extensión no ofrece el pago con tarjeta, sin publicar la tienda ni activar cobros reales?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cant-process-pmt-error-msg/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Can&#8217;t process pmt, Error msg</title>
+					<link>https://wordpress.org/support/topic/cant-process-pmt-error-msg/</link>
+					<pubDate>Wed, 02 Dec 2026 19:40:10 +0000</pubDate>
+					<dc:creator>hopskip</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">We are getting error msg (Could not find a ready element to create a payment method from.) so cannot process a pmt.</p>
+
+
+
+<p class="wp-block-paragraph">Today, we have reinstalled &gt;Checkout Field Editor (Checkout Manager) for WooCommerce to get rid of all the unnecessary address/tele Checkout boxes.</p>
+
+
+
+<p class="wp-block-paragraph">Pmts used to work a few weeks ago when we did one. Yet, now we are getting this code. Your assistance would be greatly appreciated.  Also, there is a blue 1 next to the dashboard Payments.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+<ul id="bbp-topic-revision-log-19087845" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19087845-item-19087847" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19087845-item-19087848" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pay-by-bank-support-for-uk-stores-version-11-2-0/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Pay by Bank support for UK stores (version 11.2.0)</title>
+					<link>https://wordpress.org/support/topic/pay-by-bank-support-for-uk-stores-version-11-2-0/</link>
+					<pubDate>Sat, 28 Nov 2026 15:17:04 +0000</pubDate>
+					<dc:creator>Mariusz</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I run a UK store on WooCommerce Stripe Gateway 11.2.0 (classic checkout). <br />Pay by Bank is enabled in my Stripe payment method configuration, but the plugin leaves it out at checkout. <br />Stripe&#8217;s troubleshooting tool says it was &#8220;filtered out by excluded_payment_method_types&#8221;, and Stripe support told me the plugin&#8217;s roadmap is a question for you.</p>
+
+
+
+<p class="wp-block-paragraph">Is UK Pay by Bank support planned, and is there a rough timescale?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks for your help.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-test-mode-enabled-but-payment-processed-in-live-mode/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Stripe test mode enabled but payment processed in live mode</title>
+					<link>https://wordpress.org/support/topic/stripe-test-mode-enabled-but-payment-processed-in-live-mode/</link>
+					<pubDate>Fri, 27 Nov 2026 17:15:47 +0000</pubDate>
+					<dc:creator>charlierubio</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I need help resolving a payment issue with the official WooCommerce Stripe Gateway plugin.</p>
+
+
+
+<p class="wp-block-paragraph">My website is soycharlierubio.com, using WooCommerce and WPS Subscriptions for recurring memberships.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>The problem:</strong></p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">&#8220;The card was declined. The request was made in live mode, but a test card was used.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What I have already verified:</strong></p>
+
+
+
+<ul>
+<li>Stripe is enabled in WooCommerce.</li>
+
+
+
+<li>Test mode is enabled in the Stripe plugin settings.</li>
+
+
+
+<li>The Stripe account is connected.</li>
+
+
+
+<li>Payments, payouts, webhooks, and synchronization show as active.</li>
+
+
+
+<li>Both test and live connections appear configured.</li>
+
+
+
+<li>No successful orders appear in WooCommerce.</li>
+
+
+
+<li>No test payments appear in the Stripe dashboard.</li>
+
+
+
+<li>The checkout displays Stripe payment options, including Apple Pay, Google Pay, and Link.</li>
+
+
+
+<li>The issue persisted after disabling the separate PayPal card button.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>What I need:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Please help identify why WooCommerce is sending payment requests in live mode while Stripe test mode is enabled, and how to correct this without reconnecting or rebuilding the existing configuration unnecessarily.</p>
+
+
+
+<p class="wp-block-paragraph">My goal is to accept payments for recurring monthly and annual memberships.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/card-testing-attack-existing-stripe-customers-charged-without-woocommerce-orde/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Card Testing Attack – Existing Stripe Customers Charged Without WooCommerce Orde</title>
+					<link>https://wordpress.org/support/topic/card-testing-attack-existing-stripe-customers-charged-without-woocommerce-orde/</link>
+					<pubDate>Fri, 27 Nov 2026 05:14:23 +0000</pubDate>
+					<dc:creator>griffinh1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Hello! <br />On November 24, 2026, around 11:54 AM Eastern Time, my business experienced a significant fraudulent payment incident involving Stripe and WooCommerce.</p>
+
+
+
+<p class="wp-block-paragraph">Within a matter of minutes, we identified approximately 1,105 suspicious transaction IDs, including failed, blocked and captured payments. We also noticed a large number of suspicious WordPress customer accounts being created. However, the fraudulent charges did not have corresponding WooCommerce orders.</p>
+
+
+
+<p class="wp-block-paragraph">What makes this particularly concerning is that some affected customers had never purchased through our WooCommerce website. They had previously paid invoices directly through Stripe. Even my own credit card was affected.</p>
+
+
+
+<p class="wp-block-paragraph">Stripe has classified the incident as card testing and indicated that the activity appeared to originate through our WooCommerce integration. However, this does not explain why customers who had only paid direct Stripe invoices were also affected.</p>
+
+
+
+<p class="wp-block-paragraph">We immediately took steps to contain the incident, including disconnecting Stripe from WooCommerce, rotating our Stripe API keys, reviewing administrative access and temporarily taking our storefront offline. Stripe has blocked or reversed many of the transactions, and refunds have been initiated for identified unauthorized charges.</p>
+
+
+
+<p class="wp-block-paragraph">I have already contacted Stripe, GoDaddy Cyber Security Support and filed a report with cybercrime law enforcement.</p>
+
+
+
+<p class="wp-block-paragraph">I would greatly appreciate assistance from the WooCommerce Stripe Payment Gateway development team with the following:</p>
+
+
+
+<ul>
+<li>Determining whether the plugin was involved in the incident and explaining the absence of corresponding WooCommerce orders.</li>
+
+
+
+<li>Reviewing the available payment and integration logs to establish where the unauthorized transactions originated.</li>
+
+
+
+<li>Determining whether previously saved customer payment information was accessed or misused.</li>
+
+
+
+<li>Identifying any plugin-related security issues and recommended remediation.</li>
+
+
+
+<li>Advising on the security controls we should implement before safely reconnecting Stripe, including CAPTCHA, rate limiting, session validation and fraud prevention.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I can privately provide redacted Stripe transaction records, timestamps, plugin versions, WooCommerce logs, hosting logs and Stripe support correspondence to assist your investigation.</p>
+
+
+
+<p class="wp-block-paragraph">Has anyone experienced a similar situation, particularly involving customers who previously paid through direct Stripe invoices? I would appreciate any insight into the root cause and how to prevent this from happening again.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you,<br />Griffin</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/connect-my-existing-stripe-account-to-woocommerce-without-creating-a-new-one/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Connect my existing Stripe account to WooCommerce without creating a new one.</title>
+					<link>https://wordpress.org/support/topic/connect-my-existing-stripe-account-to-woocommerce-without-creating-a-new-one/</link>
+					<pubDate>Wed, 25 Nov 2026 18:16:26 +0000</pubDate>
+					<dc:creator>secretsip</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I’m setting up the official WooCommerce Stripe extension for Secret Sip Kombucha. My existing live Stripe account is labelled “Payment Plugins for Stripe” in the Stripe Dashboard. When I select Secret Sip Kombucha during setup, Stripe only offers “Re-use this business to create a new account.” Can the official extension connect to my existing Stripe account without creating a new one? I’m troubleshooting a live SUMO Subscribe &amp; Save checkout that shows no payment methods for either the biweekly or monthly plan. Both plans display the Stripe test card form on staging.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/meses-sin-intereses-interest-free-installments/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Meses sin intereses, interest-free installments</title>
+					<link>https://wordpress.org/support/topic/meses-sin-intereses-interest-free-installments/</link>
+					<pubDate>Tue, 24 Nov 2026 00:42:19 +0000</pubDate>
+					<dc:creator>kalirmz</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">No me sale para seleccionar meses sin intereses (México) en mi sitio se tiene que completar el monto de $2,499 para que aparezcan los meses y no salen.</p>
+
+
+
+<p class="wp-block-paragraph">I can’t select interest-free monthly installments (Mexico) on my website. The purchase total must be at least $2,499 for the installment options to appear, but they’re not showing up.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/google-pay-in-nz-shipping-zones-defined-by-region-not-working/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Google Pay in NZ &#8211; Shipping Zones defined by region &#8211; not working</title>
+					<link>https://wordpress.org/support/topic/google-pay-in-nz-shipping-zones-defined-by-region-not-working/</link>
+					<pubDate>Mon, 23 Nov 2026 23:39:48 +0000</pubDate>
+					<dc:creator>Nate1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello, <br /><br />There is no field in Google pay for NZ regions (So Bay of Plenty, Waikato etc). <br />Within WooCommerce, if I have the Regions set as the shipping zone definer &#8211; it will show as an invalid address when attempting to checkout with Google Pay. <br /><br />It will be possible to move everything to Post code definitions, but the method works for normal checkout, Apple Pay and Link. <br /><br />Would be nice and simple if Google supported the region data being passed. <br />Is there anyway to improve that functionality? Or could that be raised with Google Pay. <br /><br />Thanks. <br /></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/webhooks-created-from-test-sites/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Webhooks created from test sites</title>
+					<link>https://wordpress.org/support/topic/webhooks-created-from-test-sites/</link>
+					<pubDate>Fri, 20 Nov 2026 16:23:13 +0000</pubDate>
+					<dc:creator>Alexander Celeste</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Today Stripe emailed about our web hook at a *.test site failing. Of course it would fail, being a local development site inaccessible on the internet. We don&#8217;t remember adding that web hook, we wouldn&#8217;t have, knowing it would fail. So it seems that maybe this plugin added it for itself? If the plugin is doing this now, it would be great if it would avoid doing so on known test sites, largely, sites under the .test or .local TLDs. Maybe also for sites under the staging. sort of subdomains.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/error-descarga-fallida-unauthorized-al-actualizar-de-10-8-5-a-11-2-0/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Error &#8220;Descarga fallida Unauthorized&#8221; al actualizar de 10.8.5 a 11.2.0</title>
+					<link>https://wordpress.org/support/topic/error-descarga-fallida-unauthorized-al-actualizar-de-10-8-5-a-11-2-0/</link>
+					<pubDate>Sun, 15 Nov 2026 19:08:46 +0000</pubDate>
+					<dc:creator>fsedano</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hola,</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">He intentado actualizar WooCommerce Stripe Payment Gateway de la versión 10.8.5 a la 11.2.0 desde el panel de WordPress y aparece este error:</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Actualización fallida: Descarga fallida Unauthorized&#8221;.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Tras el intento, el panel sigue mostrando la versión 10.8.5 activa. No he desinstalado el plugin.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">También hay activo un plugin personalizado, &#8220;Fix Stripe Checkout&#8221; 1.0, cuya descripción indica que fuerza la carga de los campos de Stripe en el checkout. No tengo comprobada su compatibilidad con la nueva versión. Aún no he confirmado las versiones de WordPress, WooCommerce y PHP.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">¿Podéis ayudarme a identificar por qué se rechaza la descarga e indicar el procedimiento oficial para actualizar con seguridad? ¿Qué datos mínimos necesitáis para revisarlo? Si hacen falta registros con información sensible, indicadme un canal privado adecuado para enviarlos.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Gracias.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/unable-to-turn-off-5-back-bank-offer-on-option-payment-method/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Unable to turn off $5 back bank offer on option payment method</title>
+					<link>https://wordpress.org/support/topic/unable-to-turn-off-5-back-bank-offer-on-option-payment-method/</link>
+					<pubDate>Tue, 10 Nov 2026 19:43:49 +0000</pubDate>
+					<dc:creator>nickterry</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">I&#8217;ve turned off Show cash back offers from Link in the Stripe dashboard. </p>
+
+
+
+<p class="wp-block-paragraph">It is still showing in the WooCommerce checkout.</p>
+
+
+
+<p class="wp-block-paragraph">There is no setting in the plugin to turn this off.</p>
+
+
+
+<p class="wp-block-paragraph">Please fix.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-emailed-me-complaining-about-endhooks/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] stripe emailed me complaining about endhooks</title>
+					<link>https://wordpress.org/support/topic/stripe-emailed-me-complaining-about-endhooks/</link>
+					<pubDate>Wed, 04 Nov 2026 16:33:20 +0000</pubDate>
+					<dc:creator>edwardsmark</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">hello &#8212; once again i continue to be amazed how well this plugin works!  thank you for providing it.<br /><br />today, i received the following message from Stripe:<br /><br />We’ve had some trouble sending requests in test mode to a webhook endpoint associated with your Institute Of Language and Phonology: Research Division account. Stripe sends webhook events to your server to notify you of activity in your Stripe account, such as a completed payout or a newly created invoice.The URL of the failing webhook endpoint is: <a href="https://XXXXX.com/wp-json/wc-stripe/v1/webhook" target="_blank" rel="noreferrer noopener ugc">https://XXXXX.com/wp-json/wc-stripe/v1/webhook</a><br /><br />all the &#8220;connection test&#8221; results are fine, both in test mode and live mode.</p>
+
+
+
+<p class="wp-block-paragraph">should i just ignore this stripe letter?</p>
+
+
+<ul id="bbp-topic-revision-log-19064192" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19064192-item-19064193" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19064192-item-19064194" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/phone-number-required-error-with-phone-field-hidden-afterpay-not-showing/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Phone number required error with phone field hidden + Afterpay not showing</title>
+					<link>https://wordpress.org/support/topic/phone-number-required-error-with-phone-field-hidden-afterpay-not-showing/</link>
+					<pubDate>Tue, 03 Nov 2026 21:07:05 +0000</pubDate>
+					<dc:creator>gotthis123</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hi, I&#8217;m using WooCommerce Stripe Payment Gateway with Optimized Checkout Suite enabled, selling a virtual product (an online course) for $897 USD to US customers. </p>
+
+
+
+<p class="wp-block-paragraph">I have two issues: </p>
+
+
+
+<p class="wp-block-paragraph">1. Phone number error at checkout The Phone field is set to Hidden in Appearance &gt; Customize &gt; WooCommerce &gt; Checkout. When a customer tries to pay, Stripe returns: &#8220;A phone number is required to confirm this Checkout Session.&#8221; It happens with the Link &#8220;Save my information&#8221; box checked or unchecked. Is there a way to stop the plugin from requiring a phone number, or is a phone number always required with Optimized Checkout Suite? </p>
+
+
+
+<p class="wp-block-paragraph">2. Afterpay not showing Affirm and Klarna appear at checkout, but Afterpay / Clearpay does not. Afterpay is enabled in the plugin&#8217;s payment methods list and in my Stripe Dashboard payment method settings. It works on the same Stripe account through another checkout plugin, so the account qualifies. I re-saved the Stripe settings and tested in a fresh incognito window. I need to keep saved payment methods turned on for returning customers. Is that what&#8217;s hiding Afterpay, and is there a way to offer Afterpay while keeping saved cards on?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-fee-not-passing-back/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Stripe Fee Not Passing Back</title>
+					<link>https://wordpress.org/support/topic/stripe-fee-not-passing-back/</link>
+					<pubDate>Tue, 03 Nov 2026 16:07:51 +0000</pubDate>
+					<dc:creator>David Dabney</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph"><strong>Stripe fee/payout intermittently missing on orders (Adaptive Pricing checkout)</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment:</strong> WooCommerce 11.2.1, WooCommerce Stripe Gateway 11.1.1, Adaptive Pricing checkout enabled, card and Link payments.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Problem:</strong> For some orders, the Stripe Fee and Stripe Payout lines never appear on the WooCommerce order, even though Stripe shows the fee. Other orders made the same day with the same payment methods show the fee correctly. Nothing is written to the Stripe log for the affected orders. Payments and order totals are correct.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What we found:</strong> In the <code>charge.succeeded</code> event for every order we checked, including the ones that did get the fee, <code>balance_transaction</code> is <code>null</code>. All charges have <code>checkout_type: adaptive_pricing_checkout</code> in their metadata. Payment method doesn’t matter: both card and Link payments are in the working and failing groups.</p>
+
+
+
+<p class="wp-block-paragraph">From the plugin code, the fee is only saved in <code>process_response()</code> if <code>balance_transaction</code> is already present when the order is marked paid. The plugin doesn’t handle <code>charge.updated</code> or re-check later. So it’s a timing race: if Stripe has attached the fee by the time the order is processed, it’s saved; otherwise it’s skipped permanently, with no error or log entry.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Workaround:</strong> LiquidWeb (EventTicketsPlus) support provided a snippet that uses Action Scheduler to re-fetch the charge and call <code>update_fees()</code> once the balance transaction exists, plus a one-time backfill for recent orders. It works, but it depends on plugin internals.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Questions:</strong></p>
+
+
+
+<ol>
+<li>Is this a known issue with Adaptive Pricing checkout?</li>
+
+
+
+<li>Is a permanent fix planned, such as handling <code>charge.updated</code> or retrying the fee lookup?</li>
+
+
+
+<li>Is there an official way to backfill fees on existing orders?</li>
+</ol>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woocommerce-purchase-processes-but-endless-spinner-on-checkout-page/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] WooCommerce purchase processes but endless spinner on checkout page</title>
+					<link>https://wordpress.org/support/topic/woocommerce-purchase-processes-but-endless-spinner-on-checkout-page/</link>
+					<pubDate>Mon, 02 Nov 2026 16:43:10 +0000</pubDate>
+					<dc:creator>desertlavender</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Purchases are processing correctly but on the checkout page there are two endless spinners rotating in the &#8220;Your Order&#8221; column.  While this doesn&#8217;t seem to stop to purchase from processing, as a customer, I would find it very concerning.  Any idea what might be causing this behavior?</p>
+
+
+
+<p class="wp-block-paragraph">Note: I am using the latest available versions of WordPress, PHP and all plugins are up-to-date.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-save-guest-customer-card-details-for-future-off-session-charges/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] How to Save Guest Customer Card Details for Future Off-Session Charges?</title>
+					<link>https://wordpress.org/support/topic/how-to-save-guest-customer-card-details-for-future-off-session-charges/</link>
+					<pubDate>Sat, 31 Oct 2026 09:18:43 +0000</pubDate>
+					<dc:creator>Uzair Ahmed</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Hello WooCommerce Stripe Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">We operate a rental business using the official WooCommerce Stripe Payment Gateway plugin.</p>
+
+
+
+<p class="wp-block-paragraph">We need to save customers&#8217; card details during the initial checkout so that we can charge them later for additional rental-related expenses, such as tolls, traffic fines, penalties, and other applicable fees according to our rental agreement.</p>
+
+
+
+<p class="wp-block-paragraph">After researching the plugin, we noticed that the <strong>Save payment information to my account</strong> option is only available to logged-in customers. Guest customers cannot select this option, meaning their payment methods are not saved for future use.</p>
+
+
+
+<p class="wp-block-paragraph">Our requirements are:</p>
+
+
+
+<ol start="1">
+<li>Customers should be able to complete checkout as guests without creating a WooCommerce account.</li>
+
+
+
+<li>During checkout, customers should be able to explicitly consent to saving their card for future rental-related charges.</li>
+
+
+
+<li>Their payment method should be securely saved to their Stripe Customer profile.</li>
+
+
+
+<li>We should be able to charge the saved card later using off-session payments without asking customers to enter their card details again.</li>
+
+
+
+<li>This functionality should work for both logged-in and guest customers.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Our questions:</strong></p>
+
+
+
+<ul>
+<li>Does the official WooCommerce Stripe Payment Gateway plugin support saving payment methods for guest customers?</li>
+
+
+
+<li>If not, is there a recommended way to enable this functionality without forcing customers to register an account?</li>
+
+
+
+<li>Can this be achieved through the plugin&#8217;s existing hooks or filters, or would custom development be required?</li>
+
+
+
+<li>Does the plugin support Stripe SetupIntents or PaymentIntents with <code>setup_future_usage=off_session</code> for this purpose?</li>
+
+
+
+<li>What is the recommended approach to ensure that future off-session charges are properly authorized and supported?</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">We would prefer to continue using the official WooCommerce Stripe plugin rather than replacing it with a different payment gateway.</p>
+
+
+
+<p class="wp-block-paragraph">Any guidance or recommended implementation would be greatly appreciated.<br /><a href="https://ibb.co/rRYfXY9s" rel="ugc">https://ibb.co/rRYfXY9s</a></p>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-v11-1-1-connecting-an-existing-test-store-sandbox/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Stripe v11.1.1 — Connecting an Existing Test Store Sandbox</title>
+					<link>https://wordpress.org/support/topic/stripe-v11-1-1-connecting-an-existing-test-store-sandbox/</link>
+					<pubDate>Fri, 30 Oct 2026 15:56:39 +0000</pubDate>
+					<dc:creator>academyvol1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Hello WooCommerce Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m developing a WordPress website locally and using WooCommerce with the official Stripe Payment Gateway extension v11.1.1.</p>
+
+
+
+<p class="wp-block-paragraph">I already have a Stripe Test Store sandbox with test API credentials (<code>pk_test_</code> and <code>sk_test_</code>).</p>
+
+
+
+<p class="wp-block-paragraph">However, the extension&#8217;s connection interface directs me to Stripe onboarding, which requests business verification and payout information.</p>
+
+
+
+<p class="wp-block-paragraph">I would like to test checkout, webhooks and refunds entirely in Stripe&#8217;s sandbox without activating live payments or completing live-business onboarding.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please clarify:</p>
+
+
+
+<ol start="1">
+<li>Does v11.1.1 support connecting an existing Stripe Test Store sandbox directly?</li>
+
+
+
+<li>Is there an officially supported manual test API-key configuration method?</li>
+
+
+
+<li>What is the recommended setup procedure for local WordPress development?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m looking for a supported solution that doesn&#8217;t require modifying the extension&#8217;s source code.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/missing-live_publishable_key-and-live_payment_key/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] missing live_publishable_key and live_payment_key</title>
+					<link>https://wordpress.org/support/topic/missing-live_publishable_key-and-live_payment_key/</link>
+					<pubDate>Wed, 28 Oct 2026 16:05:19 +0000</pubDate>
+					<dc:creator>edwardsmark</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">hello &#8211; can anybody think of any reasons why i am not seeing these?<br /><br /><code>live_publishable_key<br /> live_payment_key</code><br />are they hidden by default?<br />do i need to click &#8220;delete connection&#8221; and re-enter all the keys?</p>
+
+
+
+<p class="wp-block-paragraph">i am trying to get a new key since stripe has warned me to change my keys.</p>
+
+
+
+<p class="wp-block-paragraph">EDIT: i notice when i switch from &#8216;test&#8217; to &#8216;live&#8217; i see the fields in the chrome-console and i can change the css to &#8216;display: block&#8217; and they appear, but they contain the test and not the live keys.</p>
+
+
+<ul id="bbp-topic-revision-log-19057657" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19057657-item-19057667" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19057657-item-19057668" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19057657-item-19057669" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19057657-item-19057725" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19057657-item-19057729" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19057657-item-19057730" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/duplicate-stripe-charges-after-http-499-checkout-errors-on-two-woocommerce-sites/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Duplicate Stripe charges after HTTP 499 checkout errors on two WooCommerce sites</title>
+					<link>https://wordpress.org/support/topic/duplicate-stripe-charges-after-http-499-checkout-errors-on-two-woocommerce-sites/</link>
+					<pubDate>Tue, 27 Oct 2026 20:41:45 +0000</pubDate>
+					<dc:creator>Angela Bowman</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">We&#8217;re investigating an intermittent but serious issue affecting two separate WooCommerce websites using the official WooCommerce Stripe Payment Gateway plugin.</p>
+
+
+
+<p class="wp-block-paragraph">Both websites began experiencing the same issue around <strong>September 6–8, 2026</strong>. They have different plugin configurations but use WooCommerce, the official Stripe gateway, and the same hosting provider.</p>
+
+
+
+<p class="wp-block-paragraph">The issue results in customers being charged multiple times for the same intended purchase.</p>
+
+
+
+<p class="wp-block-paragraph">What happens:</p>
+
+
+
+<ol start="1">
+<li>A customer submits an order using Stripe at the WooCommerce checkout.</li>
+
+
+
+<li>Stripe successfully processes the payment.</li>
+
+
+
+<li>WooCommerce creates the order and marks it as paid (processing).</li>
+
+
+
+<li>The checkout AJAX request (<code>POST /?wc-ajax=checkout</code>) returns <strong>HTTP 499</strong>.</li>
+
+
+
+<li>The customer receives an error related to their payment method instead of being redirected to the order confirmation page.</li>
+
+
+
+<li>Believing the payment failed, the customer checks their CC, which is correct, and submits checkout again.</li>
+
+
+
+<li>Stripe processes another successful payment, creating another paid WooCommerce order.</li>
+
+
+
+<li>This subsequent attempt completes normally and redirects the customer to the order confirmation page.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We have experienced both duplicate and triplicate successful payments, though only one time was there a triplicate. The issue is intermittent, and most orders process normally.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>These are separate successful Stripe charges associated with separate WooCommerce orders, not duplicate notifications or webhook events.</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>What we&#8217;ve observed:</strong></p>
+
+
+
+<ul>
+<li>The issue began on both websites within approximately two days of each other in early September 2026.</li>
+
+
+
+<li>Both websites use the official WooCommerce Stripe Gateway plugin.</li>
+
+
+
+<li>Both websites are hosted by the same hosting company, although their other plugins, themes, etc differ.</li>
+
+
+
+<li>The affected checkout requests return HTTP 499, indicating that the connection was closed before the checkout response was successfully delivered.</li>
+
+
+
+<li>Stripe successfully processes the payments, and WooCommerce records the orders as paid.</li>
+
+
+
+<li>Customers do not reach the order confirmation page after the affected attempts.</li>
+
+
+
+<li>PHP slow-log entries have been observed around the same time as the HTTP 499 errors on both websites, although the processes identified in those logs differ so I am not sure if those are related as there are also slow log entries for orders that don&#8217;t have any issues.</li>
+
+
+
+<li>The problem continues to occur as of October 2026.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Questions for the WooCommerce Stripe Gateway team</p>
+
+
+
+<ol start="1">
+<li><strong>Are you aware of similar reports since early September 2026 involving successful Stripe charges followed by failed checkout AJAX requests or missing order confirmation redirects?</strong></li>
+
+
+
+<li>Were there any changes to the Stripe Gateway, payment confirmation flow, authentication handling, or checkout processing around late August or early September that could explain this behavior?</li>
+
+
+
+<li>If Stripe successfully processes a payment and WooCommerce records the order as paid, what could cause the checkout AJAX response to fail before the customer reaches the confirmation page and show an error related to their payment method?</li>
+
+
+
+<li>Does the gateway provide protection against duplicate charges when a customer retries checkout after a successful payment but failed checkout response? It doesn&#8217;t seem it does.</li>
+
+
+
+<li>Are there specific Stripe PaymentIntent logs, WooCommerce Stripe logs, or browser network details that would help determine where the checkout flow is breaking? I have checked all the Stripe logs, and I see no difference between the first and subsequent orders. </li>
+
+
+
+<li>Could this be related to changes in Stripe authentication/security requirements or the gateway&#8217;s handling of payment confirmation?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Our primary concern is that Stripe successfully charges the customer, but the customer receives an error and retries checkout, resulting in another successful charge.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Any insight into known issues, recommended debugging steps, or safeguards against duplicate charges would be greatly appreciated.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/stripe-connect-oauth-does-re-authentication-revoke-the-old-access-token/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Stripe Connect OAuth: Does re-authentication revoke the old access token?</title>
+					<link>https://wordpress.org/support/topic/stripe-connect-oauth-does-re-authentication-revoke-the-old-access-token/</link>
+					<pubDate>Tue, 27 Oct 2026 07:24:13 +0000</pubDate>
+					<dc:creator>samuelmalka69</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello WooCommerce Stripe team,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m using <strong>WooCommerce Stripe Payment Gateway 10.8.5</strong> with a LIVE Stripe Connect OAuth connection and existing WooCommerce Subscriptions with automatic renewals.</p>
+
+
+
+<p class="wp-block-paragraph">We need to rotate an existing OAuth access token for security reasons, without interrupting our customers&#8217; subscriptions or their saved payment methods.</p>
+
+
+
+<p class="wp-block-paragraph">I contacted Stripe Support, and they confirmed that they cannot guarantee whether clicking &#8220;Re-authenticate&#8221; in WooCommerce automatically invalidates the previously issued OAuth token. They recommended asking the WooCommerce team directly.</p>
+
+
+
+<p class="wp-block-paragraph">After reviewing the plugin&#8217;s code, we noticed that the Connect authorization code is sent to <code>api.woocommerce.com/stripe/oauth-keys</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please clarify three points?</p>
+
+
+
+<ol start="1">
+<li><strong>Token invalidation:</strong> When clicking &#8220;Re-authenticate&#8221;, is the previous OAuth access token explicitly revoked, or can both the old and new tokens remain valid?</li>
+
+
+
+<li><strong>Secure rotation:</strong> If the old token remains valid, what is the recommended procedure to invalidate it without disconnecting the new WooCommerce Stripe integration?</li>
+
+
+
+<li><strong>Subscription continuity:</strong> Will this procedure preserve existing WooCommerce Subscriptions, saved payment methods, automatic renewals, and webhook configurations? Does re-authentication modify or recreate any webhook endpoints?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Our priority is to securely rotate the credential while keeping our existing subscriptions and renewals operational.</p>
+
+
+
+<p class="wp-block-paragraph">A technical clarification from the Stripe gateway development team would be greatly appreciated.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your help!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/adaptive-pricing-checkout-session-without-order_id-paid-orders-stay-pending/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Adaptive Pricing: Checkout Session without order_id, paid orders stay pending</title>
+					<link>https://wordpress.org/support/topic/adaptive-pricing-checkout-session-without-order_id-paid-orders-stay-pending/</link>
+					<pubDate>Mon, 26 Oct 2026 19:46:50 +0000</pubDate>
+					<dc:creator>petrassidellamoto</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">we found an intermittent issue with WooCommerce Stripe Gateway. It happened on version 11.0.1 and again on 11.1.1.</p>
+
+
+
+<p class="wp-block-paragraph">Environment</p>
+
+
+
+<ul>
+<li>WordPress + WooCommerce, store currency EUR, customers in Italy</li>
+
+
+
+<li>WooCommerce Stripe Gateway 11.1.1 (first case on 11.0.1)</li>
+
+
+
+<li>Adaptive Pricing was enabled in the Stripe Dashboard (both for our account and for &#8220;WooCommerce Inc.&#8221;)</li>
+
+
+
+<li>Webhook endpoint: /?wc-api=wc_stripe, API version 2024-06-20, 0% errors</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">What happens</p>
+
+
+
+<ol>
+<li>Sometimes the plugin calls POST /v1/checkout/sessions (adaptive pricing) instead of the usual POST /v1/payment_intents.</li>
+
+
+
+<li>The Checkout Session is created a few minutes BEFORE the WooCommerce order exists.</li>
+
+
+
+<li>The customer pays and the payment succeeds on Stripe.</li>
+
+
+
+<li>The PaymentIntent metadata contains only checkout_type = adaptive_pricing_checkout, payment_type = single and site_url. There is no order_id, order_key or signature. The description is empty.</li>
+
+
+
+<li>The webhook receives charge.succeeded and payment_intent.succeeded (HTTP 200), but the order is not updated.</li>
+
+
+
+<li>The order stays &#8220;Pending payment&#8221; and is cancelled by the hold stock timeout, even though it was paid.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Other orders in the same period, with Adaptive Pricing still enabled, used the normal PaymentIntent flow and worked correctly. So the issue is intermittent.</p>
+
+
+
+<p class="wp-block-paragraph">The webhook endpoint is not subscribed to checkout.session.completed.</p>
+
+
+
+<p class="wp-block-paragraph">Workaround applied</p>
+
+
+
+<ul>
+<li>Adaptive Pricing disabled for both entries in the Stripe Dashboard</li>
+
+
+
+<li>Hold stock disabled in WooCommerce, so paid orders are not cancelled</li>
+
+
+
+<li>Affected orders fixed manually</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Questions</p>
+
+
+
+<ol>
+<li>Is this a known bug? Is a fix planned?</li>
+
+
+
+<li>Should the webhook include checkout.session.completed? What is the recommended webhook configuration (events and API version) for version 11.x?</li>
+
+
+
+<li>With Adaptive Pricing disabled, will the plugin always use the PaymentIntent flow?</li>
+
+
+
+<li>Is it safe to enable Adaptive Pricing again, and from which version?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Payment IDs, logs and screenshots are available privately on request.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/apple-pay-button-not-showing-16/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Apple Pay button not showing</title>
+					<link>https://wordpress.org/support/topic/apple-pay-button-not-showing-16/</link>
+					<pubDate>Sun, 25 Oct 2026 10:18:18 +0000</pubDate>
+					<dc:creator>loeramilca</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I verified the domain in Stripe, but the Apple Pay button still doesn&#8217;t appear on the product page or checkout in Safari. Google Pay shows fine on Chrome.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-method-id-is-missing-from-the-request/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Payment method ID is missing from the request</title>
+					<link>https://wordpress.org/support/topic/payment-method-id-is-missing-from-the-request/</link>
+					<pubDate>Sat, 24 Oct 2026 04:18:15 +0000</pubDate>
+					<dc:creator>chvtech</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 10						</p>
+						<p class="wp-block-paragraph">Hello, this is the second attempt to update Woocommerce Stripe Gateway to version 11.1.1 and WooCommerce 11.2.1 &#8211; I have even switched to the default checkout, switched from Flux Checkout to CheckoutWC Lite and cannot work out why this is failing and we are getting 1 failed and one successful order.</p>
+
+
+
+<p class="wp-block-paragraph">We are seeing 2 orders, 1 is failed and the 2nd is processing and taken the credit card payment. The error in our logs is below. I have tried to rollback Stripe plugin to 10.9.1 but still getting this error.</p>
+
+
+
+<p class="wp-block-paragraph">The customer is taken to an error message, not the thank you page even though 1 of the orders was successful. I have disabled stripe for the moment while troubleshooting.</p>
+
+
+
+<p class="wp-block-paragraph">Has anyone experienced this before and suggest a fix? Appreciate anything else to try.</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; I have turned off the optimised checkout.</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; I have tried rolling back to Woocommerce Stripe Gateway 10.9.1</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; Used a code snippet to disable UPE (failed)</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; Disabled all caching, cleared transients, static cache, object cache, checked firewall logs, default theme, multiple browsers</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; is there anywhere else to turn off UPE?</p>
+
+
+
+<p class="wp-block-paragraph">-&gt; Next I am going to try and downgrade the API in stripe dashboard?</p>
+
+
+
+<p class="wp-block-paragraph">&#8212;&#8212;&#8212;&#8212;&#8211;ERROR in Debug &#8212;&#8212;&#8212;&#8212;&#8211;</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;stripe_version&#8221;: &#8220;11.1.1&#8221;,</p>
+
+
+
+<p class="wp-block-paragraph">    &#8220;stripe_api_version&#8221;: &#8220;2026-03-25.dahlia&#8221;,</p>
+
+
+
+<p class="wp-block-paragraph">    &#8220;error_message&#8221;: &#8220;Payment method ID is missing from the request.&#8221;,</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/credit-debit-card-option-not-showing-for-the-logout-users/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Credit/Debit Card option not showing for the logout users</title>
+					<link>https://wordpress.org/support/topic/credit-debit-card-option-not-showing-for-the-logout-users/</link>
+					<pubDate>Wed, 21 Oct 2026 06:48:05 +0000</pubDate>
+					<dc:creator>Piyush Asthana</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<figure class="wp-block-image"><img alt="" src="https://wordpress.org/22f503e0-21bf-4ec5-8fc6-52bf9b6b5e64"/></figure>
+
+
+
+<p class="wp-block-paragraph">We have installed and activated the <strong>WooCommerce Stripe Gateway</strong> plugin and enabled credit/debit card payments.</p>
+
+
+
+<p class="wp-block-paragraph">The payment method works correctly for logged-in users, but the card details fields are not displaying for logged-out users.</p>
+
+
+
+<p class="wp-block-paragraph">We are investigating this issue to identify the cause and ensure that credit/debit card payments are available to both logged-in and guest users.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/express-checkout-buttons-dont-work-on-cached-product-pages/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Express checkout buttons don&#8217;t work on cached product pages</title>
+					<link>https://wordpress.org/support/topic/express-checkout-buttons-dont-work-on-cached-product-pages/</link>
+					<pubDate>Tue, 20 Oct 2026 23:48:47 +0000</pubDate>
+					<dc:creator>Matt Lowe</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hi Stripe Team,</p>
+
+
+
+<p class="wp-block-paragraph">One of my customers is using Stripe Express Checkout buttons on their product pages. The product pages are behind a cache, as per WooCommerce&#8217;s performance optimisation recommendations:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Step 1 &#8211; Implement caching</p>
+
+
+
+<p class="wp-block-paragraph">Caching plays a crucial role in speeding up your WooCommerce store by serving static versions of your pages to visitors, reducing the load on your server. There are several ways to implement caching for your WooCommerce store: Server-Side caching</p>
+
+
+
+<p class="wp-block-paragraph">Enable server-side caching through your hosting provider or by using server-level caching solutions like Varnish, NGINX FastCGI Cache, or Redis.</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph"><a href="https://developer.woocommerce.com/docs/best-practices/performance/performance-optimization#step-1---implement-caching" rel="ugc">https://developer.woocommerce.com/docs/best-practices/performance/performance-optimization#step-1&#8212;implement-caching</a></p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;ve spent the afternoon trying to work out why the Express Checkout buttons weren&#8217;t working (didn&#8217;t show the correct shipping options, and claimed every address I chose in Apple Pay was invalid). This was tracked back to 403 errors on the URLs</p>
+
+
+
+<pre class="wp-block-code"><code>/wp-json/wc/store/v1/cart/add-item?_locale=user</code></pre>
+
+
+
+<p class="wp-block-paragraph">and</p>
+
+
+
+<pre class="wp-block-code"><code>/wp-json/wc/store/v1/cart/update-customer?_locale=user</code></pre>
+
+
+
+<p class="wp-block-paragraph">The response from the endpoint was:</p>
+
+
+
+<pre class="wp-block-code"><code>{<br />    "code": "woocommerce_rest_invalid_nonce",<br />    "message": "Nonce is invalid.",<br />    "data": {<br />        "status": 403<br />    }<br />}</code></pre>
+
+
+
+<p class="wp-block-paragraph">The <code>Nonce: 74ae3c33e4</code> header&#8217;s value appears to come from a script embedded within the page source:</p>
+
+
+
+<pre class="wp-block-code"><code>    &lt;script id="wc_stripe_express_checkout-js-extra"&gt;<br />    var wc_stripe_express_checkout_params = {<br />        "ajax_url": "/?wc-ajax=%%endpoint%%",<br />        "stripe": {<br />            "publishable_key": "pk_live_51PGfoCF4hot6NroBlLYWnJgtVUi7YLcQlBKBTGVPNpIstE8d6HC1uN9vASgqDnVYs9JYmRpeawXeFfw1GweHxi5t00eActBSeY",<br />            "allow_prepaid_card": "yes",<br />            "locale": "en-GB",<br />            "is_link_enabled": false,<br />            "is_express_checkout_enabled": true,<br />            "is_amazon_pay_enabled": false,<br />            "is_apple_pay_enabled": true,<br />            "is_google_pay_enabled": true<br />        },<br />        "nonce": {<br />            "wc_store_api": "74ae3c33e4",<br />            "wc_store_api_express_checkout": "0af13cb406"<br />        },<br />…</code></pre>
+
+
+
+<p class="wp-block-paragraph">Since it&#8217;s embedded into the page, rather than loaded via AJAX like the other WooCommerce elements on the page, the data is stale and the requests are rejected.</p>
+
+
+
+<p class="wp-block-paragraph">It&#8217;s therefore currently impossible to use Express Checkout buttons on cached pages.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

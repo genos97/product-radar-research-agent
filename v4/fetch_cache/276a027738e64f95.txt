@@ -1,0 +1,160 @@
+{
+  "items": [
+    {
+      "tags": [
+        "jira",
+        "jira-rest-api"
+      ],
+      "owner": {
+        "account_id": 2637096,
+        "reputation": 3819,
+        "user_type": "registered",
+        "accept_rate": 53,
+        "profile_image": "https://i.sstatic.net/TtsZb.jpg?s=256",
+        "display_name": "Vishesh",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 978,
+      "answer_count": 1,
+      "score": 1,
+      "last_activity_date": 1424892321,
+      "creation_date": 1417105570,
+      "last_edit_date": 1417107089,
+      "question_id": 27175101,
+      "content_license": "CC BY-SA 3.0",
+      "link": "https://stackoverflow.com/questions/27175101/jira-worklog-api-not-working",
+      "title": "JIRA Worklog API not working"
+    },
+    {
+      "tags": [
+        "python",
+        "rest",
+        "jira",
+        "tempo"
+      ],
+      "owner": {
+        "account_id": 11755566,
+        "reputation": 1,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/a21de8c98f2d663d35114a9091ff4778?s=256&d=identicon&r=PG&f=y&so-version=2",
+        "display_name": "Niklas Erdmann",
+        "link": ""
+      },
+      "is_answered": false,
+      "view_count": 617,
+      "answer_count": 0,
+      "score": 0,
+      "last_activity_date": 1505306976,
+      "creation_date": 1505306976,
+      "question_id": 46198077,
+      "content_license": "CC BY-SA 3.0",
+      "link": "https://stackoverflow.com/questions/46198077/get-rate-and-currency-of-a-jira-worklog-via-restful-api",
+      "title": "Get rate and currency of a JIRA worklog via RESTful API"
+    },
+    {
+      "tags": [
+        "google-apps-script",
+        "jira",
+        "jira-rest-api"
+      ],
+      "owner": {
+        "account_id": 6888393,
+        "reputation": 782,
+        "user_type": "registered",
+        "accept_rate": 56,
+        "profile_image": "https://www.gravatar.com/avatar/cbcd5735ba09eb6d3362ee759e57c26c?s=256&d=identicon&r=PG&f=y&so-version=2",
+        "display_name": "xyz",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 681,
+      "answer_count": 1,
+      "score": 0,
+      "last_activity_date": 1684141702,
+      "creation_date": 1680589101,
+      "question_id": 75926058,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/75926058/how-to-retrieve-worklog-for-a-month-from-jira-using-jira-rest-api",
+      "title": "How to retrieve worklog for a month from JIRA using JIRA REST API?"
+    },
+    {
+      "tags": [
+        "rest",
+        "url",
+        "jira"
+      ],
+      "owner": {
+        "account_id": 12994497,
+        "reputation": 403,
+        "user_type": "registered",
+        "profile_image": "https://lh5.googleusercontent.com/-lRtgnHBjHoE/AAAAAAAAAAI/AAAAAAAAAB4/xMNhJB7V2oo/s256-rj/photo.jpg",
+        "display_name": "Estudeiro",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 1808,
+      "answer_count": 1,
+      "score": 0,
+      "last_activity_date": 1530311182,
+      "creation_date": 1530297382,
+      "question_id": 51107617,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/51107617/get-jira-worklogs-from-a-period-of-time-using-jira-rest-api",
+      "title": "Get Jira worklogs from a period of time using jira rest api"
+    },
+    {
+      "tags": [
+        "jira"
+      ],
+      "owner": {
+        "account_id": 896357,
+        "reputation": 1936,
+        "user_type": "registered",
+        "accept_rate": 71,
+        "profile_image": "https://i.sstatic.net/ku6sU.png?s=256",
+        "display_name": "Plymouth223",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 2291,
+      "answer_count": 1,
+      "score": 1,
+      "last_activity_date": 1353086677,
+      "creation_date": 1349053350,
+      "last_edit_date": 1349124855,
+      "question_id": 12666459,
+      "content_license": "CC BY-SA 3.0",
+      "link": "https://stackoverflow.com/questions/12666459/jira-rest-api-issue-transitions-and-worklog-v4-4-1",
+      "title": "JIRA REST API issue transitions and worklog (v4.4.1)"
+    },
+    {
+      "tags": [
+        ".net",
+        "jira"
+      ],
+      "owner": {
+        "account_id": 1675110,
+        "reputation": 99,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/bcc51a94496573c9c4a776fe10224a9e?s=256&d=identicon&r=PG",
+        "display_name": "Petar Djordjevic",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 4530,
+      "answer_count": 1,
+      "score": 8,
+      "last_activity_date": 1455845667,
+      "creation_date": 1419588229,
+      "last_edit_date": 1419608001,
+      "question_id": 27655581,
+      "content_license": "CC BY-SA 3.0",
+      "link": "https://stackoverflow.com/questions/27655581/jira-rest-api-nested-maxresults-get-all-worklog-within-time-period",
+      "title": "Jira Rest Api Nested MaxResults (get all worklog within time period)"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 156
+}

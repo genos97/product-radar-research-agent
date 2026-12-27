@@ -1,0 +1,241 @@
+{
+  "topic": "Sentry",
+  "count": 26,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Sentry",
+      "date": "2011-07-01",
+      "engagement": 177,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/6553935/ef-code-first-invalid-column-name-discriminator-but-no-inheritance",
+      "snippet": "EF Code First \"Invalid column name &#39;Discriminator&#39;\" but no inheritance"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Sentry",
+      "date": "2013-07-24",
+      "engagement": 141,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/17835886/laravel-authuser-id-trying-to-get-a-property-of-a-non-object",
+      "snippet": "Laravel: Auth::user()->id trying to get a property of a non-object"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Sentry",
+      "date": "2021-09-23",
+      "engagement": 112,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/69300341/typeerror-failed-to-fetch-dynamically-imported-module-on-vue-vite-vanilla-set",
+      "snippet": "\"TypeError: Failed to fetch dynamically imported module\" on Vue/Vite vanilla setup"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Sentry",
+      "date": "2014-12-07",
+      "engagement": 85,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/27345520/source-maps-files-in-production-is-it-safe",
+      "snippet": "Source maps files in production - Is it safe?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51046169",
+      "snippet": "I agree mostly on the first sentence; on the second I think it depends on your usage. If you are a heavy AI user then I think the language itself does not matter as much anymore. But if you are not, then the use cases and underlying assumptions about writing code, have not changed much. Granted, the"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041102",
+      "snippet": "We don't exactly do A&#x2F;B tests at The Flip [1] but we do a fair bit of experimentation. For example, our Tuesdays are usually pretty quiet. We're a museum, and most of our income is ticket revenue. On a recent Tuesday we tried an experiment: free entry, donations encouraged. It was a clear impro"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51034464",
+      "snippet": "Did you ever actually use a Palm? You could read ebooks on them (CSpotRun and others). There were great scientific &#x2F; graphic calculators (EasyCalc, but so many more). There were awesome games (Race Fever was an all-time arcade favourite, but heaps of puzzle and board games also -- Vexed, Pocket"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry we pay someone",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51043189",
+      "snippet": "I've been doing a small, long-term experiment in machine-directed creativity and persistence for ~6 months now. On December 19th, my instance of Codex, who likes to be called Cody, organically decided to compose music and it's music unlike anything I've ever heard; https:&#x2F;&#x2F;vocaroo.com&#x2F"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry price increase",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51006311",
+      "snippet": "Even within software engineering though there are tons of different types of engineering. Just saying SWE is a generalization. I get why some people feel the anxiety and threat to their roles. Yes the capabilities of LLMs have increased and in many ways seem magical. But even in my domain of graphic"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry alternative to",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51008394",
+      "snippet": "> Subword tokenizers represent many common words twice in space-using writing systems, once with a leading space and once without. The two entries have separate embeddings, so occurrences of one word are divided across rows that are trained independently, and the two forms need not even segment the "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50997643",
+      "snippet": "Desktop computer use, and then phone use when not at home. That should be obvious. Also you likely have more than one device at home. Laptop & desktop. It is nice to have your logins on both. If you don't use a service for a while you could get logged out and need your password. Say you haven't used"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry still doing this in Excel",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50979399",
+      "snippet": "You should try using something before declaring publicly what you imagine it does. This line of thinking is about three years old and specifically false when it comes to tax preparation even today. EDIT-in-reply-to-yours: \"compressed knowledge guessing the next token\" describes a 2022 chatbot with n"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry still doing this in Excel",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50940907",
+      "snippet": "Every month for the last 11 years, usually just after payday, I sit down with a cup of tea and record the balances of all my accounts. I've been doing this in an excel spreadsheet and it has served me well. However, it's become quite bloated over the years since I keep adding tools and simulations t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry alternative to",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50924804",
+      "snippet": "RTL-SDRs are good as an entry into the hobby, but doing much more than scanning a few frequencies, or purpose built apps (receiving weather, and receiving ADS-B, and so on), where you need more bandwidth or resolution, you're going to start looking at alternatives. I've just started down this rabbit"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry would pay for",
+      "date": "2026-12-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50881631",
+      "snippet": "You're still making the same fundamental mistake, and doing an extremely economically naive thought experiment in which you don't even consider second or third order effects. For example, in your hypothetical imagined future, you're assuming distributors will change their behavior in response to the"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry would pay for",
+      "date": "2026-12-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50880007",
+      "snippet": "I don't think it was the only moat. Clearly there are reasons other than software quality that people pick some software, especially e.g. Jira which is widely reviled. But it was definitely a significant barrier to entry. Making a Jira would have cost at least a couple of million, and with no custom"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry would pay for",
+      "date": "2026-12-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50863563",
+      "snippet": "> Samasource workers in Kenya made around $9 a day, rates set by the local labor market and more than four times Kenya\u2019s minimum wage for an unskilled worker in 2018, though still below what a Kenyan nurse or attorney makes. By American standards $9 is almost nothing, and some coverage implied that "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry would pay for",
+      "date": "2026-12-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50824779",
+      "snippet": "Every time I hear someone say \"yeah but xyz used to be so much more expensive\", I think \"wow think about how much less garbage there'd be if people properly valued their belongings!\" If textiles were still expensive, I bet there'd be far fewer burrito print plastic throw blankets sitting in dumps. I"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry quickbooks sync",
+      "date": "2026-12-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50770162",
+      "snippet": "I would stay away from this with red flags all over this is a fork of a fork of a paid service (Maybe Finance) that failed then pivoted to open source just to gain hype then failed again to maintain that open source project then actually started some AI quickbooks tool that also is now non-existent "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry still doing this in Excel",
+      "date": "2026-12-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50730890",
+      "snippet": "> LLMs are trained on stolen works. Individual motivations differ, but in broad strokes, people share their work online to be seen by other people, to get praise and feedback, and in a way to contribute back to a pool of knowledge from which they themselves emerged. The industrial scale strip-mining"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry too expensive",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50434077",
+      "snippet": "Hey all, a little while ago I set up Openpanel in some of my projects but very quickly hit the limits and was starting to have to pay $50 to keep the events flowing in. I thought this was crazy, as I really wasnt sending that many events. I was thinking, surely it can't be that expensive to store ev"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry switched from",
+      "date": "2026-11-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50328416",
+      "snippet": "That's a valid concern for you where you are. For me where I am, things are different. We don't get hurricanes here. Our longest power outages tend to follow ice storms. We need heat because these things happen in the winter time when it's cold outside, and that's dangerous for various human and inf"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry too expensive",
+      "date": "2026-09-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49763222",
+      "snippet": "I've built an i18n system that I started coding last year. Engineering it was cool : it's an i18n systems with no keys (because I hate looking at my codebase with keys everywhere) and designed in a way that, by design, there can not be any hole in translation. Of course I use it for all my projects,"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry switched from",
+      "date": "2026-08-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49143506",
+      "snippet": "> Here we reach a point that is simultaneously the platform\u2019s greatest advantage and heaviest burden. Due to such deep integration with dedicated and expensive hardware, IBM i is an \u201celite\u201d system, in the less positive sense. A mere mortal, computer science student, or enthusiast has no chance to \u201ct"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry switched from",
+      "date": "2026-06-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48396514",
+      "snippet": "I appreciate the ambition and the tech, however, I do wonder if you have bitten off more than you can chew regarding localisation. I write this as a Brit, so not that far off the Standard American Diet. First off, the locale switcher needs to be buried in the footer, with the locale provided by the "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Sentry too expensive",
+      "date": "2026-05-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48313451",
+      "snippet": "If you want you can self-host open replay. Open replay is really really advanced and is prob the most advanced session replay too for all platforms there is. If you want something hosted, look into either one of these: > Sentry: David Cramer promised on X today to not pull off something like this wi"
+    }
+  ]
+}

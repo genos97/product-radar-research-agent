@@ -1,0 +1,293 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "It's possible they are doing such a thing, however I also am sure there are many legitimate users in the comments. I personally have been using them on the free tier for over 10 years. I signed up soon after Microsoft was stopping allowing you to use your own email domain through Outlook at a free tier. Zoho allowed you to use your own domain name for free and even has support for things like IMAP. The current free tier is a bit more restrictive now with features like IMAP being removed, however they have never removed any features from my account. I personally find it hard not to be loyal to a company who will grandfather me in on a less restrictive free plan. I haven't paid them anything, they technically owe me nothing.<p>However, while I have not made use of their paid services (as I use it just for personal use), I have referred clients before to Zoho when I have been working on their websites.<p>I've also made use of their <em>invoice</em> <em>software</em> free of charge to generate a couple invoices and have been quite pleased with that as well.<p>Sometimes when companies are fair to their customers either via <em>pricing</em> or business practices, it results in people being much more willing to go out of their way to say good things about the company. It would be insane for me to be negative against a company that has provided me a good product for free for years upon years. There aren't even ads."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Zoho is attracting the attention of African startup founders"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://restofworld.org/2024/zoho-google-workspace-alternative-africa/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Fogest",
+        "story_40113168"
+      ],
+      "comment_text": "It&#x27;s possible they are doing such a thing, however I also am sure there are many legitimate users in the comments. I personally have been using them on the free tier for over 10 years. I signed up soon after Microsoft was stopping allowing you to use your own email domain through Outlook at a free tier. Zoho allowed you to use your own domain name for free and even has support for things like IMAP. The current free tier is a bit more restrictive now with features like IMAP being removed, however they have never removed any features from my account. I personally find it hard not to be loyal to a company who will grandfather me in on a less restrictive free plan. I haven&#x27;t paid them anything, they technically owe me nothing.<p>However, while I have not made use of their paid services (as I use it just for personal use), I have referred clients before to Zoho when I have been working on their websites.<p>I&#x27;ve also made use of their invoice software free of charge to generate a couple invoices and have been quite pleased with that as well.<p>Sometimes when companies are fair to their customers either via pricing or business practices, it results in people being much more willing to go out of their way to say good things about the company. It would be insane for me to be negative against a company that has provided me a good product for free for years upon years. There aren&#x27;t even ads.",
+      "created_at": "2024-04-24T21:17:21Z",
+      "created_at_i": 1713993441,
+      "objectID": "40149783",
+      "parent_id": 40146195,
+      "story_id": 40113168,
+      "story_title": "Zoho is attracting the attention of African startup founders",
+      "story_url": "https://restofworld.org/2024/zoho-google-workspace-alternative-africa/",
+      "updated_at": "2024-09-20T16:53:21Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "Not the OP, but check out any <em>software</em> <em>pricing</em> page[0] for the sorts of things enterprises are after. E.g. larger-discount <em>pricing</em>; annual/monthly <em>invoice</em> billing; team management; SSO; etc.<p>[0] e.g. <a href=\"https://www.git-tower.com/pricing/mac\" rel=\"nofollow\">https://www.git-tower.com/<em>pricing</em>/mac</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "GitUI"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/extrawurst/gitui"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_robertlagrant",
+        "story_38905019"
+      ],
+      "comment_text": "Not the OP, but check out any software pricing page[0] for the sorts of things enterprises are after. E.g. larger-discount pricing; annual&#x2F;monthly invoice billing; team management; SSO; etc.<p>[0] e.g. <a href=\"https:&#x2F;&#x2F;www.git-tower.com&#x2F;pricing&#x2F;mac\" rel=\"nofollow\">https:&#x2F;&#x2F;www.git-tower.com&#x2F;pricing&#x2F;mac</a>",
+      "created_at": "2024-01-08T11:01:58Z",
+      "created_at_i": 1704711718,
+      "objectID": "38910420",
+      "parent_id": 38909999,
+      "story_id": 38905019,
+      "story_title": "GitUI",
+      "story_url": "https://github.com/extrawurst/gitui",
+      "updated_at": "2024-09-20T16:00:32Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "Wow, haven’t lived this pain fortunately… but totally understand how hard it is to try building a « modern <em>pricing</em> stack » but being forced to create <em>invoices</em> in old <em>softwares</em> like SAP…"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Billing systems are a nightmare for engineers"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.getlago.com/blog/why-billing-systems-are-a-nightmare-for-engineers"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Rafsark",
+        "story_31424450"
+      ],
+      "comment_text": "Wow, haven’t lived this pain fortunately… but totally understand how hard it is to try building a « modern pricing stack » but being forced to create invoices in old softwares like SAP…",
+      "created_at": "2022-05-18T20:48:01Z",
+      "created_at_i": 1652906881,
+      "objectID": "31427441",
+      "parent_id": 31425181,
+      "story_id": 31424450,
+      "story_title": "Billing systems are a nightmare for engineers",
+      "story_url": "https://www.getlago.com/blog/why-billing-systems-are-a-nightmare-for-engineers",
+      "updated_at": "2024-09-20T11:08:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "Re-post as suggested by a moderator due to problem with account and post visibility.<p>I'm Gerardo, a web developer based in Puerto Rico.<p>Full Help is a self-hosted help desk and multi-knowledge base <em>software</em> created for small businesses and freelancers.<p>The backstory:<p>I was using Help Scout and Zoho Desk before considering creating something like Full Help. Both services are excellent, the problem with Zoho Desk is that it is more focused on large businesses, with complex requirements.<p>I gave a try to Help Scout, and I was impressed. It was simple and perfect for companies of all sizes. My main issue with Help Scout was the <em>pricing</em> and the limitations of each plan, especially on the lower ones. It was expensive (and still is for me).<p>Another problem for me with Help Scout was the lack of customizability on the docs sites. The only way I was able to customize the look and feel of the knowledge base sites was through custom CSS and JavaScript. I wanted to get my hands dirty with my own HTML and site structure, but that wasn't possible at that moment (and still isn't I think).<p>I then started considering creating my own help desk, something small (yeah right); something that could give me the flexibility I wanted and at the same time, lower the costs.<p>I started working on a knowledge base management system in my free time that allowed me to create several knowledge base sites that I needed for multiple projects and products. I finished it in two months or so, can't remember exactly. It worked and got the job done.<p>I was using a regular email account for customer conversations and the knowledge base system for customer documentation, etc.<p>I was missing the integration I had between the knowledge base content and customer conversations. With Zoho Desk and Help Scout, I was able to quickly search the docs and insert a link into the email/chat message, along with other useful features. Also, I was considering selling it as a hosted service at that time, and for me, the knowledge base system alone wasn't enough for a commercial business app.<p>Then started the second stage, creating a &quot;simple&quot; communication management system. Something that could receive and send emails and could be integrated with the knowledge bases.<p>I started working on it by first designing a flexible and scalable database structure for the conversations feature. I wanted something that could allow the possibility of adding other conversations channels in the future.<p>The conversations section was finished, and everything was working as I initially wanted. It was receiving and sending emails (powered by Mailgun), and I had the integration between conversations and help content. Good!<p>Remember when I said, &quot;something that could receive and send emails&quot;? The other guys had live chats, something trendy these days. It wasn't smart to release a cloud help desk solution without live chat support, right? I added the live chat and while I was on it, developed a widget where customers could chat with support agents, and browse the knowledge base content from within the same widget, without leaving the main website.<p>But, wait! This is a cloud business solution, we need teams! I rolled a full team feature with role-based permissions and an invitation system. (currently, only &quot;Account owner&quot; role is present on the <em>software</em>; more roles coming soon!).<p>In conclusion, the small knowledge base system turned out into a big application with lots of useful features created to provide a full help desk <em>software</em> that's focused on small businesses and freelancers.<p>There are lots of other useful features planned, like more conversations channels, Single Sign-On, Integration with third-parties, and many more.<p>The <em>software</em> is a single page application. The UI is powered by a versioned Restful API. The API can be used for integrating the help desk with existing <em>software</em>, without hacking the core.<p>About the codebase:<p>It was developed with Laravel 5.7 using the Test Driven Development approach (Can't live without unit and integration tests!). The codebase follows today's standards. I'm a fan of thin controllers and thin models, so the logic is mostly split between service classes, presenters, and models (when necessary).<p>Anyone that understands the Laravel framework will be comfortable working with the code.<p>As I've mentioned before, my initial plans for Full Help was to launch a small cloud-based help desk service, mainly focused on Puerto Rico and other Latin countries. I decided to release it as a self-hosted solution because of the lack of good options along with the cloud space being crowded.<p>Regarding the distribution/sale method:<p>I opted to go with a custom made checkout system mainly because of the flexibility and better brand integration/control. There's also an affiliate program which is currently private, with plans on opening it to the public in the future.<p>The checkout requires an account registration (which some people don't like, unfortunately). This is for better license management (like renewals) and to give the user access to all his orders and <em>invoices</em>. I have plans on adding an app store (not anytime soon) where the user can purchase knowledge base themes and other extensions or services.<p>What are your thoughts, comments or suggestions? Any feedback regarding the <em>software</em> itself, landing page, <em>pricing</em> or anything is much appreciated.<p>Thanks for your time!"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "software"
+          ],
+          "value": "Show HN: Full Help – Self-hosted help desk and knowledge base <em>software</em>"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.fullhelp.com/en?ref=hacker-news"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_fullhelp",
+        "story_19847258"
+      ],
+      "children": [
+        19852856,
+        19852867,
+        19852930,
+        19853188,
+        19856764,
+        19858300
+      ],
+      "comment_text": "Re-post as suggested by a moderator due to problem with account and post visibility.<p>I&#x27;m Gerardo, a web developer based in Puerto Rico.<p>Full Help is a self-hosted help desk and multi-knowledge base software created for small businesses and freelancers.<p>The backstory:<p>I was using Help Scout and Zoho Desk before considering creating something like Full Help. Both services are excellent, the problem with Zoho Desk is that it is more focused on large businesses, with complex requirements.<p>I gave a try to Help Scout, and I was impressed. It was simple and perfect for companies of all sizes. My main issue with Help Scout was the pricing and the limitations of each plan, especially on the lower ones. It was expensive (and still is for me).<p>Another problem for me with Help Scout was the lack of customizability on the docs sites. The only way I was able to customize the look and feel of the knowledge base sites was through custom CSS and JavaScript. I wanted to get my hands dirty with my own HTML and site structure, but that wasn&#x27;t possible at that moment (and still isn&#x27;t I think).<p>I then started considering creating my own help desk, something small (yeah right); something that could give me the flexibility I wanted and at the same time, lower the costs.<p>I started working on a knowledge base management system in my free time that allowed me to create several knowledge base sites that I needed for multiple projects and products. I finished it in two months or so, can&#x27;t remember exactly. It worked and got the job done.<p>I was using a regular email account for customer conversations and the knowledge base system for customer documentation, etc.<p>I was missing the integration I had between the knowledge base content and customer conversations. With Zoho Desk and Help Scout, I was able to quickly search the docs and insert a link into the email&#x2F;chat message, along with other useful features. Also, I was considering selling it as a hosted service at that time, and for me, the knowledge base system alone wasn&#x27;t enough for a commercial business app.<p>Then started the second stage, creating a &quot;simple&quot; communication management system. Something that could receive and send emails and could be integrated with the knowledge bases.<p>I started working on it by first designing a flexible and scalable database structure for the conversations feature. I wanted something that could allow the possibility of adding other conversations channels in the future.<p>The conversations section was finished, and everything was working as I initially wanted. It was receiving and sending emails (powered by Mailgun), and I had the integration between conversations and help content. Good!<p>Remember when I said, &quot;something that could receive and send emails&quot;? The other guys had live chats, something trendy these days. It wasn&#x27;t smart to release a cloud help desk solution without live chat support, right? I added the live chat and while I was on it, developed a widget where customers could chat with support agents, and browse the knowledge base content from within the same widget, without leaving the main website.<p>But, wait! This is a cloud business solution, we need teams! I rolled a full team feature with role-based permissions and an invitation system. (currently, only &quot;Account owner&quot; role is present on the software; more roles coming soon!).<p>In conclusion, the small knowledge base system turned out into a big application with lots of useful features created to provide a full help desk software that&#x27;s focused on small businesses and freelancers.<p>There are lots of other useful features planned, like more conversations channels, Single Sign-On, Integration with third-parties, and many more.<p>The software is a single page application. The UI is powered by a versioned Restful API. The API can be used for integrating the help desk with existing software, without hacking the core.<p>About the codebase:<p>It was developed with Laravel 5.7 using the Test Driven Development approach (Can&#x27;t live without unit and integration tests!). The codebase follows today&#x27;s standards. I&#x27;m a fan of thin controllers and thin models, so the logic is mostly split between service classes, presenters, and models (when necessary).<p>Anyone that understands the Laravel framework will be comfortable working with the code.<p>As I&#x27;ve mentioned before, my initial plans for Full Help was to launch a small cloud-based help desk service, mainly focused on Puerto Rico and other Latin countries. I decided to release it as a self-hosted solution because of the lack of good options along with the cloud space being crowded.<p>Regarding the distribution&#x2F;sale method:<p>I opted to go with a custom made checkout system mainly because of the flexibility and better brand integration&#x2F;control. There&#x27;s also an affiliate program which is currently private, with plans on opening it to the public in the future.<p>The checkout requires an account registration (which some people don&#x27;t like, unfortunately). This is for better license management (like renewals) and to give the user access to all his orders and invoices. I have plans on adding an app store (not anytime soon) where the user can purchase knowledge base themes and other extensions or services.<p>What are your thoughts, comments or suggestions? Any feedback regarding the software itself, landing page, pricing or anything is much appreciated.<p>Thanks for your time!",
+      "created_at": "2019-05-07T07:20:03Z",
+      "created_at_i": 1557213603,
+      "objectID": "19847260",
+      "parent_id": 19847258,
+      "story_id": 19847258,
+      "story_title": "Show HN: Full Help – Self-hosted help desk and knowledge base software",
+      "story_url": "https://www.fullhelp.com/en?ref=hacker-news",
+      "updated_at": "2024-09-20T04:13:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "My comment wasn't so much about languages and frameworks (we use both C# and F#), but <em>pricing</em> complexity.  I'm in healthcare <em>software</em>, and the complexity of <em>pricing</em> is crazy.<p>We have a system that joins hospitals, primary and secondary care providers together.  Each hospital might have it's own prices, as will their consultants, etc.  Insurers have standard price lists, but some consultants and practices have direct deals with them, which can affect the price (and the creditor for the <em>invoices</em>), we also support rule-sets for modifying prices based on location, clinician, day of the week, availability, benefit maxima, credits, etc.  We support the notion of inherited prices, where a standard template can be setup and then used as a basis for more bespoke plans etc.  All of which can be manually overridden.  If additional services are added then that can affect appointment lengths and costs.  If the patient self-pays they may get different prices to what they would on their insurance.<p>Some of our customers do occupational health where they go out and get contracts with the big city firms to provide schemes for their employees.  Each deal they get is different and negotiated to the nth degree, which can include various plans/tarrifs/credits, etc.  Some services the patients can book themselves online, some can only be booked by their HR manager, some as follow-ups by clinicians, etc.  Also rules around what can go on <em>invoices</em>, how billing items are grouped, who can see what (i.e. should an HR person see what services you've had etc.)<p>The additional complexity comes with matching that all up with efficient scheduling.  We have some customers where they have appointments that involve up to 8 separate clinicians or resources; so they need to be scheduled in and priced without leaving massive gaps in the schedules.  We also support call-centres that could <i>see</i> 1000s of practices and can query all of them.  The end result looks very much like an airline booking model, but behind it all is a mass of complexity.<p>The combinatorial issues are large, and have definitely caused us some headaches over the years.  So I fully understand how these systems can get very resource hungry.  We're not in the same league as Expedia or Jet in terms of scale (although we hold more patient records than Jet has customers, if that means anything) - and as I mentioned it's relatively easy for us to silo groups of users, so I suspect some complexities just go away for us because we can filter down the potential results quite quickly, but still 2200 <i>sounded</i> like a lot - it was just a gut feeling.  I don't understand how a shop selling a product can have difficulty calculating a price, but just as my customers have no idea of the complexity involved in calculating prices, I almost certainly don't understand the complexities that the team at Jet have to deal with.<p>The way we've dealt with it is to build massive data-sets of various static combinations, so if patient X on chargeband Y wants service Z then they'll be changed N.  That does mean some large data updates when someone changes their <em>pricing</em> and rules; but it means doing less work live - although it can still be significant.  This all runs on two 32 core servers."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "F# Not just for finance"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://fsharp.tv/gazettes/f-the-most-highly-paid-tech-worldwide-in-2016/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_louthy",
+        "story_11875220"
+      ],
+      "children": [
+        11877054
+      ],
+      "comment_text": "My comment wasn&#x27;t so much about languages and frameworks (we use both C# and F#), but pricing complexity.  I&#x27;m in healthcare software, and the complexity of pricing is crazy.<p>We have a system that joins hospitals, primary and secondary care providers together.  Each hospital might have it&#x27;s own prices, as will their consultants, etc.  Insurers have standard price lists, but some consultants and practices have direct deals with them, which can affect the price (and the creditor for the invoices), we also support rule-sets for modifying prices based on location, clinician, day of the week, availability, benefit maxima, credits, etc.  We support the notion of inherited prices, where a standard template can be setup and then used as a basis for more bespoke plans etc.  All of which can be manually overridden.  If additional services are added then that can affect appointment lengths and costs.  If the patient self-pays they may get different prices to what they would on their insurance.<p>Some of our customers do occupational health where they go out and get contracts with the big city firms to provide schemes for their employees.  Each deal they get is different and negotiated to the nth degree, which can include various plans&#x2F;tarrifs&#x2F;credits, etc.  Some services the patients can book themselves online, some can only be booked by their HR manager, some as follow-ups by clinicians, etc.  Also rules around what can go on invoices, how billing items are grouped, who can see what (i.e. should an HR person see what services you&#x27;ve had etc.)<p>The additional complexity comes with matching that all up with efficient scheduling.  We have some customers where they have appointments that involve up to 8 separate clinicians or resources; so they need to be scheduled in and priced without leaving massive gaps in the schedules.  We also support call-centres that could <i>see</i> 1000s of practices and can query all of them.  The end result looks very much like an airline booking model, but behind it all is a mass of complexity.<p>The combinatorial issues are large, and have definitely caused us some headaches over the years.  So I fully understand how these systems can get very resource hungry.  We&#x27;re not in the same league as Expedia or Jet in terms of scale (although we hold more patient records than Jet has customers, if that means anything) - and as I mentioned it&#x27;s relatively easy for us to silo groups of users, so I suspect some complexities just go away for us because we can filter down the potential results quite quickly, but still 2200 <i>sounded</i> like a lot - it was just a gut feeling.  I don&#x27;t understand how a shop selling a product can have difficulty calculating a price, but just as my customers have no idea of the complexity involved in calculating prices, I almost certainly don&#x27;t understand the complexities that the team at Jet have to deal with.<p>The way we&#x27;ve dealt with it is to build massive data-sets of various static combinations, so if patient X on chargeband Y wants service Z then they&#x27;ll be changed N.  That does mean some large data updates when someone changes their pricing and rules; but it means doing less work live - although it can still be significant.  This all runs on two 32 core servers.",
+      "created_at": "2016-06-10T15:05:00Z",
+      "created_at_i": 1465571100,
+      "objectID": "11876850",
+      "parent_id": 11876519,
+      "story_id": 11875220,
+      "story_title": "F# Not just for finance",
+      "story_url": "https://fsharp.tv/gazettes/f-the-most-highly-paid-tech-worldwide-in-2016/",
+      "updated_at": "2024-09-19T23:21:35Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "software",
+            "pricing"
+          ],
+          "value": "You seem ignorant of how money is made in these situations. The money is already made way before anyone ever goes on an actual date. Therefore the people showing you the ads are still incentivized to show the ad.<p>If you thought about things more clearly you would also realize that a platform that tried to measure something more like &quot;how did the date actually go&quot; would be even more dystopian. You want an algorithm to start <em>pricing</em> in the cost of you falling in love? If a date goes amazing should the <em>software</em> send you an additional <em>invoice</em>? People who use these apps are already essentially outsourcing interpersonal relationships. How far do you want to take that? The lack of precision is not &quot;dumb, ridiculous and laughable&quot; it's actually a saving grace."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Instagram is incorporating users' photos in ads for Meta Glasses"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://twitter.com/i/status/2071277885646868536"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_godwinson__4-8",
+        "story_48719027"
+      ],
+      "comment_text": "You seem ignorant of how money is made in these situations. The money is already made way before anyone ever goes on an actual date. Therefore the people showing you the ads are still incentivized to show the ad.<p>If you thought about things more clearly you would also realize that a platform that tried to measure something more like &quot;how did the date actually go&quot; would be even more dystopian. You want an algorithm to start pricing in the cost of you falling in love? If a date goes amazing should the software send you an additional invoice? People who use these apps are already essentially outsourcing interpersonal relationships. How far do you want to take that? The lack of precision is not &quot;dumb, ridiculous and laughable&quot; it&#x27;s actually a saving grace.",
+      "created_at": "2026-06-29T18:58:20Z",
+      "created_at_i": 1782759500,
+      "objectID": "48723571",
+      "parent_id": 48721599,
+      "story_id": 48719027,
+      "story_title": "Instagram is incorporating users' photos in ads for Meta Glasses",
+      "story_url": "https://twitter.com/i/status/2071277885646868536",
+      "updated_at": "2026-06-29T21:44:54Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 43,
+  "nbPages": 8,
+  "page": 0,
+  "params": "query=invoice+software+pricing&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 224,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 162,
+      "roundTrip": 16
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 51,
+      "scanning": 82,
+      "total": 134
+    },
+    "getIdx": {
+      "load": {
+        "gens": 82,
+        "total": 84
+      },
+      "total": 85
+    },
+    "total": 224
+  },
+  "query": "invoice software pricing",
+  "serverTimeMS": 417
+}

@@ -1,0 +1,121 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "litmus",
+            "or",
+            "email",
+            "outlook",
+            "html"
+          ],
+          "value": "<i>&quot;Instead of hand-crafting an <em>HTML</em> template with &lt;title&gt; &lt;p&gt; &lt;a&gt; &lt;h1&gt; &lt;img&gt; &lt;div&gt; etc&quot;</i><p>You forgot a whole lot of &lt;table&gt;, all the inline CSS and all the IE11 comment hacks. Oh, and also OfficeHTML <em>or</em> whatever abomination that is called, because Microsoft Word 2003 also remains alive inside <em>Outlook</em>.<p>Most people doing anything of medium complexity is already using some abstraction layer, such as MJML [1]. Also remember you gotta either test on multiple clients, <em>or</em> use something like <em>Litmus</em>.<p><em>HTML</em> <em>emails</em> are no fun.<p>[1] <a href=\"https://mjml.io/\" rel=\"nofollow noreferrer\">https://mjml.io/</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "email"
+          ],
+          "value": "Launch HN: Resend (YC W23) – <em>Email</em> API for developers using React"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://resend.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_whstl",
+        "story_36309120"
+      ],
+      "children": [
+        36310677,
+        36310982,
+        36319910
+      ],
+      "comment_text": "<i>&quot;Instead of hand-crafting an HTML template with &lt;title&gt; &lt;p&gt; &lt;a&gt; &lt;h1&gt; &lt;img&gt; &lt;div&gt; etc&quot;</i><p>You forgot a whole lot of &lt;table&gt;, all the inline CSS and all the IE11 comment hacks. Oh, and also OfficeHTML or whatever abomination that is called, because Microsoft Word 2003 also remains alive inside Outlook.<p>Most people doing anything of medium complexity is already using some abstraction layer, such as MJML [1]. Also remember you gotta either test on multiple clients, or use something like Litmus.<p>HTML emails are no fun.<p>[1] <a href=\"https:&#x2F;&#x2F;mjml.io&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;mjml.io&#x2F;</a>",
+      "created_at": "2023-06-13T13:42:03Z",
+      "created_at_i": 1686663723,
+      "objectID": "36310119",
+      "parent_id": 36309681,
+      "story_id": 36309120,
+      "story_title": "Launch HN: Resend (YC W23) – Email API for developers using React",
+      "story_url": "https://resend.com",
+      "updated_at": "2025-01-11T19:52:57Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "litmus",
+            "or",
+            "email",
+            "outlook",
+            "html"
+          ],
+          "value": "Hey Swanson, I'm Jared, another Threadable founder.<p>The <em>email</em> buttons are <em>HTML</em>. We test them using <em>Litmus</em>, and they work well across all major clients. We need to do a bit more styling for older versions of <em>Outlook</em>, though. That's on the road map in the next week <em>or</em> two."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Threadable (YC W14) makes mailing lists more awesome, less noisy"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://techcrunch.com/2014/03/19/threadables-mailing-list-for-teams-makes-your-inbox-less-noisy/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jaredgrippe",
+        "story_7429133"
+      ],
+      "children": [
+        7430470
+      ],
+      "comment_text": "Hey Swanson, I&#x27;m Jared, another Threadable founder.<p>The email buttons are HTML. We test them using Litmus, and they work well across all major clients. We need to do a bit more styling for older versions of Outlook, though. That&#x27;s on the road map in the next week or two.",
+      "created_at": "2014-03-19T16:51:15Z",
+      "created_at_i": 1395247875,
+      "objectID": "7429991",
+      "parent_id": 7429778,
+      "story_id": 7429133,
+      "story_title": "Threadable (YC W14) makes mailing lists more awesome, less noisy",
+      "story_url": "http://techcrunch.com/2014/03/19/threadables-mailing-list-for-teams-makes-your-inbox-less-noisy/",
+      "updated_at": "2024-09-19T20:33:16Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=litmus+OR+email+outlook+html&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 48,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 275,
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 32,
+      "scanning": 15,
+      "total": 48
+    },
+    "total": 49
+  },
+  "query": "litmus OR email outlook html",
+  "serverTimeMS": 324
+}

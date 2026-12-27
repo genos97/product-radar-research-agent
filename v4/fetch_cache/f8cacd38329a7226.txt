@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=WooStripe+Watchdog+%26+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 52,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 213,
+      "roundTrip": 22
+    },
+    "fetch": {
+      "query": 50,
+      "total": 51
+    },
+    "total": 52
+  },
+  "query": "WooStripe Watchdog & pricing OR manual",
+  "serverTimeMS": 266
+}

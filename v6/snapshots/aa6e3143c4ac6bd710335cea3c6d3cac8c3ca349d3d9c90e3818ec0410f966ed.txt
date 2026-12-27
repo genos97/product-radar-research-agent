@@ -1,0 +1,1 @@
+I Called the AI's Alert a False Alarm. The Log Says It Was Right. The first time a free judging model called for help on its own, we saw the CI run was marked cancelled and wrote it off. Checking the log before publishing, we found the test had failed 33 seconds before the cancel. Then, 30 real logs: what the options you write, and the score you report, really tell you.

@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-14T07:23:13-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.0.16"
+        },
+        "id": {
+          "label": "14912316631"
+        },
+        "title": {
+          "label": "QR code generating issue"
+        },
+        "content": {
+          "label": "When I generate a QR for fixed amount it’s generating the full poster instead of the QR alone, it’s quite irritating as the customer has to wait until I download and crop the QR",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-27T00:30:24-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.12"
+        },
+        "id": {
+          "label": "14839976977"
+        },
+        "title": {
+          "label": "Pathetic fraud application"
+        },
+        "content": {
+          "label": "This is a fake unprofessional and fraud application who uses people's money by blocking them without any notice and totally unprofessional application. Please dont use and risk your money.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-16T01:59:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.11"
+        },
+        "id": {
+          "label": "14797030222"
+        },
+        "title": {
+          "label": "Zero support"
+        },
+        "content": {
+          "label": "I applied to open bank account under razorpay x and there has been no reponse since then!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-10T07:42:22-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.0.11"
+        },
+        "id": {
+          "label": "14773927160"
+        },
+        "title": {
+          "label": "Payment Links"
+        },
+        "content": {
+          "label": "Very good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-31T07:45:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.11"
+        },
+        "id": {
+          "label": "14733974685"
+        },
+        "title": {
+          "label": "Please Focus on Features Instead of UI Redesigns"
+        },
+        "content": {
+          "label": "I’ve been requesting Home Screen and Lock Screen widget support for a long time, but the feature is still missing. Other payment apps like Stripe offer useful quick-access features, yet this app keeps ignoring such requests.\n\nInstead, the team seems busy redesigning the UI almost every week, which is frustrating when genuinely useful features are still missing.\n\nPlease don’t ask me to raise another support ticket. I’ve already raised 3 tickets for widget support, and nothing has changed.\n\nPlease focus on adding useful features rather than constantly changing the UI.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-24T12:14:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.9"
+        },
+        "id": {
+          "label": "14706671633"
+        },
+        "title": {
+          "label": "Application has session issue"
+        },
+        "content": {
+          "label": "Eveytime I need to login To access the dashboard it automatically Session expired or something happen I need to login everytime what is the issue can you explain me android application is working fine not logout but IOS is Logout automatically How can I solve this issue",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-20T10:06:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.9"
+        },
+        "id": {
+          "label": "14690084978"
+        },
+        "title": {
+          "label": "Get auto logs out always"
+        },
+        "content": {
+          "label": "Im frustrated as it gets auto log out & i have to keep logging in 3 times a day",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-16T05:38:58-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.0.9"
+        },
+        "id": {
+          "label": "14673280550"
+        },
+        "title": {
+          "label": "UIUX Issue"
+        },
+        "content": {
+          "label": "Previous UIUX is good, stop changing please. Now i cannot able to switch to other accounts. You product team is making business people life harder",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-07T10:18:45-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.7"
+        },
+        "id": {
+          "label": "14638956292"
+        },
+        "title": {
+          "label": "Terrible app"
+        },
+        "content": {
+          "label": "New app doesn’t work half the time.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-01T01:11:35-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.0.6"
+        },
+        "id": {
+          "label": "14614051581"
+        },
+        "title": {
+          "label": "App get sign out automatically"
+        },
+        "content": {
+          "label": "Everytime when you close app it gets sign out automatically, everytime have to login and it is frustrating.\nSometimes only show error while login and didn’t get login at the time of taking payment.\nEarlier app update was good as we only have to login one time and app running smoothly whole day without sing out.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-11T06:57:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.4"
+        },
+        "id": {
+          "label": "14537138391"
+        },
+        "title": {
+          "label": "They removed everyone access in one update"
+        },
+        "content": {
+          "label": "Damn these folks are careless",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-08T19:11:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.4"
+        },
+        "id": {
+          "label": "14527511564"
+        },
+        "title": {
+          "label": "Logging issues"
+        },
+        "content": {
+          "label": "The app just keeps logging out. \nEverytime I try to access the app, it's logged out. I have to login again every time. Just wierd. I have uninstalled and installed it but no improvement.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-31T10:31:21-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.3"
+        },
+        "id": {
+          "label": "14494698403"
+        },
+        "title": {
+          "label": "Login nhi ho raha hai"
+        },
+        "content": {
+          "label": "Login nhi ho raha hai gmail se.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-30T05:52:08-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "3.0.3"
+        },
+        "id": {
+          "label": "14489790781"
+        },
+        "title": {
+          "label": "Unable to login"
+        },
+        "content": {
+          "label": "Unable to login via google, and it keeps logging me out",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-23T04:49:24-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "3.0.2"
+        },
+        "id": {
+          "label": "14462260942"
+        },
+        "title": {
+          "label": "please restore copy of mobile number, gmail id & button to authorise transaction"
+        },
+        "content": {
+          "label": "hello please do restore the following in the new update.\n1) Add gmail and mobile number copy button\n2) allow to authorise transaction from app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-15T06:57:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "3.0.1"
+        },
+        "id": {
+          "label": "14430898934"
+        },
+        "title": {
+          "label": "Awesome"
+        },
+        "content": {
+          "label": "Great",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-12T20:43:59-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14421162196"
+        },
+        "title": {
+          "label": "Useless"
+        },
+        "content": {
+          "label": "I have installed razor it says kyc verification is on process but it’s been months",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-11T20:23:01-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14417076253"
+        },
+        "title": {
+          "label": "Bad experience"
+        },
+        "content": {
+          "label": "Need to login every-time as open the app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-02T23:35:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14381578409"
+        },
+        "title": {
+          "label": "Really Happy"
+        },
+        "content": {
+          "label": "Happy with the service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-30T23:16:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14369401587"
+        },
+        "title": {
+          "label": "Thanks a lot team - kudos"
+        },
+        "content": {
+          "label": "It’s helping us grow 🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🧿",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-23T02:54:16-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14337795048"
+        },
+        "title": {
+          "label": "Faltoo Hai"
+        },
+        "content": {
+          "label": "Madharchod hai tmhara application",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-17T02:24:45-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14313552591"
+        },
+        "title": {
+          "label": "Multiple features just stopped working"
+        },
+        "content": {
+          "label": "The user interface was updated recently and changed the subscriptions page to something that wasn’t at all necessary. Worst part about it is that the website was ported to the app and now the subscriptions page doesn’t open at all on mobile. Whoever is charge of design has done a horrible job with the app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-01T01:24:34-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14248574435"
+        },
+        "title": {
+          "label": "Login and face lock issues"
+        },
+        "content": {
+          "label": "Every time a i close the app and open again the next day it still asks me again to login. I am using an iphone and enabled face authentication but the app still shows the login screen and no privacy face unlock added",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-26T10:15:48-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14229465176"
+        },
+        "title": {
+          "label": "Transaction"
+        },
+        "content": {
+          "label": "Saf sacure but gst hi charges",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-11T05:56:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14169801960"
+        },
+        "title": {
+          "label": "love this app"
+        },
+        "content": {
+          "label": "મને તમારી એપ્લિકેશન થી ખૂબ મજા આવી એનું કારણ છે કે જ્યારે અમે કોઈ કસ્ટમરને પેમેન્ટ લેવાનું હોય તો તે દર વખતે અમને કાપીને આપે તે હવે તમારા માધ્યમથી હવે એ પેમેન્ટ અમને પોઇન્ટ પૈસામાં હશે તો પણ પુરા મળશે",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-02T20:26:59-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14137625887"
+        },
+        "title": {
+          "label": "App"
+        },
+        "content": {
+          "label": "Worst app  customisation and worst worst app usage, new one try to sign so struggle so much irritating don’t download",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-27T22:35:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14114452288"
+        },
+        "title": {
+          "label": "App not logging in"
+        },
+        "content": {
+          "label": "After the recent changes not able to use the app why ?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-22T11:28:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14093890836"
+        },
+        "title": {
+          "label": "Asking deep info of clients"
+        },
+        "content": {
+          "label": "Im a cosmetics seller, Razorpay is asking for clients email confirmation from clients that they received goods or not, I have sent tracking numbers still they want emails of my clients, HY should I share my clients details? Even i am a paid member of Razorpay. \n\nGo with Paypal, Skydo, Payoneer, Wise Etc. \negnore this app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-09T03:42:55-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "14044707492"
+        },
+        "title": {
+          "label": "Amazing payment gateway"
+        },
+        "content": {
+          "label": "A really convenient options for all the business owners as it has a way to receive payments from others with ease may it be credit cards, debit cards or UPI .",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-17T05:52:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "13967271112"
+        },
+        "title": {
+          "label": "Amazing Platform"
+        },
+        "content": {
+          "label": "Easy to access the application user friendly",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-08T08:42:47-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "13936140774"
+        },
+        "title": {
+          "label": "Worse app"
+        },
+        "content": {
+          "label": "Not able to sign up as it is showing image verification again and again even after verifying once",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-27T07:24:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.3 (294)"
+        },
+        "id": {
+          "label": "13892733504"
+        },
+        "title": {
+          "label": "Nothing improved from 3 years"
+        },
+        "content": {
+          "label": "Nil",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-05T12:00:19-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13817297766"
+        },
+        "title": {
+          "label": "Awsome"
+        },
+        "content": {
+          "label": "Very useful app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-16T05:47:23-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13755485996"
+        },
+        "title": {
+          "label": "App is horrible"
+        },
+        "content": {
+          "label": "Super slow and wasted my time. It took me more than 1 hour to just register and do my KYC!\nI’m not understanding why this gateway is just so horrible and the user(my) experience is 2/10.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-10T01:23:57-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13733409585"
+        },
+        "title": {
+          "label": "High charges"
+        },
+        "content": {
+          "label": "When we compare to other third parties the charges seems to be very very high and there is no instant settlement also ..",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-28T23:46:37-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13688204431"
+        },
+        "title": {
+          "label": "Broken Captcha Makes Signup Extremely Frustrating"
+        },
+        "content": {
+          "label": "Creating an account on Razorpay is extremely frustrating. The captcha verification is completely broken. Even after solving the captcha correctly, it keeps reappearing again and again without any reason. This wastes time and makes the signup process unnecessarily painful. A basic registration flow should not be this irritating. Razorpay seriously needs to fix this issue.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-23T07:20:24-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13666680719"
+        },
+        "title": {
+          "label": "Bad service"
+        },
+        "content": {
+          "label": "Very bad i dont suggest anyone to use razorpay",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-06T23:30:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13604407475"
+        },
+        "title": {
+          "label": "Good one"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-04T10:02:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.1 (292)"
+        },
+        "id": {
+          "label": "13594525831"
+        },
+        "title": {
+          "label": "DP Foods"
+        },
+        "content": {
+          "label": "Very Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-22T21:58:58-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13544973793"
+        },
+        "title": {
+          "label": "Excellent app"
+        },
+        "content": {
+          "label": "Was easy to use and excellent support",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-21T06:09:08-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13538752125"
+        },
+        "title": {
+          "label": "Worst app"
+        },
+        "content": {
+          "label": "Worst aaaap sign up processs",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-09T21:28:39-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13496215998"
+        },
+        "title": {
+          "label": "Blind person cannot access"
+        },
+        "content": {
+          "label": "I could not able to sign up because I am blind person. It is very difficult to identify me image. It’s very bad, not accessible.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-21T13:56:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13425429298"
+        },
+        "title": {
+          "label": "Fgh"
+        },
+        "content": {
+          "label": "Worst",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-13T09:23:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13393466045"
+        },
+        "title": {
+          "label": "Unexpected charged and transaction settlement delays in all transaction"
+        },
+        "content": {
+          "label": "We have a merchant account in it and they told T+2 transcation settlements but we have faced that mostly trascation settled in T+3 or T+4 after even the high charges.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-29T11:10:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13330437816"
+        },
+        "title": {
+          "label": "Extremely Disappointed with Razorpay Services and Unjustified Deduction"
+        },
+        "content": {
+          "label": "Razorpay Team,\n \nI am writing to express my extreme dissatisfaction with your platform and the way my recent transaction was handled.\n \nDespite following all necessary procedures, Razorpay has failed to process my payout to my bank account and created unnecessary and irrelevant verification issues. To make matters worse, when I issued a refund to my client, Razorpay deducted around ₹12,000 in fees — without any valid reason or justification.\n \nThis experience is unacceptable and feels nothing short of a fraudulent practice, especially since the refund was initiated due to your platform’s inefficiency, not my fault as a merchant.\n \nI have lost complete trust in Razorpay and will be discontinuing its use immediately. I will also be informing my colleagues and business partners to avoid using Razorpay for any future transactions. Posted on your app also.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-29T02:29:32-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13328601980"
+        },
+        "title": {
+          "label": "Extremely Disappointed with Razorpay Services and Unjustified Deduction"
+        },
+        "content": {
+          "label": "Razorpay Team,\n \nI am writing to express my extreme dissatisfaction with your platform and the way my recent transaction was handled.\n \nDespite following all necessary procedures, Razorpay has failed to process my payout to my bank account and created unnecessary and irrelevant verification issues. To make matters worse, when I issued a refund to my client, Razorpay deducted around ₹12,000 in fees — without any valid reason or justification.\n \nThis experience is unacceptable and feels nothing short of a fraudulent practice, especially since the refund was initiated due to your platform’s inefficiency, not my fault as a merchant.\n \nI have lost complete trust in Razorpay and will be discontinuing its use immediately. I will also be informing my colleagues and business partners to avoid using Razorpay for any future transactions. Posted on your app also.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-17T03:03:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.13.0 (291)"
+        },
+        "id": {
+          "label": "13277342520"
+        },
+        "title": {
+          "label": "One of the worst payment platforms"
+        },
+        "content": {
+          "label": "Their delays on account verification, payments holds are so long that you'll feel why you even created an account there.\nJust use other platforms maybe paypal, wise for international payments and phonepe, paytm for indian payments.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-12T04:03:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.12.5 (288)"
+        },
+        "id": {
+          "label": "13127999138"
+        },
+        "title": {
+          "label": "Horrible customer support experience"
+        },
+        "content": {
+          "label": "The payment gateway features are decent, but the customer support experience is quite possibly the worst I have ever faced. The \"help\" and \"support\" features on the app and website keep looping in a circle jerk of useless explanations and there is no customer support number that you can contact when things go wrong with your account.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-03T13:56:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.12.5 (288)"
+        },
+        "id": {
+          "label": "13095354373"
+        },
+        "title": {
+          "label": "Poor customer support"
+        },
+        "content": {
+          "label": "Even after uploading gst & udhyam certificate they reject kyc and hold bank account.no response from ticket .time effort everything wasted",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-08-27T00:26:32-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2.12.5 (288)"
+        },
+        "id": {
+          "label": "13065608048"
+        },
+        "title": {
+          "label": "WORST PLATFORM TO USE"
+        },
+        "content": {
+          "label": "They do random suspensions of account without telling reasons. And when i asked that what is the issue in my account they se confidential i asked them that you can do the address verification, any action or anything you want they refused and also they cut my call in between. It’s a big question on this worst platform guys just be careful using this platform suppose you are holding 3-4 lakhs in this platform they will close your account without tell you the reason and steal your money from you. Red Alert don’t use this platform it’s better that you go and find something else which is better then this",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=1497250144&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:21:15-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=1497250144/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1497250144/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1497250144/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=5/id=1497250144/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1497250144/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1497250144/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1497250144/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=1497250144/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1497250144/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=1497250144/sortBy=mostRecent/json"
+    }
+  }
+}

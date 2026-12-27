@@ -1,0 +1,142 @@
+{
+  "topic": "zapier",
+  "count": 15,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-03-08",
+      "engagement": 4,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47296631",
+      "snippet": "Hey HN, I built Aivaro because my brother was spending $30+ per month on Zapier for workflows I could describe in one sentence. The idea: describe what you want in plain English, AI builds the workflow, you approve sensitive steps (emails, payments), then it runs automatically. - 20+ integrations (G"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-06-02",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=48371847",
+      "snippet": "Hi! After months of building, we are now opening up Terse for beta&#x2F;early access and made our repo public. Terse is an Open Source (SU License) typescript first Zapier&#x2F;n8n alternative built to work with Claude Code from the ground up. We found that UI Workflow builders aren\u2019t great for comp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-10-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50309790",
+      "snippet": "Yes but now that cookie cutter software can be the starting point. I\u2019m not saying to build it from scratch. There\u2019s probably an open source alternatives to the software you are trying to replace. Use that directly or tell AI to clone it and build it in a stack you understand. Before AI, the business"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier switched from",
+      "date": "2026-10-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50256324",
+      "snippet": "authoring workflows from claude code instead of a dashboard is the part that clicked for me. are you seeing n8n or zapier folks switch, or mostly new users?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-08-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49282939",
+      "snippet": "The thing in TFA looks like it can draw trees. Can it do DAGs? Can it do directed graphs with loops ? This is, to me, what sinks most of those services like Zapier and n8n in power-user market, and dooms them to become marketing platform for third-party integrations, concealed by some drag&drop comp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier would pay for",
+      "date": "2026-05-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48034984",
+      "snippet": "Many of my ancestors were \"cleansed\" from the Highlands. They were forced out of their homes with threat of violence from the landlords, and their culture and language now almost completely extinct. That isn't propaganda, it's something barely discussed. You've probably never even studied it before "
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-04-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47778254",
+      "snippet": "Hey HN, I'm the founder of SoloBoss, a profit clarity and revenue tracker for freelancers. While building it I kept hitting the same wall. Reddit banned my posts, Product Hunt gave me one day, and ads reached nobody in my niche. So I built EverList. You submit your SaaS once and we auto-generate 40+"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier would pay for",
+      "date": "2026-04-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47648017",
+      "snippet": "This is a serious question. Someone paid for a webdomain and build a whole product around base64 conversion. That is something 3 lines of pure JavaScrit with no library dependencies could do. Who would build such a website and company and who on earth would pay for it? Context: at Zapier this is the"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier too expensive",
+      "date": "2026-03-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47573306",
+      "snippet": "Hi HN! I built Customermates as an open-source, self-hostable CRM. I was frustrated with existing tools like Pipedrive and HubSpot \u2014 they often felt too complex, restrictive, or expensive as teams grow. The idea is to keep the CRM as a simple system of record, while integrations, automation tools (l"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-03-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47354282",
+      "snippet": "Fair point on the title - should have been clearer. Dograh is an open source alternative to Vapi , not a clone though. Vapi&#x2F;Retell are closed platforms; this is open source infra you self-host and modify. Like saying n8n is a clone of Zapier because they solve the same problem. Same category, b"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-03-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47219451",
+      "snippet": "I agree with you but the main thing g here, IMO, is the friction with all the alternatives you mention in getting something working. For example, I've never heard of Automator. I'm familiar with Zapier, I'll have to evaluate the two situations, then I'll find out that might need to find an alternati"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier switched from",
+      "date": "2026-02-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47021361",
+      "snippet": "Thanks for your comment, game creator here. Some background. I'm a 20-year software full-stack developer (started with Ruby on Rails, then moved to Node.js. These days doing a lot of Next.js&#x2F;React, and some Svelte in my spare time) - as well as Astro. I'm the author of Manning's \"Cross Platform"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-02-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46863384",
+      "snippet": "Hyper custom software can allow your business flows to sync together a lot better than the alternative, using zapier to glue a bunch of mostly poor fits and ending up with Frankenstein processes. Also, it allows you to pick and choose what you want from where. We\u2019ve just completed the first month of"
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-01-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46795569",
+      "snippet": "I was working on a WordPress project where I needed a few simple forms \u2014 contact, login&#x2F;registration, and payment forms for a SaaS workflow. Existing plugins like WPForms and Gravity Forms are great, but they felt heavy for my use case: too many features loaded by default, bloated JS&#x2F;CSS, "
+    },
+    {
+      "source": "hacker_news",
+      "query": "zapier alternative to",
+      "date": "2026-01-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46743039",
+      "snippet": "Hi HN, I built this because I wanted a privacy-focused alternative to LangChain&#x2F;Zapier that runs entirely on my RTX 3080. It uses Qwen 2.5 and handles urgency detection and routing without any API calls. Here is a short demo video of it handling 500+ tasks: https:&#x2F;&#x2F;youtu.be&#x2F;tky3e"
+    }
+  ]
+}

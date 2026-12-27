@@ -1,0 +1,127 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "india",
+            "consumer",
+            "general",
+            "or",
+            "refund",
+            "or",
+            "upi"
+          ],
+          "value": "This is not surprising. The concept of customer service in <em>India</em> is very different from what we accept as the norm in the States. Indian businesses have always treated <em>consumers</em> like crap. The socio-economic reasons for this are beyond the scope of this post, but I do want to point out some examples to illustrate the <em>general</em> attitude, and help align the frame of reference better.<p>My mother lives in New Delhi and often visits me in the States. She still can’t get over how easy it is to return stuff to stores here. In <em>India</em>, once you’ve purchased something, it’s yours for life. You can’t get a <em>refund</em> if you are not 'completely satisfied with your purchase’. Keep <em>or</em> trash; there is no ‘like’. This applies even if the product is defective. If you are lucky, <em>or</em> willing to yell at the store manager, you might get store credit.<p>You don’t like the movie selection on Delta? I once flew a ‘discount carrier’ from Bangalore to Delhi and had to stare at a 6\" display ad for a refrigerator three hours straight, because it was pasted on the back of the headrest in front of me, and the seat next to me, and every other seat on the plane.<p>If your server in a San Francisco restaurant isn’t friendly, you give the restaurant two stars on Yelp. In <em>India</em>, if my server is friendly, I have reason to be suspicious. Surprisingly, I have seen this attitude towards customer service even in Indian stores and restaurants in the Bay Area. Note: if you’re white, your Indian server in an Indian restaurant is more likely to be friendly and hospitable. Not so much if you’re Indian, perhaps because they know you know, <em>or</em> perhaps because awe of the ‘white-skinned colonizing foreigner’ is still deeply entrenched in our culture.<p>Airtel, and pretty much all wireless carriers in <em>India</em> often send you ‘free’ text messages advertising their newest ring tones, pricing schemes and partner offers. \"AT&T does that too!\" you say, but not twenty-five times a day. I don’t know if people even understand the concept of opting out.<p>Let’s talk about less superficial issues - landlines stop working arbitrarily. There are times when I can’t reach my mother because her phone (and hence DSL) service has been knocked out by rain <em>or</em> wind <em>or</em> the latest ‘big dig’. Even when the phone lines work, DSL doesn’t work well and VoIP is spotty. Hour-long power outages are common. Four hour outages are even more common (and I'm talking big cities here). Running water around the clock? Only for the tiny new economic class that gets written about in the New York Times. I think it was the mid-nineties, when I heard about a week-long power outage in a Delhi neighborhood and the consequent lynching of local power grid officials by an irate mob.<p>Having grown <em>up</em> in the Indian middle-class, I am used to bad customer service, though I must admit the States is softening me. So when I see complaints about Airtel intercepting client HTTP requests, I can empathize, but it makes me wonder about much bigger customer service issues that never make it to the front page of HN."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Airtel, one of the biggest Indian ISPs, is intercepting HTTP requests to display ads"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://blog.uncool.in/2009/02/26/airfail/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_anuraggoel",
+        "story_495830"
+      ],
+      "children": [
+        496695,
+        496899,
+        497083
+      ],
+      "comment_text": "This is not surprising. The concept of customer service in India is very different from what we accept as the norm in the States. Indian businesses have always treated consumers like crap. The socio-economic reasons for this are beyond the scope of this post, but I do want to point out some examples to illustrate the general attitude, and help align the frame of reference better.<p>My mother lives in New Delhi and often visits me in the States. She still can’t get over how easy it is to return stuff to stores here. In India, once you’ve purchased something, it’s yours for life. You can’t get a refund if you are not 'completely satisfied with your purchase’. Keep or trash; there is no ‘like’. This applies even if the product is defective. If you are lucky, or willing to yell at the store manager, you might get store credit.<p>You don’t like the movie selection on Delta? I once flew a ‘discount carrier’ from Bangalore to Delhi and had to stare at a 6\" display ad for a refrigerator three hours straight, because it was pasted on the back of the headrest in front of me, and the seat next to me, and every other seat on the plane.<p>If your server in a San Francisco restaurant isn’t friendly, you give the restaurant two stars on Yelp. In India, if my server is friendly, I have reason to be suspicious. Surprisingly, I have seen this attitude towards customer service even in Indian stores and restaurants in the Bay Area. Note: if you’re white, your Indian server in an Indian restaurant is more likely to be friendly and hospitable. Not so much if you’re Indian, perhaps because they know you know, or perhaps because awe of the ‘white-skinned colonizing foreigner’ is still deeply entrenched in our culture.<p>Airtel, and pretty much all wireless carriers in India often send you ‘free’ text messages advertising their newest ring tones, pricing schemes and partner offers. \"AT&#38;T does that too!\" you say, but not twenty-five times a day. I don’t know if people even understand the concept of opting out.<p>Let’s talk about less superficial issues - landlines stop working arbitrarily. There are times when I can’t reach my mother because her phone (and hence DSL) service has been knocked out by rain or wind or the latest ‘big dig’. Even when the phone lines work, DSL doesn’t work well and VoIP is spotty. Hour-long power outages are common. Four hour outages are even more common (and I'm talking big cities here). Running water around the clock? Only for the tiny new economic class that gets written about in the New York Times. I think it was the mid-nineties, when I heard about a week-long power outage in a Delhi neighborhood and the consequent lynching of local power grid officials by an irate mob.<p>Having grown up in the Indian middle-class, I am used to bad customer service, though I must admit the States is softening me. So when I see complaints about Airtel intercepting client HTTP requests, I can empathize, but it makes me wonder about much bigger customer service issues that never make it to the front page of HN.",
+      "created_at": "2009-02-26T18:24:12Z",
+      "created_at_i": 1235672652,
+      "objectID": "496186",
+      "parent_id": 495830,
+      "story_id": 495830,
+      "story_title": "Airtel, one of the biggest Indian ISPs, is intercepting HTTP requests to display ads",
+      "story_url": "http://blog.uncool.in/2009/02/26/airfail/",
+      "updated_at": "2024-09-19T16:35:58Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "india",
+            "india",
+            "consumer",
+            "general",
+            "or",
+            "refund",
+            "or",
+            "upi"
+          ],
+          "value": "&gt;Unless someone can point to an American (Japanese/Australian/Canadian/Korean/Mexican/Chinese/Indian etc etc) law passed promising equivalence this continued notion that the EU laws are global is really weird.<p>Extraterritorial jurisdiction isn't a new <em>or</em> unusual concept in the slightest, and I don't understand the recent trend of pretending that it's only the EU does this. The classic examples of money laundering, organised crime, sexual crimes committed against children, female genital mutilation, anti-competitive laws, etc, are so mainstream at this point that I don't think any Westerner would consider it controversial for somebody who does these acts in countries where they are less regulated to be arrested for them <em>up</em>on arriving in a Western country.<p>There's also more HN specific examples like cybercrime, with a recent example being the arrest of Marcus Hutchins. <em>Or</em> copyright, where anybody from countries with less strict copyright laws from the US knows what I'm talking about. Japan has strict copyright laws too, and game companies like Sega and Nintendo are notoriously protective of their IP to the point where Sega has apologised for abusing the DMCA to take down videos produced by North American and European nationals. COPPA predates the GDPR by 15 years and is applicable everywhere. The Canadian Anti-Spam Legislation regulates sending spam to Canadians. The German NetzDG will send you a strongly worded letter if you criticise Germans.<p>Many data protection laws also regulate how you handle data of their nationals. For example, the data protection laws <em>India</em> introduced in 2011, applicable to businesses that outsource operations to <em>India</em>, were described as much more restrictive than the EU <em>or</em> US counterparts. China regulates that foreign businesses doing business in China store all their data in China. South Korea has no scope on territory for their PIPA, but it's hard to tell if this applied to their 2011 legislation <em>or</em> just their 2020 legislation as these laws obviously aren't in English. Many newer laws are modelled after the GDPR and also have no scope on territory, e.g., Brazil, California, Russia, etc.<p>There's other more <em>general</em> examples too. Many countries criminalise taking drugs, and evidence that you've taken drugs in the past can lead to you being deported. <em>Consumer</em> protection laws are generally pretty strong and banks will side with consumers in issuing charge backs. Anecdotally, Steam had a no <em>refund</em> policy for the longest time and support staff would berate you for asking for a <em>refund</em> for a game that doesn't work, but they still issued refunds and now have a <em>refund</em> policy (even if it doesn't fully comply with local laws). America regulates exporting arms, which caused a lot of drama in the Linux scene in the early 2000s when encryption was (still is?) considered munition. Doing commerce with embargoed <em>or</em> sanctioned countries can land you in hot water too, it might make sense for 'bad guy' countries like China, Russia, Iran, etc, but the US and Israel stand alone in defending the embargo on Cuba. Many countries have restrictions on freedom of speech, it might not be the best idea to travel to Turkey if you publicly criticise Erdoğan. Etc.<p>--<p>None of this is to say that I agree with what the EU is doing, <em>or</em> that these examples are 1:1 parallels, but I think the attitude of 'these laws don't/shouldn't affect me' is naive at best, unless you plan on never leaving <em>or</em> doing business outside of your own country."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "EU's Cyber Resilience Act contains a poison pill"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.theregister.com/2023/05/12/eu_cyber_resilience_act/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Lapha",
+        "story_35914013"
+      ],
+      "comment_text": "&gt;Unless someone can point to an American (Japanese&#x2F;Australian&#x2F;Canadian&#x2F;Korean&#x2F;Mexican&#x2F;Chinese&#x2F;Indian etc etc) law passed promising equivalence this continued notion that the EU laws are global is really weird.<p>Extraterritorial jurisdiction isn&#x27;t a new or unusual concept in the slightest, and I don&#x27;t understand the recent trend of pretending that it&#x27;s only the EU does this. The classic examples of money laundering, organised crime, sexual crimes committed against children, female genital mutilation, anti-competitive laws, etc, are so mainstream at this point that I don&#x27;t think any Westerner would consider it controversial for somebody who does these acts in countries where they are less regulated to be arrested for them upon arriving in a Western country.<p>There&#x27;s also more HN specific examples like cybercrime, with a recent example being the arrest of Marcus Hutchins. Or copyright, where anybody from countries with less strict copyright laws from the US knows what I&#x27;m talking about. Japan has strict copyright laws too, and game companies like Sega and Nintendo are notoriously protective of their IP to the point where Sega has apologised for abusing the DMCA to take down videos produced by North American and European nationals. COPPA predates the GDPR by 15 years and is applicable everywhere. The Canadian Anti-Spam Legislation regulates sending spam to Canadians. The German NetzDG will send you a strongly worded letter if you criticise Germans.<p>Many data protection laws also regulate how you handle data of their nationals. For example, the data protection laws India introduced in 2011, applicable to businesses that outsource operations to India, were described as much more restrictive than the EU or US counterparts. China regulates that foreign businesses doing business in China store all their data in China. South Korea has no scope on territory for their PIPA, but it&#x27;s hard to tell if this applied to their 2011 legislation or just their 2020 legislation as these laws obviously aren&#x27;t in English. Many newer laws are modelled after the GDPR and also have no scope on territory, e.g., Brazil, California, Russia, etc.<p>There&#x27;s other more general examples too. Many countries criminalise taking drugs, and evidence that you&#x27;ve taken drugs in the past can lead to you being deported. Consumer protection laws are generally pretty strong and banks will side with consumers in issuing charge backs. Anecdotally, Steam had a no refund policy for the longest time and support staff would berate you for asking for a refund for a game that doesn&#x27;t work, but they still issued refunds and now have a refund policy (even if it doesn&#x27;t fully comply with local laws). America regulates exporting arms, which caused a lot of drama in the Linux scene in the early 2000s when encryption was (still is?) considered munition. Doing commerce with embargoed or sanctioned countries can land you in hot water too, it might make sense for &#x27;bad guy&#x27; countries like China, Russia, Iran, etc, but the US and Israel stand alone in defending the embargo on Cuba. Many countries have restrictions on freedom of speech, it might not be the best idea to travel to Turkey if you publicly criticise Erdoğan. Etc.<p>--<p>None of this is to say that I agree with what the EU is doing, or that these examples are 1:1 parallels, but I think the attitude of &#x27;these laws don&#x27;t&#x2F;shouldn&#x27;t affect me&#x27; is naive at best, unless you plan on never leaving or doing business outside of your own country.",
+      "created_at": "2023-05-12T17:20:40Z",
+      "created_at_i": 1683912040,
+      "objectID": "35919127",
+      "parent_id": 35915416,
+      "story_id": 35914013,
+      "story_title": "EU's Cyber Resilience Act contains a poison pill",
+      "story_url": "https://www.theregister.com/2023/05/12/eu_cyber_resilience_act/",
+      "updated_at": "2024-09-20T13:59:10Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=india+india+consumer+general+OR+refund+OR+upi&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 176,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 4,
+      "roundTrip": 18
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 100,
+      "scanning": 73,
+      "total": 174
+    },
+    "total": 176
+  },
+  "query": "india india consumer general OR refund OR upi",
+  "serverTimeMS": 181
+}

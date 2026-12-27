@@ -1,0 +1,106 @@
+{
+  "topic": "Bending Spoons",
+  "count": 11,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Bending Spoons",
+      "date": "2015-05-27",
+      "engagement": 46,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/30492271/why-is-neo4j-telling-me-there-is-no-spoon",
+      "snippet": "Why is Neo4J telling me there is no spoon?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons alternative to",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50742865",
+      "snippet": "Meetup in some countries and cities still seems to be doing well. My biggest gripe with them is that they charge the people who keep the community going and since they got bought out by Bending Spoons they're upping the fees and squeezing people even more. Luma is starting to become a new alternativ"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons price increase",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50570415",
+      "snippet": "I think what parent comment is pointing out is that Bending Spoon comes in, lays everyone off, uses their own main office to essentially zombie-ify the product. It remains as it is. But they eliminate any free or freemium tier (Intuit pretty much already did that with Mailchimp so no harm there), ra"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons too expensive",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50571504",
+      "snippet": "\"Raise prices to sustainable levels\" would mean it was bleeding money before they went in. That's not really the case with the type of business Bending Spoons buy. All their acquisitions are profitable, just not enough for owners who think they can get more by selling the company and using the money"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons price increase",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50421868",
+      "snippet": "Freshbooks is another one that is quickly going downhill. In the last couple of years... They switched all Stripe accounts to their own Freshbooks branded new Stripe account. This meant the last 7 years of my business transactions are now on a \"Legacy\" Stripe account and archived and all new transac"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons price increase",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50421296",
+      "snippet": "We also just encountered the new pricing structure when we received the notice for our annual renewal. I am able to limit the impact to a roughly $200&#x2F;30% increase due to the prior year basis, but with no changes to the pricing structure, I\u2019ll jump another $2k when I renew next year. The big im"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons too expensive",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50420826",
+      "snippet": "I've had a Harvest account for over a decade, and it was always admittedly a little bit too cheap. But two months ago, they changed the pricing based on what you gross, so essentially putting a flat tax on my earnings. I knew it was going to be more expensive, but when I got the bill this month and "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons alternative to",
+      "date": "2026-08-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49375575",
+      "snippet": "Every now and then I check out the Evernote Reddit out of morbid curiosity. One person recently announced they\u2019d finally had enough and were leaving because Bending Spoons increased their monthly bill from $20 to $30. They\u2019d been paying $240&#x2F;yr for freaking Evernote. I\u2019m astonished at how much "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons would pay for",
+      "date": "2026-08-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49176050",
+      "snippet": "They look for companies which got fat on free money with impossible valuations which are dead ducks. The free money period ended so they can't raise more money and if they do it will be a substantial down valuation so investors won't approve it as it would cristalise a loss on their portfolio. These"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons too expensive",
+      "date": "2026-07-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48899249",
+      "snippet": "I am part owner of a plain SaaS company, and our financial motivation is very very strongly to keep our business customers happy. Churn is highly expensive for us. Churn is even more expensive for growth SaaS companies, due to equity multipliers. I remember working for old-school software companies "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Bending Spoons alternative to",
+      "date": "2026-07-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48850755",
+      "snippet": "I certainly don\u2019t find any of that positive, either, but sometimes what a lot of these companies need to survive is to increase prices and only worry about the feelings of the customers who find those higher prices to be worth it. The $20,000 price plan wasn\u2019t a real price, that was just a not so ge"
+    }
+  ]
+}

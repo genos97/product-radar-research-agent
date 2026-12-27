@@ -1,0 +1,1588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &amp; More] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/wpforms-lite/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/wpforms-lite/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:23:37 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/wpforms-block-causes-endless-requests-on-the-site-editor-templates-screen-2-0-6/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] WPForms block causes endless requests on the Site Editor Templates screen 2.0.6</title>
+					<link>https://wordpress.org/support/topic/wpforms-block-causes-endless-requests-on-the-site-editor-templates-screen-2-0-6/</link>
+					<pubDate>Mon, 21 Dec 2026 21:08:45 +0000</pubDate>
+					<dc:creator>Mustafa Flexwala</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">The WPForms block gets stuck in an endless loop on Appearance &gt; Editor &gt; Templates when a form is inside a template part that several templates share. I can reproduce it on a clean install.</p>
+
+
+
+<p class="wp-block-paragraph">Screenshot from another affected site: <a href="https://share.snipsnap.link/exp180/pskrbnpr-image-21-12-2026-21-06-28.jpg" rel="nofollow ugc">https://share.snipsnap.link/exp180/pskrbnpr-image-21-12-2026-21-06-28.jpg</a></p>
+
+
+
+<p class="wp-block-paragraph">Environment</p>
+
+
+
+<ul>
+<li>WPForms Lite 2.0.6 (only active plugin)</li>
+
+
+
+<li>WordPress 7.2, Twenty Twenty-Five, PHP 8.3 (WordPress Playground CLI)</li>
+
+
+
+<li>Chromium 156 on macOS. I also see it in Chrome on another site.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Steps to reproduce</p>
+
+
+
+<ol>
+<li>Create a simple form.</li>
+
+
+
+<li>Set the content of the Footer template part to a WPForms block (wpforms/form-selector) whose saved markup already has both a formId and a clientId, for example clientId e7a54d89-0b1f-445d-9da8-397de12d95e7.</li>
+
+
+
+<li>Open Appearance &gt; Editor &gt; Templates in grid view.</li>
+
+
+
+<li>Watch the Network tab.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Expected<br />Each form preview loads once.</p>
+
+
+
+<p class="wp-block-paragraph">Actual</p>
+
+
+
+<ul>
+<li>Requests to /wp/v2/block-renderer/wpforms/form-selector never stop. Three 8-second samples showed 52, 63 and 2,128 requests.</li>
+
+
+
+<li>With a second form in a template part nested inside the header, I counted 2,926 requests in 10 seconds.</li>
+
+
+
+<li>Each request has a new clientId attribute.</li>
+
+
+
+<li>The editor marks the template parts as changed, although nothing was edited.</li>
+
+
+
+<li>Without a saved clientId in the markup, the loop did not start on a normal page load.</li>
+
+
+
+<li>The screenshot shows 735 form-selector requests, alternating between two template parts (post_id 53 and 367), with &#8220;Review 2 changes…&#8221; showing although nothing was edited.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Likely cause<br />The block&#8217;s edit function in assets/lite/js/integrations/gutenberg/formselector.es5.min.js has an effect that calls setAttributes({ clientId }) unless a check says the saved ID is fine. That check is meant to skip blocks inside core/template-part and core/block, but it reads the global wp.data.select(&#8216;core/block-editor&#8217;).</p>
+
+
+
+<p class="wp-block-paragraph">Each template preview has its own block-editor store. On this screen the global store has no blocks, so the check can&#8217;t find the block or its template part parent, and the ID is written anyway. In the preview&#8217;s own store, the block and its core/template-part parent are both found.</p>
+
+
+
+<p class="wp-block-paragraph">The template part is shared between previews, so each write changes it for all of them. New IDs then appear and the writes continue. This last step is my inference from the constantly changing IDs.</p>
+
+
+
+<p class="wp-block-paragraph">How I tested the cause<br />I added a temporary editor.BlockEdit filter that ignores clientId-only setAttributes calls when isPreviewMode is true. On the clean install with two forms:</p>
+
+
+
+<ul>
+<li>Without the filter: 2,926 requests in 10 seconds</li>
+
+
+
+<li>With the filter: 8 requests in 8 seconds</li>
+
+
+
+<li>Filter removed: 70 requests in 5 seconds</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Suggested fix<br />Read from the block&#8217;s own registry (for example with useRegistry or useSelect) instead of the global wp.data.select, or skip the clientId write when isPreviewMode is true.</p>
+
+
+
+<p class="wp-block-paragraph">This may be related to the 2.0.5.1 fix for custom form themes being saved repeatedly in the Site Editor, but this loop still happens in 2.0.6.</p>
+
+
+
+<p class="wp-block-paragraph">Could you confirm whether you can reproduce it, and whether a fix is planned?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-ltrim/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] PHP ltrim()</title>
+					<link>https://wordpress.org/support/topic/php-ltrim/</link>
+					<pubDate>Fri, 18 Dec 2026 08:13:59 +0000</pubDate>
+					<dc:creator>scont</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">error on PHP 8.3</p>
+
+
+
+<p class="wp-block-paragraph">ltrim(): Passing null to parameter #1 ($string) of type string is deprecated<br /></p>
+
+
+
+<p class="wp-block-paragraph">wp-includes/formatting.php:4604</p>
+
+
+
+<p class="wp-block-paragraph"><code>WPForms\ErrorHandler-&gt;fallback_error_handler()</code><br />wp-content/plugins/wpforms-lite/src/ErrorHandler.php:481</p>
+
+
+
+<p class="wp-block-paragraph"><code>WPForms\ErrorHandler-&gt;error_handler()</code><br />wp-content/plugins/wpforms-lite/src/ErrorHandler.php:348</p>
+
+
+
+<p class="wp-block-paragraph"><code>call_user_func_array()</code></p>
+
+
+
+<p class="wp-block-paragraph"><code>WPForms\ErrorHandler-&gt;fallback_error_handler()</code><br />wp-content/plugins/wpforms-lite/src/ErrorHandler.php:481</p>
+
+
+
+<p class="wp-block-paragraph"><code>WPForms\ErrorHandler-&gt;error_handler()</code><br />wp-content/plugins/wpforms-lite/src/ErrorHandler.php:348</p>
+
+
+
+<p class="wp-block-paragraph"><code>ltrim()</code></p>
+
+
+
+<p class="wp-block-paragraph"><code>esc_url()</code><br />wp-includes/formatting.php:4604</p>
+
+
+
+<ol></ol>
+
+
+
+<p class="wp-block-paragraph"><br /></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/form-field-added-but-info-not-showing-up/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Form Field Added, But Info Not Showing Up</title>
+					<link>https://wordpress.org/support/topic/form-field-added-but-info-not-showing-up/</link>
+					<pubDate>Thu, 17 Dec 2026 18:42:34 +0000</pubDate>
+					<dc:creator>kreg8</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I&#8217;ve added a second &#8220;Name&#8221; field to this form (Student&#8217;s Name), but the Student Name info doesn&#8217;t appear on submissions. I&#8217;ve recreated the form and it still doesn&#8217;t work. </p>
+
+
+
+<p class="wp-block-paragraph">Is there a limit on how many Name Fields you can use? I&#8217;m using the free version.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cant-edit-site-critical-error-w-o-deactivating-wp-forms-lite/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Can’t edit (site “critical error”) w/o deactivating WP Forms Lite</title>
+					<link>https://wordpress.org/support/topic/cant-edit-site-critical-error-w-o-deactivating-wp-forms-lite/</link>
+					<pubDate>Tue, 15 Dec 2026 17:42:50 +0000</pubDate>
+					<dc:creator>grottocom</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi. WordPress (7.2) site using Hello Elementor theme. Error was happening last week, too, with previous versions of WordPress, Elementor, and Elementor Pro (now at 4.4.3 for last two).</p>
+
+
+
+<p class="wp-block-paragraph">Every time I try to edit a regular Gutenberg Page or a template in Elementor, I get the critical error below. If I deactivate WP Forms Lite (2.0.5.3), I’m able to edit as usual. Then I re-activate WP Forms Lite afterward and everything seems to be work fine.</p>
+
+
+
+<p class="wp-block-paragraph"><em>“There has been a critical error on this website. Please check your site admin email inbox for instructions. If you continue to have problems, please try the support forums.”</em></p>
+
+
+
+<p class="wp-block-paragraph">I’m not getting the follow-up email (probably in client’s junk drawer).</p>
+
+
+
+<p class="wp-block-paragraph">The site is a little heavy on plug-ins, but all are up-to-date and not seeing any other anomalies.</p>
+
+
+
+<p class="wp-block-paragraph">TIA!</p>
+
+
+
+<p class="wp-block-paragraph">ACTIVE PLUG-INS</p>
+
+
+
+<ul>
+<li>Advanced Custom Fields</li>
+
+
+
+<li>Advanced Woo Search</li>
+
+
+
+<li>Aksimet Anti-spam: Spam Protection</li>
+
+
+
+<li>Coming Soon Products for WooCommerce</li>
+
+
+
+<li>Duplicate Page</li>
+
+
+
+<li>Elementor</li>
+
+
+
+<li>Elementor Pro</li>
+
+
+
+<li>External Product New Tab for WooCommerce</li>
+
+
+
+<li>Icegram Engage</li>
+
+
+
+<li>LiteSpeed Cache</li>
+
+
+
+<li>Mammoth .docx converter</li>
+
+
+
+<li>MonsterInsights Pro</li>
+
+
+
+<li>Really Simple Security</li>
+
+
+
+<li>Redirection</li>
+
+
+
+<li>Site Kit by Google</li>
+
+
+
+<li>Slideshow</li>
+
+
+
+<li>UpdraftPlus</li>
+
+
+
+<li>Widget Content Blocks</li>
+
+
+
+<li>WooCommerce</li>
+
+
+
+<li>Wordfence Security</li>
+
+
+
+<li>WP Gallery Custom Links</li>
+
+
+
+<li>WP-DBManager</li>
+
+
+
+<li>WPForms Lite</li>
+
+
+
+<li>Yoast SEO</li>
+</ul>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/want-to-upgrade-to-pro/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Want to upgrade to pro</title>
+					<link>https://wordpress.org/support/topic/want-to-upgrade-to-pro/</link>
+					<pubDate>Tue, 15 Dec 2026 12:03:24 +0000</pubDate>
+					<dc:creator>Hema Chhetri</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I am using WP forms lite right now and wish to upgrade to pro so that i can view the entries and can use many more advanced features using which i can enhance my form also. can you please email me soon on the same email linked and help me get the best discount on INR: <strong><em>[ email deleted, never post that again ]</em></strong></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/excessive-wpforms-database-records-2-97-million-rows/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Excessive WPForms Database Records – 2.97 Million Rows</title>
+					<link>https://wordpress.org/support/topic/excessive-wpforms-database-records-2-97-million-rows/</link>
+					<pubDate>Fri, 11 Dec 2026 22:11:57 +0000</pubDate>
+					<dc:creator>tainowoods</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 11						</p>
+						<p class="wp-block-paragraph">Greetings,</p>
+
+
+
+<p class="wp-block-paragraph">We are currently running WPForms Lite version 2.0.4 and experiencing significant website slowness and intermittent outages.</p>
+
+
+
+<p class="wp-block-paragraph">Our hosting provider and BuddyBoss technical engineers have identified the following concerns:</p>
+
+
+
+<ul>
+<li>WPForms tasks_meta database table contains approximately 2.97 million rows.</li>
+
+
+
+<li>Table size is approximately 224 MB.</li>
+
+
+
+<li>Excessive WordPress cron activity has been observed.</li>
+
+
+
+<li>Our hosting environment has a limit of 25 concurrent processes.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Could you please advise:</p>
+
+
+
+<ol start="1">
+<li>What could cause this excessive accumulation of records?</li>
+
+
+
+<li>Is this a known issue with our installed version?</li>
+
+
+
+<li>What is the safest method to clean up unnecessary records without affecting existing forms or scheduled tasks?</li>
+
+
+
+<li>Would updating to version 2.0.5.3 help resolve or prevent this issue?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Our website supports an active membership community using BuddyBoss, ARMember and Stripe, so preserving existing functionality and data is essential.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/recovering-lite-connect-backed-up-entries-without-upgrading/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Recovering Lite Connect backed-up entries without upgrading</title>
+					<link>https://wordpress.org/support/topic/recovering-lite-connect-backed-up-entries-without-upgrading/</link>
+					<pubDate>Tue, 08 Dec 2026 07:21:20 +0000</pubDate>
+					<dc:creator>franceinternships</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello WPForms Team,</p>
+
+
+
+<p class="wp-block-paragraph">I use WPForms Lite on my website, <a href="https://franceinternships.com" rel="ugc">https://franceinternships.com</a>.</p>
+
+
+
+<p class="wp-block-paragraph">My website experienced an SMTP configuration problem over the past few weeks, which meant that contact form notification emails were not being delivered.</p>
+
+
+
+<p class="wp-block-paragraph">I have now resolved the SMTP issue.</p>
+
+
+
+<p class="wp-block-paragraph">My WPForms dashboard shows 39 backed-up entries, including:</p>
+
+
+
+<ul>
+<li>7 entries from my English Contact Form (ID 1474).</li>
+
+
+
+<li>1 entry from my French Contact Form (ID 2233).</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I urgently need to recover these eight enquiries, as they may represent potential internship applicants or business opportunities.</p>
+
+
+
+<p class="wp-block-paragraph">I understand that restoring Lite Connect backups normally requires upgrading to a paid licence.</p>
+
+
+
+<p class="wp-block-paragraph">Is there any possibility of recovering these entries without purchasing a subscription?</p>
+
+
+
+<p class="wp-block-paragraph">I would be extremely grateful for your assistance.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!<br />Damien</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/v2-0-5-2-conflict-with-woocommerce-v11-3-1-crashes-site/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] v2.0.5.2 conflict with WooCommerce v11.3.1 crashes site</title>
+					<link>https://wordpress.org/support/topic/v2-0-5-2-conflict-with-woocommerce-v11-3-1-crashes-site/</link>
+					<pubDate>Wed, 02 Dec 2026 19:51:49 +0000</pubDate>
+					<dc:creator>Joel MMCC</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">So long as I have neither, or one of either, of these two plugins enabled, everything works fine. But if I have <em>both</em> <strong>WP Forms Lite</strong> v. 2.0.5.2 <em>and</em> <strong>WooCommerce</strong> v. 11.3.1 activated simultaneously, the front-end site displays a Critical error. The back-end at least remains functional, and if on the back end I go into Appearance ⇒ Editor, in the preview pane it shows “You attempted to edit an item that doesn’t exist. Perhaps it was deleted?” even though it’s supposed to be the home page.</p>
+
+
+
+<p class="wp-block-paragraph">Deactivating <em>either</em> (or both) of these two plugins resolves the error. So far I haven’t found a third plugin that appears to have a role in this. The site uses the current WP 7.1.5 core (7.2 isn’t officially out yet as I type this) with just a few plugins including WP Super Cache, Jetpack Boost, JetBackup, EWWW Image Optimizer, WP Mail SMTP, a WooCommerce Stripe Payment gateway (I have to deactivate that before deactivating WooCommerce, of course), and standards such as Akismet and Hello Dolly (neither of which I have activated), all at latest versions. Deactivating and activating those seems to have no effect on this.</p>
+
+
+
+<p class="wp-block-paragraph">I’ll also post this in the WooCommerce support forum.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/spam-300/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Spam</title>
+					<link>https://wordpress.org/support/topic/spam-300/</link>
+					<pubDate>Tue, 01 Dec 2026 11:06:21 +0000</pubDate>
+					<dc:creator>Frank</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">My webhost informs me that WP Forms Lite has been used to spam people</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wpforms-lite-2-0-5-1-php-fatal-error-breaks-elementor-editor-and-demo-imports/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] WPForms Lite 2.0.5.1 – PHP Fatal Error breaks Elementor editor and demo imports</title>
+					<link>https://wordpress.org/support/topic/wpforms-lite-2-0-5-1-php-fatal-error-breaks-elementor-editor-and-demo-imports/</link>
+					<pubDate>Sat, 21 Nov 2026 15:38:40 +0000</pubDate>
+					<dc:creator>vizzielli</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 6						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;ve encountered what appears to be a regression in <strong>WPForms Lite 2.0.5.1</strong>, affecting Elementor integration.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Environment:</strong></p>
+
+
+
+<ul>
+<li>PHP 8.4;</li>
+
+
+
+<li>Elementor 4.4.1;</li>
+
+
+
+<li>WPForms Lite 2.0.5.1;</li>
+
+
+
+<li>Found using &#8220;Auxin Elements&#8221; / &#8220;Phlox theme&#8221;.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>The issue:</strong></p>
+
+
+
+<p class="wp-block-paragraph">During a theme demo import using Auxin Demo Importer, the process consistently fails with an HTTP 500 error at step 12/21.</p>
+
+
+
+<p class="wp-block-paragraph">The PHP debug log shows:</p>
+
+
+
+<pre class="wp-block-code"><code>PHP Fatal error: Uncaught TypeError:
+WPForms\Frontend\ThemesEditor\Support::is_unstyled_lead_form_post():
+Argument #1 ($form) must be of type WP_Post, false given</code></pre>
+
+
+
+<p class="wp-block-paragraph"><strong>Error location:</strong></p>
+
+
+
+<p class="wp-block-paragraph"><code>wpforms-lite/src/Frontend/ThemesEditor/Support.php:81</code></p>
+
+
+
+<p class="wp-block-paragraph">Called from:</p>
+
+
+
+<p class="wp-block-paragraph"><code>wpforms-lite/src/Integrations/Elementor/WidgetModern.php:369</code></p>
+
+
+
+<p class="wp-block-paragraph">Additionally, with WPForms Lite 2.0.5.1 activated:</p>
+
+
+
+<ul>
+<li>Elementor displays a critical error when opening the Contact page.</li>
+
+
+
+<li>The Elementor editor gets stuck on an infinite loading overlay for the left sidebar, even on pages which contains no forms.</li>
+
+
+
+<li>Disabling WPForms immediately restores Elementor functionality.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Workaround found:</strong></p>
+
+
+
+<p class="wp-block-paragraph">Downgrading WPForms Lite to <strong>2.0.4</strong> allows the demo import to proceed past the failing step.</p>
+
+
+
+<p class="wp-block-paragraph">This suggests a possible regression in the Elementor integration, potentially related to a missing validation check when retrieving a form that returns <code>false</code> instead of a <code>WP_Post</code> object.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please investigate whether this is a known issue introduced in the 2.0.5.x releases?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/lost-all-form-submissions/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Lost all form submissions</title>
+					<link>https://wordpress.org/support/topic/lost-all-form-submissions/</link>
+					<pubDate>Mon, 16 Nov 2026 21:14:18 +0000</pubDate>
+					<dc:creator>Matt</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi I am running WPFormsLite on my website and had received form submissions. I accidentally activated WPMailSMTP but didn&#8217;t finish the setup so this was not functioning correctly. From that point, I haven&#8217;t received any of the form submissions to my email. I can see on WPForms that submissions have been made, but when I try to access the backup I am taken to a sign up screen for &#8216;pro&#8217;.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Is there any way to retrieve my lost form submissions that never came through to my email? I have since deactivated  WPMailSMTP and submissions since then have been coming through. Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/accessibility-ada-issues-hidden-anti-spam-field-missing-drop-down-label/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Accessibility (ADA) Issues: Hidden anti-spam field &#038; missing drop-down label</title>
+					<link>https://wordpress.org/support/topic/accessibility-ada-issues-hidden-anti-spam-field-missing-drop-down-label/</link>
+					<pubDate>Mon, 16 Nov 2026 13:23:11 +0000</pubDate>
+					<dc:creator>surfshackmaui00</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">We recently had an ADA accessibility audit conducted on our website and the auditor flagged two accessibility issues originating from the WPForms Lite plugin. We are hoping you can help us resolve these or patch them in an upcoming release:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>1. Anti-spam field visibility for screen readers</strong> The hidden anti-spam field (which uses the class <code>g-recaptcha-hidden</code>) is currently being read by screen readers. Our accessibility report recommends adding <code>aria-hidden="true"</code> and <code>tabindex="-1"</code> to this element so it is properly hidden from assistive technologies.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2. Missing screen reader names on Dropdowns</strong> On a couple of our forms, the &#8220;Most Interested In&#8221; drop-down field is missing a screen reader name (such as an <code>aria-label</code> or properly associated <code>&lt;label&gt;</code> tag).</p>
+
+
+
+<p class="wp-block-paragraph">Could you please let us know if there is a timeline for patching these accessibility issues? If not, is there a recommended PHP filter or JavaScript snippet we can use in the meantime to manually add these attributes so we can pass our compliance audit?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your help!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/form-builder-stuck-loading-in-wpforms-lite-2-0-4/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Form builder stuck loading in WPForms Lite 2.0.4</title>
+					<link>https://wordpress.org/support/topic/form-builder-stuck-loading-in-wpforms-lite-2-0-4/</link>
+					<pubDate>Sun, 15 Nov 2026 13:31:55 +0000</pubDate>
+					<dc:creator>textilesflow</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">The form builder stays on the loading screen when creating or editing forms. The issue occurred in version 2.0.3.1 and persists after updating to 2.0.4 and testing another browser.</p>
+
+
+
+<p class="wp-block-paragraph">Console errors:</p>
+
+
+
+<ul>
+<li>h.chat.getAiApi is not a function</li>
+
+
+
+<li>Cannot read properties of undefined (reading &#8216;repositionOnResize&#8217;)</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Hosting: InfinityFree. An ai-chatgpt.svg request redirects to the hosting provider’s 403 page, though I cannot confirm whether this causes the builder issue.</p>
+
+
+
+<p class="wp-block-paragraph">WP Mail SMTP test emails are now received successfully; the builder issue remains.</p>
+
+
+
+<p class="wp-block-paragraph">Please advise a targeted fix that preserves existing forms.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/preventing-users-from-submitting-invalid-email-addresses/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Preventing Users from Submitting Invalid Email Addresses</title>
+					<link>https://wordpress.org/support/topic/preventing-users-from-submitting-invalid-email-addresses/</link>
+					<pubDate>Fri, 13 Nov 2026 02:46:33 +0000</pubDate>
+					<dc:creator>Fahmi</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">Is there a way to prevent users from submitting fake or non-existent email addresses through the form?</p>
+
+
+
+<p class="wp-block-paragraph">Do you offer an email verification feature that requires users to verify their email address before they can submit the form to me?</p>
+
+
+
+<p class="wp-block-paragraph">I would appreciate it if you could let me know whether this feature is available and how I can enable it.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-edit-google-recaptcha-keys/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] How to edit Google reCaptcha keys</title>
+					<link>https://wordpress.org/support/topic/how-to-edit-google-recaptcha-keys/</link>
+					<pubDate>Thu, 12 Nov 2026 08:48:52 +0000</pubDate>
+					<dc:creator>SRD75</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">We&#8217;ve migrated our site to a new domain.</p>
+
+
+
+<p class="wp-block-paragraph">How do we edit the form&#8217;s reCaptcha keys?</p>
+
+
+
+<p class="wp-block-paragraph">I can see now way to edit the reCaptcha keys in the form&#8217;s <code>Spam Protection and Security</code> settings.</p>
+
+
+
+<p class="wp-block-paragraph">Help appreciated.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/google-ads-form-submission-trigger-using-wp-forms/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Google Ads form submission Trigger using WP Forms</title>
+					<link>https://wordpress.org/support/topic/google-ads-form-submission-trigger-using-wp-forms/</link>
+					<pubDate>Wed, 11 Nov 2026 01:18:01 +0000</pubDate>
+					<dc:creator>kristinubute</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">HI, My google ads person had setup all events and triggers for submitting 2 forms (WP Forms) on our website, one for residential-leads and other for commercial-leads both have different ID.  The residential-leads are NOT all showing in Google Analytics (26 enquiries submitted but ONLY 9 showing in Google Analytics).  She says she doesn&#8217;t know how to rectify as it should be working correctly, which is very frustrating and not sure why its not working.</p>
+
+
+
+<p class="wp-block-paragraph">So I&#8217;m comparing both &#8211; The issue on the forms is that I notice when viewing triggers in GTM, that commercial-leads trigger is setup differently from the residential-leads-trigger for some reason.  We used the correct ID for each separate form. Commercial-leads seems to work fine for now. Its the residential-leads NOT showing all forms submitted in Google Analytics which they should all be showing.</p>
+
+
+
+<p class="wp-block-paragraph">Usually we have always used form redirect after form submission, but my client doesn&#8217;t want that.</p>
+
+
+
+<p class="wp-block-paragraph">Trigger differences in GTM -Commercial-lead is setup as Element Visibility with trigger: Element ID: wpforms-confirmation-7428. When to fire this trigger: Once per page Minimum Percent Visible, 1 percent Observe DOM changes. This trigger fires on All Visibility Events.</p>
+
+
+
+<p class="wp-block-paragraph">Whereby the Residential-lead trigger is setup to Custom Event &#8211; Event name<br />wpFormSubmit. This trigger fires on Click ID contains wpforms-form-2474</p>
+
+
+
+<p class="wp-block-paragraph">So strangely both setup differently which I assume should be the same. Commercial-leads seems to be working but Residential is NOT recording all triggers and events in Google Analytics for all residential leads forms submitted.</p>
+
+
+
+<p class="wp-block-paragraph">As we are using WP Forms , there would be a specific way to have all forms submitted (non URL redirect) and showing correctly in Google Analytics which would be the trigger.  Seems that some Google Ads people are not familiar with triggers using WP Forms I have come across and doing it correctly.</p>
+
+
+
+<p class="wp-block-paragraph">I found this documentation on your website: <a href="https://wpforms.com/developers/how-to-track-form-submissions-using-google-analytics-4" rel="ugc">https://wpforms.com/developers/how-to-track-form-submissions-using-google-analytics-4</a></p>
+
+
+
+<p class="wp-block-paragraph">Your documentation states: Once you’ve selected this, you’ll be presented with a dropdown where you can select an <strong>ID</strong> for the <strong>Selection Method</strong> or a <strong>CSS Selector</strong>. We’re going to select CSS and then enter <code>.wpforms-confirmation-container-full</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Does it have to have <code>.wpforms-confirmation-container-full</code> or can it be a custom name here?</p>
+
+
+
+<p class="wp-block-paragraph">Your website says: We recommend setting the trigger to activate when the CSS class name is detected on the page. This ensures compatibility with forms that utilize AJAX for submission. By setting the trigger to 1% visibility and enabling “Observe DOM changes,” you’ll guarantee that the trigger fires reliably under all circumstances.</p>
+
+
+
+<p class="wp-block-paragraph">So maybe I need to change the residential-leads trigger to same format as commercial-lead ?</p>
+
+
+
+<p class="wp-block-paragraph">If you could kindly advise would be great.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/checkbox-display-3/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Checkbox Display</title>
+					<link>https://wordpress.org/support/topic/checkbox-display-3/</link>
+					<pubDate>Mon, 09 Nov 2026 21:53:39 +0000</pubDate>
+					<dc:creator>rayeason</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello and good day.</p>
+
+
+
+<p class="wp-block-paragraph">I am trying to change the display of the check boxes in a particular form.</p>
+
+
+
+<p class="wp-block-paragraph">It currently looks like the following:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://drive.google.com/file/d/1IRezSIgaYDMiwlOkE0KjITYpTbuVHG1x/view?usp=drivesdk" rel="nofollow ugc">https://drive.google.com/file/d/1IRezSIgaYDMiwlOkE0KjITYpTbuVHG1x/view?usp=drivesdk</a></p>
+
+
+
+<p class="wp-block-paragraph">I would like for the numbered dimensions to be inside a rectangle as show below:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://drive.google.com/file/d/1f29AlOrsqiRgKDquDfOVGw2kCmMe8ckg/view?usp=drivesdk" rel="nofollow ugc">https://drive.google.com/file/d/1f29AlOrsqiRgKDquDfOVGw2kCmMe8ckg/view?usp=drivesdk</a></p>
+
+
+
+<p class="wp-block-paragraph">Is this possible?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/support-request-no-reply/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Support request &#8211; no reply</title>
+					<link>https://wordpress.org/support/topic/support-request-no-reply/</link>
+					<pubDate>Mon, 09 Nov 2026 14:13:48 +0000</pubDate>
+					<dc:creator>davidbaker</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I have requested my License Key to be regenerated because there are sites using my account that I no longer have access to. This has been over three days now &#8211; no reply&#8230; apart from the &#8216;we have your request&#8217;. Does ANYBODY know how I can get an actual answer?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/autocomplete-error-legacy-places-api-blocked-for-new-google-accounts/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Autocomplete Error: Legacy Places API blocked for new Google accounts</title>
+					<link>https://wordpress.org/support/topic/autocomplete-error-legacy-places-api-blocked-for-new-google-accounts/</link>
+					<pubDate>Wed, 04 Nov 2026 20:16:56 +0000</pubDate>
+					<dc:creator>Kawshar Ahmed</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hi WPForms Support Team,</p>
+<p>I am setting up the Geolocation addon for a client using the Google Places API for address autocomplete. However, the autocomplete is failing to load on the frontend.</p>
+<p>After troubleshooting, I discovered this is happening because Google recently changed its API policies for newly created Google Cloud accounts, and WPForms appears to still be using the deprecated legacy structure.</p>
+<p>The Issue:<br />
+My client just created a brand new Google Cloud account and billing profile. Google no longer allows new customers to enable the original &#8220;Places API&#8221; (legacy). New accounts are restricted to the &#8220;Places API (New)&#8221;.</p>
+<p>Because WPForms is hardcoded to call the legacy API (google.maps.places.Autocomplete), Google is completely blocking the request, resulting in a map load error.</p>
+<p>Console Errors:<br />
+When inspecting the page, Google outputs two specific errors:</p>
+<p>Warning: &#8220;As of March 1st, 2025, google.maps.places.Autocomplete is not available to new customers. Please use google.maps.places.PlaceAutocompleteElement instead.&#8221;</p>
+<p>Error: &#8220;You&#8217;re calling a legacy API, which is not enabled for your project. To get newer features and more functionality, switch to the Places API (New) or Routes API. Learn more: <a href="https://developers.google.com/maps/legacy#LegacyApiNotActivatedMapError&amp;#8221" rel="nofollow ugc">https://developers.google.com/maps/legacy#LegacyApiNotActivatedMapError&#038;#8221</a>;</p>
+<p>Environment:</p>
+<p>WPForms version: 2.0.3.1</p>
+<p>WPForms Geolocation version: 2.15.0</p>
+<p>Since I cannot enable the legacy Places API on this new Google Cloud account, the Google integration is completely blocked.</p>
+<p>Do you have a beta version, a code snippet, or an upcoming hotfix that updates the Geolocation addon to use the new PlaceAutocompleteElement so it works with new Google Cloud accounts?</p>
+<p>Thank you for your help!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-safely-verify-cloudflare-turnstile-token-rejection-in-wpforms-lite/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] How to safely verify Cloudflare Turnstile token rejection in WPForms Lite</title>
+					<link>https://wordpress.org/support/topic/how-to-safely-verify-cloudflare-turnstile-token-rejection-in-wpforms-lite/</link>
+					<pubDate>Mon, 02 Nov 2026 13:13:46 +0000</pubDate>
+					<dc:creator>daimyo68</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello WPForms Support,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m preparing to launch a redesigned WordPress website and would like to verify Cloudflare Turnstile&#8217;s server-side protection in WPForms Lite before publication.</p>
+
+
+
+<p class="wp-block-paragraph">My configuration:</p>
+
+
+
+<ul>
+<li>WPForms Lite, form ID 1865 (Oceans Below — Aquarium Inquiry)</li>
+
+
+
+<li>Cloudflare Turnstile configured with production site and secret keys</li>
+
+
+
+<li>Turnstile enabled under Spam Protection and Security</li>
+
+
+
+<li>Built-in anti-spam protection enabled</li>
+
+
+
+<li>Minimum submission time enabled (2 seconds)</li>
+
+
+
+<li>AJAX form submission enabled</li>
+
+
+
+<li>Cloudflare Turnstile widget mode: Managed</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>What has already been verified:</strong></p>
+
+
+
+<ol start="1">
+<li>The Turnstile widget displays and completes successfully in the form preview.</li>
+
+
+
+<li>A legitimate test inquiry was successfully submitted, and the notification email was received.</li>
+
+
+
+<li>Cloudflare analytics recorded one successful server-side Siteverify request with a valid token.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>What remains unverified:</strong></p>
+
+
+
+<p class="wp-block-paragraph">I would like to confirm that the form rejects missing, invalid, expired, and previously used Turnstile tokens on the server, before accepting a submission or sending its email notification.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please advise on the officially supported, safest method to test these rejection cases in WPForms Lite?</p>
+
+
+
+<p class="wp-block-paragraph">Ideally, I would like to avoid changing the production Turnstile keys, modifying the existing working form, generating unnecessary inquiry emails, or installing additional plugins.</p>
+
+
+
+<p class="wp-block-paragraph">If a staging site or isolated test form is necessary, please explain the minimum setup required and how to verify the results.</p>
+
+
+
+<p class="wp-block-paragraph">The site currently has 17 redesigned pages saved as unpublished drafts. I want to preserve the existing live website while completing this security check.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/2-0-3-critical-error/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] 2.0.3 critical error</title>
+					<link>https://wordpress.org/support/topic/2-0-3-critical-error/</link>
+					<pubDate>Tue, 27 Oct 2026 06:05:49 +0000</pubDate>
+					<dc:creator>hastibe</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Getting critical error in admin dashboard upon updating WPForms from version 2.0.2.2 to 2.0.3. debug.log file shows the following:</p>
+
+
+
+<pre class="wp-block-code"><code>[27-Oct-2026 05:58:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function get() on null in .../wp-includes/query.php:29<br /><br />Stack trace:<br /><br />#0 .../wp-content/plugins/wp-job-manager-companies/wp-job-manager-companies.php(169): get_query_var('company')<br /><br />#1 .../wp-includes/class-wp-hook.php(353): Astoundify_Job_Manager_Companies-&gt;posts_filter(Object(WP_Query))<br /><br />#2 .../wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters(Object(WP_Query), Array)<br /><br />#3 .../wp-includes/plugin.php(571): WP_Hook-&gt;do_action(Array)<br /><br />#4 .../wp-includes/class-wp-query.php(1916): do_action_ref_array('pre_get_posts', Array)<br /><br />#5 .../wp-includes/class-wp-query.php(3974): WP_Query-&gt;get_posts()<br /><br />#6 .../wp-includes/post.php(2661): WP_Query-&gt;query(Array)<br /><br />#7 .../wp-content/plugins/wpforms-lite/includes/class-form.php(369): get_posts(Array)<br /><br />#8 .../wp-content/plugins/wpforms-lite/includes/class-form.php(243): WPForms_Form_Handler-&gt;get_multiple(Array)<br /><br />#9 .../wp-content/plugins/wpforms-lite/src/Lite/Reports/EntriesCount.php(31): WPForms_Form_Handler-&gt;get('', Array)<br /><br />#10 .../wp-content/plugins/wpforms-lite/src/Lite/Emails/Summaries/Data.php(44): WPForms\Lite\Reports\EntriesCount-&gt;get_by_form()<br /><br />#11 .../wp-content/plugins/wpforms-lite/src/Emails/Summaries/Data.php(90): WPForms\Lite\Emails\Summaries\Data-&gt;get_lifetime_entries()<br /><br />#12 .../wp-content/plugins/wpforms-lite/src/Emails/Summaries/Milestones.php(107): WPForms\Emails\Summaries\Data-&gt;lifetime()<br /><br />#13 .../wp-content/plugins/wpforms-lite/src/Migrations/Upgrade2_0_3.php(31): WPForms\Emails\Summaries\Milestones-&gt;maybe_baseline()<br /><br />#14 .../wp-content/plugins/wpforms-lite/src/Migrations/Base.php(188): WPForms\Migrations\Upgrade2_0_3-&gt;run()<br /><br />#15 .../wp-includes/class-wp-hook.php(353): WPForms\Migrations\Base-&gt;migrate('')<br /><br />#16 .../wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters('', Array)<br /><br />#17 .../wp-includes/plugin.php(523): WP_Hook-&gt;do_action(Array)<br /><br />#18 .../wp-content/plugins/wpforms-lite/src/WPForms.php(344): do_action('wpforms_loaded')<br /><br />#19 .../wp-includes/class-wp-hook.php(353): WPForms\WPForms-&gt;objects('')<br /><br />#20 .../wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters(NULL, Array)<br /><br />#21 .../wp-includes/plugin.php(523): WP_Hook-&gt;do_action(Array)<br /><br />#22 .../wp-settings.php(630): do_action('plugins_loaded')<br /><br />#23 .../wp-config.php(106): require_once('/home/...')<br /><br />#24 .../wp-load.php(50): require_once('/home/...')<br /><br />#25 .../wp-admin/admin-ajax.php(22): require_once('/home/...')<br /><br />#26 {main}<br /><br />  thrown in .../wp-includes/query.php on line 29</code></pre>
+
+
+
+<p class="wp-block-paragraph">Anything you can do to resolve this?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cve-2026-109618-cve-2026-109619-2/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] CVE‑2026‑109618 / CVE‑2026‑109619</title>
+					<link>https://wordpress.org/support/topic/cve-2026-109618-cve-2026-109619-2/</link>
+					<pubDate>Fri, 23 Oct 2026 18:02:00 +0000</pubDate>
+					<dc:creator>raiderbaseballwebmaster</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I manage a non-profit organization for a high school baseball team and I want to know if we should be concerned about the PHP vulnerabilities?<br /><br />CVE‑2026‑109618 / CVE‑2026‑109619</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/position-of-confirmation-message/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Position of confirmation message</title>
+					<link>https://wordpress.org/support/topic/position-of-confirmation-message/</link>
+					<pubDate>Fri, 23 Oct 2026 08:18:30 +0000</pubDate>
+					<dc:creator>jpegtobbe</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">When using &#8220;Automatically scroll to the confirmation message&#8221; the position of the message will be a bit too high up on the page so its hard to see the message. Is there a possibility to set a offset somehow?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wpforma-modern-anti-spam-protection-not-hidden-anymore/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] wpforma modern anti-spam protection not hidden anymore</title>
+					<link>https://wordpress.org/support/topic/wpforma-modern-anti-spam-protection-not-hidden-anymore/</link>
+					<pubDate>Thu, 22 Oct 2026 13:01:01 +0000</pubDate>
+					<dc:creator>Fee</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">if I actvate the &#8220;modern anti-spam protection&#8221; the added field supposed to be hidden is nor more hidden.<br />This function adds a field, that uses the label of another field just with an * before. Currently this field is shown to all visitors.</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m on the newest WP version, newest WPforms version and newest php version.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/formular-kan-inte-skickas/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] formulär kan inte skickas</title>
+					<link>https://wordpress.org/support/topic/formular-kan-inte-skickas/</link>
+					<pubDate>Thu, 22 Oct 2026 08:58:26 +0000</pubDate>
+					<dc:creator>Anna</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Har wp forms Lite och nu har formulär slutat att fungera</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wpforms-get-form-stats-input-schema-is-invalid-required-inside-a-property-and/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] wpforms/get-form-stats input schema is invalid (required inside a property) and</title>
+					<link>https://wordpress.org/support/topic/wpforms-get-form-stats-input-schema-is-invalid-required-inside-a-property-and/</link>
+					<pubDate>Fri, 16 Oct 2026 07:26:25 +0000</pubDate>
+					<dc:creator>wangjiede</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph"><strong>Plugin:</strong> WPForms Lite 2.0.2.2 (current release)<br /><strong>Environment:</strong> WordPress 7.1.3, PHP 8.3.35<br /><strong>Area:</strong> Abilities API / MCP integration Summary</p>
+
+
+
+<p class="wp-block-paragraph">The <code>wpforms/get-form-stats</code> ability registers a malformed <code>input_schema</code>. <code>required</code> is<br />declared <em>inside</em> a property as a boolean, instead of on the object as an array. The correct<br />declaration is already present one level up, so the invalid line buys nothing and only breaks<br />clients. Where</p>
+
+
+
+<p class="wp-block-paragraph"><code>wpforms-lite/src/Lite/Integrations/Abilities/Abilities.php</code>, in<br /><code>register_form_stats_ability()</code>, line 50:</p>
+
+
+
+<pre class="wp-block-code"><code>'input_schema'        =&gt; [
+    'type'       =&gt; 'object',
+    'properties' =&gt; [
+        'form_id' =&gt; [
+            'description' =&gt; __( 'The ID of the form to get stats for.', 'wpforms-lite' ),
+            'type'        =&gt; 'integer',
+            'required'    =&gt; true,        // &lt;- line 50: not valid here
+            'minimum'     =&gt; 1,
+        ],
+    ],
+    'required'   =&gt; [ 'form_id' ],        // &lt;- line 54: correct, and already sufficient
+],</code></pre>
+
+
+
+<p class="wp-block-paragraph">Why this breaks things</p>
+
+
+
+<p class="wp-block-paragraph"><code>required</code> is not a property-level keyword in JSON Schema. It belongs on the object, and its<br />value must be an array of property names. A boolean <code>required</code> is invalid in every position, and<br />line 50 is redundant regardless, because line 54 already lists <code>form_id</code>.</p>
+
+
+
+<p class="wp-block-paragraph">The ability is registered with <code>'mcp' =&gt; [ 'public' =&gt; true ]</code>, so MCP clients discover it. The<br />Anthropic API validates tool schemas strictly and rejects the request outright:</p>
+
+
+
+<pre class="wp-block-code"><code>API Error: 400 Invalid schema for function
+'mcp__&lt;server&gt;__wpforms-get-form-stats': true is not of type "array"</code></pre>
+
+
+
+<p class="wp-block-paragraph">The important part is the blast radius: <strong>every</strong> tool definition is sent with <strong>every</strong> request,<br />so this does not merely disable the one tool &#8212; no request that carries the tool list can succeed<br />at all. From the user&#8217;s side, the MCP client simply stops working, and the error never mentions<br />WPForms. Our own site was unusable through its MCP connection for half an hour, and nothing in the<br />error pointed here. Suggested fix</p>
+
+
+
+<p class="wp-block-paragraph">Delete line 50. No behavior change: line 54 already declares the requirement.</p>
+
+
+
+<p class="wp-block-paragraph">Worth grepping the whole ability set for the same pattern (<code>'required' =&gt; true</code> nested inside a<br /><code>properties</code> array) &#8212; WPForms Lite&#8217;s other seven abilities are clean, but the Pro equivalents were<br />not available to check. Repro</p>
+
+
+
+<p class="wp-block-paragraph">Register the abilities, then read the schema back:</p>
+
+
+
+<pre class="wp-block-code"><code>$schema = wp_get_abilities()['wpforms/get-form-stats']-&gt;get_input_schema();
+// properties.form_id.required === true</code></pre>
+
+
+
+<p class="wp-block-paragraph">Then offer that tool list to any client that validates JSON Schema strictly (Anthropic&#8217;s API,<br />for one). We confirmed it on WPForms Lite 2.0.2.2 with WordPress 7.1.3 / PHP 8.3.35.</p>
+
+
+
+<p class="wp-block-paragraph">We are running a site-side filter on <code>wp_register_ability_args</code> to strip non-array <code>required</code><br />keys as a workaround, but the ability ships broken as of 2.0.2.2.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/javascript-49/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] JavaScript</title>
+					<link>https://wordpress.org/support/topic/javascript-49/</link>
+					<pubDate>Tue, 13 Oct 2026 12:17:35 +0000</pubDate>
+					<dc:creator>dmfw</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">My website is now live: <a href="https://datingmojoforwomen.com/contact/" rel="ugc">https://datingmojoforwomen.com/contact/</a></p>
+
+
+
+<p class="wp-block-paragraph">I’m using WPForms Lite with the Astra theme on Hostinger, with LiteSpeed Cache enabled. The Contact page displays a JavaScript-related warning, although the form works and test submissions reach the intended inbox.</p>
+
+
+
+<p class="wp-block-paragraph">During troubleshooting, we checked the form’s appearance and functionality, changed the WPForms styling setting, and purged the cache. SMTP is authenticated, and we adjusted Hostinger’s spam filtering while troubleshooting email receipt. Test emails were received successfully.</p>
+
+
+
+<p class="wp-block-paragraph">The website has since been migrated from staging to the live domain, but the JavaScript warning remains. I’d like to identify its cause and resolve it while preserving the working form.</p>
+
+
+
+<p class="wp-block-paragraph">Could you advise which browser-console errors, WPForms settings, or LiteSpeed settings you need me to provide?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/corrupt-data-entry-attempt-extra-random-field/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Corrupt data entry attempt + extra (random field)</title>
+					<link>https://wordpress.org/support/topic/corrupt-data-entry-attempt-extra-random-field/</link>
+					<pubDate>Sun, 11 Oct 2026 16:12:44 +0000</pubDate>
+					<dc:creator>julianstill</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 7						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">This seems only to happen on my desktop version of the site. The WPforms contactform shows random entry fields that are not present in the template. </p>
+
+
+
+<p class="wp-block-paragraph">When i try to send message via the contactform I get the red &#8220;Corrupt data entry attempt&#8221; message and no message received in my mailbox. I cannot figure out what has created the problem. I have tried to deactivate litespeed cache and Akismet anti spam, but this does not seem to fix the issue.</p>
+
+
+
+<p class="wp-block-paragraph">Any other tips?</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards, Julian</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/notice-function-wp_scriptsadd-was-called-incorrectly-3/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] Notice: Function WP_Scripts::add was called incorrectly.</title>
+					<link>https://wordpress.org/support/topic/notice-function-wp_scriptsadd-was-called-incorrectly-3/</link>
+					<pubDate>Wed, 07 Oct 2026 13:16:21 +0000</pubDate>
+					<dc:creator>thatsgame1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Error: “<strong>Notice</strong>: Function WP_Scripts::add was called <strong>incorrectly</strong>. The script with the handle “wpforms-elementor” was enqueued with dependencies that are not registered: wpforms. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/" rel="ugc">Debugging in WordPress</a> for more information. (This message was added in version 6.9.1.) in <strong>/home/jb5zkkm/public_html/wp-includes/functions.php</strong> on line <strong>6260</strong>“</p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">WordPress: Version 7.1.2<br />WPForms Lite: Version 2.0.2.1<br />Elementor: Version 4.3.3<br />WP Mail SMTP: Version 4.10.0</p>
+
+
+
+<p class="wp-block-paragraph">This happened after Elementor update</p>
+
+
+<ul id="bbp-topic-revision-log-19038877" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19038877-item-19038928" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wpforms-weekly-summary/</guid>
+					<title>[WPForms - AI Form Builder for WordPress - Contact Forms, Payment Forms, Survey Form, Quiz &#038; More] WPForms Weekly Summary</title>
+					<link>https://wordpress.org/support/topic/wpforms-weekly-summary/</link>
+					<pubDate>Tue, 06 Oct 2026 11:48:31 +0000</pubDate>
+					<dc:creator>bufferzone</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hi, I currently have my contact form disabled on a website but yet I am still getting weekly summaries suggesting the form is still being used &#8230;confused!</p>
+
+
+
+<figure class="wp-block-image"><img src="https://wordpress.org/eef041aa-36b0-4198-ac60-513959595da9" alt="" /></figure>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

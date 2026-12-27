@@ -1,0 +1,1 @@
+DMARC/SPF/DKIM not authenticating with third-party mail. When I view the aggregate DMARC report I see that the invite: is recognized as being from an SPF -Authorized Server

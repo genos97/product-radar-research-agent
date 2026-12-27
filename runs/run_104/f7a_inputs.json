@@ -1,0 +1,88 @@
+[
+  {
+    "cand_id": "CAND-101-04",
+    "problem_statement": "Show HN: We built a zero-webhook Merchant of Record for SaaS",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-run_101-HN1-002",
+      "EV-run_101-HN1-003",
+      "EV-run_101-HN1-004",
+      "EV-run_101-SE1-001",
+      "EV-run_101-SE1-002",
+      "EV-run_101-SE1-004",
+      "EV-run_101-SE1-005",
+      "EV-run_101-SE1-006",
+      "EV-run_101-SE1-007",
+      "EV-run_101-SE1-008",
+      "EV-run_102-CAND-101-04-HN-001",
+      "EV-run_102-CAND-101-04-HN-002",
+      "EV-run_102-CAND-101-04-HN-003",
+      "EV-run_102-CAND-101-04-WP-001",
+      "EV-run_102-CAND-101-04-WP-002",
+      "EV-run_102-CAND-101-04-WP-003",
+      "EV-run_102-CAND-101-04-WP-004",
+      "EV-run_102-CAND-101-04-WP-005",
+      "EV-RT-run_102-CAND-101-04-HN-002",
+      "EV-run_104-SE1-001",
+      "EV-run_104-SE1-002",
+      "EV-run_104-SE1-003",
+      "EV-run_104-SE1-004",
+      "EV-run_104-SE1-005",
+      "EV-run_104-SE1-006",
+      "EV-run_104-CAND-101-04-HN-001",
+      "EV-run_104-CAND-101-04-HN-002",
+      "EV-run_104-CAND-101-04-HN-003",
+      "EV-run_104-CAND-101-04-WP-001",
+      "EV-run_104-CAND-101-04-WP-002",
+      "EV-run_104-CAND-101-04-WP-003",
+      "EV-run_104-CAND-101-04-WP-004",
+      "EV-run_104-CAND-101-04-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_102-CAND-101-04-01",
+      "CL-run_104-CAND-101-04-01"
+    ]
+  },
+  {
+    "cand_id": "CAND-104-01",
+    "problem_statement": "Show HN: Built a crosslister (in PHP!) that supports Vinted (which has no API)",
+    "who_pays": "Developers & power users",
+    "evidence_ids": [
+      "EV-backfill_v3-V3-C5-CAND-01-HN-001",
+      "EV-run_103-CAND-103-02-SE-001",
+      "EV-run_103-CAND-103-04-GH-004",
+      "EV-RT-run_103-CAND-103-04-HN-003",
+      "EV-RT-run_103-CAND-103-09-HN-002",
+      "EV-run_104-CAND-104-01-HN-001",
+      "EV-run_104-CAND-104-01-SE-001",
+      "EV-run_104-CAND-104-01-WP-001",
+      "EV-run_104-CAND-104-01-WP-002",
+      "EV-run_104-CAND-104-01-WP-003",
+      "EV-run_104-CAND-104-01-WP-004",
+      "EV-run_104-CAND-104-01-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_104-CAND-104-01-01"
+    ]
+  },
+  {
+    "cand_id": "CAND-104-07",
+    "problem_statement": "[Elementor Agent Ready Website Builder] Makes Website Building Much Easier (5 stars)",
+    "who_pays": "Small businesses & prosumers",
+    "evidence_ids": [
+      "EV-run_103-WPR1-001",
+      "EV-run_103-WPR1-002",
+      "EV-run_103-WPR1-003",
+      "EV-run_104-WPR2-001",
+      "EV-run_104-WPR2-006",
+      "EV-run_104-CAND-104-07-WP-001",
+      "EV-run_104-CAND-104-07-WP-002",
+      "EV-run_104-CAND-104-07-WP-003",
+      "EV-run_104-CAND-104-07-WP-004",
+      "EV-run_104-CAND-104-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_104-CAND-104-07-01"
+    ]
+  }
+]

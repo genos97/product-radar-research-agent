@@ -1,0 +1,115 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "b2b",
+            "open",
+            "source"
+          ],
+          "value": "<em>Open</em>-<em>Source</em> LLMs are currently one of the biggest trends in AI to be preparing for! Vinod has a remarkable history with <em>open</em>-<em>source</em> in software, having famously published the &quot;Halloween Documents&quot;, a set of internal strategy memos at Microsoft explaining the oncoming wave of <em>open</em>-<em>source</em>. Vinod shares some fascinating insights on how building business around <em>open</em>-<em>source</em> has evolved and then <em>Bob</em> sparks the debate around &quot;stateless&quot; models.<p><em>Bob</em> has been intensely exploring the new business philosophy around AI models, making connections to traditional ways of thinking about stateless and stateful software. For example, an mp3 file of a song is stateless, whereas say, your playlist, and the application that serves it, is stateful. AI models sit at an interesting intersection of this, the model itself is stateless, but once you connect it to your data with RAG (Retrieval-Augmented Generation), for example, you make it stateful. The podcast discusses this viewpoint and the nuances of it. Vinod pushes back on the analogy, preferring to describe the models as &quot;pre-baked&quot;. I think this is such an interesting topic on the future of value capture in AI models, curious what people think!<p>The podcast then continues to discuss the future of RAG. Vinod outlines several directions the technology may emerge, such as joint end-to-end training, training one model or the other, models tailor made for attending to retrieved context, task-specific models, and the resurgence of knowledge graphs and explicit representations of knowledge. This sparks further debate around implicit / explicit representations of knowledge in LLMs and RAG systems, and the exciting, but counter-intuitive research around knowledge editing such as ROME, MEMIT, GRACE, ...<p>I hope this quick synopsis inspires your interest in the podcast! There are many other topics covered such as MemGPT and Gorilla, DSPy, and Generative Feedback Loops!<p>YouTube: https://www.youtube.com/watch?v=ySNX2cPh5Tk<p><em>Spotify</em>: https://spotifyanchor-web.app.link/e/v4FIPyf5AGb"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "b2b",
+            "open",
+            "source"
+          ],
+          "value": "<em>Open</em> <em>Source</em> AI with Vinod Valloppillil and <em>Bob</em> van Luijt (Weaviate)"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_CShorten",
+        "story_39104724",
+        "ask_hn"
+      ],
+      "created_at": "2024-01-23T15:33:27Z",
+      "created_at_i": 1706024007,
+      "num_comments": 0,
+      "objectID": "39104724",
+      "points": 5,
+      "story_id": 39104724,
+      "story_text": "Open-Source LLMs are currently one of the biggest trends in AI to be preparing for! Vinod has a remarkable history with open-source in software, having famously published the &quot;Halloween Documents&quot;, a set of internal strategy memos at Microsoft explaining the oncoming wave of open-source. Vinod shares some fascinating insights on how building business around open-source has evolved and then Bob sparks the debate around &quot;stateless&quot; models.<p>Bob has been intensely exploring the new business philosophy around AI models, making connections to traditional ways of thinking about stateless and stateful software. For example, an mp3 file of a song is stateless, whereas say, your playlist, and the application that serves it, is stateful. AI models sit at an interesting intersection of this, the model itself is stateless, but once you connect it to your data with RAG (Retrieval-Augmented Generation), for example, you make it stateful. The podcast discusses this viewpoint and the nuances of it. Vinod pushes back on the analogy, preferring to describe the models as &quot;pre-baked&quot;. I think this is such an interesting topic on the future of value capture in AI models, curious what people think!<p>The podcast then continues to discuss the future of RAG. Vinod outlines several directions the technology may emerge, such as joint end-to-end training, training one model or the other, models tailor made for attending to retrieved context, task-specific models, and the resurgence of knowledge graphs and explicit representations of knowledge. This sparks further debate around implicit &#x2F; explicit representations of knowledge in LLMs and RAG systems, and the exciting, but counter-intuitive research around knowledge editing such as ROME, MEMIT, GRACE, ...<p>I hope this quick synopsis inspires your interest in the podcast! There are many other topics covered such as MemGPT and Gorilla, DSPy, and Generative Feedback Loops!<p>YouTube: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=ySNX2cPh5Tk<p>Spotify: https:&#x2F;&#x2F;spotifyanchor-web.app.link&#x2F;e&#x2F;v4FIPyf5AGb",
+      "title": "Open Source AI with Vinod Valloppillil and Bob van Luijt (Weaviate)",
+      "updated_at": "2024-09-20T16:09:42Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "b2b",
+            "open",
+            "source"
+          ],
+          "value": "Hello HN!<p>Vedant, Kalpesh, and Akhil here - the Co-Founders at Scoutflo.<p>Vedant and I have been in the <em>B2B</em> SaaS Sales background for a combined of 12 years. We've worked with Browserstack, ZoomInfo and other SMEs and startups. Akhil has been a Software Engineer for over 5 years – specializing in SRE/DevOps at Zeta.<p>We’ve built a marketplace exclusively for commercial <em>open</em> <em>source</em> (COSS) products.<p>What is COSS? [1]<p>COSS or commercial <em>open</em> <em>source</em> is the best of both worlds – combining the benefits of <em>open</em> <em>source</em> and commercial business models.<p>Adopting a commercial model on top of the <em>open</em> <em>source</em> layer helps COSS companies generate revenue to sustain the development; while serving the needs of, and offering reliable support to paying customers.<p>The general principles of <em>open</em> <em>source</em> help with benefits like transparency, community contribution, higher customizability, no vendor lock-ins, and cost-effectiveness. [2]<p>Some examples of COSS products are OpenBB (Bloomberg alternative), Cal.com (Calendly alternative) and Medusa (<em>Shopify</em> alternative).<p><i>“The next wave of SaaS is COSS”</i><p>Scoutflo Atlas lists 220+ competent COSS products.<p>You can search for <em>open</em> <em>source</em> alternatives to proprietary products via category or keywords.<p>You can also compare up to 3 products based on metrics such as:<p>- Hosting and Pricing \n- Tech stack \n- Community strength<p>There’s an option to switch to ‘<i>Scoutflo’s Choice</i>’ - where you get to try out a Sandbox (free trial) version, and easily self-host a product.<p><i>currently applicable for selected products (Beta)</i><p>*The Why behind Scoutflo*<p>While working on another problem statement, we came across 2 <em>open</em> <em>source</em> products Papercups.io and Chatwoot (both YC-backed).<p>More research and conversations led us to MANY well-built, good quality <em>open</em> <em>source</em> products that clearly lacked the visibility or reach as that of their proprietary counterparts.<p>[Scoutflo’s origin story: <a href=\"https://scoutflo.com/origin-story\" rel=\"nofollow noreferrer\">https://scoutflo.com/origin-story</a>]<p>Our <em>B2B</em> Sales background and experience helped us identify the problems and loopholes in the customer lifecycle.<p>Scoutflo Atlas is built to help with the awareness and distribution of <em>open</em> <em>source</em> products; while making it easier for their potential customers (businesses) to discover and evaluate them.<p>Increasing awareness and simplifying evaluation are the first logical steps to address this problem statement.<p>The immediate (or eventual) next problems are testing, onboarding, and maintaining these products on your preferred Cloud infrastructure – and we’re actively working on productized, scalable solutions for them.<p>TL; DR<p>The What: A marketplace platform for commercial <em>open</em> <em>source</em> (COSS) products.<p>The Who: COSS companies and businesses.<p>The Why: Help businesses find high-quality and reliable <em>open</em> <em>source</em> products, and help COSS companies with discovery and distribution.<p>The How: Scoutflo Atlas - To amplify vetted, high-quality <em>open</em> <em>source</em> products (Live - Show HN)<p>Scoutflo Sandbox - To get a quick, free trial (Beta version)<p>Scoutflo Deploy - To simplify adoption, self-hosting, and maintenance (Waitlist Live)<p>Happy to address any and all related questions, and receive some feedback from the HN community! :)<p>Notes:<p>[1] More about what is COSS and where it’s headed (our blog)\n&lt;<a href=\"https://medium.com/scoutflo/whats-the-open-source-hype-all-about-6fb55d81e7e\" rel=\"nofollow noreferrer\">https://medium.com/scoutflo/whats-the-<em>open</em>-<em>source</em>-hype-all-a...</a>&gt;<p>[2] From Community to Commercialization by Peter Levine and Jennifer Li &lt;<a href=\"https://a16z.com/2019/10/04/open-source-from-community-to-commercialization/\\\" rel=\"nofollow noreferrer\">https://a16z.com/2019/10/04/<em>open</em>-<em>source</em>-from-community-to-co...</a>&gt;"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: Scoutflo Atlas – The first-ever commercial <em>open</em> <em>source</em> marketplace"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://atlas.scoutflo.com"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Kalpeshbhalekar",
+        "story_36924196",
+        "show_hn"
+      ],
+      "created_at": "2023-07-29T20:26:17Z",
+      "created_at_i": 1690662377,
+      "num_comments": 0,
+      "objectID": "36924196",
+      "points": 6,
+      "story_id": 36924196,
+      "story_text": "Hello HN!<p>Vedant, Kalpesh, and Akhil here - the Co-Founders at Scoutflo.<p>Vedant and I have been in the B2B SaaS Sales background for a combined of 12 years. We&#x27;ve worked with Browserstack, ZoomInfo and other SMEs and startups. Akhil has been a Software Engineer for over 5 years – specializing in SRE&#x2F;DevOps at Zeta.<p>We’ve built a marketplace exclusively for commercial open source (COSS) products.<p>What is COSS? [1]<p>COSS or commercial open source is the best of both worlds – combining the benefits of open source and commercial business models.<p>Adopting a commercial model on top of the open source layer helps COSS companies generate revenue to sustain the development; while serving the needs of, and offering reliable support to paying customers.<p>The general principles of open source help with benefits like transparency, community contribution, higher customizability, no vendor lock-ins, and cost-effectiveness. [2]<p>Some examples of COSS products are OpenBB (Bloomberg alternative), Cal.com (Calendly alternative) and Medusa (Shopify alternative).<p><i>“The next wave of SaaS is COSS”</i><p>Scoutflo Atlas lists 220+ competent COSS products.<p>You can search for open source alternatives to proprietary products via category or keywords.<p>You can also compare up to 3 products based on metrics such as:<p>- Hosting and Pricing \n- Tech stack \n- Community strength<p>There’s an option to switch to ‘<i>Scoutflo’s Choice</i>’ - where you get to try out a Sandbox (free trial) version, and easily self-host a product.<p><i>currently applicable for selected products (Beta)</i><p>*The Why behind Scoutflo*<p>While working on another problem statement, we came across 2 open source products Papercups.io and Chatwoot (both YC-backed).<p>More research and conversations led us to MANY well-built, good quality open source products that clearly lacked the visibility or reach as that of their proprietary counterparts.<p>[Scoutflo’s origin story: <a href=\"https:&#x2F;&#x2F;scoutflo.com&#x2F;origin-story\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;scoutflo.com&#x2F;origin-story</a>]<p>Our B2B Sales background and experience helped us identify the problems and loopholes in the customer lifecycle.<p>Scoutflo Atlas is built to help with the awareness and distribution of open source products; while making it easier for their potential customers (businesses) to discover and evaluate them.<p>Increasing awareness and simplifying evaluation are the first logical steps to address this problem statement.<p>The immediate (or eventual) next problems are testing, onboarding, and maintaining these products on your preferred Cloud infrastructure – and we’re actively working on productized, scalable solutions for them.<p>TL; DR<p>The What: A marketplace platform for commercial open source (COSS) products.<p>The Who: COSS companies and businesses.<p>The Why: Help businesses find high-quality and reliable open source products, and help COSS companies with discovery and distribution.<p>The How: Scoutflo Atlas - To amplify vetted, high-quality open source products (Live - Show HN)<p>Scoutflo Sandbox - To get a quick, free trial (Beta version)<p>Scoutflo Deploy - To simplify adoption, self-hosting, and maintenance (Waitlist Live)<p>Happy to address any and all related questions, and receive some feedback from the HN community! :)<p>Notes:<p>[1] More about what is COSS and where it’s headed (our blog)\n&lt;<a href=\"https:&#x2F;&#x2F;medium.com&#x2F;scoutflo&#x2F;whats-the-open-source-hype-all-about-6fb55d81e7e\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;medium.com&#x2F;scoutflo&#x2F;whats-the-open-source-hype-all-a...</a>&gt;<p>[2] From Community to Commercialization by Peter Levine and Jennifer Li &lt;<a href=\"https:&#x2F;&#x2F;a16z.com&#x2F;2019&#x2F;10&#x2F;04&#x2F;open-source-from-community-to-commercialization&#x2F;\\\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;a16z.com&#x2F;2019&#x2F;10&#x2F;04&#x2F;open-source-from-community-to-co...</a>&gt;",
+      "title": "Show HN: Scoutflo Atlas – The first-ever commercial open source marketplace",
+      "updated_at": "2024-09-20T14:44:57Z",
+      "url": "https://atlas.scoutflo.com"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+B2B+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 29,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 60,
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 23,
+      "scanning": 4,
+      "total": 28
+    },
+    "total": 29
+  },
+  "query": "Shopify B2B open source",
+  "serverTimeMS": 90
+}

@@ -1,0 +1,180 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source"
+          ],
+          "value": "I'd recommend using WordPress and writing a custom <em>plugin</em>.  You can write reviews as normal posts and just include your custom code in the review, e.g. \"[software iSaber] iSaber is great because it lets me embrace my inner Jedi.\"  The [software Saber] then gets parsed by your custom <em>plugin</em>, which converts it to whatever link/representation you want to use to software.  For example of this in action (with books), see <a href=\"http://learningtheworld.eu/2007/amazon-machine-tags/\" rel=\"nofollow\">http://learningtheworld.eu/2007/amazon-machine-tags/</a><p>You can also use WordPress's categories and tags as navigation, and <em>WP</em> offers a whole host of plugins that you can use to quickly add functionality (e.g. ratings, see: <a href=\"http://www.lesterchan.net/wordpress/readme/wp-postratings.html\" rel=\"nofollow\">http://www.lesterchan.net/wordpress/readme/<em>wp</em>-postratings.ht...</a>).  Since all of <em>WP</em>'s plugins are <em>open</em> <em>source</em>, you can customize anything you use to your hearts desire.<p>I find the biggest advantage of <em>WP</em> is that it lets you focus on what's unique to your project and lets you iterate very quickly -- you get something working right away, and build up on it, with a lot of features built in from the getgo.  The biggest disadvantage is that you have to work with the way <em>WP</em> works, which may not be appropriate for your particular application.  Here, you want to do reviews and <em>WP</em> does a great job of dealing with blog posts, which are blocks of content just like reviews.  I'd say it's a pretty good match.<p>If you don't like <em>WP</em> and want to write something from scratch, you can use Django or CakePHP or Rails, depending on your language of choice.<p>Best of luck!"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask YC: Building a software review website, what to use?"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": ""
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_dominik",
+        "story_248605"
+      ],
+      "children": [
+        248684
+      ],
+      "comment_text": "I'd recommend using WordPress and writing a custom plugin.  You can write reviews as normal posts and just include your custom code in the review, e.g. \"[software iSaber] iSaber is great because it lets me embrace my inner Jedi.\"  The [software Saber] then gets parsed by your custom plugin, which converts it to whatever link/representation you want to use to software.  For example of this in action (with books), see <a href=\"http://learningtheworld.eu/2007/amazon-machine-tags/\" rel=\"nofollow\">http://learningtheworld.eu/2007/amazon-machine-tags/</a><p>You can also use WordPress's categories and tags as navigation, and WP offers a whole host of plugins that you can use to quickly add functionality (e.g. ratings, see: <a href=\"http://www.lesterchan.net/wordpress/readme/wp-postratings.html\" rel=\"nofollow\">http://www.lesterchan.net/wordpress/readme/wp-postratings.ht...</a>).  Since all of WP's plugins are open source, you can customize anything you use to your hearts desire.<p>I find the biggest advantage of WP is that it lets you focus on what's unique to your project and lets you iterate very quickly -- you get something working right away, and build up on it, with a lot of features built in from the getgo.  The biggest disadvantage is that you have to work with the way WP works, which may not be appropriate for your particular application.  Here, you want to do reviews and WP does a great job of dealing with blog posts, which are blocks of content just like reviews.  I'd say it's a pretty good match.<p>If you don't like WP and want to write something from scratch, you can use Django or CakePHP or Rails, depending on your language of choice.<p>Best of luck!",
+      "created_at": "2008-07-17T16:19:19Z",
+      "created_at_i": 1216311559,
+      "objectID": "248633",
+      "parent_id": 248620,
+      "points": null,
+      "story_id": 248605,
+      "story_title": "Ask YC: Building a software review website, what to use?",
+      "story_url": "",
+      "updated_at": "2023-09-06T19:19:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source"
+          ],
+          "value": "I'm 36 and I have been programming since I was 8.  I'm not a genius but I have above average intelligence and I am a decent programmer.  My interpretation is that Terry Sutton actually is a good programmer who has more common sense than the average programmer.<p>Practically speaking, it _is_ easier to do most things in WordPress, because there are <em>plugins</em> with nice user interfaces for a large portion of ordinary web application requirements.<p>This is an interesting article because Terry's journey and conclusions, for me, are actually a good indication of the direction that software development is going and what the new definition of a good &quot;programmer&quot; will be.<p>And the article hints at a very significant problem in software development today: the fact that the definition of &quot;programmer&quot; or &quot;software engineer&quot; is very much tied in with producing and consuming cryptic and complex ASCII-based <em>source</em> code.  In fact, for many, (although not all), the ability to identify as a programmer is based on how far removed the implementation is from ordinary language, interactions, or business requirements.  Or simply how difficult the implementation is to produce.<p>As more and more interactive graphical tools, powerful and yet easier-to-use and understand programming languages, better adoption of componentization (for example in the web space), adoption of knowledge representation as a basis of language/systems frameworks/protocols as well as projection editing, coding-by-example and coding assisted by artificial general intelligence, become popular and mainstream (for example, with the vast catalog of WordPress <em>plugins</em>, widgets, and themes available, it should be possible to build an AI system (user-directed incremental interactive narrow AI, not strong AI) that can handle about 70% of web application requirements for many small-to-medium sized business), people will eventually start to pick on the fact that systems that are more difficult to use are not inherently superior or more sophisticated.  And they will realize that the value of a good programmer is not in his ability to produce or consume the most cryptic <em>source</em> code, but in his ability to solve problems using tools.<p>However, since I do identify myself as a programmer, which is still unfortunately tied in with the whole <em>source</em> code thing, and I hope that Terry will also reconsider his own self-identification as a programmer, I have some thoughts for anyone who has feelings that are similar to Terry's in regards to the types of systems he evaluated.<p>First, its very true, there is no endpoint.  You cannot possibly master even a tiny subset of the popular systems out there, and they never stop inventing new ones with more and more layers.  I think there are quite a few people out there that misunderstand this whole thing though in relation to what programmers are supposed to be capable of or do.  You are not supposed to be a master anymore.  You are not supposed to remember how to do everything off the top of your head.  You are not supposed to spend 3 months reading a Rails book and then remember everything important about Rails.<p>What a good programmer does with a new technology is take an hour, or a day, or a week, or _maybe_ a few weeks mostly reading about something, and then paste some code in from an example and start experimenting with the system until he understands some basics of how it works.  And then when he needs to add new features, you don't go buy and read another book.  You go to Google and type &quot;how do I do XXX with system YYY&quot; and you get example code on Stack Overflow from three different people, pick the one with the most upvotes, adapt it to your code, and try it out.<p>And a good programmer is always looking for tools, programming languages, or whatever that makes his job easier.  Because these days there is so much <em>open</em> <em>source</em> software, its really wasteful to not be taking advantage of these things.  But with that mindset, what I said in the above paragraph is just the only practical way to go about things.<p>And you have to pick your battles, and you have to be willing to drop a technology after trying it out and realizing that its more difficult to use than something else, even if that technology is very popular.  Because popularity is not the same as merit. Its very far from it.  Often, by the time something finally becomes popular, its already quite outdated.  And that is doubly the case for high technology, which evolves as quickly as people can think and type it in.  And it can mean that an entire paradigm, which is extremely popular and considered a best practice, is also out of date.<p>As far as PHP, you're right, its usually easier to use WordPress.  But you can still write an occasional <em>plugin</em>, or adapt an existing one, using your PHP skills.  Or just configure and integrate existing <em>WP</em> <em>plugins</em> to solve a problem.  I believe we need to extend our definition of what a programmer is.<p>As far as JavaScript, first, I have done quite a lot of programming in JavaScript.  And I can say quite conclusively that JavaScript is a pain in the ass.  I have also done a fair amount of programming with Backbone.  And I can say conclusively that Backbone is a pain in the ass.<p>However, people looked at the issues with JavaScript and made it better.  And now we have CoffeeScript.  And then a genius in China figured out how to make callbacks in CoffeeScript go away and we got ToffeeScript.<p>And people looked at how to make things more convenient than traditional MVC in JavaScript and came up with AngularJS.  I have done a fair amount of coding in AngularJS.  It is much better both in terms of sophistication, software engineering, ease-of-use, features, etc. than Backbone.js.  Now, many people are confused about that because they think that since Backbone.js is seems more complicated at first glance, it must be better.  That goes back to some fundamental problems with the definition of programming.<p>However, one thing that is a pain in the ass with AngularJS is components.  I.E., defining your own custom elements.  Now we have a new thing called Web Components, using the Polymer system, which makes it much more convenient to create custom elements.  So that is what I am going to use.  Note that even though I used Angular in a couple of projects extensively, I never bothered to become a master.  And now I am going to use Web Components instead.  Because its a better paradigm.<p>But the thing to notice is that the technologies I am recommending are easier-to-use and understand and require less code than the technologies they are replacing.  The direction we are going is to less and less code, especially less and less being written custom to an application.  The direction we are going is for more and more systems to resemble WordPress.<p>As far as Rails goes, no you don't have to learn Rails.  So what if it is popular?  It is complicated, and now even more complicated than it used to be.  And remember, popular != good.  Sinatra is an awesome way to approach many types of applications.  Speaking of Sinatra, if you want a cool technology to play with, checkout Jester, written in the new programming language Nimrod: <a href=\"https://github.com/dom96/jester\" rel=\"nofollow\">https://github.com/dom96/jester</a>  You can write code that looks just like Ruby/Sinatra, but runs maybe 10 or 100x faster, since it is compiled to C and then to native code.<p>As far as that ImagesLoaded <em>plugin</em>, I think that is RequireJS or something.  And that is one that I have avoided, because the complexity of defining components just hasn't been worthwhile.  Compare that to using Browserify with require and exports.   Or just using a script tag.  Much simpler.  And that particular example of that <em>plugin</em> code is a good example of why you don't necessarily want to use that.  Again, just because something is popular, doesn't mean its better, and doesn't mean you have to use it.  That ImagesLoaded <em>plugin</em> is bad code, and its mostly boilerplatey plumbing.  Its not good software engineering as far as I am concerned, because making things less difficult to understand is very important.  A lot of times what becomes popular is just the most complicated thing, either because people confuse complicated with good, or they add on to a simple tool and eventually make it too complicated.<p>So Terry, you're a good programmer.  And if something seems a bit more complicated than you are willing to get in for, maybe it _is_ too complicated.  And if you know  how to and are willing to use tools to solve your problems without writing code, that doesn't make you a non-programmer.  That just makes you a sane programmer with good common sense."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Throwing in the towel on becomming a programmer"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://waterstreetgm.org/throwing-in-the-towel-on-becomming-a-programmer/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ilaksh",
+        "story_7240894"
+      ],
+      "children": [
+        7242209
+      ],
+      "comment_text": "I&#x27;m 36 and I have been programming since I was 8.  I&#x27;m not a genius but I have above average intelligence and I am a decent programmer.  My interpretation is that Terry Sutton actually is a good programmer who has more common sense than the average programmer.<p>Practically speaking, it _is_ easier to do most things in WordPress, because there are plugins with nice user interfaces for a large portion of ordinary web application requirements.<p>This is an interesting article because Terry&#x27;s journey and conclusions, for me, are actually a good indication of the direction that software development is going and what the new definition of a good &quot;programmer&quot; will be.<p>And the article hints at a very significant problem in software development today: the fact that the definition of &quot;programmer&quot; or &quot;software engineer&quot; is very much tied in with producing and consuming cryptic and complex ASCII-based source code.  In fact, for many, (although not all), the ability to identify as a programmer is based on how far removed the implementation is from ordinary language, interactions, or business requirements.  Or simply how difficult the implementation is to produce.<p>As more and more interactive graphical tools, powerful and yet easier-to-use and understand programming languages, better adoption of componentization (for example in the web space), adoption of knowledge representation as a basis of language&#x2F;systems frameworks&#x2F;protocols as well as projection editing, coding-by-example and coding assisted by artificial general intelligence, become popular and mainstream (for example, with the vast catalog of WordPress plugins, widgets, and themes available, it should be possible to build an AI system (user-directed incremental interactive narrow AI, not strong AI) that can handle about 70% of web application requirements for many small-to-medium sized business), people will eventually start to pick on the fact that systems that are more difficult to use are not inherently superior or more sophisticated.  And they will realize that the value of a good programmer is not in his ability to produce or consume the most cryptic source code, but in his ability to solve problems using tools.<p>However, since I do identify myself as a programmer, which is still unfortunately tied in with the whole source code thing, and I hope that Terry will also reconsider his own self-identification as a programmer, I have some thoughts for anyone who has feelings that are similar to Terry&#x27;s in regards to the types of systems he evaluated.<p>First, its very true, there is no endpoint.  You cannot possibly master even a tiny subset of the popular systems out there, and they never stop inventing new ones with more and more layers.  I think there are quite a few people out there that misunderstand this whole thing though in relation to what programmers are supposed to be capable of or do.  You are not supposed to be a master anymore.  You are not supposed to remember how to do everything off the top of your head.  You are not supposed to spend 3 months reading a Rails book and then remember everything important about Rails.<p>What a good programmer does with a new technology is take an hour, or a day, or a week, or _maybe_ a few weeks mostly reading about something, and then paste some code in from an example and start experimenting with the system until he understands some basics of how it works.  And then when he needs to add new features, you don&#x27;t go buy and read another book.  You go to Google and type &quot;how do I do XXX with system YYY&quot; and you get example code on Stack Overflow from three different people, pick the one with the most upvotes, adapt it to your code, and try it out.<p>And a good programmer is always looking for tools, programming languages, or whatever that makes his job easier.  Because these days there is so much open source software, its really wasteful to not be taking advantage of these things.  But with that mindset, what I said in the above paragraph is just the only practical way to go about things.<p>And you have to pick your battles, and you have to be willing to drop a technology after trying it out and realizing that its more difficult to use than something else, even if that technology is very popular.  Because popularity is not the same as merit. Its very far from it.  Often, by the time something finally becomes popular, its already quite outdated.  And that is doubly the case for high technology, which evolves as quickly as people can think and type it in.  And it can mean that an entire paradigm, which is extremely popular and considered a best practice, is also out of date.<p>As far as PHP, you&#x27;re right, its usually easier to use WordPress.  But you can still write an occasional plugin, or adapt an existing one, using your PHP skills.  Or just configure and integrate existing WP plugins to solve a problem.  I believe we need to extend our definition of what a programmer is.<p>As far as JavaScript, first, I have done quite a lot of programming in JavaScript.  And I can say quite conclusively that JavaScript is a pain in the ass.  I have also done a fair amount of programming with Backbone.  And I can say conclusively that Backbone is a pain in the ass.<p>However, people looked at the issues with JavaScript and made it better.  And now we have CoffeeScript.  And then a genius in China figured out how to make callbacks in CoffeeScript go away and we got ToffeeScript.<p>And people looked at how to make things more convenient than traditional MVC in JavaScript and came up with AngularJS.  I have done a fair amount of coding in AngularJS.  It is much better both in terms of sophistication, software engineering, ease-of-use, features, etc. than Backbone.js.  Now, many people are confused about that because they think that since Backbone.js is seems more complicated at first glance, it must be better.  That goes back to some fundamental problems with the definition of programming.<p>However, one thing that is a pain in the ass with AngularJS is components.  I.E., defining your own custom elements.  Now we have a new thing called Web Components, using the Polymer system, which makes it much more convenient to create custom elements.  So that is what I am going to use.  Note that even though I used Angular in a couple of projects extensively, I never bothered to become a master.  And now I am going to use Web Components instead.  Because its a better paradigm.<p>But the thing to notice is that the technologies I am recommending are easier-to-use and understand and require less code than the technologies they are replacing.  The direction we are going is to less and less code, especially less and less being written custom to an application.  The direction we are going is for more and more systems to resemble WordPress.<p>As far as Rails goes, no you don&#x27;t have to learn Rails.  So what if it is popular?  It is complicated, and now even more complicated than it used to be.  And remember, popular != good.  Sinatra is an awesome way to approach many types of applications.  Speaking of Sinatra, if you want a cool technology to play with, checkout Jester, written in the new programming language Nimrod: <a href=\"https://github.com/dom96/jester\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;dom96&#x2F;jester</a>  You can write code that looks just like Ruby&#x2F;Sinatra, but runs maybe 10 or 100x faster, since it is compiled to C and then to native code.<p>As far as that ImagesLoaded plugin, I think that is RequireJS or something.  And that is one that I have avoided, because the complexity of defining components just hasn&#x27;t been worthwhile.  Compare that to using Browserify with require and exports.   Or just using a script tag.  Much simpler.  And that particular example of that plugin code is a good example of why you don&#x27;t necessarily want to use that.  Again, just because something is popular, doesn&#x27;t mean its better, and doesn&#x27;t mean you have to use it.  That ImagesLoaded plugin is bad code, and its mostly boilerplatey plumbing.  Its not good software engineering as far as I am concerned, because making things less difficult to understand is very important.  A lot of times what becomes popular is just the most complicated thing, either because people confuse complicated with good, or they add on to a simple tool and eventually make it too complicated.<p>So Terry, you&#x27;re a good programmer.  And if something seems a bit more complicated than you are willing to get in for, maybe it _is_ too complicated.  And if you know  how to and are willing to use tools to solve your problems without writing code, that doesn&#x27;t make you a non-programmer.  That just makes you a sane programmer with good common sense.",
+      "created_at": "2014-02-14T23:21:41Z",
+      "created_at_i": 1392420101,
+      "objectID": "7241750",
+      "parent_id": 7240894,
+      "points": null,
+      "story_id": 7240894,
+      "story_title": "Throwing in the towel on becomming a programmer",
+      "story_url": "http://waterstreetgm.org/throwing-in-the-towel-on-becomming-a-programmer/",
+      "updated_at": "2023-09-06T22:11:12Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source"
+          ],
+          "value": "I assure you I am not a shill, in fact I have been so critical of some of what Automatic has chosen to do over the years, that I single-handedly got the moderation policy of <em>wp</em>-tavern to be created. (true story)<p>This does not make sense to me here, you wrote:<p>-------<p>&gt; To your point, this would not be the first time apple or google or samsung released their own thing that a developer previously had a super popular version of, and it won't be the last year such things happen.<p>Yeah, except this isn't Automattic's &quot;own thing&quot;. It's <em>WP</em> Engine's <em>plug-in</em>, lock, stock, and barrel.<p>-------<p>my comment specifically stated that it was not the first time a developer had something and then an app store made another version of it so what you are saying is not making sense.<p>I'm well aware ACF was not Automattic's, my comment clearly mentioned I was shocked and salty when <em>wp</em>-Engine acquired it.<p>(I am and have been an ACF pro license holder since before it was bought my <em>wp</em>-engine)<p>I use ACF on a half dozen sites.<p>But just so the world knows, and this was made blazingly clear many moons ago in the <em>open</em> <em>source</em> and WordPress community back in the day of the heated exit of wpmu-dev and their plugins..<p>no one owns all the GPL stuff, and no one owns a slot in the Wordpress.org's servers, plugins directory or themes directory.<p>All sorts of plugins and themes and developers have been kicked out over the years, some rightfully so, so questionable.. either way, you don't own the directory, you can take your code, their code, and host it anywhere you want.<p>A lesson I hope many others aside fro <em>wp</em>-engine are (re-?)learning at the moment."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Did Automattic commit <em>open</em> <em>source</em> theft?"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "https://blog.pragmaticengineer.com/did-automattic-commit-<em>open</em>-<em>source</em>-theft/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_stevenicr",
+        "story_41888808"
+      ],
+      "children": [
+        42005093
+      ],
+      "comment_text": "I assure you I am not a shill, in fact I have been so critical of some of what Automatic has chosen to do over the years, that I single-handedly got the moderation policy of wp-tavern to be created. (true story)<p>This does not make sense to me here, you wrote:<p>-------<p>&gt; To your point, this would not be the first time apple or google or samsung released their own thing that a developer previously had a super popular version of, and it won&#x27;t be the last year such things happen.<p>Yeah, except this isn&#x27;t Automattic&#x27;s &quot;own thing&quot;. It&#x27;s WP Engine&#x27;s plug-in, lock, stock, and barrel.<p>-------<p>my comment specifically stated that it was not the first time a developer had something and then an app store made another version of it so what you are saying is not making sense.<p>I&#x27;m well aware ACF was not Automattic&#x27;s, my comment clearly mentioned I was shocked and salty when wp-Engine acquired it.<p>(I am and have been an ACF pro license holder since before it was bought my wp-engine)<p>I use ACF on a half dozen sites.<p>But just so the world knows, and this was made blazingly clear many moons ago in the open source and WordPress community back in the day of the heated exit of wpmu-dev and their plugins..<p>no one owns all the GPL stuff, and no one owns a slot in the Wordpress.org&#x27;s servers, plugins directory or themes directory.<p>All sorts of plugins and themes and developers have been kicked out over the years, some rightfully so, so questionable.. either way, you don&#x27;t own the directory, you can take your code, their code, and host it anywhere you want.<p>A lesson I hope many others aside fro wp-engine are (re-?)learning at the moment.",
+      "created_at": "2024-10-25T20:37:16Z",
+      "created_at_i": 1729888636,
+      "objectID": "41949435",
+      "parent_id": 41944720,
+      "story_id": 41888808,
+      "story_title": "Did Automattic commit open source theft?",
+      "story_url": "https://blog.pragmaticengineer.com/did-automattic-commit-open-source-theft/",
+      "updated_at": "2024-10-31T09:51:36Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 138,
+  "nbPages": 46,
+  "page": 0,
+  "params": "query=Wp+Plugin+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 41,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 117,
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 2,
+        "total": 2
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 6
+      },
+      "total": 6
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 19,
+      "total": 34
+    },
+    "total": 41
+  },
+  "query": "Wp Plugin open source",
+  "serverTimeMS": 161
+}

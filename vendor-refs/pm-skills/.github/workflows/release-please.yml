@@ -1,0 +1,68 @@
+name: release-please
+
+# WS-Z1 (v2.31.0, M-21, issue #136). SHADOW PHASE (ZD-4 = A): this workflow opens
+# and updates the release-please Release PR on every qualifying push to main, but
+# nothing in this program merges it yet. The manual 6-gate runbook still cuts
+# v2.31.0 itself; the Release PR is observed and diffed against that manual cut,
+# never merged, until a full shadow cycle shows zero hand-fixes (see the cutover
+# checklist in docs/internal/release-plans/v2.31.0/implementation-plan_zero-drift-program.md
+# section 1c). Background: docs/internal/release-plans/v2.31.0/release-please-primer.md.
+#
+# SHADOW SEMANTICS: this workflow triggers ONLY on push to main, deliberately with
+# no `pull_request:` trigger. release-please tags and releases only when its own
+# Release PR is merged (which does not happen this cycle); it never runs on a
+# candidate PR's own branch. The PR-title lint (.github/workflows/pr-title-lint.yml,
+# ZD-3) is the one gate that runs before merge.
+#
+# REGEN MECHANISM (WS-6 item (a), v2.32.0): .github/workflows/release-please-regen.yml
+# runs gen-derived-surfaces.mjs on the Release PR's own branch (push-triggered there)
+# and commits the regenerated mirrors plus the marketplace release pin, closing the
+# stale-generated-surfaces hand-fix class PR #229 surfaced (S2 checklist items 4/6).
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: googleapis/release-please-action@v5
+        id: release
+        with:
+          # ZD-5 (v2.31.0 plan, DECIDED A, 2026-07-04): the real fix is a
+          # fine-grained PAT scoped to this repo only (Contents read/write,
+          # Pull requests read/write, Issues read/write, Metadata read-only -
+          # the mandatory baseline every fine-grained PAT carries), stored as
+          # the RELEASE_PLEASE_TOKEN repository secret. The maintainer creates
+          # that token and secret by hand; an agent must never hold or mint a
+          # PAT. This is an S2 authoritative-cutover PREREQUISITE (REQ-Z1.6),
+          # not merely a nice-to-have.
+          #
+          # LOUD NOTE, read before removing the fallback below: GitHub
+          # deliberately suppresses further workflow triggers for anything
+          # opened or pushed by a workflow's own default GITHUB_TOKEN, to stop
+          # infinite trigger loops. Concretely: a Release PR opened with the
+          # bare default token shows NO validation.yml checks at all - not a
+          # red X, no checks, as if CI does not exist for that one PR (verified
+          # release-please behavior; see the primer, Section 6). The `||`
+          # fallback below only exists so this shadow workflow can run at all
+          # BEFORE the RELEASE_PLEASE_TOKEN secret exists; while the fallback
+          # is active, the Release PR it opens is still CI-blind, which is
+          # exactly the gap ZD-5 exists to close. Do not mistake a green
+          # workflow run under the fallback for a green Release PR.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      # The post-tag About sync (REQ-Z1.7) was removed in v2.36.0 (issue #267).
+      # PATCH /repos/{owner}/{repo} needs the Administration permission, which
+      # neither RELEASE_PLEASE_TOKEN nor the default token carries, so the step
+      # would have failed with a 403 after the tag and Release already existed.
+      # The About description is synced by hand at G4 instead, from the same
+      # generator string: node scripts/gen-derived-surfaces.mjs --about
+      # (runbook G4 item 9 and checklist_doc-update-and-hygiene.md).

@@ -1,0 +1,43 @@
+{
+  "topic": "woocommerce wholesale b2b",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce wholesale b2b",
+      "date": "2024-03-18",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/78178826/show-or-hide-text-added-after-pricing-depending-on-user-group-or-login-status",
+      "snippet": "Show or Hide Text added after pricing depending on User Group or login status"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce wholesale b2b",
+      "date": "2023-09-06",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/77055682/woocommerce-checkout-validate-user-role-and-cart-contents",
+      "snippet": "WooCommerce Checkout - Validate User Role and Cart Contents"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce wholesale b2b",
+      "date": "2018-10-10",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/52746698/hide-specific-shipping-methods-for-a-specific-user-roles-in-woocommerce",
+      "snippet": "Hide specific shipping methods for a specific user roles in Woocommerce"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "woocommerce wholesale b2b",
+      "date": "2015-04-15",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/29649963/displaying-taxes-in-woocommerce-by-user-role",
+      "snippet": "Displaying Taxes in Woocommerce by User Role"
+    }
+  ]
+}

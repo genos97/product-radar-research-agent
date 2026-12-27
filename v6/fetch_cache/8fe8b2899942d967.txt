@@ -1,0 +1,130 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "paying",
+            "woocommerce",
+            "or",
+            "shopify",
+            "app"
+          ],
+          "value": "This is a silly and doomed to failure mindset for an aspiring entrepreneur. The question should be, how large is my addressable market and how much gross profit can I generate to cover my overhead.<p><em>Shopify</em> Merchants are selling roughly $80B a year, at least 5x <em>WooCommerce</em> merchants. <em>Paying</em> <em>Shopify</em> 20% means you net at least three times higher monthly revenues over <em>paying</em> <em>WooCommerce</em> zero commission.<p><em>App</em>le charges devs 30%, but in return you get access to the worlds highest volume <em>App</em> Store <em>paying</em> developers $35B a year. You can also make iOS <em>app</em>s using an enterprise certificate, and distribute to tens of thousands with zero commission, but no one will ever find you on the store search, <em>or</em> give you public <em>App</em> Store ratings, you’ll never <em>app</em>ear in a top category list <em>or</em> get featured by <em>App</em>le, and any potential customers you reach will be leery of using your custom payments <em>or</em> subscription system, leading to lower paid conversions."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shopify",
+            "app"
+          ],
+          "value": "Making money building <em>Shopify</em> micro-SaaS <em>app</em>s"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shopify",
+            "app"
+          ],
+          "value": "https://www.preetamnath.com/blog/building-your-first-micro-saas-<em>app</em>-on-<em>shopify</em>"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_valuearb",
+        "story_24261192"
+      ],
+      "children": [
+        24264103,
+        24264127
+      ],
+      "comment_text": "This is a silly and doomed to failure mindset for an aspiring entrepreneur. The question should be, how large is my addressable market and how much gross profit can I generate to cover my overhead.<p>Shopify Merchants are selling roughly $80B a year, at least 5x WooCommerce merchants. Paying Shopify 20% means you net at least three times higher monthly revenues over paying WooCommerce zero commission.<p>Apple charges devs 30%, but in return you get access to the worlds highest volume App Store paying developers $35B a year. You can also make iOS apps using an enterprise certificate, and distribute to tens of thousands with zero commission, but no one will ever find you on the store search, or give you public App Store ratings, you’ll never appear in a top category list or get featured by Apple, and any potential customers you reach will be leery of using your custom payments or subscription system, leading to lower paid conversions.",
+      "created_at": "2020-08-24T18:22:41Z",
+      "created_at_i": 1598293361,
+      "objectID": "24263685",
+      "parent_id": 24262732,
+      "story_id": 24261192,
+      "story_title": "Making money building Shopify micro-SaaS apps",
+      "story_url": "https://www.preetamnath.com/blog/building-your-first-micro-saas-app-on-shopify",
+      "updated_at": "2024-09-20T06:49:08Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "paying",
+            "woocommerce",
+            "or",
+            "shopify",
+            "app"
+          ],
+          "value": "I know this sounds crazy, but for E-Commerce, you never go with all these third party &quot;platforms&quot; as your sole business strategy.<p>1. First of all, you can't differentiate much in terms of offering and most of the time, you're put in a position of having to compete by price if there are similar offerings in the same platform.<p>2. Believe it <em>or</em> not, it's only a matter of time when other sellers (particularly from CN) will replicate your offering if they ever find it to gain traction and will force you to compete by price.<p>3. Because you're pushed into a red ocean, you barely get to build your brand and curate your own email list.<p>4. Finally, you can avoid all these random fees by having your own shop. These fees can make <em>or</em> break your business especially if they force you to increase the price of your products.<p>I've been in the E-Commerce (mostly drop-shipping) business for many years now and I will never recommend anyone to solely rely on Amazon <em>or</em> Etsy <em>or</em> Ebay <em>or</em> even <em>Shopify</em>. Get a domain name, roll out something quick. Use <em>WooCommerce</em> <em>or</em> Magento <em>or</em> whatever it takes. Start off with a simple shared hosting account if you can't afford to pay a lot, use the rest of the money to advertise on Facebook/Instagram and start building your own list. When you grow, move to something like <em>App</em>Engine on GCP <em>or</em> some managed dockerized hosting on AWS so that you don't need to worry about devOps.<p>You'd be surprised, how effective this strategy is over the long term, than having to sell your data to all these platforms which you're helping to grow by <em>paying</em> your money to them and as well as data. I know atleast <em>Shopify</em> effectively sucks your analytics from your shop and resells it to you back as a premium offering called &quot;<em>Shopify</em> Analytics&quot; (<a href=\"https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports\" rel=\"nofollow\">https://help.<em>shopify</em>.com/en/manual/reports-and-analytics/sho...</a>).<p>Install Google Analytics and Tag Manager, read some tutorials and setup event tracking. Feel free to ping me if you need help. You'll then start to see how much valuable data you've been giving away to these leeches for free (sometimes even <em>paying</em> a fee to them to steal your data).<p>With all of the above and the right combination of products, UX, ads, you can easily make much more than relying on these third party platforms."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Etsy sellers are furious over new mandatory ad fees"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://mashable.com/article/etsy-offsite-ads-program-sellers-backlash/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_neya",
+        "story_22430246"
+      ],
+      "children": [
+        22432749
+      ],
+      "comment_text": "I know this sounds crazy, but for E-Commerce, you never go with all these third party &quot;platforms&quot; as your sole business strategy.<p>1. First of all, you can&#x27;t differentiate much in terms of offering and most of the time, you&#x27;re put in a position of having to compete by price if there are similar offerings in the same platform.<p>2. Believe it or not, it&#x27;s only a matter of time when other sellers (particularly from CN) will replicate your offering if they ever find it to gain traction and will force you to compete by price.<p>3. Because you&#x27;re pushed into a red ocean, you barely get to build your brand and curate your own email list.<p>4. Finally, you can avoid all these random fees by having your own shop. These fees can make or break your business especially if they force you to increase the price of your products.<p>I&#x27;ve been in the E-Commerce (mostly drop-shipping) business for many years now and I will never recommend anyone to solely rely on Amazon or Etsy or Ebay or even Shopify. Get a domain name, roll out something quick. Use WooCommerce or Magento or whatever it takes. Start off with a simple shared hosting account if you can&#x27;t afford to pay a lot, use the rest of the money to advertise on Facebook&#x2F;Instagram and start building your own list. When you grow, move to something like AppEngine on GCP or some managed dockerized hosting on AWS so that you don&#x27;t need to worry about devOps.<p>You&#x27;d be surprised, how effective this strategy is over the long term, than having to sell your data to all these platforms which you&#x27;re helping to grow by paying your money to them and as well as data. I know atleast Shopify effectively sucks your analytics from your shop and resells it to you back as a premium offering called &quot;Shopify Analytics&quot; (<a href=\"https:&#x2F;&#x2F;help.shopify.com&#x2F;en&#x2F;manual&#x2F;reports-and-analytics&#x2F;shopify-reports\" rel=\"nofollow\">https:&#x2F;&#x2F;help.shopify.com&#x2F;en&#x2F;manual&#x2F;reports-and-analytics&#x2F;sho...</a>).<p>Install Google Analytics and Tag Manager, read some tutorials and setup event tracking. Feel free to ping me if you need help. You&#x27;ll then start to see how much valuable data you&#x27;ve been giving away to these leeches for free (sometimes even paying a fee to them to steal your data).<p>With all of the above and the right combination of products, UX, ads, you can easily make much more than relying on these third party platforms.",
+      "created_at": "2020-02-27T10:21:19Z",
+      "created_at_i": 1582798879,
+      "objectID": "22432107",
+      "parent_id": 22430246,
+      "story_id": 22430246,
+      "story_title": "Etsy sellers are furious over new mandatory ad fees",
+      "story_url": "https://mashable.com/article/etsy-offsite-ads-program-sellers-backlash/",
+      "updated_at": "2024-09-20T05:40:49Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=%22paying%22+woocommerce+OR+shopify+app&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 64,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "merge": {
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 55,
+      "scanning": 3,
+      "total": 59
+    },
+    "total": 64
+  },
+  "query": "\"paying\" woocommerce OR shopify app",
+  "serverTimeMS": 65
+}

@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [WooCommerce Stripe Payment Gateway] Reviews</title>
+		<atom:link href="https://wordpress.org/support/plugin/woocommerce-gateway-stripe/reviews/feed/?filter=1" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woocommerce-gateway-stripe/reviews/feed/?filter=1</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:14:40 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/updates-force-features-to-turn-on-magically/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Updates force features to Turn on magically (1 star)</title>
+					<link>https://wordpress.org/support/topic/updates-force-features-to-turn-on-magically/</link>
+					<pubDate>Wed, 02 Sep 2026 22:05:36 +0000</pubDate>
+					<dc:creator>ctwatty</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Almost every update has been re-enabling the &#8220;link&#8221;  feature. Now with the latest update , despite begin disabled , it is forcing the link options to be present and confusing customers . <br /><br />They have also implemented an element that you cannot see called &#8220;AiAgentPaymentSteering&#8221;<br /><br />it always amazes me when a company continues to find new ways to aggravate its customer base.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/features-magically-turn-on-and-the-support-is-useless/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Features magically turn on and the support is useless (1 star)</title>
+					<link>https://wordpress.org/support/topic/features-magically-turn-on-and-the-support-is-useless/</link>
+					<pubDate>Wed, 24 Jun 2026 13:37:15 +0000</pubDate>
+					<dc:creator>stordar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Two latest updates have been a disaster. The Adaptive Checkout got turned on AUTOMATICALLY adding the the payment options which haven&#8217;t even been activated by Stripe itself. As a result, customers try paying, they don&#8217;t work, we lose both money and customers. The support&#8217;s solution was to just turn it off, that&#8217;s all. And now, the plugin got updated AGAIN, and even though the Adaptive Checkout is turned OFF, strange payment options are shown on the checkout. Total disaster. I even disconnected the Adaptive Pricing at the Stripe dashboard &#8211; no use. These guys have seriously f&#8230;ed up our launch, and don&#8217;t seem to actually do anything about it. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/bug-with-last-version-3/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Bug with last version (1 star)</title>
+					<link>https://wordpress.org/support/topic/bug-with-last-version-3/</link>
+					<pubDate>Fri, 12 Jun 2026 13:29:17 +0000</pubDate>
+					<dc:creator>LaurentAnimage</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">On a website with last WooCommerce version + WordPress7 + last version of the plugin 10.8.1 connection is good, webhook too, but successfull payment won&#8217;t return to woocommerce command wich becomes &#8220;canceled&#8221;. It seems the plugin (the only payment plugin installed) force &#8220;Clover&#8221; mode.<br />De-installed and installed 7.4.1 version, entered API keys with copy/paste and all is getting OK with command status.<br />It seems that I&#8217;m not the only one having this pb.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/awful-plugin-just-awful/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Awful plugin, just awful (1 star)</title>
+					<link>https://wordpress.org/support/topic/awful-plugin-just-awful/</link>
+					<pubDate>Wed, 27 May 2026 06:36:20 +0000</pubDate>
+					<dc:creator>Daniel</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph"><strong>Awful plugin, just awful.</strong></p>
+
+
+
+<p class="wp-block-paragraph">The link payment button keeps reappearing on the product and checkout pages, even if it is disabled in the Stripe Dashboard and Woocommerce.</p>
+
+
+
+<p class="wp-block-paragraph">They fix this issue in the past, only for it to resurface from time to time (like now).</p>
+
+
+
+<p class="wp-block-paragraph">It’s incredible.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wore-with-each-release/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Wore with each release (1 star)</title>
+					<link>https://wordpress.org/support/topic/wore-with-each-release/</link>
+					<pubDate>Mon, 25 May 2026 09:52:50 +0000</pubDate>
+					<dc:creator>James Robinson</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin gets worse with each release. Features are stripped, hooks break, and now it is impossible to disable the &#8220;Link by Stripe&#8221; express checkout. Uncheck the option, hit save, refresh and the box is checked. I&#8217;m honestly not sure whether this is just routine incompetence or a way to shift people from Strip to WooPayments.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/1-star-after-5-years-defaced-our-website-without-consent/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] 1 star after 5+ years: defaced our website without consent (1 star)</title>
+					<link>https://wordpress.org/support/topic/1-star-after-5-years-defaced-our-website-without-consent/</link>
+					<pubDate>Fri, 22 May 2026 20:34:07 +0000</pubDate>
+					<dc:creator>nrytl</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The fact is your plugin defaced our website in such a violating way that I will never recommend it to anyone.<br /><br />The worst offense is adding a giant <strong>LINK</strong> button to every single product page, <strong>larger than the add to cart button</strong>, without warning, and without consent.<br /><br />Then to add insult to injury, the new &#8220;feature&#8221; is also presently impossible to disable, as confirmed by the latest support tickets. I&#8217;m sure that will be rectified before long, but in the meanwhile here&#8217;s the hack we had to employ just to get rid of the <strong>defacement </strong>to our website:<br /><br /><code>setTimeout(function() {<br />var el = document.getElementById('wc-stripe-express-checkout-element');<br />if (el) el.parentNode.removeChild(el);<br />}, 500);</code></p>
+
+
+
+<p class="wp-block-paragraph"><br /></p>
+
+
+<ul id="bbp-topic-revision-log-18916426" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18916426-item-18916427" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/slow-awful/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Slow, Awful (1 star)</title>
+					<link>https://wordpress.org/support/topic/slow-awful/</link>
+					<pubDate>Sun, 19 Apr 2026 10:33:29 +0000</pubDate>
+					<dc:creator>Fox Emerson</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The internet moral police, run by Karens think they can control what you can and can&#8217;t do on the internet. No. It&#8217;s time for Stripe to go. There are better alternatives than this useless plugin run by a useless company. The plugin is simply flakey.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-good-37/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] No Good (1 star)</title>
+					<link>https://wordpress.org/support/topic/no-good-37/</link>
+					<pubDate>Thu, 26 Mar 2026 15:00:24 +0000</pubDate>
+					<dc:creator>superlativeevts</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Just stopped working. </p>
+
+
+
+<p class="wp-block-paragraph">Rolled back to prior to when it stopped working, still not working. </p>
+
+
+
+<p class="wp-block-paragraph">Lost a few thousand dollars in sales. Tried everything through Stripe to get it up and running again. It worked when logged in as an admin, outside folks couldn&#8217;t see any payment options. Guest checkout was enabled. Payment links just showup wherever they feel like putting them randomly. </p>
+
+
+
+<p class="wp-block-paragraph">Switched over to Payment Plugins which is free and uses Stripe. That fixed every problem I had, was cleaner, and it gave me more options. That&#8217;s the route to go. They just can&#8217;t keep up with this plugin. </p>
+
+
+<ul id="bbp-topic-revision-log-18863725" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18863725-item-18863727" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/simply-not-good-enough/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Simply not good enough (1 star)</title>
+					<link>https://wordpress.org/support/topic/simply-not-good-enough/</link>
+					<pubDate>Thu, 12 Mar 2026 10:10:52 +0000</pubDate>
+					<dc:creator>J</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The ability to quickly connect the plugin to a Stripe account is a big step forward (no more messing around with endpoints, hooks and manually coping and pasting code back and forth).</p>
+
+
+
+<p class="wp-block-paragraph">Being able to quickly turn on a broad range of payment options is also useful (card, Klarna, Apple and G Pay etc).</p>
+
+
+
+<p class="wp-block-paragraph">However, it us utterly unacceptable that a major payment gateway like Stripe is publishing software that doesn&#8217;t meet basic web standards for accessibility—particularly those relating to the visually impaired. When adding card details during the checkout the user has to type using mid-grey text on a light-grey background—how are the visually impaired supposed to see this???</p>
+
+
+
+<p class="wp-block-paragraph">Also, the ability to style the payment section so it matches the website brand palette is nigh on impossible. Why would Stripe make the styling of fonts, colours and background elements so needlessly difficult?!</p>
+
+
+
+<p class="wp-block-paragraph">So many basic problems.</p>
+
+
+<ul id="bbp-topic-revision-log-18849239" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18849239-item-18849243" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/breaks-down-every-other-month/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Breaks down every other month (1 star)</title>
+					<link>https://wordpress.org/support/topic/breaks-down-every-other-month/</link>
+					<pubDate>Sat, 26 Jul 2025 13:20:09 +0000</pubDate>
+					<dc:creator>Diana van de Laarschot</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I don&#8217;t know how many times I&#8217;ve spent my afternoon reinstalling and reconfiguring this plugin. It breaks all the time.. Nonce errors, billing_address missing errors (the address is there, in plain sight), and other random errors just keep popping up. I don&#8217;t want to have to sign in to my own website every day and do a test run of the payment flow, just to make sure that it still works&#8230; </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/releasing-broken-software-is-not-acceptable/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Releasing broken software is not acceptable (1 star)</title>
+					<link>https://wordpress.org/support/topic/releasing-broken-software-is-not-acceptable/</link>
+					<pubDate>Tue, 20 May 2025 01:23:06 +0000</pubDate>
+					<dc:creator>Iamhere</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">While I appreciate Woocommerce is a complex environment, and the software is largely free, I still feel obligated to provide a thumbs down for the way Woocommerce has handled the recent 9.5.0 and 9.5.1 software release. Both are buggy as heck and have caused massive problems across so many of our customers&#8217; sites (disconnected Stripe accounts and API issues largely causing sites to &#8220;suddenly have no payment method&#8221;). I don&#8217;t think these API changes have been communicated properly &#8211; and neither have the associated bugs and issues. Simply adding an advisory on a developer section of a website nobody really knows about (developer dot woocommerce dot come) is not good enough. Woo should have been sending advisory messages to stores directly. Furthermore, to release such buggy software is not only unfortunate for hapless store owners, it is also negligent. And such problems as have been caused, only serves to encourage more users to look at other platforms such as Shopify or Squarespace.</p>
+
+
+<ul id="bbp-topic-revision-log-18473674" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18473674-item-18473995" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-18473674-item-18481329" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/now-forces-you-to-have-another-stripe-account/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Now forces you to have another stripe account (1 star)</title>
+					<link>https://wordpress.org/support/topic/now-forces-you-to-have-another-stripe-account/</link>
+					<pubDate>Sun, 18 May 2025 12:00:55 +0000</pubDate>
+					<dc:creator>robertjamesweb</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Latest update now forces you to create a <strong>NEW</strong> stripe account if you already have other integrations such as Xero&#8230;.Stripe now give 3rd party apps more control over how you use and interact with stripe. Surely this is bad for business for stripe!?!</p>
+
+
+
+<p class="wp-block-paragraph">Essentially you can not have one account for multiple platforms anymore as they don&#8217;t / won&#8217;t allow you to connect through the conventional API keys. As a result, it&#8217;s already caused us some headaches along with some of our clients because a lot of them connect to multiple platforms. This is an absolute headache when it comes to reconciliation for accounting purposes. </p>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re only using stripe to connect to Woo then you should be fine. If you use Stripe account multiple platforms for payment like we do, then expect it to start giving you headaches.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/continuous-problems-finally-replaced/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Continuous problems, finally replaced (1 star)</title>
+					<link>https://wordpress.org/support/topic/continuous-problems-finally-replaced/</link>
+					<pubDate>Thu, 17 Apr 2025 11:30:16 +0000</pubDate>
+					<dc:creator>champdor</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">On 17th April 2025 the new update slowed down all sites I used the plugin, and I could not enable the payment methods—I tried to re-enable them 10 times. Replaced with a 5-star plugin from another developer.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payments-are-taken-twice-not-redirected/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Payments are taken twice &#8211; not redirected (1 star)</title>
+					<link>https://wordpress.org/support/topic/payments-are-taken-twice-not-redirected/</link>
+					<pubDate>Thu, 13 Feb 2025 06:31:21 +0000</pubDate>
+					<dc:creator>petek</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">After the transaction succeed on checkout page, the user is not redirected to success page but remains on checkout page.</p>
+
+
+
+<p class="wp-block-paragraph">This means that user can make another transaction since he is not sure. It is possible to make as many transactions as you wish.</p>
+
+
+
+<p class="wp-block-paragraph">So, we must return money to customers bank accounts constantly.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/poor-126/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Poor (1 star)</title>
+					<link>https://wordpress.org/support/topic/poor-126/</link>
+					<pubDate>Fri, 10 Jan 2025 15:49:17 +0000</pubDate>
+					<dc:creator>mattwarby</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Still not resolved the issue of payments taken twice. 2 orders came up on my stripe account but only one order through my website. I lost out as I had to return the monies to the customer. How on earth can an app allow a customer to pay twice and the seller only receive one order?</p>
+
+
+<ul id="bbp-topic-revision-log-18236871" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18236871-item-18236893" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/should-have-read-the-comments-before-trying-it/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Should have read the comments before trying it&#8230; (1 star)</title>
+					<link>https://wordpress.org/support/topic/should-have-read-the-comments-before-trying-it/</link>
+					<pubDate>Mon, 16 Dec 2024 10:52:12 +0000</pubDate>
+					<dc:creator>koax</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Their algorithm says my business doesn&#8217;t comply with their policy while my direct competitors work with them. Impossible to reach support or a human being.</p>
+
+
+
+<p class="wp-block-paragraph">That says a lot about their support and the resources they devote to it.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/took-me-a-whole-day-to-work-out-this-plugin-broke-my-shop/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Took me a whole day to work out this plugin broke my shop (1 star)</title>
+					<link>https://wordpress.org/support/topic/took-me-a-whole-day-to-work-out-this-plugin-broke-my-shop/</link>
+					<pubDate>Tue, 03 Dec 2024 18:44:33 +0000</pubDate>
+					<dc:creator>yvettewright0910</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">My website was getting errors for a full day after a server upgrade and it turns out it was this plugin! Sitting for hours on the phone with a developer trying to figure out which plugin was the issue and causing 500/502 errors everywhere and as soon as we activated this plugin again it broke, deactivated it and everything worked perfectly&#8230;except now we need a new payment gateway.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/too-many-bugs-28/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Too many bugs (1 star)</title>
+					<link>https://wordpress.org/support/topic/too-many-bugs-28/</link>
+					<pubDate>Thu, 31 Oct 2024 08:19:25 +0000</pubDate>
+					<dc:creator>Christopher</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Frequent new bugs appear with nearly every update, often resurfacing recurring issues, like the duplicate issue (duplicate orders, emails, notes etc.), which repeatedly impacts one of the most critical parts of the website—the checkout process.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/status-changes-are-made-twice/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Status changes are made twice. (1 star)</title>
+					<link>https://wordpress.org/support/topic/status-changes-are-made-twice/</link>
+					<pubDate>Mon, 22 Jul 2024 05:35:23 +0000</pubDate>
+					<dc:creator>tcmorita</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 7						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Since the customer&#8217;s status is changed twice after ordering and payment,<br />There was a bug where the same email was sent twice to administrators and customers.<br />When I looked into it, it seems like it&#8217;s a bug that has been around for several years and hasn&#8217;t been fixed.</p>
+
+
+
+<p class="wp-block-paragraph">Although it is a genuine WooCommerce plugin, what is it like?</p>
+
+
+
+<p class="wp-block-paragraph">When I changed to this plugin, it was easy to set up, looked great, and solved the problem right away.<br />Payment Plugins for Stripe WooCommerce</p>
+
+
+<ul id="bbp-topic-revision-log-17904295" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17904295-item-17904298" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/used-to-be-great-now-support-is-lacking/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] used to be great now support is lacking (1 star)</title>
+					<link>https://wordpress.org/support/topic/used-to-be-great-now-support-is-lacking/</link>
+					<pubDate>Thu, 04 Jul 2024 19:40:37 +0000</pubDate>
+					<dc:creator>Medran</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Rather than work with a theme and do proper testing to figure out a bug caused by their new stripe checkout experience they just keep blaming the theme creator.<br /><br />Multiple times I pointed out I contacted the theme creator and yet they always kept sending me away. Even after the theme creator highlighted to them that their latest version is loading script that hides the coupon field unless counter acted through CSS. not ideal at all</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/multiple-charges-when-using-link-through-the-woocommerce-stripe-gateway-plugin/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] multiple charges when using Link through the WooCommerce Stripe Gateway plugin (1 star)</title>
+					<link>https://wordpress.org/support/topic/multiple-charges-when-using-link-through-the-woocommerce-stripe-gateway-plugin/</link>
+					<pubDate>Wed, 26 Jun 2024 09:19:47 +0000</pubDate>
+					<dc:creator>pten111</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">We recently activated Link in the payment methods options in the WooCommerce Stripe Gateway plugin. We had 3 customers the were charged multiple times for one subscription. The first one twice, the second one 5 times and the third one 7 times. Customers were promptly refunded by us but we are sucking up Stripe charges.</p>
+
+
+
+<p class="wp-block-paragraph">We had no issues of multiple charges in two years of activity, only in the last few days when we activated Link, as all 3 customers used it. We have now de-activated Link and are waiting for a reply from WooCommerce but in the meantime I gave it a one star review&#8230;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/version-8-3-1-not-working-fix-pending-payment/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Version 8.3.1 not working &#8211; fix pending payment (1 star)</title>
+					<link>https://wordpress.org/support/topic/version-8-3-1-not-working-fix-pending-payment/</link>
+					<pubDate>Fri, 14 Jun 2024 06:23:06 +0000</pubDate>
+					<dc:creator>Stefankroesbergen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">For version 8.3.1, you claim to have a fix which – <strong><em>“Prevents orders purchased using a 3DS card being stuck as &#8220;pending payment&#8221; for stores with the Legacy Checkout Experience setting enabled.”</em></strong></p>
+
+
+
+<p class="wp-block-paragraph">No only does this fix not work, it even seems to have made things worse. Please resolve this issue asap as it’s costing me a lot of sales.</p>
+
+
+<ul id="bbp-topic-revision-log-17824514" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17824514-item-17824516" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/used-to-be-good-but-now-crashes/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Used to be good, but now crashes (1 star)</title>
+					<link>https://wordpress.org/support/topic/used-to-be-good-but-now-crashes/</link>
+					<pubDate>Wed, 29 May 2024 03:56:11 +0000</pubDate>
+					<dc:creator>Avrom</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This used to be a good and reliable plugin &#8211; but not anymore. Just like the official PayPal plugin this Stripe plugin is now causing issues. Since beginning of May, latest updates are causing numerous errors and crashing our site. Had to use recovery mode and deactivated plugin to get site back. </p>
+
+
+
+<p class="wp-block-paragraph">After testing and disabling plugins and themes, turned out it was Stripe’s latest updates. We will look at another Stripe plugin, and stop using any official WooCommerce plugins (paid or free) at this point.</p>
+
+
+<ul id="bbp-topic-revision-log-17787883" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17787883-item-17787886" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/agree-with-previous-negative-feedbacks/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Agree with previous negative feedbacks (1 star)</title>
+					<link>https://wordpress.org/support/topic/agree-with-previous-negative-feedbacks/</link>
+					<pubDate>Sun, 28 Apr 2024 14:53:04 +0000</pubDate>
+					<dc:creator>bamsyamann</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Was working fine for two years but as previous negative rating suggests, the settings don&#8217;t save, or would appear to save but on page refresh, the existing settings are still shown.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/find-a-better-integrated-plugin/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Find a better integrated plugin. (1 star)</title>
+					<link>https://wordpress.org/support/topic/find-a-better-integrated-plugin/</link>
+					<pubDate>Sun, 14 Apr 2024 06:47:49 +0000</pubDate>
+					<dc:creator>fhmomo</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">very bad styling and limited payment options, works for nearly 5% of what stripe offers.</p>
+
+
+
+<p class="wp-block-paragraph">way better options already available from stripe verified partners.</p>
+
+
+<ul id="bbp-topic-revision-log-17685209" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17685209-item-17745296" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/latest-update-prevented-us-accessing-wp-admin/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Latest Update prevented us accessing wp admin (1 star)</title>
+					<link>https://wordpress.org/support/topic/latest-update-prevented-us-accessing-wp-admin/</link>
+					<pubDate>Wed, 03 Apr 2024 14:55:27 +0000</pubDate>
+					<dc:creator>Ben Rivers</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">We were unable to access our wp admin area which after testing and turning off plugins, turned out to be Stripe&#8217;s latest update. We&#8217;ve rolled back to the previous version and removed Stripe payments.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/source-api/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Source API (1 star)</title>
+					<link>https://wordpress.org/support/topic/source-api/</link>
+					<pubDate>Thu, 28 Mar 2024 04:34:58 +0000</pubDate>
+					<dc:creator>leopard330</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">As many other people, all emails will sending dubble!</p>
+
+
+<ul id="bbp-topic-revision-log-17534167" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17534167-item-17768222" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/doesnt-work-with-apple-pay-3/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Doesnt work with apple pay (1 star)</title>
+					<link>https://wordpress.org/support/topic/doesnt-work-with-apple-pay-3/</link>
+					<pubDate>Thu, 29 Feb 2024 18:57:32 +0000</pubDate>
+					<dc:creator>jijuna</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">It doesnt work with apple pay, i have tried disable all the plugs except woocommerce and this one and nothing is happening</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/just-the-worst-plug-in-you-could-ever-dream-of/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Just the worst Plug-in you could ever dream of (1 star)</title>
+					<link>https://wordpress.org/support/topic/just-the-worst-plug-in-you-could-ever-dream-of/</link>
+					<pubDate>Wed, 14 Feb 2024 21:23:41 +0000</pubDate>
+					<dc:creator>estragital</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Don&#8217;t bother with this plug-in, just get the Payment Plugins one. This one is a defective, run down version with terrible customer service, and an even worse updating plan. PS: If you&#8217;re in Mexico and want to offer &#8220;Meses Sin Intereses&#8221; guess what: it&#8217;s not an option with this one.</p>
+
+
+<ul id="bbp-topic-revision-log-17425984" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17425984-item-17425986" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/regular-updates-but/</guid>
+					<title>[WooCommerce Stripe Payment Gateway] Regular updates but &#8230; (1 star)</title>
+					<link>https://wordpress.org/support/topic/regular-updates-but/</link>
+					<pubDate>Fri, 22 Dec 2023 03:24:53 +0000</pubDate>
+					<dc:creator>Robin710</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">&#8230; still unsafe after the updates. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

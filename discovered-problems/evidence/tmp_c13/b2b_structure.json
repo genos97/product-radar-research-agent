@@ -1,0 +1,32 @@
+{
+  "query": "Structure",
+  "count": 2,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 2 distinct platforms (atlassian_marketplace_paid,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Structure",
+      "target_product": "Gantt Charts for Structure PPM - Jira Roadmaps | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1217809/com.almworks.structure.gantt?tab=reviews",
+      "date": "2026-05-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "To Whom It May Concern, I am writing to formally express my extreme dissatisfaction with the Gantt Charts for Structure PPM (Jira Roadmaps) by Tempo app on our Jira Cloud site. The Problem We purchased and installed this app (Standard plan, 37 users). The subscription is active, the billing is..."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "Structure",
+      "target_product": "Schema & Structured Data for WP & AMP (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/plugin-failed-in-my-environment-support-didnt-resolve-it/",
+      "date": "2025-08-05",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Schema & Structured Data for WP & AMP] Plugin failed in my environment, support didn\u2019t resolve it (1 star): Replies: 0 Rating: 1 star I encountered persistent technical issues with the plugin that couldn\u2019t be resolved despite following all the recommended troubleshooting steps. Although the support"
+    }
+  ]
+}

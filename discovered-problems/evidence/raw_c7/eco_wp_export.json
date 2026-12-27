@@ -1,0 +1,40 @@
+{
+  "query": "wp all export",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wp all export",
+      "target_product": "All-in-One WP Migration and Backup (4,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/too-much-for-unlimited/",
+      "date": "2026-12-04",
+      "installs_or_engagement": "4,000,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[All-in-One WP Migration and Backup] Too Much for Unlimited.. (1 star): Replies: 0 Rating: 1 star If you need to backup a site larger than 512MB, you will not be able to upload (restore) unless you purchase their additional plug-in for unlimited file size subscription price $69/yr or so. There are f"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wp all export",
+      "target_product": "All-in-One WP Migration and Backup (4,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/disappointing-restrictions-and-hidden-paywalls-for-basic-features/",
+      "date": "2026-11-06",
+      "installs_or_engagement": "4,000,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[All-in-One WP Migration and Backup] Disappointing restrictions and hidden paywalls for basic features (1 star): Replies: 0 Rating: 1 star I have a 563 MB backup file and my server has a 1 GB upload limit, which should be more than enough. However, when I try to upload the backup through the plugin "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "wp all export",
+      "target_product": "WP All Export \u2013 Drag & Drop Export to Any Custom CSV, XML & Excel (100,000+ installs)",
+      "url": "https://wordpress.org/support/topic/339-per-year/",
+      "date": "2025-09-09",
+      "installs_or_engagement": "100,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[WP All Export \u2013 Drag & Drop Export to Any Custom CSV, XML & Excel] $339 per year (1 star): Replies: 0 Rating: 1 star I installed this plugin because it was advertised as being able to \u201cexport any data from WordPress.\u201d My specific requirement was to export all users from my site, which I assumed wou"
+    }
+  ]
+}

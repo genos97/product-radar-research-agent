@@ -1,0 +1,187 @@
+{
+  "topic": "Pay Transparency",
+  "count": 20,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Pay Transparency",
+      "date": "2009-09-18",
+      "engagement": 58,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/1443160/difference-between-rest-and-webservices",
+      "snippet": "Difference between REST and WebServices"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Pay Transparency",
+      "date": "2010-08-24",
+      "engagement": 56,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/3560890/vista-7-how-to-get-glass-color",
+      "snippet": "Vista/7: How to get glass color?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Pay Transparency",
+      "date": "2012-11-15",
+      "engagement": 39,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/13408349/implications-of-android-multiple-user-support-new-in-4-2-for-server-side-data",
+      "snippet": "Implications of Android multiple user support (new in 4.2) for server side data model (e.g. android_id)"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency switched from",
+      "date": "2026-02-10",
+      "engagement": 11,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=46966879",
+      "snippet": "I was a Cursor Pro subscriber. On January 14th, I hit my subscription usage limit. No warning. No \"Hey, you've used up your included quota \u2014 want to keep going at per-token rates?\" Cursor just... kept going. Silently switched me to what they call \"On-Demand\" billing \u2014 meaning every single token I us"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency would pay for",
+      "date": "2026-11-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50389559",
+      "snippet": "I have always felt that job ads should include salary information. The main reason is not to waste anyone's time. Often a narrow salary range or a clear link between requirements and salary are much more informative than a job description. I have experienced to apply to a job opening and go through "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency would pay for",
+      "date": "2026-11-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50382548",
+      "snippet": "In an April 2002 interview with Bloomberg Businessweek, Scott McNealy, then CEO of Sun Microsystems, reflected on investors paying 10x revenue for Sun stock at its dot-com peak ($64&#x2F;share in 2000): At 10 times revenues, to give you a 10-year payback, I have to pay you 100% of revenues for 10 st"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency price increase",
+      "date": "2026-10-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50001044",
+      "snippet": "> Something like 15% of PS5 game sales are physical now and only 5-10 games managed to crack 100K disc sales in a recent year, last I heard. I'd be very careful about using those kinds of numbers to indicate what consumers what. Many PS5 consoles don't come with disk drives. The ones that don't were"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency still doing this in Excel",
+      "date": "2026-10-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50008092",
+      "snippet": "You can't compare that to a model that cost tens of millions to train, millions more to run, and if you don't work at OpenAI you can't get it at all no matter how much you're willing to pay. Everything about it is secret. There is no API access or official model card that could tell you how it works"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency would pay for",
+      "date": "2026-09-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49782812",
+      "snippet": "I'm not so sure limiting competition is the way to go here. One thing I hate about US healthcare is the lack of price transparency. They would rather shut an entire hospital down before giving you a price sheet. So when outfits like Walmart were looking to get into healthcare and offer basic service"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency still doing this in Excel",
+      "date": "2026-09-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49573840",
+      "snippet": "Hi - I'm with Quad9 (CTO). I'm going to try to put together a single post replying to some of these topics. First: We welcome the Mullvad users who will be shifted onto our systems, and we appreciate that Mullvad contacted us instead of doing this unilaterally. Since we have no signup process, they "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency would pay for",
+      "date": "2026-08-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49512310",
+      "snippet": "> At the risk of sounding too libertarian - do we want domain registrations to be subject to a 24 hour mandatory wait period to see if there are legitimate objections? Should registrars do strong KYC checks on people? Should certain substrings be banned? I'd say \"legitimate objections\" is doing a lo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency switched from",
+      "date": "2026-05-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48337648",
+      "snippet": "This is an absolute joke. Anthropic capitalized upon a brief window of being more code-focused, which turned into enterprize contracts. Then on renewal rug-pulled those same enterprises - going from your seat includes all the usage a user would reasonably need, to being you pay for the seat + all to"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency too expensive",
+      "date": "2026-05-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48285277",
+      "snippet": "As a non American, I have to admit a lot of things sounds very weird to me, especially on the \"mortgage loan fees\" part. In particular, the title part sounds horrible (and expensive). As far as I know, over here it's all handled by the state, no insurance required. I don't know if it's because of di"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency we pay someone",
+      "date": "2026-05-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48149366",
+      "snippet": "Agitprop article IMO despite some very selective accuracy. Having lived through one of these cutting edges and ridden its wave, the sad wife in my scenario was offered my backing off to a less challenging and consuming position that would pay less several times. And that was forbidden because it wou"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency alternative to",
+      "date": "2026-04-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47712185",
+      "snippet": "Moose here, congrats! This is the real \"firebase alternative\", not Supabase. Supabase is good, but it's just hosted Postgres + user login. People who are asking \"why would I need this\" don't get how difficult scalable data storage is with user permissions. Would absolutely recommend this if it's goo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency alternative to",
+      "date": "2026-04-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47705824",
+      "snippet": "Assuming there is a healthy market, then you have alternatives you can purchase your products and goods from. These alternatives may have other trade-offs and in fact, there may well be open and closed alternatives as well as hybrid options. Some people simply want the \"best fit\" solution for a prod"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency we pay someone",
+      "date": "2026-04-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47704336",
+      "snippet": "The reason \"nobody questions how corporations use their money\" is that in 99.9% of cases when I pay a corporation money for a product, I'm doing it not for the sake of what they can do with the money, but because otherwise I don't get to use the product, at least not legally. If instead I donate to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency price increase",
+      "date": "2026-04-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47599912",
+      "snippet": "> B2C: Is it really surprising that a busines has no interest in providing more price transparency to their customers? Might I suggest you remove your tin-foil hat and consider that: - 99% of REWE customers almost certainly have no clue what an API is - 99% of the remaining 1% know what an API is, b"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency alternative to",
+      "date": "2026-03-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47403373",
+      "snippet": "You haven't been a web developer since you posted that article either, since you won't retract silly arguments on your website: \"Government Controlled PKI!\" - Governments own the domains, you just rent them. They can kick your site off and validate their HTTPS certs regardless of DNSSEC. \"Weak Crypt"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Pay Transparency switched from",
+      "date": "2026-01-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46586337",
+      "snippet": "I've recently launched https:&#x2F;&#x2F;certobserver.com , a service for getting alerts before certificates expire. The goal is to be very easy to use with simple (pay-as-you-go, so no need to choose a plan) and affordable pricing. The next step is to improve the landing site. I like the current no"
+    }
+  ]
+}

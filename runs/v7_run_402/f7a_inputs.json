@@ -1,0 +1,87 @@
+[
+  {
+    "cand_id": "V7-CAND-401-04",
+    "problem_statement": "[UpdraftPlus: WP Backup & Migration Plugin] This plugin doesn’t work properly (1 star): Replies: 3 Rating: 1 star Bad experience: connected with Google Drive sucdessfully and it uploaded backup, but when I tried to resto",
+    "who_pays": "WordPress agencies & WooCommerce store owners",
+    "evidence_ids": [
+      "EV-v7_run_401-WP1S1-001",
+      "EV-v7_run_401-WP1S1-003",
+      "EV-v7_run_401-WP1S1-006",
+      "EV-v7_run_401-WP1S2-003",
+      "EV-v7_run_401-WP1S2-004",
+      "EV-v7_run_401-WP1S3-003",
+      "EV-v7_run_401-WP1S3-005",
+      "EV-v7_run_401-WP1S3-006",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S1-001",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S1-002",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S1-005",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S2-001",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S2-004",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S2-008",
+      "EV-v7_run_401-V7-CAND-401-04-WP1S3-007",
+      "EV-v7_run_402-WP1S1-003"
+    ],
+    "claim_ids": [
+      "CL-v7_run_401-V7-CAND-401-04-01"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-402-02",
+    "problem_statement": "Five years with Klaviyo, and no way to stop overpaying. We have used Klaviyo for five years. For the last twelve months we paid the 210k tier, USD 2,300 a month, for a list where most profiles had not bought from us in o",
+    "who_pays": "Email marketers, D2C brands & CRM agencies",
+    "evidence_ids": [
+      "EV-v7_run_401-V7-CAND-401-03-SH1-001",
+      "EV-v7_run_401-V7-CAND-401-03-SH1-002",
+      "EV-v7_run_401-V7-CAND-401-03-SH1-003",
+      "EV-v7_run_402-USIOS1-001",
+      "EV-v7_run_402-SHOP1-001",
+      "EV-v7_run_402-SHOP1-002",
+      "EV-v7_run_402-SHOP1-006",
+      "EV-v7_run_402-SHOP2-002",
+      "EV-v7_run_402-SHOP2-003",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-004",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-005",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-006",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-007",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-008",
+      "EV-v7_run_402-V7-CAND-402-02-SH3-007",
+      "EV-v7_run_402-V7-CAND-402-02-SH3-008",
+      "EV-v7_run_402-V7-CAND-402-02-USIOS1-008"
+    ],
+    "claim_ids": [
+      "CL-v7_run_402-V7-CAND-402-02-01",
+      "CL-v7_run_402-V7-CAND-402-02-02"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-402-08",
+    "problem_statement": "⭐☆☆☆☆ Pathetic App & Worst User Experience! Absolutely useless and frustrating app! I can't even log in, and there is no proper information about my shipment tracking. What is the point of having a courier tracking app i",
+    "who_pays": "Indian D2C brands & marketplace merchants",
+    "evidence_ids": [
+      "EV-v7_run_402-GPIN1-002",
+      "EV-v7_run_402-GPIN1-003",
+      "EV-v7_run_402-GPIN1-004",
+      "EV-v7_run_402-GPIN2-002",
+      "EV-v7_run_402-GPIN3-002",
+      "EV-v7_run_402-GPIN3-004",
+      "EV-v7_run_402-GPIN3-005",
+      "EV-v7_run_402-IOS1-002",
+      "EV-v7_run_402-IOS1-006",
+      "EV-v7_run_402-V7-CAND-402-08-GP1-006",
+      "EV-v7_run_402-V7-CAND-402-08-GP1-007",
+      "EV-v7_run_402-V7-CAND-402-08-IOS1-007",
+      "EV-v7_run_402-V7-CAND-402-08-GP2-008",
+      "EV-v7_run_402-V7-CAND-402-08-GP2-009",
+      "EV-v7_run_402-V7-CAND-402-08-IOS3-008",
+      "EV-v7_run_402-V7-CAND-402-08-IOS3-009",
+      "EV-v7_run_402-V7-CAND-402-08-WP1-005",
+      "EV-v7_run_402-V7-CAND-402-08-WP2-001",
+      "EV-v7_run_402-V7-CAND-402-08-WP2-002",
+      "EV-v7_run_402-V7-CAND-402-08-WP2-005"
+    ],
+    "claim_ids": [
+      "CL-v7_run_402-V7-CAND-402-08-01",
+      "CL-v7_run_402-V7-CAND-402-08-02"
+    ]
+  }
+]

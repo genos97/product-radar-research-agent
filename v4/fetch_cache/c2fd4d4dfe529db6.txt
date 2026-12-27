@@ -1,0 +1,143 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "open",
+            "source"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (December 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_tsulaimon",
+        "story_50716605"
+      ],
+      "children": [
+        50779520
+      ],
+      "comment_text": "",
+      "created_at": "2026-12-02T05:27:23Z",
+      "created_at_i": 1796189243,
+      "objectID": "50725390",
+      "parent_id": 50716605,
+      "story_id": 50716605,
+      "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+      "updated_at": "2026-12-06T00:19:39Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "open",
+            "source"
+          ],
+          "value": "NetBird | Berlin, Germany (or remote, CET overlap) | Full-time<p><a href=\"https://netbird.io/careers\" rel=\"nofollow\">https://netbird.io/careers</a> NetBird is <em>open</em> <em>source</em> networking and access control WireGuard-based overlay networks with zero-config peer-to-peer connectivity. Now working with new use cases in access for <em>AI</em> <em>agents</em>. <em>Open</em> <em>source</em>, built in Europe, used by thousands of teams worldwide. We're a small and growing team going up against (and working with) the incumbents in network security. Post Series A with 10xd revenue since the raise.<p>- Senior/Staff Backend Engineer (Go!!) : the control plane: peer coordination, policy and access control, multi-tenancy, and keeping it all fast as customer networks grow into the hundreds of thousands of peers.<p>- Networking/Client Software Engineer (Go!!) — Software Engineering on the NetBird client side: WireGuard, NAT traversal and hole punching, relays, DNS, and shipping one client across Linux, macOS, Windows. If you enjoy debugging why one connection out of a thousand won't go peer-to-peer, this is the role.<p>- Technical Product Owner: Turn feedback into a clear roadmap, and work closely with the team to ship it. You should be comfortable with networking concepts and enjoy talking to users as much as reading a spec.<p>- Technical Support Engineer: Help customers set up and debug NetBird in real environments (WireGuard, Linux, cloud, Kubernetes) and pass what you learn back to engineering. (REMOTE - US/EST hours)<p>We have an office in Berlin and mostly work CET. We'd love to have you in the office with us, but if your experience is stellar we're happy to hire remote. We're scaling quickly, so this is a chance to join early and scale with us.<p>Apply at <a href=\"https://netbird.io/careers\" rel=\"nofollow\">https://netbird.io/careers</a>, please mention you found us on Hacker News in your application."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who is hiring? (November 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_verobytes",
+        "story_50338728"
+      ],
+      "comment_text": "NetBird | Berlin, Germany (or remote, CET overlap) | Full-time<p><a href=\"https:&#x2F;&#x2F;netbird.io&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;netbird.io&#x2F;careers</a> NetBird is open source networking and access control WireGuard-based overlay networks with zero-config peer-to-peer connectivity. Now working with new use cases in access for AI agents. Open source, built in Europe, used by thousands of teams worldwide. We&#x27;re a small and growing team going up against (and working with) the incumbents in network security. Post Series A with 10xd revenue since the raise.<p>- Senior&#x2F;Staff Backend Engineer (Go!!) : the control plane: peer coordination, policy and access control, multi-tenancy, and keeping it all fast as customer networks grow into the hundreds of thousands of peers.<p>- Networking&#x2F;Client Software Engineer (Go!!) — Software Engineering on the NetBird client side: WireGuard, NAT traversal and hole punching, relays, DNS, and shipping one client across Linux, macOS, Windows. If you enjoy debugging why one connection out of a thousand won&#x27;t go peer-to-peer, this is the role.<p>- Technical Product Owner: Turn feedback into a clear roadmap, and work closely with the team to ship it. You should be comfortable with networking concepts and enjoy talking to users as much as reading a spec.<p>- Technical Support Engineer: Help customers set up and debug NetBird in real environments (WireGuard, Linux, cloud, Kubernetes) and pass what you learn back to engineering. (REMOTE - US&#x2F;EST hours)<p>We have an office in Berlin and mostly work CET. We&#x27;d love to have you in the office with us, but if your experience is stellar we&#x27;re happy to hire remote. We&#x27;re scaling quickly, so this is a chance to join early and scale with us.<p>Apply at <a href=\"https:&#x2F;&#x2F;netbird.io&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;netbird.io&#x2F;careers</a>, please mention you found us on Hacker News in your application.",
+      "created_at": "2026-11-06T14:02:12Z",
+      "created_at_i": 1793973732,
+      "objectID": "50392398",
+      "parent_id": 50338728,
+      "story_id": 50338728,
+      "story_title": "Ask HN: Who is hiring? (November 2026)",
+      "updated_at": "2026-11-09T02:50:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "ai",
+            "agent",
+            "open",
+            "source"
+          ],
+          "value": "There are both good and aspects of the <em>AI</em> &quot;revolution&quot;. Yes, it's easier than ever to create free software.<p>But wrote just yesterday on a related impact of <em>AI</em> <em>agents</em> on <em>open</em> <em>source</em> repos: <a href=\"https://medium.com/@hbbio/when-software-becomes-cheap-trust-becomes-expensive-621cf347880f\" rel=\"nofollow\">https://medium.com/@hbbio/when-software-becomes-cheap-trust-...</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "ai"
+          ],
+          "value": "<em>AI</em> and the Destruction of the Creative Commons"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "ai"
+          ],
+          "value": "https://www.chesterwisniewski.com/post/2026-09-13-<em>ai</em>-is-destroying-the-creative-commons/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_hbbio",
+        "story_49774329"
+      ],
+      "comment_text": "There are both good and aspects of the AI &quot;revolution&quot;. Yes, it&#x27;s easier than ever to create free software.<p>But wrote just yesterday on a related impact of AI agents on open source repos: <a href=\"https:&#x2F;&#x2F;medium.com&#x2F;@hbbio&#x2F;when-software-becomes-cheap-trust-becomes-expensive-621cf347880f\" rel=\"nofollow\">https:&#x2F;&#x2F;medium.com&#x2F;@hbbio&#x2F;when-software-becomes-cheap-trust-...</a>",
+      "created_at": "2026-09-20T13:41:48Z",
+      "created_at_i": 1789911708,
+      "objectID": "49775797",
+      "parent_id": 49775094,
+      "story_id": 49774329,
+      "story_title": "AI and the Destruction of the Creative Commons",
+      "story_url": "https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/",
+      "updated_at": "2026-09-20T13:45:10Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 6088,
+  "nbPages": 334,
+  "page": 0,
+  "params": "query=Ai+Agent+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 41,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 9,
+      "scanning": 30,
+      "total": 40
+    },
+    "total": 41
+  },
+  "query": "Ai Agent open source",
+  "serverTimeMS": 42
+}

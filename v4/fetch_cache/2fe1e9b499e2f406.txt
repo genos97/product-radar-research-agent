@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "tags": [
+        "google-cloud-platform",
+        "google-cloud-functions",
+        "stripe-payments"
+      ],
+      "question_score": 144,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 28,
+      "is_answered": true,
+      "question_id": 53899365,
+      "item_type": "question",
+      "score": 144,
+      "last_activity_date": 1740668014,
+      "creation_date": 1545513464,
+      "body": "I have a stripe webhook that call a Firebase function. In this function I need to verify that this request comes from Stripe servers. Here is the code :\n\nAs mentioned in Stripe Documentation, I have to use raw body to perform this security check.\nI have tried with my current code and with :\n\nBut I always get this error :\n",
+      "excerpt": "I have a <span class=\"highlight\">stripe</span> <span class=\"highlight\">webhook</span> that call a Firebase function. In this function I need to verify that this request comes from <span class=\"highlight\">Stripe</span> servers. &hellip; Are you passing the raw request body you received from <span class=\"highlight\">Stripe</span>? https://github.com/<span class=\"highlight\">stripe</span>/<span class=\"highlight\">stripe</span>-node#<span class=\"highlight\">webhook</span>-signing &hellip; ",
+      "title": "Stripe Error: No signatures found matching the expected signature for payload"
+    },
+    {
+      "tags": [
+        "php",
+        "json",
+        "stripe-payments",
+        "phpmailer",
+        "webhooks"
+      ],
+      "question_score": 4,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 3,
+      "is_answered": true,
+      "question_id": 20055002,
+      "item_type": "question",
+      "score": 4,
+      "last_activity_date": 1543234461,
+      "creation_date": 1384799011,
+      "body": "I&#39;m trying to set up a Stripe webhook that sends an email once a &#39;charge.succeeded&#39; event occurs. I keep getting a generalized &#39;error 500&#39; when I test the webhook on Stripe. I&#39;m quite new to Stripe and I&#39;m really stuck here.\n\n",
+      "excerpt": "I&#39;m trying to set up a <span class=\"highlight\">Stripe</span> <span class=\"highlight\">webhook</span> that sends an email once a &#39;charge.succeeded&#39; event occurs. I keep getting a generalized &#39;error 500&#39; when I test the <span class=\"highlight\">webhook</span> on <span class=\"highlight\">Stripe</span>. &hellip; I&#39;m quite new to <span class=\"highlight\">Stripe</span> and I&#39;m really stuck here.\n\n&lt;? &hellip; ",
+      "title": "Stripe Webhook Error 500"
+    },
+    {
+      "tags": [
+        "express",
+        "webhooks",
+        "vercel"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 78657789,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1719831783,
+      "creation_date": 1719118927,
+      "body": "I integrated stripe-webhook into my express app and deployed to Vercel.\nI tested with stripe-cli on local and it works fine.\nBut after deploy to vercel, it shows me this error:\n\nNo signatures found matching the expected signature for payload. Are you passing the raw request body you received from Stripe?\nIf a webhook request is being forwarded by a third-party tool, ensure that the exact request body, including JSON formatting and new line style, is preserved.\nLearn more about webhook signing and explore webhook integration examples for various frameworks at https://github.com/stripe/stripe-node#webhook-signing\n\nI used following code for stripe webhook middleware.\n\n\n\nSay again, I tested with stripe-cli on my local and it works correctly.\nIt seems the issue is on Vercel.\nThank you in advance.",
+      "excerpt": "I integrated <span class=\"highlight\">stripe</span>-<span class=\"highlight\">webhook</span> into my express app and deployed to Vercel.\nI tested with <span class=\"highlight\">stripe</span>-cli on local and it works fine. &hellip; Learn more about <span class=\"highlight\">webhook</span> signing and explore <span class=\"highlight\">webhook</span> integration examples for various frameworks at https://github.com/<span class=\"highlight\">stripe</span>/<span class=\"highlight\">stripe</span>-node#<span class=\"highlight\">webhook</span>-signing\n\nI used following code for <span class=\"highlight\">stripe</span> <span class=\"highlight\">webhook</span> middleware &hellip; ",
+      "title": "Stripe Webhook with Express on Vercel"
+    },
+    {
+      "tags": [
+        "javascript",
+        "next.js",
+        "stripe-payments",
+        "webhooks",
+        "serverless-framework"
+      ],
+      "question_score": 12,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 5,
+      "is_answered": true,
+      "question_id": 69968460,
+      "item_type": "question",
+      "score": 12,
+      "last_activity_date": 1703350442,
+      "creation_date": 1636937991,
+      "body": "Pulling my hair out trying to pass a raw body for Stripe webhook on NextJS!.\nTrying lots of solutions from everywhere and I cant seem to make it work.\nOpening it up the devs with superpowers (of which I am still acquiring).\nError from Stripe Test:\n\nNo signatures found matching the expected signature for payload. Are you passing the raw request body you received from Stripe\n\nMy NextJS webhook endpoint test:\n\nHave also tried:\n",
+      "excerpt": "Pulling my hair out trying to pass a raw body for <span class=\"highlight\">Stripe</span> <span class=\"highlight\">webhook</span> on NextJS!.\nTrying lots of solutions from everywhere and I cant seem to make it work. &hellip; Are you passing the raw request body you received from <span class=\"highlight\">Stripe</span>\n\nMy NextJS <span class=\"highlight\">webhook</span> endpoint test:\nimport { buffer } from &#39;micro&#39;;\nconst <span class=\"highlight\">stripe</span> = require(&#39;<span class=\"highlight\">stripe</span>&#39;)(process.env.STRIPE_SECRET_KEY);\n\nexport &hellip; ",
+      "title": "NextJS Stripe Webhook Raw Body"
+    },
+    {
+      "tags": [
+        "error-handling",
+        "next.js",
+        "timeout",
+        "stripe-payments"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 3,
+      "is_answered": false,
+      "question_id": 69504577,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1665896934,
+      "creation_date": 1633764014,
+      "body": "Stripe webhook fails and i assume its because Stripe doesnt recieve &#39;success&#39; response from my webhook api endpoint.\nError is:\n\nI use Nextjs and its build in pages/api/createOrder folder structure to create a api. This is how my createOrder webhook looks like:\n\nI found few solutions how to tell Stripe that the webhook call was recieved but none of them worked. Right now im useing:\n\nMaybe the problem is located somewhere else?\nI want to note that Order is created and Ad is updated - so the webhook works as expected except that it fails.",
+      "excerpt": "<span class=\"highlight\">Stripe</span> <span class=\"highlight\">webhook</span> fails and i assume its because <span class=\"highlight\">Stripe</span> doesnt recieve &#39;success&#39; response from my <span class=\"highlight\">webhook</span> api endpoint. &hellip; that the <span class=\"highlight\">webhook</span> call was recieved but none of them worked. &hellip; ",
+      "title": "Stripe webhook fails - Webhook error: 504"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 145
+}

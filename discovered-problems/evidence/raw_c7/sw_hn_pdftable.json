@@ -1,0 +1,34 @@
+{
+  "topic": "pdf table extraction",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "pdf table extraction csv export broken",
+      "date": "2026-07-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48889370",
+      "snippet": "Lots of things. - Got https:&#x2F;&#x2F;beachcomber.sh pretty much stable. Next stage is to propose to various upstreams its worth integrating. - Custom firmware for some ikea symfonisk dials because the oem firmware on them has some pretty bad bugs. Added features like hold and turn. Getting nice s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "pdf table extraction too expensive",
+      "date": "2026-06-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48669215",
+      "snippet": "In my experience it really depends on what sort of pdfs you are trying to extract (ie what the content is). For regular pdfs that have been produced in a \u201cnormal way\u201d (ie using latex or a modern application with a \u201csave to pdf\u201d function) will contain the text and for those I\u2019ve had a lot of success "
+    },
+    {
+      "source": "hacker_news",
+      "query": "pdf table extraction alternative to",
+      "date": "2025-05-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=43984513",
+      "snippet": "PDF is effectively digital paper, and it works really well for this. When I made PDFs 20 years ago, I knew they will always look the same on every device, including on paper, and they did, and they still do. In addition, a document is a single file, reasonably compact, looks good on any resolution, "
+    }
+  ]
+}

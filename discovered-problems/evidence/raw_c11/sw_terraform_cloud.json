@@ -1,0 +1,133 @@
+{
+  "topic": "Terraform Cloud",
+  "count": 14,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Terraform Cloud",
+      "date": "2019-09-18",
+      "engagement": 95,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/58001764/how-to-split-a-terraform-file-main-tf-in-several-files-no-modules",
+      "snippet": "How to split a terraform file (main.tf) in several files (No Modules)?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Terraform Cloud",
+      "date": "2020-12-21",
+      "engagement": 70,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/65396812/invalid-legacy-provider-address-error-on-terraform",
+      "snippet": "\"Invalid legacy provider address\" error on Terraform"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Terraform Cloud",
+      "date": "2019-11-26",
+      "engagement": 48,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/59055395/can-i-automatically-enable-apis-when-using-gcp-cloud-with-terraform",
+      "snippet": "Can I automatically enable APIs when using GCP cloud with terraform?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Terraform Cloud",
+      "date": "2018-08-18",
+      "engagement": 47,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/51911225/the-subscription-of-xxx-doesnt-exist-in-cloud-azurecloud",
+      "snippet": "The subscription of xxx&#39; doesn&#39;t exist in cloud &#39;AzureCloud&#39;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud alternative to",
+      "date": "2026-12-11",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50849832",
+      "snippet": "Do you plan to move from HCP Cloud? What are the best options for a self-hosted alternative?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud too expensive",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50856914",
+      "snippet": "I definitely don't blame you for making the choices you did at the time. I used to think \"gosh wouldn't it be nice to have terraform cloud? Sadly, too expensive...\". Handling the state file can really feel like handling a loaded gun when you're new to it, just waiting for one wrong twitch to blow up"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud alternative to",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50852231",
+      "snippet": "The remediation after it is back up it is going to be \"fun\" for pretty much every customer: 1- Workspace credentials 2- Cloud account credentails 3- Statefile secrets All of which need to be changed. ASAP. Assume everything has been compromised. Going forward, you should consider: 4- hosting your ow"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud alternative to",
+      "date": "2026-10-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49925150",
+      "snippet": "Location: Anonymous, can provide via email Remote: Yes Willing to relocate: Depends, open to travel Technologies: Go, TypeScript, Node.js, Deno, Nim, Python, PostgreSQL, Redis, GCP, Docker, Terraform, Caddy, Linux&#x2F;VPS infrastructure, REST, GraphQL, Shopify, AI&#x2F;LLMs R\u00e9sum\u00e9&#x2F;CV: Can prov"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud too expensive",
+      "date": "2026-05-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48085560",
+      "snippet": "I think one big decision AWS could have taken earlier is that of declarative medium for cloud resources. Cloud formation is not human friendly as JSON or YAML. Problem with terraform has been that it had to keep track of the state separately which AWS already had (like what resources have been provi"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud too expensive",
+      "date": "2026-04-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47892693",
+      "snippet": "I\u2019ve consistently found when running agentic cloud&#x2F;infra workflows that the first bottleneck is almost always context size from excessive tool use: models need to know enough about your cloud environment to effectively answer architecture Terraform&#x2F;migration&#x2F;audit questions; if you in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud would pay for",
+      "date": "2026-03-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47350216",
+      "snippet": "Those benefits are at least partly lies though. The tooling \u2014 K8S with all its YAML, Terraform, Docker, cloud CLI tools, etc. \u2014 is pretty hideously ugly and complicated. I watch people struggle to beat it into shape just like they did with sysadmin automation tools like Puppet and Chef a decade or m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud would pay for",
+      "date": "2026-03-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47232687",
+      "snippet": "I\u2019ve been working in offensive security for about 15 years now. Web apps, internal networks, cloud environments, red team exercises \u2014 if it exposes an attack surface, I\u2019ve probably spent time poking at it. Lately, though, I\u2019ve been wrestling with a slightly uncomfortable thought: are we spending a d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud alternative to",
+      "date": "2026-02-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46936056",
+      "snippet": "I work at Encore so I'm biased. We've had a bunch of people migrate over from Heroku in the last couple years, especially after they killed the free tier. The main difference from other alternatives is that you don't write any infrastructure config - you just declare what you need in your code (data"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Terraform Cloud would pay for",
+      "date": "2026-02-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46897043",
+      "snippet": "I would suggest to use both on-premise hardware and cloud computing. Which is probably what comma is doing. For critical infrastructure, I would rather pay a competent cloud provider than being responsible for reliability issues. Maintaining one server room in the headquarters is something, but two "
+    }
+  ]
+}

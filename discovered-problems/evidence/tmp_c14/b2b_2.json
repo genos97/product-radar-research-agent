@@ -1,0 +1,54 @@
+{
+  "query": "learndash memberpress solidwp managewp automatewoo",
+  "count": 4,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "learndash memberpress solidwp managewp automatewoo",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2026-02-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "How can we automate the testresults of playwright to zephyr Essentials ?. There is no executionurl in Essentials."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "learndash memberpress solidwp managewp automatewoo",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-09-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Unreliable, slow to use and create test cases - tell me what benefit does this really have over using Excel spreadsheets?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "learndash memberpress solidwp managewp automatewoo",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-09-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We are currently unable to create, update, or view test cases in our Jira project. The following API call consistently returns a 500 Internal Server Error:POST https://prod-play.zephyr4jiracloud.com/connect/public/rest/api/1.0/execution Despite submitting a support request via the contact form a..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "learndash memberpress solidwp managewp automatewoo",
+      "target_product": "Zephyr Essential - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1014681/com.thed.zephyr.je?tab=reviews",
+      "date": "2025-07-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We've been facing a critical issue for nearly two weeks now where our users are completely unable to use the app. Core functionalities such as creating test cycles and executing tests are not working at all, effectively bringing our operations to a halt. Despite raising the issue promptly, we've..."
+    }
+  ]
+}

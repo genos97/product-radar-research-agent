@@ -1,0 +1,42 @@
+{
+  "quickbooks": {
+    "app_id": "584606479",
+    "name": "Intuit QuickBooks for Business"
+  },
+  "xero": {
+    "app_id": "441880705",
+    "name": "Xero Accounting for business"
+  },
+  "shopify": {
+    "app_id": "371294472",
+    "name": "Shopify: Sell. Run a business."
+  },
+  "square": {
+    "app_id": "335393788",
+    "name": "Square Point of Sale (POS)"
+  },
+  "freshbooks": {
+    "app_id": "1052884030",
+    "name": "FreshBooks Invoicing App"
+  },
+  "jira": {
+    "app_id": "1006972087",
+    "name": "Jira Cloud by Atlassian"
+  },
+  "hubspot": {
+    "app_id": "1107711722",
+    "name": "HubSpot"
+  },
+  "mailchimp": {
+    "app_id": "366794783",
+    "name": "Mailchimp Email Marketing"
+  },
+  "calendly": {
+    "app_id": "1451094657",
+    "name": "Calendly: Meeting Scheduling"
+  },
+  "gusto": {
+    "app_id": "1478804271",
+    "name": "Gusto Mobile"
+  }
+}

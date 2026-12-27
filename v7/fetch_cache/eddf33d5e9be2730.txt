@@ -1,0 +1,867 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Wordfence Security - Firewall, Malware Scan, and Login Security] Reviews</title>
+		<atom:link href="https://wordpress.org/support/plugin/wordfence/reviews/feed/?filter=1" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/wordfence/reviews/feed/?filter=1</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:14:40 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/not-very-happy-3/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Not very happy (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-very-happy-3/</link>
+					<pubDate>Fri, 20 Nov 2026 23:17:31 +0000</pubDate>
+					<dc:creator>hogcomputers</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<pre class="wp-block-code"><code>To the Wordfence Support Team,<br /><br />I am writing to express my extreme dissatisfaction with Wordfence Security.<br /><br />I installed your product to protect a WordPress business website. Unfortunately, after considerable time spent configuring it and troubleshooting its problems, I have been unable to get it to complete a full malware scan.<br /><br />The scanner repeatedly fails, sometimes before it even finishes counting the website's files.<br /><br />I have tried adjusting the scanning settings, reducing resource usage, examining diagnostics, and updating WordPress plugins. The website is functioning normally, and the diagnostic checks indicate that Wordfence can communicate with its servers.<br /><br />Yet the scanner still cannot complete its most basic task.<br /><br />I find it remarkable that a product advertised as a website security solution cannot reliably perform a malware scan, particularly when the website is experiencing repeated unauthorized login attempts.<br /><br />I have wasted hours trying to make your software work. At this point, I have more confidence in finding a replacement than in spending another afternoon troubleshooting Wordfence.<br /><br />If your software cannot complete a scan, what confidence am I supposed to have in its ability to protect a business website?<br /><br />I would appreciate a specific explanation of what might cause these repeated failures, rather than another generic list of settings to change.<br /><br />I am extremely disappointed with the reliability of your product.<br /><br />Regards,<br /><br />H.O.G. Software</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/registration-needed-for-no-reason/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Registration needed for no reason (1 star)</title>
+					<link>https://wordpress.org/support/topic/registration-needed-for-no-reason/</link>
+					<pubDate>Tue, 22 Sep 2026 23:43:36 +0000</pubDate>
+					<dc:creator>rafa00706</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">title</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/broke-my-site-282/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Broke my site (1 star)</title>
+					<link>https://wordpress.org/support/topic/broke-my-site-282/</link>
+					<pubDate>Tue, 08 Sep 2026 07:24:02 +0000</pubDate>
+					<dc:creator>pwozniak89</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I was trying this plugin.<br />All seems great but when I activated firewall this error occurs on all of my pages :</p>
+
+
+
+<p class="wp-block-paragraph">wordfence &#8220;cast (double) is deprecated, use the (float) cast instead in /&#8230;/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/xmlrpc.php on line 216<br />Deprecated: Non-canonical cast (boolean) is deprecated, use the (bool) cast instead in /&#8230;/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/xmlrpc.php on line 235&#8243;</p>
+
+
+
+<p class="wp-block-paragraph">My whole website got this error and I can&#8217;t upgrade anymore any plugin or theme !</p>
+
+
+
+<p class="wp-block-paragraph">What a shame !<br />Be a &#8220;security&#8221; plugin but not compatible with latest php versions (8.5) is unbelievable !<br />I have to downgrade to php 8.3 to be able to remove this sh***y plugin</p>
+
+
+
+<p class="wp-block-paragraph">Bye bye Wordfence !</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/broken-2fa-and-buying-extort/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Broken 2FA and Buying Extort (1 star)</title>
+					<link>https://wordpress.org/support/topic/broken-2fa-and-buying-extort/</link>
+					<pubDate>Tue, 26 May 2026 04:43:52 +0000</pubDate>
+					<dc:creator>imagiko</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Wordfence in its free version is a frustrating experience. While it claims to provide reliable login security, in practice it <strong>forces 2FA on all users</strong>, even those explicitly marked as exempt, such as students or subscribers. This breaks the login flow and makes the plugin unusable for sites that only want administrators protected with 2FA.</p>
+
+
+
+<p class="wp-block-paragraph">On top of that, the plugin constantly displays a <strong>buying extort banner</strong> (“complete the installation”) across the admin dashboard. This is not a technical requirement but a deliberate dark pattern designed to pressure site owners into purchasing the premium version. The intrusive yellow bar sits above the controls and needs to be dismissed, making daily administration unnecessarily unpleasant.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/way-over-power/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] way over power (1 star)</title>
+					<link>https://wordpress.org/support/topic/way-over-power/</link>
+					<pubDate>Sun, 01 Feb 2026 06:01:58 +0000</pubDate>
+					<dc:creator>sonnycool</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">way too power even over write my other files in under same domain but not wordpress &#8230;.</p>
+
+
+
+<p class="wp-block-paragraph">too much</p>
+
+
+<ul id="bbp-topic-revision-log-18805331" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18805331-item-18849943" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-a-free-plugin-21/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Not a free plugin (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-a-free-plugin-21/</link>
+					<pubDate>Tue, 15 Jul 2025 16:26:56 +0000</pubDate>
+					<dc:creator>Amie</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">it just doesn&#8217;t work if you don&#8217;t pay. someone should fork it.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/just-breaks-my-site/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Just breaks my site (1 star)</title>
+					<link>https://wordpress.org/support/topic/just-breaks-my-site/</link>
+					<pubDate>Sat, 21 Jun 2025 14:11:57 +0000</pubDate>
+					<dc:creator>simulism</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This used to be a good plugin but now every night I wake up and I can no longer log into my site. Removing this plugin fixes it&#8230; I tested this and it happened 3 nights in a row. I would avoid this plugin; it is a headache.</p>
+
+
+<ul id="bbp-topic-revision-log-18522429" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18522429-item-18522430" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-18522429-item-18522431" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/unresponsive-support-for-free-plugin/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Unresponsive support for free plugin (1 star)</title>
+					<link>https://wordpress.org/support/topic/unresponsive-support-for-free-plugin/</link>
+					<pubDate>Thu, 15 May 2025 22:06:29 +0000</pubDate>
+					<dc:creator>nerevars</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I wrote a few long, detailed responses on the WordPress plugin support forum for the free plugin version of Wordfence and I got a generic response from wfpeter a day or two later after making the post.  I followed up with a few responses in the same thread and still have not received any type of response in 13 days!  I gave detailed explanations about what was happening and still nothing.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/scamers/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] scamers (1 star)</title>
+					<link>https://wordpress.org/support/topic/scamers/</link>
+					<pubDate>Fri, 25 Apr 2025 16:25:19 +0000</pubDate>
+					<dc:creator>amirdj</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">just a lot of emails of this and that but my site was abused and haked with the mighty wordfence on gard. So go away from this scamers.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/malware-itself/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Malware itself (1 star)</title>
+					<link>https://wordpress.org/support/topic/malware-itself/</link>
+					<pubDate>Fri, 18 Apr 2025 06:53:08 +0000</pubDate>
+					<dc:creator>bensik</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Not allowed to test without give an email.</p>
+
+
+<ul id="bbp-topic-revision-log-18423520" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18423520-item-18423521" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-free-shouldnt-be-here/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Not free. Shouldn&#8217;t be here. (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-free-shouldnt-be-here/</link>
+					<pubDate>Sun, 13 Apr 2025 18:52:43 +0000</pubDate>
+					<dc:creator>techism</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I used this for years and really liked it. Now it&#8217;s not free anymore. As soon as I install it, it asks me for a license. Allegedly there&#8217;s a &#8220;free license&#8221; &#8211; but they want my data for this &#8220;free&#8221; license. I don&#8217;t think if I exchange something of value for the license key that this is &#8220;free&#8221;. Barter trade or money is a cost. I am forced to locate alternatives. I hope they don&#8217;t retroactively apply this to all my sites. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/used-to/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Used to (1 star)</title>
+					<link>https://wordpress.org/support/topic/used-to/</link>
+					<pubDate>Thu, 10 Apr 2025 07:47:22 +0000</pubDate>
+					<dc:creator>Sirmadsen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Used to be my go-to security plugin but it REQUIRES a license or it&#8217;s completely unusable. Such a shame.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/imposible-to-work/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Imposible to work (1 star)</title>
+					<link>https://wordpress.org/support/topic/imposible-to-work/</link>
+					<pubDate>Wed, 19 Mar 2025 13:38:03 +0000</pubDate>
+					<dc:creator>chicho1969</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">It does not work at all with lite speed. <br />They block you in their page and will never send unlock request. <br />There is not supprt at all.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-working-on-localhost-9/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Not working on localhost (1 star)</title>
+					<link>https://wordpress.org/support/topic/not-working-on-localhost-9/</link>
+					<pubDate>Tue, 11 Feb 2025 08:08:46 +0000</pubDate>
+					<dc:creator>grimbuehler</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Not working on localhost</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/no-thank-you-14/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] No thank you (1 star)</title>
+					<link>https://wordpress.org/support/topic/no-thank-you-14/</link>
+					<pubDate>Thu, 23 Jan 2025 07:29:57 +0000</pubDate>
+					<dc:creator>mayswallow</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">According to my server provider Wordfence sent out 492 e-mails which led to them shutting down my web page. </p>
+
+
+<ul id="bbp-topic-revision-log-18260271" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18260271-item-18260272" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/free-version-is-useless-103/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Free version is USELESS! (1 star)</title>
+					<link>https://wordpress.org/support/topic/free-version-is-useless-103/</link>
+					<pubDate>Mon, 13 Jan 2025 17:19:04 +0000</pubDate>
+					<dc:creator>Abdallah_Mohsen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I had malicious code on my website that the free version of Wordfence didn’t detect. After contacting support, I received this reply:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Thank you for reaching out. The malware sample you shared is detected by Wordfence Premium since last month. Signatures will be available to free users next week, as per our policy.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">So, essentially, if you’re using the free version, you’re vulnerable to known threats for over a month until signatures are released. This raises concerns about the effectiveness of the free version—what’s the point of installing it if it leaves users unprotected for so long?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wordfence-waf-php-7/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] wordfence-waf.php (1 star)</title>
+					<link>https://wordpress.org/support/topic/wordfence-waf-php-7/</link>
+					<pubDate>Sat, 31 Aug 2024 18:05:11 +0000</pubDate>
+					<dc:creator>Jeremiewp</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Your plugin made me sick with its Wordfence Waf stuff that is making any website migration a real nightware</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/trash-email-alerts/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Trash Email Alerts (1 star)</title>
+					<link>https://wordpress.org/support/topic/trash-email-alerts/</link>
+					<pubDate>Fri, 23 Aug 2024 19:36:21 +0000</pubDate>
+					<dc:creator>ADWheeler</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Who at Wordfence thought it was a great idea to word Plugin update alerts like they were hacking attempts?  Seriously&#8230;updates do not equal &#8220;Problems with WordPress&#8221;.  FFS!! Get real!  This fear mongering over-embellishment is ridiculous and predatory.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/firewall-rules-and-malware-detection-30-days-later-than-our-premium-customers/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] firewall rules and malware detection 30 days later than our Premium customers? (1 star)</title>
+					<link>https://wordpress.org/support/topic/firewall-rules-and-malware-detection-30-days-later-than-our-premium-customers/</link>
+					<pubDate>Wed, 21 Aug 2024 16:25:44 +0000</pubDate>
+					<dc:creator>aech101</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">firewall rules and malware detection 30 days later than our Premium customers? <br />They hunt and spam people to download the plugin to get high number on downloads, and I am sure every user who downloaded this plugin did unistall it imidiatly after checking their cost and reading the free plugin. <br />just write premium not free it is way better that what you provide for free </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/at-first-it-worked-very-well-but-now-several-things-have-been-implemented-whic/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] At first it worked very well, but now several things have been implemented, whic (1 star)</title>
+					<link>https://wordpress.org/support/topic/at-first-it-worked-very-well-but-now-several-things-have-been-implemented-whic/</link>
+					<pubDate>Fri, 16 Aug 2024 14:58:55 +0000</pubDate>
+					<dc:creator>galvatec</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">The installation does not finish. It keeps trying to force you to buy the paid license. However, it offers the free license, which does not work.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/uselless-for-bots/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Uselless for bots (1 star)</title>
+					<link>https://wordpress.org/support/topic/uselless-for-bots/</link>
+					<pubDate>Fri, 19 Jul 2024 00:18:48 +0000</pubDate>
+					<dc:creator>hangist</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I am actually tired of plugins pretending to do something when they do not. I am trying to block Amazonbot and ClaudeBot by all manners possible.</p>
+
+
+
+<p class="wp-block-paragraph">Your plugin offers to:</p>
+
+
+
+<ol>
+<li>Block by number of requests. I have set it to 60 requests, then throttle. But I have over 240 requests right after and nothing happens</li>
+
+
+
+<li>Block by user agent. Even if ClaudeBot or *Claude* or Claud* is set up, there are no blocking</li>
+
+
+
+<li>Block by IP. Same IP&#8217;s get not block.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Nothing actually works as intended.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/impossible-to-work-with-worse-than-useless/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Impossible to work with. Worse than useless (1 star)</title>
+					<link>https://wordpress.org/support/topic/impossible-to-work-with-worse-than-useless/</link>
+					<pubDate>Tue, 09 Jul 2024 17:00:52 +0000</pubDate>
+					<dc:creator>harveyyates</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">After installing and activating, I continue to get a message to say that installation is not complete due to not installing a licence. I&#8217;ve installed the licence twice automatically and twice manually with the same result: the message remains. It also blocks some activity when trying, desperately trying, to update my website. I assume this is an attempt to force me to pay for the Pro version, which, for all I know, is just as useless. It is appalling. If it became 50% better, it would still be appalling. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/the-block-page-exposes-the-wordpress-admin-page/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] The block page exposes the wordpress admin page (1 star)</title>
+					<link>https://wordpress.org/support/topic/the-block-page-exposes-the-wordpress-admin-page/</link>
+					<pubDate>Wed, 17 Apr 2024 23:36:46 +0000</pubDate>
+					<dc:creator>aioex</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">To me it is nonsense. For you as a developer it would cost you just a checkbox to hide our admin URL.</p>
+
+
+
+<p class="wp-block-paragraph">For your information we had a huge attack on our admin page and after changing the URL using an another plugin, we managed to reduce it for 99%.</p>
+
+
+
+<p class="wp-block-paragraph">So basically what you said is wrong and I have not idea why you guys are against changing your block page.</p>
+
+
+
+<p class="wp-block-paragraph">We considered to get your paid version of your plugin but still this is the same none-sense with the paid version.</p>
+
+
+
+<p class="wp-block-paragraph">If you would like to advertise your plugin this is not the right way!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/they-gone-bad/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] They gone bad (1 star)</title>
+					<link>https://wordpress.org/support/topic/they-gone-bad/</link>
+					<pubDate>Sun, 25 Feb 2024 06:47:32 +0000</pubDate>
+					<dc:creator>famitsnt</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">They were good but now every update is worse. Currently they are spamming with activation although you install free license they continue to spam you and block your wp with popups.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/horrible-plugin-cant-remove-for-the-life-of-me/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Horrible Plugin, Can&#8217;t Remove for the life of me! (1 star)</title>
+					<link>https://wordpress.org/support/topic/horrible-plugin-cant-remove-for-the-life-of-me/</link>
+					<pubDate>Fri, 16 Feb 2024 17:41:46 +0000</pubDate>
+					<dc:creator>tkp1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">This plugin broke my site last night, when I tried to uninstall it from my site. I reached out to the people who run this plugin and they sent me some generic uninstall information and I followed everything and my broke and went offline all night. I have been working on it all morning, all while messaging the creators, which do not reply right back to you. I have been waiting for 3 hours for a reply.</p>
+
+
+<ul id="bbp-topic-revision-log-17431583" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17431583-item-17431629" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/does-not-work-1554/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Does not work (1 star)</title>
+					<link>https://wordpress.org/support/topic/does-not-work-1554/</link>
+					<pubDate>Sun, 14 Jan 2024 18:37:37 +0000</pubDate>
+					<dc:creator>corerhce</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">I tried it out for a couple days, even if you Block IP the same user and same IP can still log in to the website without a problem. Many times when you press the Block IP button, go back there and check later and its not blocked.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/%d0%b1%d0%b5%d1%81%d0%bf%d0%be%d0%bb%d0%b5%d0%b7%d0%bd%d1%8b%d0%b9-%d0%bf%d0%be-%d1%81%d1%83%d1%82%d0%b8-%d0%bf%d0%bb%d0%b0%d0%b3%d0%b8%d0%bd/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Бесполезный по сути плагин (1 star)</title>
+					<link>https://wordpress.org/support/topic/%d0%b1%d0%b5%d1%81%d0%bf%d0%be%d0%bb%d0%b5%d0%b7%d0%bd%d1%8b%d0%b9-%d0%bf%d0%be-%d1%81%d1%83%d1%82%d0%b8-%d0%bf%d0%bb%d0%b0%d0%b3%d0%b8%d0%bd/</link>
+					<pubDate>Thu, 16 Nov 2023 21:59:07 +0000</pubDate>
+					<dc:creator>ok2net</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Когда я столкнулся с вашим плагином, мне пришлось очистить сайт от вирусов, и я увидел такой бесполезный плагин. И по пунктам, пока напишу тут, позже опубликую уже статью. Вы не тяжелее, а позиционируете себя как лучшие, поэтому первые вам. Итак, начну. 1. Плагин ищет засветку, но не может всё заметить. Сделайте скидку, он не может чистить все, но почему он не может даже очистить простые файлы, такие как index.php и wp-config.php &#8211; из простых включений &#8211; он пишет, что очистка, но очистить не могу. 2. Плагин может 10 раз за день находить вирусы, но не может никак защитить файловую систему от заражения. И вот скажите, что тогда остается от вашего плагина в плане эффективности? Оплатить вам деньги, чтобы вы почистили, а завтра все снова заразится? Получается, что плагин никак не защищает ваш сайт и толку от него просто как статистические доказательства.&lt;/font&gt;&lt;/font&gt;</p>
+
+
+
+<p class="wp-block-paragraph">When I came across your plugin, I had to clean the site from viruses, I saw what a useless plugin is. And point by point, while I&#8217;m writing here, I&#8217;ll publish an article later. You are not the worst, but you position yourself as the best, so the first is for you. So I&#8217;ll start. 1. The plugin is looking for an infection, but can&#8217;t clear everything. Okay, let&#8217;s make a discount it can&#8217;t clean everything, but why can&#8217;t it even clean simple files like index.php and wp-config.php &#8211; from simple include &#8211; he writes that he is infected, but I can&#8217;t clean it. 2. The plugin can find viruses 10 times a day, but it cannot protect the system files from infection in any way. And tell me what then remains of your plugin in terms of efficiency? Pay you money to clean it, and tomorrow everything will get infected again? It turns out that the plugin does not protect your site in any way and it is of no use just as infection statistics.</p>
+
+
+<ul id="bbp-topic-revision-log-17208348" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17208348-item-17208415" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-17208348-item-17208658" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/insuportable/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Insuportable (1 star)</title>
+					<link>https://wordpress.org/support/topic/insuportable/</link>
+					<pubDate>Wed, 09 Aug 2023 17:27:54 +0000</pubDate>
+					<dc:creator>jaimiejeff</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Qu&#8217;est-ce qu&#8217;il est insuportable ce plugin &#8230;. la double authentification ne fonctionne quasiment jamais. Je suis contraint de désctivé le plugin via le FTP pour me connecter&#8230; je déconseille très fortement. </p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">What is unbearable this plugin …. double authentication almost never works. I have to deactivate the plugin via FTP to connect… I strongly advise against it.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/scanning-fails/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] Scanning fails (1 star)</title>
+					<link>https://wordpress.org/support/topic/scanning-fails/</link>
+					<pubDate>Fri, 04 Aug 2023 18:16:30 +0000</pubDate>
+					<dc:creator>econexact</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Scanning fails and following the instructions to get it working doesn&#8217;t work. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/you-cant-delete-this-terrible-thing/</guid>
+					<title>[Wordfence Security - Firewall, Malware Scan, and Login Security] You can&#8217;t delete this terrible thing! (1 star)</title>
+					<link>https://wordpress.org/support/topic/you-cant-delete-this-terrible-thing/</link>
+					<pubDate>Thu, 03 Aug 2023 02:58:04 +0000</pubDate>
+					<dc:creator>redemptionshield</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 7						</p>
+						<p>Rating: 1 star</p>
+<p class="wp-block-paragraph">Unbelievable! Do NOT add this app, you can&#8217;t delete it!!!! I cant even deactivate it. Someone added it working on my site from firverr. OH MY GOODNESS!!! I NEED HELP TO DELETE!!!! Blocking my customers, are you kidding me!</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+<ul id="bbp-topic-revision-log-16943124" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16943124-item-16943126" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

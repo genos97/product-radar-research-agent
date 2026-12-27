@@ -1,0 +1,234 @@
+{
+  "schema_version": "2.1",
+  "packs": [
+    {
+      "name": "v5_pack_0_woo_wp_india_upi_gst",
+      "hn_comments": [
+        "woocommerce stripe",
+        "wordpress plugin fatal error",
+        "upi refund india OR razorpay"
+      ],
+      "github_issues": [
+        "woocommerce stripe webhook",
+        "india compliance gst erpnext"
+      ],
+      "wp_support_global": [
+        "woocommerce-gateway-stripe",
+        "wpforms-lite"
+      ],
+      "wp_lowstar_reviews": [
+        "woocommerce",
+        "wpforms-lite"
+      ],
+      "wp_support_india": [
+        "woo-razorpay",
+        "woo-gst"
+      ],
+      "stackexchange": [
+        "woocommerce stripe",
+        "razorpay upi"
+      ],
+      "amo": [
+        "ublock-origin"
+      ],
+      "india_ios_apps": [
+        "phonepe",
+        "paytm",
+        "khatabook"
+      ]
+    },
+    {
+      "name": "v5_pack_1_jira_saas_india_qcomm",
+      "hn_comments": [
+        "jira pricing OR tempo",
+        "saas price increase subscription",
+        "swiggy OR zomato refund india"
+      ],
+      "github_issues": [
+        "n8n webhook retry",
+        "razorpay upi failed"
+      ],
+      "wp_support_global": [
+        "elementor",
+        "wp-mail-smtp"
+      ],
+      "wp_lowstar_reviews": [
+        "elementor",
+        "wp-mail-smtp"
+      ],
+      "wp_support_india": [
+        "paytm-payments",
+        "shiprocket"
+      ],
+      "stackexchange": [
+        "jira rest api",
+        "gstin e-invoice"
+      ],
+      "amo": [
+        "darkreader"
+      ],
+      "india_ios_apps": [
+        "zomato",
+        "swiggy",
+        "vyapar"
+      ]
+    },
+    {
+      "name": "v5_pack_2_invoice_cloud_india_travel_fintech",
+      "hn_comments": [
+        "invoice software pricing",
+        "llm api cost per month",
+        "zerodha OR groww kyc india"
+      ],
+      "github_issues": [
+        "quickbooks invoice",
+        "shiprocket tracking failed"
+      ],
+      "wp_support_global": [
+        "woocommerce-pdf-invoices-packing-slips",
+        "litespeed-cache"
+      ],
+      "wp_lowstar_reviews": [
+        "woocommerce-pdf-invoices-packing-slips",
+        "litespeed-cache"
+      ],
+      "wp_support_india": [
+        "cashfree",
+        "phonepe-payment-solutions"
+      ],
+      "stackexchange": [
+        "quickbooks api",
+        "zerodha kite api"
+      ],
+      "amo": [
+        "bitwarden-password-manager"
+      ],
+      "india_ios_apps": [
+        "makemytrip",
+        "zerodha",
+        "nobroker"
+      ]
+    },
+    {
+      "name": "v5_pack_3_b2b_money_pain",
+      "hn_comments": [
+        "\"per month\" invoice OR quickbooks OR stripe",
+        "\"price hike\" OR \"expensive\" saas OR jira",
+        "\"paying\" woocommerce OR wordpress plugin"
+      ],
+      "github_issues": [
+        "stripe webhook chargeback OR pending",
+        "quickbooks reconcile OR invoice"
+      ],
+      "wp_support_global": [
+        "woocommerce-gateway-stripe",
+        "woocommerce-pdf-invoices-packing-slips"
+      ],
+      "wp_lowstar_reviews": [
+        "woocommerce-gateway-stripe",
+        "wp-mail-smtp"
+      ],
+      "wp_support_india": [
+        "woo-razorpay",
+        "shiprocket"
+      ],
+      "stackexchange": [
+        "stripe webhook payment",
+        "quickbooks invoice api"
+      ],
+      "amo": [
+        "bitwarden-password-manager"
+      ],
+      "india_ios_apps": [
+        "khatabook",
+        "vyapar"
+      ]
+    },
+    {
+      "name": "v5_pack_4_india_smb_money",
+      "hn_comments": [
+        "india gst OR tally \"per month\" OR \"paying\"",
+        "razorpay OR upi \"refund\" OR \"debited\" india",
+        "swiggy OR zomato \"refund\" OR \"charged\""
+      ],
+      "github_issues": [
+        "razorpay payment failed OR refund",
+        "erpnext india gst OR e-invoice"
+      ],
+      "wp_support_global": [
+        "woocommerce"
+      ],
+      "wp_lowstar_reviews": [
+        "woo-razorpay"
+      ],
+      "wp_support_india": [
+        "woo-razorpay",
+        "paytm-payments",
+        "cashfree"
+      ],
+      "stackexchange": [
+        "razorpay webhook failed",
+        "upi payment failed"
+      ],
+      "amo": [],
+      "india_ios_apps": [
+        "phonepe",
+        "paytm",
+        "zomato",
+        "swiggy",
+        "blinkit"
+      ]
+    },
+    {
+      "name": "v5_pack_5_ai_dev_cloud_money",
+      "hn_comments": [
+        "\"per month\" llm OR openai OR anthropic cost",
+        "\"bill\" aws OR vercel OR supabase egress",
+        "n8n OR zapier \"expensive\" OR \"per month\"",
+        "\"per month\" stripe OR woocommerce OR quickbooks",
+        "\"price hike\" OR \"overcharged\" saas OR billing",
+        "\"double charged\" OR \"overcharged\" stripe OR quickbooks OR xero",
+        "india \"upi\" OR \"autopay\" \"debited\" OR \"refund\" failed",
+        "india \"gst\" OR \"tally\" \"penalty\" OR \"accountant\" OR \"ca\"",
+        "paddle OR lemonsqueezy OR gumroad \"chargeback\" OR \"payout\" OR \"fee\""
+      ],
+      "github_issues": [
+        "langchain token cost OR billing",
+        "n8n webhook retry failed",
+        "razorpay refund OR webhook failed",
+        "erpnext gst e-invoice error",
+        "stripe chargeback refund webhook failed",
+        "shiprocket cod remittance tracking error",
+        "razorpay autopay mandate settlement failed",
+        "paddle lemonsqueezy webhook payout failed"
+      ],
+      "wp_support_global": [
+        "wpforms-lite",
+        "litespeed-cache"
+      ],
+      "wp_lowstar_reviews": [
+        "wpforms-lite"
+      ],
+      "wp_support_india": [
+        "woo-gst"
+      ],
+      "stackexchange": [
+        "openai api cost",
+        "aws billing alert",
+        "stripe webhook pending order",
+        "razorpay subscription webhook",
+        "stripe chargeback dispute webhook failed",
+        "upi autopay mandate debit failed refund",
+        "gstin e-invoice irn error rejected",
+        "paddle lemonsqueezy webhook billing failed"
+      ],
+      "amo": [
+        "ublock-origin"
+      ],
+      "india_ios_apps": [
+        "groww",
+        "cred"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "V5-CAND-201-01": {
+    "cand_id": "V5-CAND-201-01",
+    "rev": 2,
+    "checked_evidence": 16,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "confirmed_money_count": 2,
+    "cluster_purity": 1.0,
+    "unverified_claims": [],
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V5-CAND-201-02": {
+    "cand_id": "V5-CAND-201-02",
+    "rev": 2,
+    "checked_evidence": 31,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "confirmed_money_count": 0,
+    "cluster_purity": 1.0,
+    "unverified_claims": [],
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V5-CAND-202-08": {
+    "cand_id": "V5-CAND-202-08",
+    "rev": 1,
+    "checked_evidence": 8,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "confirmed_money_count": 0,
+    "cluster_purity": 1.0,
+    "unverified_claims": [],
+    "failed_evidence": [],
+    "verdict": "pass"
+  }
+}

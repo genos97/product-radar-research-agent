@@ -1,0 +1,67 @@
+{
+  "run_id": "v5_run_204",
+  "k": 1,
+  "mode": "parallel",
+  "proposer_source": "deterministic_proposer",
+  "budget_rollouts": 4,
+  "budget_stages": 3,
+  "expected_r_4k": 4,
+  "expected_p_3k": 3,
+  "chosen": "DOM",
+  "adopted": true,
+  "base_score": 0.152,
+  "chosen_score": 0.302,
+  "score_delta": 0.15,
+  "modified_components": [
+    "c3_memory.md",
+    "c6_scripts/query_rewriter.py"
+  ],
+  "queries_added": 6,
+  "probes": {
+    "BASE": {
+      "label": "BASE",
+      "valid": true,
+      "score": 0.152,
+      "kept_rows": 441,
+      "total_rows": 453,
+      "on_topic_retain": 1.0,
+      "on_topic_rate": 0.3197,
+      "money_rate": 0.0204,
+      "extra_queries": 0
+    },
+    "INV": {
+      "label": "INV",
+      "valid": true,
+      "score": 0.152,
+      "kept_rows": 441,
+      "total_rows": 453,
+      "on_topic_retain": 1.0,
+      "on_topic_rate": 0.3197,
+      "money_rate": 0.0204,
+      "extra_queries": 0
+    },
+    "DOM": {
+      "label": "DOM",
+      "valid": true,
+      "score": 0.302,
+      "kept_rows": 441,
+      "total_rows": 453,
+      "on_topic_retain": 1.0,
+      "on_topic_rate": 0.3197,
+      "money_rate": 0.0204,
+      "extra_queries": 6
+    },
+    "COMPOSED": {
+      "label": "COMPOSED",
+      "valid": true,
+      "score": 0.302,
+      "kept_rows": 441,
+      "total_rows": 453,
+      "on_topic_retain": 1.0,
+      "on_topic_rate": 0.3197,
+      "money_rate": 0.0204,
+      "extra_queries": 6
+    }
+  },
+  "context_dir": "c:\\Users\\vk7mm\\Grind\\startup-research\\runs\\v5_run_204\\h2_context"
+}

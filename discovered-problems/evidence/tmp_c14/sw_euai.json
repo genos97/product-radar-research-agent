@@ -1,0 +1,88 @@
+{
+  "topic": "EU AI Act",
+  "count": 9,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "EU AI Act",
+      "date": "2011-08-13",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/7050952/problem-with-form-validation",
+      "snippet": "Problem with form validation"
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act price increase",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50984890",
+      "snippet": "My prediction for 2027: AI: - AI-assisted proof of P vs NP (looks like 90% P != NP, and 10% P = NP) - AI hype cool-off: hopefully it will be cheaper to buy RAM and SSDs (also, hopefully P != NP, so no more chaos; if P = NP, AI hype is not cooling off) - Cryptographic break: instead of breaking today"
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act we pay someone",
+      "date": "2026-11-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50619999",
+      "snippet": "> I've never figured out why nearly all of the air in the \"AI regulation\" space is taken up with ex-ante regulatory proposals. All of the dominant approaches like the EU AI Act include some variation of getting experts to \"audit\" the weights for \"bias\", and risks, etc. and approve the models before "
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act too expensive",
+      "date": "2026-10-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50223544",
+      "snippet": "I'm fascinated by this forum's take on AI regulations. Whenever there is an adverse event, people say of course it should be regulated. The EU AI Act is a good start but we need more. These labs need to be held accountable just like all industries that can impact others. Regulate the chips, regulate"
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act would pay for",
+      "date": "2026-05-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48222918",
+      "snippet": "Lots of people on this site seem to be of the opinion that \"AI is tech, you can't hate tech, only its use\". That may be true, but I bet there'd be a whole lot less AI hate in society if: (1) The proponents would just CHILL THE F OUT. If the technology is so fantastic, and the things you're building "
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act alternative to",
+      "date": "2026-03-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47400545",
+      "snippet": "> they will be looking for alternatives. Who do \"they\" as in Europe go to? China also views the EU as a junior partner [0], is running an ongoing disinfo campaign against the industrial exports of an EU member state [1], and has doubled down on it's support for Russia [2] in Ukraine in return for Ru"
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act alternative to",
+      "date": "2026-02-26",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47160231",
+      "snippet": "A token gesture. Europe is extremely dependent on foreign tech. I don't see the political will to really change that. I think the main causes are corruption, incompetence, extortion (negotiations on trade, etc.), and short-term thinking of politicians and managers. People did warn them, but they wer"
+    },
+    {
+      "source": "hacker_news",
+      "query": "EU AI Act alternative to",
+      "date": "2026-01-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46530523",
+      "snippet": "Thank you for your detailed response. I find the idea of wise's being able to store even liquid cash into stocks. How does the taxation aspect of it work? Would I have to pay short term capital gains on each transaction that I then make? They also provide daily interests which seem interesting and a"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "EU AI Act",
+      "date": "2016-04-12",
+      "engagement": -1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/36565621/phpexcel-writes-only-one-row",
+      "snippet": "PHPExcel writes only one row"
+    }
+  ]
+}

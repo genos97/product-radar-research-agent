@@ -1,0 +1,43 @@
+{
+  "query": "Peppol KSeF ZUGFeRD Factur-X e-invoicing VAT VIES",
+  "count": 3,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Peppol KSeF ZUGFeRD Factur-X e-invoicing VAT VIES",
+      "target_product": "Create Ticket Template, Issue Template, Easy Templates",
+      "url": "https://marketplace.atlassian.com/apps/1233451/com.pghat.ticket_template?tab=reviews",
+      "date": "2025-10-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It creates a custom field \"Templates\" that will not be removed when the app is uninstalled. When you install again a second custom field \"Templates\" is created. After uninstall, you have to manually remove these custom fields."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Peppol KSeF ZUGFeRD Factur-X e-invoicing VAT VIES",
+      "target_product": "Create Ticket Template, Issue Template, Easy Templates",
+      "url": "https://marketplace.atlassian.com/apps/1233451/com.pghat.ticket_template?tab=reviews",
+      "date": "2025-09-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The configuration is global by selecting the Projects for the templates to appear, yet, only allow 10 projects per template to be selected, which would force anyone with more than 10 projects to keep duplicating the same template and assigning to another 10 over and over. Makes no sense..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Peppol KSeF ZUGFeRD Factur-X e-invoicing VAT VIES",
+      "target_product": "Questions & Answers",
+      "url": "https://marketplace.atlassian.com/apps/1217080/com.elitesoftsp.confluence.tiny.question.answer.plugins?tab=reviews",
+      "date": "2025-11-27",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Working since 2007 in Atlassian World, this plugin is valuable. The support is the opposite. We opened a support tickets multiple months before with higher urgency. The service team until today hasn't answered our ticket nor given us any indication what the reason for an existing bug is. For the..."
+    }
+  ]
+}

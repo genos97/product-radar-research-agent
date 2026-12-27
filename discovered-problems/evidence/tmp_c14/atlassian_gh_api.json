@@ -1,0 +1,233 @@
+[
+  {
+    "channel": "Channel 1",
+    "source_platform": "atlassian_marketplace_paid",
+    "target_product_or_topic": "eazyBI Reports and Charts for Jira",
+    "url": "https://marketplace.atlassian.com/apps/1211051/eazybi-reports-and-charts-for-jira?tab=reviews",
+    "date": "2025-04-14",
+    "installs_or_engagement": "Paid Cloud Addon",
+    "rating_or_score": "3\u2605",
+    "spend_signal": "paid_b2b_addon_complaint",
+    "verbatim_quote": "eazyBI is definitely a best seller because of it features which helps in creating custom and complex report. But here are some cons : eazyBI throw error when importing more than 100K issue. Not support real-time data Requires BI knowledge to create report"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "atlassian_marketplace_paid",
+    "target_product_or_topic": "Table Filter, Charts & Spreadsheets for Confluence",
+    "url": "https://marketplace.atlassian.com/apps/27447/com.stiltsoft.confluence.plugin.tablefilter.tablefilter?tab=reviews",
+    "date": "2026-02-10",
+    "installs_or_engagement": "Paid Cloud Addon",
+    "rating_or_score": "2\u2605",
+    "spend_signal": "paid_b2b_addon_complaint",
+    "verbatim_quote": "the cloud version is more or less always stuck - pages need multiple refreshes so that the add on works"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "atlassian_marketplace_paid",
+    "target_product_or_topic": "Table Filter, Charts & Spreadsheets for Confluence",
+    "url": "https://marketplace.atlassian.com/apps/27447/com.stiltsoft.confluence.plugin.tablefilter.tablefilter?tab=reviews",
+    "date": "2025-03-12",
+    "installs_or_engagement": "Paid Cloud Addon",
+    "rating_or_score": "3\u2605",
+    "spend_signal": "paid_b2b_addon_complaint",
+    "verbatim_quote": "Very quick response time, effective and friendly. Tool is a nice add-on and let's you customize to a certain extend. It lives up to its promises. some suggestions: - User friendliness can further improve but I am sure team is looking into this. especially using multiple macros in the Table"
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "atlassian_marketplace_paid",
+    "target_product_or_topic": "Table Filter, Charts & Spreadsheets for Confluence",
+    "url": "https://marketplace.atlassian.com/apps/27447/com.stiltsoft.confluence.plugin.tablefilter.tablefilter?tab=reviews",
+    "date": "2025-02-14",
+    "installs_or_engagement": "Paid Cloud Addon",
+    "rating_or_score": "3\u2605",
+    "spend_signal": "paid_b2b_addon_complaint",
+    "verbatim_quote": "nice product and support it great- very helpful! I\u00c2\u00b4m just starting with this tool and it fulfills so far everything what we need. one small negative point is that spreadsheet freezes from time to time. however with exporting and importing the data it works perfectly again."
+  },
+  {
+    "channel": "Channel 1",
+    "source_platform": "atlassian_marketplace_paid",
+    "target_product_or_topic": "Table Filter, Charts & Spreadsheets for Confluence",
+    "url": "https://marketplace.atlassian.com/apps/27447/com.stiltsoft.confluence.plugin.tablefilter.tablefilter?tab=reviews",
+    "date": "2024-11-13",
+    "installs_or_engagement": "Paid Cloud Addon",
+    "rating_or_score": "3\u2605",
+    "spend_signal": "paid_b2b_addon_complaint",
+    "verbatim_quote": "Unfortunately no TableFilter function in editor mode for the Confluence Cloud"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU AI Act Article 50 / C2PA",
+    "url": "https://github.com/jae-tech/poe2-assistant/pull/50",
+    "date": "2026-12-26",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "\ubcf5\uc0ac\ud55c \uc544\uc774\ud15c \uc815\ubcf4\uc5d0 \uc2dc\uc138 \ucd94\uac00: <!-- claude-projects-attribution: {\"github_login\":\"jae-tech\"} -- _Requested by jae \u00b7 project thread (https://claude.ai/code/project/chan_017UCU5zXnkfQvfCk8E7cWRt?thread=cmsg_017UCU5zXnkfQvfCk8E7cWRtFp6xiVxGK3ZAjCgKPCxkaj)_ \uac8c\uc784\uc5d0\uc11c Ctrl+C \ub85c \ubcf5\uc0ac\ud55c \uae00\uc758 \ub9e8 \uc544\ub798\uc5d0 poe.ninja \uc2dc\uc138\ub97c \ud55c \uc904 \ub367\ubd99\uc785"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU AI Act Article 50 / C2PA",
+    "url": "https://github.com/cyuxSz/FORMIR3D/pull/50",
+    "date": "2026-12-26",
+    "installs_or_engagement": "1 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Figuras con uniones suaves para juegos y video: Figuras para juegos y video: bolas, cajas y barras que se funden unas con otras como si fueran de barro. Antes: la parte de juegos solo pod\u00eda llevar copias de las piezas. Un personaje, una planta o una piedra no sal\u00edan. Ahora: una figura se e"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU AI Act Article 50 / C2PA",
+    "url": "https://github.com/Bboy9090/Super_Bobbys_World_of_Secret_Rooms/pull/50",
+    "date": "2026-12-26",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "fix(hidden-doors): verify story saves and preserve recoverable progress: Scope Single Foyer export lane, from fresh main b5f9688d5351a755d4982a6ed91dc4872f933f79 . Selectively recovers 46's verified-readback/independent-backup concept without reverting later 47/ 49 portrait, diorama, curre"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU AI Act Article 50 / C2PA",
+    "url": "https://github.com/plurimath/omml/pull/50",
+    "date": "2026-12-26",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "chore: floor lutaml at 0.12.48 (Ruby 4.1.0 final): Summary Floors the lutaml runtime dependency at ~ 0.12.48 . Why: lutaml 0.12.44 and 0.12.47 ship Ruby 4.1 platform gems cross-built from the rake-compiler-dock 1.13 image's 4.1.0-preview1 (ABI 5) . A release Ruby compiles no ABI gate, so o"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "PPWR / Digital Product Passport",
+    "url": "https://github.com/VefkHQ/resilkit/issues/61",
+    "date": "2026-12-25",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "files: say where the CE mark goes, and when (Art. 30): The page says that the technical file leads to the CE mark, and nothing more. Many software companies have never used one, and do not know that software needs it too, or where to put it. Sources Regulation (EU) 2024/2847 (https://eur-l"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "PPWR / Digital Product Passport",
+    "url": "https://github.com/dhongu/deltatech/pull/4938",
+    "date": "2026-12-25",
+    "installs_or_engagement": "3 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "[FIX] deltatech_dc: declarations only for customer deliveries and invoices: Refs 4928 Refs 4092 4928 \u2014 declarations created from receipts and vendor bills The report bindings cover every transfer and invoice and nothing filtered the document. Now: - deliveries: destination is a customer lo"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "PPWR / Digital Product Passport",
+    "url": "https://github.com/RaulKalev/SoundCalcs/pull/40",
+    "date": "2026-12-25",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Speaker library: a filter for EN 54-24 certified speakers: <!-- claude-projects-attribution: {\"github_login\":\"RaulKalev\"} -- _Requested by Raul \u00b7 project thread (https://claude.ai/code/project/chan_01T8QkwwPuurcABgC1BwveGr?thread=cmsg_01T8QkwwPuurcABgC1BwveGr2QtUWd8zZJxMZBCas2KpPf)_ The sp"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "PPWR / Digital Product Passport",
+    "url": "https://github.com/dhongu/deltatech/issues/4928",
+    "date": "2026-12-25",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "[deltatech_dc] Declarations of conformity are created from receipts and vendor bills: Module: deltatech_dc \u2014 Version: 20.0 Problem The declaration-of-conformity reports are bound to every transfer and every invoice. Printing them from a receipt or from a vendor bill creates declaration of "
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU Pay Transparency",
+    "url": "https://github.com/alantriesagain/awesome-local-first/pull/214",
+    "date": "2026-12-25",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Add Vardgo EU Pay Transparency Diagnostic: Adds Vardgo EU Pay Transparency Diagnostic to Applications \u2192 Productivity & Knowledge Management, in alphabetical order before Volon. It is a free browser-local diagnostic for the EU Pay Transparency Directive (2023/970) Article 9 gender pay gap i"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU Pay Transparency",
+    "url": "https://github.com/ppearson83-hash/workday-data-map/pull/197",
+    "date": "2026-12-02",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "ASM-009: regulation packs with effective dates (EU pay transparency by country, UK gender pay gap): ASM-009: regulation packs with effective dates This adds assessment/regulation/ . It holds pay reporting rules for each regulation and country. Each rule cites its article and gives the date"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU Pay Transparency",
+    "url": "https://github.com/punkpeye/awesome-remote-mcp-servers/pull/6433",
+    "date": "2026-11-29",
+    "installs_or_engagement": "1 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Add Bandplain (pay transparency rules): Adds Bandplain, a remote MCP server operated by PPFTEC S.R.L. (Romania): read-only pay transparency rules for EU countries, US states and Canadian provinces (job-ad pay checks, ranges from pay bands, pay-information request deadlines, gender pay-gap "
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "EU Pay Transparency",
+    "url": "https://github.com/D0M3N1C0X/pay-transparency-readiness-kit/pull/8",
+    "date": "2026-11-25",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Against the official figures: the employer set against Eurostat: What Report section 8, Against the official figures : each employer's gap set against the figure it will be compared with once published. - src/fetch_eurostat.py : fetches Eurostat earn_gr_gpgr2 (unadjusted gender pay gap by "
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "Postman self-host / paywall",
+    "url": "https://github.com/Galhoom22/software-factory-all-in-one/pull/216",
+    "date": "2026-12-26",
+    "installs_or_engagement": "1 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "feat: proof on outside services, progressive web apps, one codebase by default (4.9.0): What and why feat: proof on outside services, progressive web apps, one codebase by default (4.9.0) Automated publish of the planning source copy (59 files). From CHANGELOG.md 4.9.0 - 2026-12-26: Proof "
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "Postman self-host / paywall",
+    "url": "https://github.com/allenheltondev/olivias-garden-foundation/pull/600",
+    "date": "2026-12-26",
+    "installs_or_engagement": "1 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Return 403 from Pro-only endpoints for free and supporter tiers: Closes 505 <!-- updraft-merge -- Merging is up to a person. Opened as a draft.<!-- /updraft-merge -- View this work in Updraft (https://updraft.readysetcloud.io/installations/183817939/workflows/1156261408-i505) Commits (1) t"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "Postman self-host / paywall",
+    "url": "https://github.com/Ender-Via/Giasu/pull/52",
+    "date": "2026-12-26",
+    "installs_or_engagement": "1 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "[BE][FE] Th\u1ed1ng k\u00ea bu\u1ed5i h\u1ecdc, demo h\u1ecdc ph\u00ed v\u00e0 AI h\u1ed7 tr\u1ee3 gia s\u01b0 (m\u1ee5c 5, 9, 12, 13): L\u00e0m g\u00ec Ph\u1ea1m vi g\u1ed3m b\u1ed1n m\u1ee5c c\u1ee7a L\u00e2n Tr\u1ea7n sau b\u00e1o c\u00e1o. - M\u1ee5c 5 \u2014 B\u1ed5 sung th\u1ed1ng k\u00ea bu\u1ed5i h\u1ecdc theo gi\u1edd Vi\u1ec7t Nam cho qu\u1ea3n tr\u1ecb vi\u00ean. Ph\u1ec5u tuy\u1ec3n ch\u1ecdn t\u00ednh c\u1ea3 phi\u1ebfu t\u1eebng \u0111\u01b0\u1ee3c xem r\u1ed3i b\u1ecb r\u00fat ho\u1eb7c t\u1eeb ch\u1ed1i. Hai b\u00ean xem \u0111\u01b0"
+  },
+  {
+    "channel": "Channel 2",
+    "source_platform": "github_issues",
+    "target_product_or_topic": "Postman self-host / paywall",
+    "url": "https://github.com/rust-man-org/rustman/issues/84",
+    "date": "2026-12-26",
+    "installs_or_engagement": "0 comments",
+    "rating_or_score": "GitHub Issue",
+    "spend_signal": "compliance_or_tooling_pain",
+    "verbatim_quote": "Feature request: built-in dynamic variables and user-defined generators: When testing a create-user endpoint, I want a fresh email on each Send and the same email in two fields of that request. Today I can use a pre-request script, but I'd like to reuse this pattern across requests without"
+  }
+]

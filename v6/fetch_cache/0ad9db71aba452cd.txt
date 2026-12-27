@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=swiggy+OR+zomato+refund+india&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 18,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 153,
+      "roundTrip": 17
+    },
+    "fetch": {
+      "query": 16,
+      "total": 17
+    },
+    "total": 18
+  },
+  "query": "swiggy OR zomato refund india",
+  "serverTimeMS": 171
+}

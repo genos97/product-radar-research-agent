@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Shopify-to-QBO%2FXero+Deterministic+Zero-Drop+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 56,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 28
+    },
+    "fetch": {
+      "query": 55,
+      "total": 55
+    },
+    "total": 56
+  },
+  "query": "Shopify-to-QBO/Xero Deterministic Zero-Drop pricing OR manual",
+  "serverTimeMS": 56
+}

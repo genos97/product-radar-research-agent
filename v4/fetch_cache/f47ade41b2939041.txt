@@ -1,0 +1,134 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "open",
+            "source"
+          ],
+          "value": "SEEKING WORK | Remote | Contract<p>Hi! Do you need engaging, useful technical content?<p>That amazing thing you're building—I can show people how to use it. I'm a tech writer with extensive experience in engaging demanding technical and non-technical users with relevant, accurate content. And I've helped documentation teams to write more and fuss less by implementing process improvements and automation.<p>Current and past deliverables: Developer advocacy, technical blogging, white papers, ghost writing, user documentation.<p>Subjects: AI &amp; machine learning, <em>SaaS</em> platforms, software development, healthcare <em>workflow</em>, fintech, <em>open</em> <em>source</em> software.<p>More info:<p><a href=\"https://egopontem.com\" rel=\"nofollow\">https://egopontem.com</a><p><a href=\"https://github.com/marcpaq\">https://github.com/marcpaq</a><p><a href=\"https://www.linkedin.com/in/marcpaq/\" rel=\"nofollow\">https://www.linkedin.com/in/marcpaq/</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Freelancer? Seeking freelancer? (December 2024)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_marcpaq",
+        "story_42297423"
+      ],
+      "comment_text": "SEEKING WORK | Remote | Contract<p>Hi! Do you need engaging, useful technical content?<p>That amazing thing you&#x27;re building—I can show people how to use it. I&#x27;m a tech writer with extensive experience in engaging demanding technical and non-technical users with relevant, accurate content. And I&#x27;ve helped documentation teams to write more and fuss less by implementing process improvements and automation.<p>Current and past deliverables: Developer advocacy, technical blogging, white papers, ghost writing, user documentation.<p>Subjects: AI &amp; machine learning, SaaS platforms, software development, healthcare workflow, fintech, open source software.<p>More info:<p><a href=\"https:&#x2F;&#x2F;egopontem.com\" rel=\"nofollow\">https:&#x2F;&#x2F;egopontem.com</a><p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;marcpaq\">https:&#x2F;&#x2F;github.com&#x2F;marcpaq</a><p><a href=\"https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;marcpaq&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;marcpaq&#x2F;</a>",
+      "created_at": "2024-12-02T17:01:04Z",
+      "created_at_i": 1733158864,
+      "objectID": "42298044",
+      "parent_id": 42297423,
+      "story_id": 42297423,
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (December 2024)",
+      "updated_at": "2024-12-02T17:11:55Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "open",
+            "source"
+          ],
+          "value": "I built Doppelganger, a self-hosted browser automation platform that lets developers and teams run automated tasks entirely on their own infrastructure. It’s designed for situations where privacy, control, and reliability are critical, and <em>SaaS</em> solutions aren’t suitable.<p>*Problem*  \nMost browser automation tools or <em>workflow</em> <em>SaaS</em> platforms require exposing internal systems or relying on third-party servers. This creates problems such as:\n- Data privacy concerns\n- Limited control over execution and environment\n- Difficulty scaling complex automated tasks\n- Challenges with custom triggers or internal services<p>Many developers end up writing brittle scripts or local hacks that are hard to maintain or integrate.<p>*Solution*  \nDoppelganger lets you:\n- Run headless browser automation on your own servers or cloud instances\n- Trigger tasks programmatically via REST or WebSocket APIs\n- Orchestrate tasks with proper logging, error handling, and scheduling\n- Extend functionality with custom scripts or modules\n- Monitor tasks optionally via a lightweight UI while keeping automation headless<p>*Technical Details*  \n- Node.js-based, modular architecture\n- Docker-ready for easy deployment\n- Full logging, error handling, and orchestration for production-grade automation\n- <em>Open</em>-<em>source</em> core with optional cloud <em>SaaS</em> layer for orchestration<p>*Why it matters*  \nDoppelganger enables teams to automate complex browser tasks securely and reliably without relying on external <em>SaaS</em>. It’s ideal for:\n- Developers and teams behind firewalls\n- Internal tools that require automation but cannot leave private infrastructure\n- Anyone building repeatable browser automation with full control<p>*Feedback &amp; discussion*  \nI’d love to hear from the HN community:\n- How do you currently run browser automation on self-hosted infrastructure?\n- What are the biggest pain points with existing tools?\n- Any features you think are critical for self-hosted automation?<p>Full docs and setup: <a href=\"https://doppelgangerdev.com\" rel=\"nofollow\">https://doppelgangerdev.com</a><p><em>Open</em> to feedback, suggestions, and technical discussion. Thanks!"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Doppelganger: Self-hosted browser automation and task orchestration"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://doppelgangerdev.com"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_mnemosyneai",
+        "story_46518890"
+      ],
+      "comment_text": "I built Doppelganger, a self-hosted browser automation platform that lets developers and teams run automated tasks entirely on their own infrastructure. It’s designed for situations where privacy, control, and reliability are critical, and SaaS solutions aren’t suitable.<p>*Problem*  \nMost browser automation tools or workflow SaaS platforms require exposing internal systems or relying on third-party servers. This creates problems such as:\n- Data privacy concerns\n- Limited control over execution and environment\n- Difficulty scaling complex automated tasks\n- Challenges with custom triggers or internal services<p>Many developers end up writing brittle scripts or local hacks that are hard to maintain or integrate.<p>*Solution*  \nDoppelganger lets you:\n- Run headless browser automation on your own servers or cloud instances\n- Trigger tasks programmatically via REST or WebSocket APIs\n- Orchestrate tasks with proper logging, error handling, and scheduling\n- Extend functionality with custom scripts or modules\n- Monitor tasks optionally via a lightweight UI while keeping automation headless<p>*Technical Details*  \n- Node.js-based, modular architecture\n- Docker-ready for easy deployment\n- Full logging, error handling, and orchestration for production-grade automation\n- Open-source core with optional cloud SaaS layer for orchestration<p>*Why it matters*  \nDoppelganger enables teams to automate complex browser tasks securely and reliably without relying on external SaaS. It’s ideal for:\n- Developers and teams behind firewalls\n- Internal tools that require automation but cannot leave private infrastructure\n- Anyone building repeatable browser automation with full control<p>*Feedback &amp; discussion*  \nI’d love to hear from the HN community:\n- How do you currently run browser automation on self-hosted infrastructure?\n- What are the biggest pain points with existing tools?\n- Any features you think are critical for self-hosted automation?<p>Full docs and setup: <a href=\"https:&#x2F;&#x2F;doppelgangerdev.com\" rel=\"nofollow\">https:&#x2F;&#x2F;doppelgangerdev.com</a><p>Open to feedback, suggestions, and technical discussion. Thanks!",
+      "created_at": "2026-01-06T21:15:45Z",
+      "created_at_i": 1767734145,
+      "objectID": "46518891",
+      "parent_id": 46518890,
+      "story_id": 46518890,
+      "story_title": "Doppelganger: Self-hosted browser automation and task orchestration",
+      "story_url": "https://doppelgangerdev.com",
+      "updated_at": "2026-03-05T23:17:42Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "saas",
+            "workflow",
+            "open",
+            "source"
+          ],
+          "value": "SEEKING WORK | Remote | Contract<p>Hi! Do you need engaging, useful technical content?<p>That amazing thing you're building—I can show people how to use it. I'm a tech writer with extensive experience in engaging demanding technical and non-technical users with relevant, accurate content. And I've helped documentation teams to write more and fuss less by implementing process improvements and automation.<p>Current and past deliverables: Developer advocacy, technical blogging, white papers, ghost writing, user documentation.<p>Subjects: <em>SaaS</em> platforms, software development, healthcare <em>workflow</em>, fintech, machine learning, <em>open</em> <em>source</em> software.<p>More info:<p><a href=\"https://egopontem.com\" rel=\"nofollow\">https://egopontem.com</a><p><a href=\"https://github.com/marcpaq\">https://github.com/marcpaq</a><p><a href=\"https://www.linkedin.com/in/marcpaq/\" rel=\"nofollow\">https://www.linkedin.com/in/marcpaq/</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Freelancer? Seeking freelancer? (November 2024)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_marcpaq",
+        "story_42017579"
+      ],
+      "comment_text": "SEEKING WORK | Remote | Contract<p>Hi! Do you need engaging, useful technical content?<p>That amazing thing you&#x27;re building—I can show people how to use it. I&#x27;m a tech writer with extensive experience in engaging demanding technical and non-technical users with relevant, accurate content. And I&#x27;ve helped documentation teams to write more and fuss less by implementing process improvements and automation.<p>Current and past deliverables: Developer advocacy, technical blogging, white papers, ghost writing, user documentation.<p>Subjects: SaaS platforms, software development, healthcare workflow, fintech, machine learning, open source software.<p>More info:<p><a href=\"https:&#x2F;&#x2F;egopontem.com\" rel=\"nofollow\">https:&#x2F;&#x2F;egopontem.com</a><p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;marcpaq\">https:&#x2F;&#x2F;github.com&#x2F;marcpaq</a><p><a href=\"https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;marcpaq&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;marcpaq&#x2F;</a>",
+      "created_at": "2024-11-04T18:38:53Z",
+      "created_at_i": 1730745533,
+      "objectID": "42044682",
+      "parent_id": 42017579,
+      "story_id": 42017579,
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (November 2024)",
+      "updated_at": "2024-11-04T18:52:41Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 242,
+  "nbPages": 81,
+  "page": 0,
+  "params": "query=Saas+Workflow+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 46,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 30,
+      "total": 45
+    },
+    "total": 46
+  },
+  "query": "Saas Workflow open source",
+  "serverTimeMS": 47
+}

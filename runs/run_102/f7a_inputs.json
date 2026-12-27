@@ -1,0 +1,30 @@
+[
+  {
+    "cand_id": "CAND-101-04",
+    "problem_statement": "Show HN: We built a zero-webhook Merchant of Record for SaaS",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-run_101-HN1-002",
+      "EV-run_101-HN1-003",
+      "EV-run_101-HN1-004",
+      "EV-run_101-SE1-001",
+      "EV-run_101-SE1-002",
+      "EV-run_101-SE1-004",
+      "EV-run_101-SE1-005",
+      "EV-run_101-SE1-006",
+      "EV-run_101-SE1-007",
+      "EV-run_101-SE1-008",
+      "EV-run_102-CAND-101-04-HN-001",
+      "EV-run_102-CAND-101-04-HN-002",
+      "EV-run_102-CAND-101-04-HN-003",
+      "EV-run_102-CAND-101-04-WP-001",
+      "EV-run_102-CAND-101-04-WP-002",
+      "EV-run_102-CAND-101-04-WP-003",
+      "EV-run_102-CAND-101-04-WP-004",
+      "EV-run_102-CAND-101-04-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_102-CAND-101-04-01"
+    ]
+  }
+]

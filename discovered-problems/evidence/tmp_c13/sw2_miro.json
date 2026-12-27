@@ -1,0 +1,241 @@
+{
+  "topic": "Miro",
+  "count": 26,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Miro",
+      "date": "2013-03-20",
+      "engagement": 49,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15524776/ffmpeg-convert-mov-file-to-mp4-for-html5-video-tag-ie9",
+      "snippet": "ffmpeg convert mov file to mp4 for HTML5 video tag IE9"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Miro",
+      "date": "2012-12-12",
+      "engagement": 19,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/13831462/understanding-the-location-counter-of-gnu-linker-scripts",
+      "snippet": "Understanding the Location Counter of GNU Linker Scripts"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Miro",
+      "date": "2013-03-27",
+      "engagement": 18,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15656465/html5-video-not-playing-in-firefox",
+      "snippet": "HTML5 video not playing in Firefox"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Miro",
+      "date": "2011-02-22",
+      "engagement": 13,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/5077390/html5-video-black-screen-on-ipad",
+      "snippet": "HTML5 Video \"Black Screen\" on iPad"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051009",
+      "snippet": "Merry Christmas HN community! Three years have passed since I found myself in a difficult situation during the war with no means of supporting myself. At Christmas 2023, a miracle happened and I got a job at a startup thanks to HN. That was when I began to see the first rays of God. I started thinki"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51040851",
+      "snippet": "HUD directions don't require the device to be videoing everything and uploading it to the cloud. There's some cycling specific (and thus overly expensive) HUD glasses available: https:&#x2F;&#x2F;road.cc&#x2F;content&#x2F;tech-news&#x2F;smart-cycling-glasses-mirr... (It's an old article from 2023)"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro price increase",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50995744",
+      "snippet": "Some folks are into power trips, period. Even if its tiny micro management or largely meaningless things or shaving 5 seconds here and there. Long term thinking and rationality are not much there, ie if claude increases prices 10x or company simply decides such use cases are too niche to keep suppor"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro switched from",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50923599",
+      "snippet": "Yes, they have large mainframes (as in, the largest model, often multiple depending on the size of the company) and invest heavily in the platform at most insurance companies, and they have mainframe specific security teams that work directly with other security teams to red-team exactly the sort of"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro switched from",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50916998",
+      "snippet": "I work at the frontline of the business with sales&#x2F; presales&#x2F; product. Problems I see that give me confidence the industry and skillset will last (but still evolve). - Prototypes are still prototypes. They might have a bit more functionality and we can put things into a dashboard instead o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro we pay someone",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50859501",
+      "snippet": "Hey HN, I\u2019m Li, founder and dev behind MiniCut AI We're trying to make Minicut the FFmpeg for AI-generated media Here's a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of time and maybe ther"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro alternative to",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50749977",
+      "snippet": "https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=_qpdUNMt2yg RealEngineering on YT has a very good breakdown of the Starcloud whitepaper from March. Good numbers on a very silly idea. The gist: The numbers are just wild. Compute and power: Nvidia GB200 NVL72 rack: 72 GPUs, 36 CPU cores, 17 TB RAM, up "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro too expensive",
+      "date": "2026-12-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50734617",
+      "snippet": "To me, freelancing has always been pretty much dead. I did some small freelance jobs in university (like rarely exceeding 250 bucks a month), which was just about enough to cover my needs with the occasional going out on a Friday on good months(think 2010 when going to an moderately-expensive club f"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro price increase",
+      "date": "2026-11-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50693246",
+      "snippet": "As a technologist, I like better, more useful tech. I only go out of my way to keep using older products when the newer models are both worse in some way I care about and aren't better enough in other ways. I used a Samsung S20 Note Ultra (2020) up until a few months ago when it began to fail in a n"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro alternative to",
+      "date": "2026-11-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50663694",
+      "snippet": "I have 5 mini and micro pc running entire platform on kubernetes and I'm loving it. I'm 40 with 2 small kids so doing this by myself is nearly impossible if I want to sleep what I need. If we through depression on the pile this would be borderline wishful thinking. In other hand because of AI RAM an"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro would pay for",
+      "date": "2026-11-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50604777",
+      "snippet": "We don't have micropayments because most of the things with ads, that would have micro payments, are lemons (as in market for lemons) that are not worth paying for. Imagine Google but you pay $0.001 per result you click on, would you even bother using it? No because most of them are just seoslop."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro would pay for",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50578540",
+      "snippet": "Back in the 90s I did technical support for Winbook laptops (owned by Micro Electronics, Inc at the time if there are any MicroCenter fans in here). We had this abusively absurd policy that if a brand new laptop was shipped DoA, the *customer* had to pay to ship it back and had to wait until the new"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro still doing this in Excel",
+      "date": "2026-11-18",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50553403",
+      "snippet": "Cool. I was in the game during the period when DTMs were still being used, and ended up doing sw mods to support the PCMCIA replacements, which was a real hair puller because of lack of documentation and difficulty in getting Windows to work with the cards (a lot of work was more on the pc side - pl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro switched from",
+      "date": "2026-11-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50512048",
+      "snippet": "That's how every fridge&#x2F;freezer combo I'm aware of works. A fan circulates air over the evaporator coil in the freezer compartment both within freezer and up into the fridge compartment. It's not uncommon for the fan to break. There's also a small door in the fridge compartment (called a damper"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro too expensive",
+      "date": "2026-11-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50490013",
+      "snippet": "For me the main issue is the VST-as-a-service model which is already taking over. I don't sub or micro-transact. The Roland VariOS thing I have had very expensive instruments too, luckily mine came with the CF card with all the ones which exist. I've never hooked my MPC up to the Internet to get VST"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro too expensive",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50426688",
+      "snippet": "Interesting... Upon reflection, I feel like it's a \"yes, and\" proposition coming down to failure mode. [Type A] Constant use a constant power level: Quantum world rules would dominate. When run hot, electron tunneling will kill off individual transistors, and AFAIK that is a cascading failure mode o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro would pay for",
+      "date": "2026-10-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50271809",
+      "snippet": "I am a tech worker. This November 2026, I am going on strike. I want you to join me. This is a 100% human written wall of text. No AI tokens were spent writing&#x2F;researching this. I will be on strike for the entire third week of November. I invite you to choose your own days that you wish to stri"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro we pay someone",
+      "date": "2026-09-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49824716",
+      "snippet": "I have been thinking about calling the economic model that comes with this kind of shit Cancerpitalism, it's growth for growth sake, and that's the whole thing with Cancer. This shit is way out of control, so if you are sick, then medicines are more expensive, if you want to buy a present, all your "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro we pay someone",
+      "date": "2026-09-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49784183",
+      "snippet": "I think that what's needed is a separation of concerns. Instead of a monolithic institution that is responsible for research, student enlightenment, self-discovery, vocational training, athletic competition, etc, we could move towards a micro-institution architecture and scale the different micro-in"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro price increase",
+      "date": "2026-08-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49322577",
+      "snippet": "> I don't understand how the two viewpoints fit together Well, they don't and they do. Linux runs on everything from an $8 generic IP camera to the world's fastest supercomputers. RISC-V is attempting to achieve the same feat in hardware, so there will be many implementations at many price points. A"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro price increase",
+      "date": "2026-08-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49280634",
+      "snippet": "In the short term at a micro level, not a problem at all for people who can afford the device and probably a better deal. At a macro level, yet another category where prices will continue to increase and buyer reaction will be subdued by lower installments and longer terms. Like 50 year mortgages an"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Miro still doing this in Excel",
+      "date": "2026-01-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46580451",
+      "snippet": "Gururu's comment and the quoted text from the article seems like a reasonable possiblity for what's going on. \"we\u2019re developing Intel14A as a foundry node from the ground up in close partnership with large external customers. This is essential to designing a process that meets specific customer requ"
+    }
+  ]
+}

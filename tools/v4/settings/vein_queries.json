@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "packs": [
+    {
+      "name": "pack_0_woo_wp_india_upi",
+      "hn_comments": ["woocommerce stripe", "wordpress plugin pricing", "upi refund india OR razorpay"],
+      "github_issues": ["woocommerce stripe webhook", "invoice pdf export"],
+      "wp_plugins": ["woocommerce", "wpforms-lite"],
+      "stackexchange": ["woocommerce stripe", "dmarc spf"],
+      "amo": ["ublock-origin"],
+      "india_ios_apps": ["phonepe", "paytm", "khatabook"]
+    },
+    {
+      "name": "pack_1_jira_saas_india_qcomm",
+      "hn_comments": ["jira pricing OR tempo", "saas price increase subscription", "swiggy OR zomato refund india"],
+      "github_issues": ["n8n webhook retry", "jira api export"],
+      "wp_plugins": ["elementor", "wp-mail-smtp"],
+      "stackexchange": ["jira rest api", "stripe webhook"],
+      "amo": ["darkreader"],
+      "india_ios_apps": ["zomato", "swiggy", "vyapar"]
+    },
+    {
+      "name": "pack_2_invoice_cloud_india_travel",
+      "hn_comments": ["invoice software pricing", "aws bill shock OR egress", "makemytrip OR irctc refund india"],
+      "github_issues": ["quickbooks invoice", "docker billing OR quota"],
+      "wp_plugins": ["woocommerce-pdf-invoices-packing-slips", "litespeed-cache"],
+      "stackexchange": ["quickbooks api", "aws billing"],
+      "amo": ["bitwarden-password-manager"],
+      "india_ios_apps": ["makemytrip", "cred", "nobroker"]
+    },
+    {
+      "name": "pack_3_email_ai_india_fintech",
+      "hn_comments": ["litmus OR email outlook html", "llm api cost per month", "zerodha OR groww kyc india"],
+      "github_issues": ["email html outlook", "llm token cost"],
+      "wp_plugins": ["contact-form-7", "yoast-seo"],
+      "stackexchange": ["email html outlook", "openai api cost"],
+      "amo": ["ublock-origin"],
+      "india_ios_apps": ["zerodha", "groww", "blinkit"]
+    }
+  ]
+}

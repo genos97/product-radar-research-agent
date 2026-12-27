@@ -1,0 +1,62 @@
+{
+  "query": "wholesale B2B ERP inventory sync",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "wholesale B2B ERP inventory sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-10-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Synchronisation throws up many problems that have to be resolved manually. Main issue is synchronising versions over projects. Often Synchronisation stops and we have to resync manually. Contacting the support on this issue resulted in \"please schedule an appointment\", where no one showed up. Now wa"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "wholesale B2B ERP inventory sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-08-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "not working for jira product discovery"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "wholesale B2B ERP inventory sync",
+      "target_product": "Elements Copy & Sync (clone issues, projects and epics)",
+      "url": "https://marketplace.atlassian.com/apps/1211111/com.valiantys.jira.plugins.exocet.jira-plugin-exocet-pro?tab=reviews",
+      "date": "2026-01-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It is a great app and saves us a lot of money. We sync issues between JSM and Jira Software. In this case we don't need the expensive JSM agent licenses for all our employees. The support is also great, fast and good. Just what a customer need. One star is missing because the logging can do better. "
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "wholesale B2B ERP inventory sync",
+      "target_product": "Inventory Management App -Zoho (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.zoho.inventory",
+      "date": "2026-10-27",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Forced update when I've got the app open in front of a client with a time-sensitive job. The update wasn't even critical for the app's functions."
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "wholesale B2B ERP inventory sync",
+      "target_product": "Inventory Management App -Zoho (1,000,000+)",
+      "url": "https://play.google.com/store/apps/details?id=com.zoho.inventory",
+      "date": "2026-09-09",
+      "installs_or_engagement": "1,000,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "really bad app wouldn't even create account"
+    }
+  ]
+}

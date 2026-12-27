@@ -1,0 +1,15 @@
+{
+  "eval_version": "3.0",
+  "target": "evidence.jsonl",
+  "n_signals": 265,
+  "real_pain_rate": 0.3208,
+  "money_signal_rate": 0.0226,
+  "praise_caught": 0,
+  "fine_fp_caught": 13,
+  "cluster_purity_median": 1.0,
+  "pii_findings": 0,
+  "precision_pain": null,
+  "f1_pain": null,
+  "precision_money": null,
+  "f1_money": null
+}

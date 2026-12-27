@@ -1,0 +1,258 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "What you described doesn't seem to be related to looking for &quot;what kind of <em>open</em> <em>source</em>&quot; it is, but what kind of software it is in <em>general</em>. Just because it's on <em>Github</em> has no bearing on what kind of software it is. Take this, for example:<p><a href=\"https://github.com/ValveSoftware/steam-for-linux\" rel=\"nofollow\">https://<em>github</em>.com/ValveSoftware/steam-for-linux</a><p>On <em>Github</em> - yes<p><em>Free</em>/<em>open</em> <em>source</em> - no<p><em>Source</em> available - no<p>Being ignorant of the taxonomy of the software landscape doesn't change that taxonomy. <em>Open</em> <em>source</em> is a meaningful term which has been used for a long time to refer to a specific set of criteria. It was established in the first place as an alternative criteria than &quot;<em>free</em> software&quot;, which also has a well understood definition.<p>I don't have any scholarly research on the subject to put forward, but I can tell you that ignorance of the meaning of &quot;<em>open</em> <em>source</em>&quot; always comes from without. The community building <em>open</em> <em>source</em> software understands what it means, and it's only at the fringes - like HN, where <em>open</em> <em>source</em> hackers mingle freely with capitalists deseparately seeking an angle to turn into profit - where the issue muddies."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "N8n.io – Workflow automation alternative to Zapier"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://n8n.io/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Sir_Cmpwn",
+        "story_21191676"
+      ],
+      "children": [
+        21197139
+      ],
+      "comment_text": "What you described doesn&#x27;t seem to be related to looking for &quot;what kind of open source&quot; it is, but what kind of software it is in general. Just because it&#x27;s on Github has no bearing on what kind of software it is. Take this, for example:<p><a href=\"https:&#x2F;&#x2F;github.com&#x2F;ValveSoftware&#x2F;steam-for-linux\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ValveSoftware&#x2F;steam-for-linux</a><p>On Github - yes<p>Free&#x2F;open source - no<p>Source available - no<p>Being ignorant of the taxonomy of the software landscape doesn&#x27;t change that taxonomy. Open source is a meaningful term which has been used for a long time to refer to a specific set of criteria. It was established in the first place as an alternative criteria than &quot;free software&quot;, which also has a well understood definition.<p>I don&#x27;t have any scholarly research on the subject to put forward, but I can tell you that ignorance of the meaning of &quot;open source&quot; always comes from without. The community building open source software understands what it means, and it&#x27;s only at the fringes - like HN, where open source hackers mingle freely with capitalists deseparately seeking an angle to turn into profit - where the issue muddies.",
+      "created_at": "2019-10-08T20:22:11Z",
+      "created_at_i": 1570566131,
+      "objectID": "21196762",
+      "parent_id": 21196590,
+      "story_id": 21191676,
+      "story_title": "N8n.io – Workflow automation alternative to Zapier",
+      "story_url": "https://n8n.io/",
+      "updated_at": "2024-09-20T05:04:00Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "When talking about <em>GitHub</em> stars and money, it's important to understand the other side of the equation.<p>A useful <em>free</em> and <em>open</em> <em>source</em> project garners <em>GitHub</em> stars and <em>general</em> recognition because it is useful, but also because it is <em>free</em>.  The stars are the social compensation in this case.  The <em>free</em> nature of the software is essential to that relationship."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "<em>GitHub</em> stars won't pay your rent (2020)"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://kitze.io/posts/<em>github</em>-stars-wont-pay-your-rent"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_TAForObvReasons",
+        "story_33540293"
+      ],
+      "children": [
+        33541216,
+        33541446
+      ],
+      "comment_text": "When talking about GitHub stars and money, it&#x27;s important to understand the other side of the equation.<p>A useful free and open source project garners GitHub stars and general recognition because it is useful, but also because it is free.  The stars are the social compensation in this case.  The free nature of the software is essential to that relationship.",
+      "created_at": "2022-11-10T01:41:07Z",
+      "created_at_i": 1668044467,
+      "objectID": "33541045",
+      "parent_id": 33540293,
+      "story_id": 33540293,
+      "story_title": "GitHub stars won't pay your rent (2020)",
+      "story_url": "https://kitze.io/posts/github-stars-wont-pay-your-rent",
+      "updated_at": "2024-09-20T12:27:01Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "If you ever felt like you want to have a <em>GitHub</em> code review experience without pushing the code to <em>GitHub</em> you may want to look at GitWarren.<p>More and more of my work is leveraged by agents orchestrated on my computers and when working for companies where I can't just push unreviewed agent's work to <em>GitHub</em>, I was really looking for a way to nicely iterate on the PR locally (I'm freelance programmer for corporations of all sizes). I checked existing solutions and they were missing some things, so I built my own app that has:<p>- threads of comments (not just a single comment)<p>- support for images (both in git diff and in comments so your agents can push and pull images/screenshots)<p>- <em>general</em> discussion on the PR<p>- agents can discuss changes between themselves (maybe you ask one agent to review other agent's work)<p>- you can comment files not related to the change<p>- you can see uncommitted changes so you can make a review before anything gets committed<p>- there's mcp/desktop app/cli and webUI so you can choose what you like<p>- it works with tailnet and ssh (GitWarren talks to other instances on your machines)<p>- you can make a review on your phone<p>and the most important<p>- you can really feel like on <em>GitHub</em> without pushing to <em>GitHub</em><p>All this is <em>free</em> and <em>open</em> <em>source</em>. Take a look and leave your feedback - I'm currently pushing an update every day, as I discover more things each day I work with it as my personal code review tool."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "<em>GitHub</em> code review experience but locally"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://gitwarren.com/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_xfor",
+        "story_49711890"
+      ],
+      "comment_text": "If you ever felt like you want to have a GitHub code review experience without pushing the code to GitHub you may want to look at GitWarren.<p>More and more of my work is leveraged by agents orchestrated on my computers and when working for companies where I can&#x27;t just push unreviewed agent&#x27;s work to GitHub, I was really looking for a way to nicely iterate on the PR locally (I&#x27;m freelance programmer for corporations of all sizes). I checked existing solutions and they were missing some things, so I built my own app that has:<p>- threads of comments (not just a single comment)<p>- support for images (both in git diff and in comments so your agents can push and pull images&#x2F;screenshots)<p>- general discussion on the PR<p>- agents can discuss changes between themselves (maybe you ask one agent to review other agent&#x27;s work)<p>- you can comment files not related to the change<p>- you can see uncommitted changes so you can make a review before anything gets committed<p>- there&#x27;s mcp&#x2F;desktop app&#x2F;cli and webUI so you can choose what you like<p>- it works with tailnet and ssh (GitWarren talks to other instances on your machines)<p>- you can make a review on your phone<p>and the most important<p>- you can really feel like on GitHub without pushing to GitHub<p>All this is free and open source. Take a look and leave your feedback - I&#x27;m currently pushing an update every day, as I discover more things each day I work with it as my personal code review tool.",
+      "created_at": "2026-09-15T13:00:21Z",
+      "created_at_i": 1789477221,
+      "objectID": "49711891",
+      "parent_id": 49711890,
+      "story_id": 49711890,
+      "story_title": "GitHub code review experience but locally",
+      "story_url": "https://gitwarren.com/",
+      "updated_at": "2026-09-15T13:05:57Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I'm showing my age, but here's an abridged list:<p>1. Google Search - before Google came out, it was wading through Alta-vista and Yahoo's hand picked pages and ignoring the 50% adult content spam, or using a physical 'phone book' of web pages<p>2. Google Email - when it game out, the fact that it had gigabytes of storage was astounding<p>3. Wikipedia - this became one of the first resources for most queries that weren't highly specialized and, even, then, sometimes Wikipedia would come through<p>4. Stack Overflow - hours or days of debugging are reduced to a search with an occasional copy/paste<p>5. Arduino - suddenly electronics became within reach and was reduced, for the most part, to software, all for a fraction of the cost microcontrollers and electronics were just a decade previously<p>6. Amazon, Aliexpress, Ebay - to a certain extent. Each provided a trove of sellers with access to items that were previously very difficult and expensive to find, sometimes with a 10x difference in price or accessibility. They've all kind of normalized out now but there was a time when they were more differentiated.<p>7. Raspberry Pi - A full linux box with a Ghz processor for $20-$50. There was a time when we were talking about the $100 laptop as the great white whale<p>8. Archive.org - one of the few resources that has an astounding amount of public domain work that can be searched, sorted and downloaded<p>9. <em>Github</em> - the amount of <em>free</em>/libre/<em>open</em> <em>source</em> software that can be accessed and used is at least an order of magnitude larger than it's closest competitor (Gitlab? Sourceforge?). It's not just investing in Git's <em>source</em> management model, it's also providing a clean interface to search code and present projects cleanly<p>Maybe these are all obvious but you did ask...<p>Here are some software projects that I think give me a &quot;10x&quot; boost or I think have large potential:<p>* Bootstrap - Before bootstrap, I could barely cobble a website together that didn't look like it came out of the 90s<p>* Clipperlib - When you need to do 2d polygon boolean operations, in a programmatic way, Angus Johnson's clipperlib is it<p>* WebAudio - I'm still playing with this but this provides an entry point to music creation that was orders of magnitude more painful before. Currently I'm playing with Gibber (gibber.cc)<p>* Face Recognition - This is now a Python package that you can use to find faces in images. This used to be bleeding edge technology just a decade ago<p>* Mozilla's DeepSpeech - though it still has it's problems, for someone who has a mind to, they could theoretically make (an offline and FOSS) competitor to Google's Dot and Amazon's Alexa<p>Unix/Linux in <em>general</em> provides many orders of magnitude more productivity than any other environment I've worked in (at least for me) so I'm not sure it's worth going into all the tools, &quot;classic&quot; and recent, that help me build software, analyze data, do data wrangling or any of the other myriad of tasks that I do."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: What are some “10x” software product innovations you have experienced?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_abetusk",
+        "story_26477507"
+      ],
+      "children": [
+        26479731
+      ],
+      "comment_text": "I&#x27;m showing my age, but here&#x27;s an abridged list:<p>1. Google Search - before Google came out, it was wading through Alta-vista and Yahoo&#x27;s hand picked pages and ignoring the 50% adult content spam, or using a physical &#x27;phone book&#x27; of web pages<p>2. Google Email - when it game out, the fact that it had gigabytes of storage was astounding<p>3. Wikipedia - this became one of the first resources for most queries that weren&#x27;t highly specialized and, even, then, sometimes Wikipedia would come through<p>4. Stack Overflow - hours or days of debugging are reduced to a search with an occasional copy&#x2F;paste<p>5. Arduino - suddenly electronics became within reach and was reduced, for the most part, to software, all for a fraction of the cost microcontrollers and electronics were just a decade previously<p>6. Amazon, Aliexpress, Ebay - to a certain extent. Each provided a trove of sellers with access to items that were previously very difficult and expensive to find, sometimes with a 10x difference in price or accessibility. They&#x27;ve all kind of normalized out now but there was a time when they were more differentiated.<p>7. Raspberry Pi - A full linux box with a Ghz processor for $20-$50. There was a time when we were talking about the $100 laptop as the great white whale<p>8. Archive.org - one of the few resources that has an astounding amount of public domain work that can be searched, sorted and downloaded<p>9. Github - the amount of free&#x2F;libre&#x2F;open source software that can be accessed and used is at least an order of magnitude larger than it&#x27;s closest competitor (Gitlab? Sourceforge?). It&#x27;s not just investing in Git&#x27;s source management model, it&#x27;s also providing a clean interface to search code and present projects cleanly<p>Maybe these are all obvious but you did ask...<p>Here are some software projects that I think give me a &quot;10x&quot; boost or I think have large potential:<p>* Bootstrap - Before bootstrap, I could barely cobble a website together that didn&#x27;t look like it came out of the 90s<p>* Clipperlib - When you need to do 2d polygon boolean operations, in a programmatic way, Angus Johnson&#x27;s clipperlib is it<p>* WebAudio - I&#x27;m still playing with this but this provides an entry point to music creation that was orders of magnitude more painful before. Currently I&#x27;m playing with Gibber (gibber.cc)<p>* Face Recognition - This is now a Python package that you can use to find faces in images. This used to be bleeding edge technology just a decade ago<p>* Mozilla&#x27;s DeepSpeech - though it still has it&#x27;s problems, for someone who has a mind to, they could theoretically make (an offline and FOSS) competitor to Google&#x27;s Dot and Amazon&#x27;s Alexa<p>Unix&#x2F;Linux in general provides many orders of magnitude more productivity than any other environment I&#x27;ve worked in (at least for me) so I&#x27;m not sure it&#x27;s worth going into all the tools, &quot;classic&quot; and recent, that help me build software, analyze data, do data wrangling or any of the other myriad of tasks that I do.",
+      "created_at": "2021-03-16T15:40:19Z",
+      "created_at_i": 1615909219,
+      "objectID": "26478262",
+      "parent_id": 26477507,
+      "story_id": 26477507,
+      "story_title": "Ask HN: What are some “10x” software product innovations you have experienced?",
+      "updated_at": "2024-09-20T08:12:41Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "&gt; It is appalling that @<em>github</em> flagged the JuliaImages org without any prior warning. This has broken the #JuliaLang ecosystem in a pretty bad way because many packages depend on Images.jl.<p>Well they control the platform and its Julia's fault for choosing them and hosting the entire repository and essential ecosystem on <em>GitHub</em> instead of self-hosting the essential repositories themselves. This already happens to all <em>Github</em>-hosted projects in <em>general</em>.<p>Ideally, in a self-hosted environment involving <em>open</em>-<em>source</em> projects, a trusted sys-admin of the project would be on-call and step in to fix the issue, rather than wait for support or even the <em>GitHub</em> CEO to step in and fix it for you.<p>Platform-wise, congratulations to <em>GitHub</em> for showing once again why <em>free</em> and <em>open</em>-<em>source</em> projects should be self-hosted using either GitLab, Gerrit, cgit or Gitea instead of being centralised in one platform."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "<em>GitHub</em> flags repo, breaks Julia ecosystem, <em>Github</em> CEO fixes within the hour"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://twitter.com/Viral_B_Shah/status/1241847951443492865"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_rvz",
+        "story_22663627"
+      ],
+      "children": [
+        22663887
+      ],
+      "comment_text": "",
+      "created_at": "2020-03-23T13:07:51Z",
+      "created_at_i": 1584968871,
+      "objectID": "22663722",
+      "parent_id": 22663627,
+      "story_id": 22663627,
+      "story_title": "GitHub flags repo, breaks Julia ecosystem, Github CEO fixes within the hour",
+      "story_url": "https://twitter.com/Viral_B_Shah/status/1241847951443492865",
+      "updated_at": "2024-09-20T05:53:49Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 280,
+  "nbPages": 56,
+  "page": 0,
+  "params": "query=General+Github+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 127,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 26
+    },
+    "afterFetch": {
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 1,
+          "total": 1
+        },
+        "total": 3
+      },
+      "total": 3
+    },
+    "fetch": {
+      "query": 32,
+      "scanning": 89,
+      "total": 122
+    },
+    "total": 127
+  },
+  "query": "General Github free open source",
+  "serverTimeMS": 128
+}

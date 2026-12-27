@@ -1,0 +1,97 @@
+{
+  "query": "eu vat",
+  "count": 8,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Germanized for WooCommerce (70,000+ installs)",
+      "url": "https://wordpress.org/support/topic/fur-meinen-schweizer-woocommerce-shop-leider-eine-sehr-schlechte-erfahrung/",
+      "date": "2026-07-12",
+      "installs_or_engagement": "70,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Germanized for WooCommerce] F\u00fcr meinen Schweizer WooCommerce-Shop leider eine sehr schlechte Erfahrung. (1 star): Replies: 3 Rating: 1 star Nach der Einrichtung wurden mehrere bereits korrekt konfigurierte WooCommerce-Einstellungen einfach ver\u00e4ndert. Unter anderem wechselte die Shop-W\u00e4hrung von CHF"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/bug-not-fixed-no-support/",
+      "date": "2026-12-10",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Bug not fixed, no support (1 star): Replies: 0 Rating: 1 star We reported bug 17th of Aug 2026. The bug report was well documented and included all essential for fix. First we received replies with promises for"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/became-bloated-with-most-recent-update/",
+      "date": "2026-11-21",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Became bloated with most recent update (1 star): Replies: 1 Rating: 1 star Been using this plugin for many years. It offered for a \u201clifetime\u201d access to a number of little tweak features that made some things a "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/version-10-is-a-ui-nightmare/",
+      "date": "2026-11-19",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Version 10 is a UI nightmare. (1 star): Replies: 1 Rating: 1 star I updated to Version 10.0 of this plugin last night. I got to my desk this morning and opened the admin panel of my website to find a ridiculous"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/terrible-update10-version-poor-compatibility-and-wasted-money/",
+      "date": "2026-11-18",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Terrible update10 version , poor compatibility and wasted money (1 star): Replies: 1 Rating: 1 star I am extremely disappointed with Booster for WooCommerce. Disastrous admin menu and serious performance issues"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/wtf-version-10/",
+      "date": "2026-11-18",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Version 10? (1 star): Replies: 3 Rating: 1 star I didn\u2019t think it could get any worse, but version 10 is really rock bottom. Could they pile on any more sensory overload and even more menu items, which can\u2019t ev"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/the-worst-support-ive-ever-seen/",
+      "date": "2026-10-05",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] The Worst Support I\u2019ve Ever Seen (1 star): Replies: 1 Rating: 1 star I am sharing my experience with the support provided for this plugin. We reported a technical issue affecting the generation of PDF invoices "
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "eu vat",
+      "target_product": "Paid Membership Subscriptions \u2013 Effortless Memberships, Recurring Payments & Content Restriction (10,000+ installs)",
+      "url": "https://wordpress.org/support/topic/nonsense-plugin/",
+      "date": "2026-08-11",
+      "installs_or_engagement": "10,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Paid Membership Subscriptions - Effortless Memberships, Recurring Payments & Content Restriction] Nonsense Plugin (1 star): Replies: 4 Rating: 1 star This is an awful plugin with too many rabbit holes to descend into. And\u2026 they will sneakily take 2% of your proceeds when using Stripe (which was imp"
+    }
+  ]
+}

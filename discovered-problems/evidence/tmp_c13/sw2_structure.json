@@ -1,0 +1,52 @@
+{
+  "topic": "Jira Structure",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Structure",
+      "date": "2015-07-23",
+      "engagement": 90,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/31582524/how-to-check-multiple-objects-for-nullity",
+      "snippet": "How to check multiple objects for nullity?"
+    },
+    {
+      "source": "github_issues",
+      "query": "Jira Structure alternative OR expensive",
+      "date": "2026-03-03",
+      "engagement": 21,
+      "scope": "issue",
+      "url": "https://github.com/apache/spark/issues/54603",
+      "snippet": "[FEATURE REQUEST] Add ADBC (Arrow Database Connectivity) Data Source - Add a native ADBC (Arrow Database Connectivity) data source to Spark, similar in spirit to the existing JDBC data source but built on the Arrow-native [ADBC](https://arrow.apache.org/adbc/) API. ADBC is a database connectivity AP"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Structure",
+      "date": "2016-05-25",
+      "engagement": 20,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/37439776/why-is-my-golang-channel-write-blocking-forever",
+      "snippet": "Why is my Golang Channel Write Blocking Forever?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Structure",
+      "date": "2019-11-15",
+      "engagement": 17,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/58876213/how-can-i-add-type-hints-to-my-monkey-patched-function-to-an-existing-modules-c",
+      "snippet": "How can I add type hints to my monkey-patched function to an existing module&#39;s class?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Structure",
+      "date": "2013-08-07",
+      "engagement": 15,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/18098552/using-symfony-2-cli-tools-how-can-i-generate-getters-and-setters-with-correct-t",
+      "snippet": "Using Symfony 2 CLI tools, how can I generate getters and setters with correct type hinting for sub-classes?"
+    }
+  ]
+}

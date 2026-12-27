@@ -1,0 +1,114 @@
+[
+  {
+    "addon": "Structure by Tempo",
+    "stars": 3,
+    "date": "2025-06-16",
+    "url": "https://marketplace.atlassian.com/apps/1210617?tab=reviews",
+    "quote": "This app makes an amazing job in order to have an overview over our Jira issues. It is really simple to use for the basic use-cases. Formulas can be tricky to build but AI helps a lot there. We recently moved from Data Center to the Cloud and there are quite some limitations in the Cloud version whi"
+  },
+  {
+    "addon": "Structure by Tempo",
+    "stars": 1,
+    "date": "2025-04-15",
+    "url": "https://marketplace.atlassian.com/apps/1210617?tab=reviews",
+    "quote": "Not working properly do not detect de start date and end date of each topic."
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "stars": 2,
+    "date": "2026-04-14",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "5 Months jira 11 and no update for this plugin :-( We need this app! We cant update all our instances cause of missing compatibility"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "stars": 3,
+    "date": "2026-04-01",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "On Datacenter this app was essential for us, due to its dynamic filtering on dashboards without those standard Jira static filters, that you must use in Gadgets. This makes the basic issue search/filtering largely obsolete. However in Jira Cloud we encountered massive performance issues with this ap"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "stars": 3,
+    "date": "2026-03-30",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "Great app, but support for Jira 11 has been missing for months. Our users currently have to use the default dashboards and would like to see rich filters brought back. We hope a compatible version will be released as soon as possible. Update: After a half-year delay a compatible new version has been"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "stars": 1,
+    "date": "2026-03-06",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "I see several posts online where this app has not been updated for Jira 11.3. It's been months since Jira 11.3, and this app is core for our setup. Without it, we would have to get different addons to create queues, or rely on the garbage native Jira dashboards. Really hope they publish some sort of"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "stars": 1,
+    "date": "2026-03-06",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "We've been using Rich Filter since before it was bought by AppFire. In January we've updated our JIRA instance to 11.3.1 and its March and they still don't have a release \"because of wider version adoption\". We are facing huge disruptions in reporting because of this and they are not even willing to"
+  },
+  {
+    "addon": "eazyBI Reports and Charts",
+    "stars": 3,
+    "date": "2025-04-14",
+    "url": "https://marketplace.atlassian.com/apps/1211051?tab=reviews",
+    "quote": "eazyBI is definitely a best seller because of it features which helps in creating custom and complex report. But here are some cons : eazyBI throw error when importing more than 100K issue. Not support real-time data Requires BI knowledge to create report"
+  },
+  {
+    "addon": "eazyBI Reports and Charts",
+    "stars": 1,
+    "date": "2024-10-29",
+    "url": "https://marketplace.atlassian.com/apps/1211051?tab=reviews",
+    "quote": "- 60 SECONDS TIMEOUT ON QUERIES - HAVING TO MANUALLY SELECT HUNDREDS CHECKBOXES IN ASSETS SOURCE DATA TO BE ABLE TO IMPORT ALL ATTRIBUTES"
+  },
+  {
+    "addon": "BigPicture PPM",
+    "stars": 3,
+    "date": "2026-12-02",
+    "url": "https://marketplace.atlassian.com/apps/1212259?tab=reviews",
+    "quote": "I appreciate all the features the app has, and im certain it could be a very useful app, but unfortunately the process of getting started and actually learn everything is way too demanding. I would have to spend weeks learning it and after spend weeks to teach my team on how to actually use it."
+  },
+  {
+    "addon": "BigPicture PPM",
+    "stars": 2,
+    "date": "2026-03-16",
+    "url": "https://marketplace.atlassian.com/apps/1212259?tab=reviews",
+    "quote": "The AddOn is good but why it is not compatible with jira 11.x (since 13-Aug-2025). This prevents from upgrading the jira-core system :("
+  },
+  {
+    "addon": "BigPicture PPM",
+    "stars": 3,
+    "date": "2026-02-03",
+    "url": "https://marketplace.atlassian.com/apps/1212259?tab=reviews",
+    "quote": "The products are good even though I'm still struggling finding the right tool for our team. Support team is exceptionnal: fast, helpful and reliable."
+  },
+  {
+    "addon": "BigPicture PPM",
+    "stars": 2,
+    "date": "2025-07-31",
+    "url": "https://marketplace.atlassian.com/apps/1212259?tab=reviews",
+    "quote": "not a straightforward configuration, takes lots of time. The help materials are not helpful or clear."
+  },
+  {
+    "addon": "BigPicture PPM",
+    "stars": 1,
+    "date": "2025-04-15",
+    "url": "https://marketplace.atlassian.com/apps/1212259?tab=reviews",
+    "quote": "Impossible to import jira project it loads for hours and provide nothing. tested with different projects."
+  },
+  {
+    "addon": "ScriptRunner for Jira",
+    "stars": 1,
+    "date": "2026-09-10",
+    "url": "https://marketplace.atlassian.com/apps/6820?tab=reviews",
+    "quote": "I'd really love to use scriptrunner again, but the EULA has some of the biggest red flags I've ever seen, especially regarding liability, unitlaterally changing terms and conditions, security and indemnity. Our legal team could never agree to these..."
+  },
+  {
+    "addon": "ScriptRunner for Jira",
+    "stars": 3,
+    "date": "2025-05-19",
+    "url": "https://marketplace.atlassian.com/apps/6820?tab=reviews",
+    "quote": "ScriptRunner has been absolutely crucial for getting our Jira automation up and running quickly and efficiently. It unlocks powerful capabilities that go far beyond what Jira can do out of the box \u00e2\u0080\u0094 from custom workflows to smart field behaviors and scripted validators. The flexibility it provides"
+  }
+]

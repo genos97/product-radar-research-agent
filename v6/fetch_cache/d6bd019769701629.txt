@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 10,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=klaviyo+OR+recharge+pricing+OR+expensive&tags=comment&hitsPerPage=10&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 22,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 41,
+      "roundTrip": 13
+    },
+    "fetch": {
+      "query": 21,
+      "total": 22
+    },
+    "total": 22
+  },
+  "query": "klaviyo OR recharge pricing OR expensive",
+  "serverTimeMS": 63
+}

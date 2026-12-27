@@ -1,0 +1,65 @@
+{
+  "query": "Firefox container enterprise extension session isolation",
+  "count": 5,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Firefox container enterprise extension session isolation",
+      "target_product": "JQL Search Extensions for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1214791/jql-extensions?tab=reviews",
+      "date": "2026-04-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "So annoying that it spams Jira Cloud with unimportant updates."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Firefox container enterprise extension session isolation",
+      "target_product": "Jira Misc Workflow Extensions (JMWE)",
+      "url": "https://marketplace.atlassian.com/apps/292/com.innovalog.jmwe.jira-misc-workflow-extensions?tab=reviews",
+      "date": "2026-07-09",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The app doesn\u2019t send out notifications when tasks are assigned and the assignee isn\u2019t aware they're assigned a task until they are tagged in a comment."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Firefox container enterprise extension session isolation",
+      "target_product": "Jira Misc Workflow Extensions (JMWE)",
+      "url": "https://marketplace.atlassian.com/apps/292/com.innovalog.jmwe.jira-misc-workflow-extensions?tab=reviews",
+      "date": "2026-01-13",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "This add-on appears to no longer be updated following the datacenter discontinuation announced by Atlassian. Only up to Jira 10.7 is supported while Jira 11.3 is available since a long time."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Firefox container enterprise extension session isolation",
+      "target_product": "Theme Extension for Jira Service Management",
+      "url": "https://marketplace.atlassian.com/apps/1220300/com.deviniti.atlassian.apps.extension-theme?tab=reviews",
+      "date": "2026-10-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Lots of potential but this App seems an half-baked project. Default icons are not displaying. Awkward way to set icons \"to all service requests or to nothing\". Even small boxes are way too big . . . pitty"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Firefox container enterprise extension session isolation",
+      "target_product": "WBS Gantt-Chart for Jira (Enterprise Project Management)",
+      "url": "https://marketplace.atlassian.com/apps/1211768/jp.ricksoft.plugins.wbsgantt-for-jira?tab=reviews",
+      "date": "2025-09-11",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It's EASY to waste a lot of time if you don't hit the SAVE button ALL THE TIME. It throws errors sometimes that you can't fix - and the \"advice\" is to reload the page which means you lose all your unsaved work. BE WARNED. Autosave as a feature.... naah... it's like software from the 1980's."
+    }
+  ]
+}

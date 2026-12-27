@@ -1,0 +1,652 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [PhonePe Payment Solutions] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/phonepe-payment-solutions/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/phonepe-payment-solutions/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:29:55 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/what-test-environment-credential/</guid>
+					<title>[PhonePe Payment Solutions] What test environment credential</title>
+					<link>https://wordpress.org/support/topic/what-test-environment-credential/</link>
+					<pubDate>Tue, 29 Jul 2025 06:20:12 +0000</pubDate>
+					<dc:creator>PI Web Solution</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">We are testing compatibility of Phonepe with our plugin we need test env credential so we can test it with our plugin </p>
+
+
+
+<p class="wp-block-paragraph">we could not find any on your website can you please give us UAT (sandbox) environment credential </p>
+
+
+
+<p class="wp-block-paragraph">We got PGTESTPAYUAT86  and </p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">but when we are saving this the setting are not saved what is the <strong>Client Version</strong> ?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/restore-the-default-refund-button-on-the-admin-order-page/</guid>
+					<title>[PhonePe Payment Solutions] Restore the default Refund Button on the Admin order page</title>
+					<link>https://wordpress.org/support/topic/restore-the-default-refund-button-on-the-admin-order-page/</link>
+					<pubDate>Thu, 03 Apr 2025 08:40:51 +0000</pubDate>
+					<dc:creator>Manjunathpmf</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Team,</p>
+
+
+
+<p class="wp-block-paragraph">The &#8220;PhonePe PG Refund&#8221; has replaced the default refund button on the customer order edit page. This has caused a great deal of trouble in updating the refunded amount. So please restore the default &#8220;Refund&#8221; button.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://prnt.sc/qpvHPN3eIeSI" rel="nofollow ugc">https://prnt.sc/qpvHPN3eIeSI</a></p>
+
+
+
+<figure class="wp-block-image size-large"><img src="https://prnt.sc/qpvHPN3eIeSI" alt="" /></figure>
+
+
+<ul id="bbp-topic-revision-log-18397126" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18397126-item-18397133" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-warning-undefined-array-key-paypageflag/</guid>
+					<title>[PhonePe Payment Solutions] PHP Warning: Undefined array key &#8220;payPageFlag&#8221;</title>
+					<link>https://wordpress.org/support/topic/php-warning-undefined-array-key-paypageflag/</link>
+					<pubDate>Mon, 10 Feb 2025 01:21:49 +0000</pubDate>
+					<dc:creator>ak</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">The latest error_log on our website refers to plugin phonepe-payment-solutions:<br />PHP Warning: Undefined array key &#8220;payPageFlag&#8221; in /home/*****/public_html/wp-content/plugins/phonepe-payment-solutions/index.php on line 110</p>
+
+
+
+<p class="wp-block-paragraph">This will create Error 503. Service unavailable on wordpress dassboard login page.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-warning-519/</guid>
+					<title>[PhonePe Payment Solutions] PHP Warning</title>
+					<link>https://wordpress.org/support/topic/php-warning-519/</link>
+					<pubDate>Fri, 20 Dec 2024 11:02:28 +0000</pubDate>
+					<dc:creator>brijdesignstudio</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">PHP Warning: Undefined array key “payPageFlag” in ~phonepe-payment-solutions/index.php</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/responsecode-404-code/</guid>
+					<title>[PhonePe Payment Solutions] ResponseCode: 404 Code</title>
+					<link>https://wordpress.org/support/topic/responsecode-404-code/</link>
+					<pubDate>Sat, 05 Oct 2024 07:50:17 +0000</pubDate>
+					<dc:creator>rohit2224</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">i got these error during the checkout process whether payment done or not in both situations i got these&nbsp;errors,</p>
+
+
+
+<p class="wp-block-paragraph">I am sending an error file which I received in the phonepe error log or also in my error_log.php</p>
+
+
+
+<p class="wp-block-paragraph">both error comes at the same time </p>
+
+
+
+<p class="wp-block-paragraph">already set Environment: PRODUCTION</p>
+
+
+
+<p class="wp-block-paragraph">phone pe error log:-</p>
+
+
+
+<p class="wp-block-paragraph">2024-10-04T02:20:37+00:00 ERROR Failed to ingest event: ResponseCode: 404 Code: CLIENT_ERRORMessage: HTTP 404 Not Found<br />2024-10-04T02:20:38+00:00 ERROR Failed to ingest event: ResponseCode: 404 Code: CLIENT_ERRORMessage: HTTP 404 Not Found<br />2024-10-04T02:20:38+00:00 ERROR Failed to ingest event: ResponseCode: 404 Code: CLIENT_ERRORMessage: HTTP 404 Not Found<br />2024-10-04T02:20:38+00:00 INFO enqueue script called etc</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">php error_log:- </p>
+
+
+
+<p class="wp-block-paragraph">[04-Oct-2024 20:15:03 UTC] id was called incorrectly. Order properties should not be accessed directly. Backtrace: require(&#8216;wp-blog-header.php&#8217;), require_once(&#8216;wp-includes/template-loader.php&#8217;), do_action(&#8216;template_redirect&#8217;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_AJAX::do_wc_ajax, do_action(&#8216;wc_ajax_checkout&#8217;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_AJAX::checkout, WC_Checkout-&gt;process_checkout, WC_Checkout-&gt;process_order_payment, WC_PhonePe-&gt;process_payment, WC_Abstract_Legacy_Order-&gt;__get, wc_doing_it_wrong. This message was added in version 3.0. </p>
+
+
+
+<p class="wp-block-paragraph">[04-Oct-2024 20:15:03 UTC] order_key was called incorrectly. Order properties should not be accessed directly. Backtrace: require(&#8216;wp-blog-header.php&#8217;), require_once(&#8216;wp-includes/template-loader.php&#8217;), do_action(&#8216;template_redirect&#8217;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_AJAX::do_wc_ajax, do_action(&#8216;wc_ajax_checkout&#8217;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_AJAX::checkout, WC_Checkout-&gt;process_checkout, WC_Checkout-&gt;process_order_payment, WC_PhonePe-&gt;process_payment, WC_Abstract_Legacy_Order-&gt;__get, wc_doing_it_wrong. This message was added in version 3.0.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/it-is-showing-only-card-option/</guid>
+					<title>[PhonePe Payment Solutions] It is showing only card option</title>
+					<link>https://wordpress.org/support/topic/it-is-showing-only-card-option/</link>
+					<pubDate>Mon, 15 Jul 2024 11:30:39 +0000</pubDate>
+					<dc:creator>poojataral</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Team,<br /><br />Facing an issue with plugin it is showing only card option. Can you please check this on priority.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/session-issue-in-error-logs/</guid>
+					<title>[PhonePe Payment Solutions] Session issue in error logs</title>
+					<link>https://wordpress.org/support/topic/session-issue-in-error-logs/</link>
+					<pubDate>Mon, 18 Mar 2024 01:23:54 +0000</pubDate>
+					<dc:creator>nawafgantare</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello, The plugin is causing massive error logs with error message as </p>
+
+
+
+<p class="wp-block-paragraph">PHP Warning: session_start(): Cannot start session when headers already sent in /home/site/public_html/wp-content/plugins<br /><br /><a href="https://prnt.sc/8u3TmgQknkEb" rel="nofollow ugc">https://prnt.sc/8u3TmgQknkEb</a><br /><br />And i noticed that its causing a delay in loading the page. Please fix the issue. Thank you</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/transaction-could-not-be-initiated-because-of-internal_security_block_5-please/</guid>
+					<title>[PhonePe Payment Solutions] Transaction could not be initiated because of INTERNAL_SECURITY_BLOCK_5. Please</title>
+					<link>https://wordpress.org/support/topic/transaction-could-not-be-initiated-because-of-internal_security_block_5-please/</link>
+					<pubDate>Sun, 04 Feb 2024 01:58:43 +0000</pubDate>
+					<dc:creator>Jinu Varghese</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">When I click on place order from the checkout page, an error message called &#8221; Transaction could not be initiated because of INTERNAL_SECURITY_BLOCK_5. Please try again.&#8221;  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/amount-mismatch-error/</guid>
+					<title>[PhonePe Payment Solutions] Amount Mismatch error</title>
+					<link>https://wordpress.org/support/topic/amount-mismatch-error/</link>
+					<pubDate>Wed, 24 Jan 2024 01:44:56 +0000</pubDate>
+					<dc:creator>PI Web Solution</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">We have a plugin that allows us to collect partial payment for the order but that is not working with your payment plugin and giving a error of &#8220;Amount Mismatch !&#8221; </p>
+
+
+
+<p class="wp-block-paragraph">we have identified the cause of the issue see if you can give us some solution for this by adding a filter function in your plugin </p>
+
+
+
+<p class="wp-block-paragraph">Say order total was 100 and we allowed them to make partial payment of 10  and checkout all this works file and the amount goes through your payment plugin well but after words your payment plugin reruns a check for amount match at 2 places that creates the issue </p>
+
+
+
+<p class="wp-block-paragraph">Inside this file of your </p>
+
+
+
+<p class="wp-block-paragraph">phonepe-payment-solutions\PPEX_WC_PG_Client.php</p>
+
+
+
+<p class="wp-block-paragraph">in function handle_callback_response  and check_phonepe_response</p>
+
+
+
+<p class="wp-block-paragraph">you are running a check for the order total if you can add a filter function for the </p>
+
+
+
+<p class="wp-block-paragraph">function handle_callback_response </p>
+
+
+
+<p class="wp-block-paragraph">$amount = sanitize_text_field($order-&gt;get_total());</p>
+
+
+
+<p class="wp-block-paragraph">to </p>
+
+
+
+<p class="wp-block-paragraph">$amount = apply_filters(&#8216;order_amount_filter&#8217;, sanitize_text_field($order-&gt;get_total()), $order);</p>
+
+
+
+<p class="wp-block-paragraph">function check_phonepe_response</p>
+
+
+
+<p class="wp-block-paragraph">$amount_in_rupees = sanitize_text_field($order-&gt;get_total());</p>
+
+
+
+<p class="wp-block-paragraph">to</p>
+
+
+
+<p class="wp-block-paragraph">$amount_in_rupees = apply_filters(&#8216;order_amount_filter&#8217;, sanitize_text_field($order-&gt;get_total()), $order);</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">then we will be able to modify the partial amount that was paid for and let the order go through without error  </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woocommerce-order-first-success-after-filed-showing/</guid>
+					<title>[PhonePe Payment Solutions] Woocommerce order first success after filed showing</title>
+					<link>https://wordpress.org/support/topic/woocommerce-order-first-success-after-filed-showing/</link>
+					<pubDate>Sat, 13 Jan 2024 04:13:02 +0000</pubDate>
+					<dc:creator>hairvel</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">If an order is placed first it will be successful and then the order update will be processed and then the order will be filed with the code received from the script called payment filed but we will also receive the payment what to do for this</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-error-620/</guid>
+					<title>[PhonePe Payment Solutions] PHP Error</title>
+					<link>https://wordpress.org/support/topic/php-error-620/</link>
+					<pubDate>Tue, 28 Nov 2023 07:12:23 +0000</pubDate>
+					<dc:creator>Ajay M Aravind</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">PHP Warning: Undefined array key &#8220;payPageFlag&#8221; in ~phonepe-payment-solutions/index.php on line 106<br /><br />Please fix this issue asap</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/shows-error-in-phonepe-plugin/</guid>
+					<title>[PhonePe Payment Solutions] shows error in phonepe plugin</title>
+					<link>https://wordpress.org/support/topic/shows-error-in-phonepe-plugin/</link>
+					<pubDate>Mon, 20 Nov 2023 07:52:53 +0000</pubDate>
+					<dc:creator>sunitasinghdev</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Undefined array key &#8220;payPageFlag&#8221; in <strong>/&#8230;/&#8230;/xyz.com/wp-content/</strong><strong>plugins/phonepe-payment-solutions/index.php</strong> on line <strong>106</strong></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/transaction-could-not-be-initiated-because-of-404-please-try-again/</guid>
+					<title>[PhonePe Payment Solutions] Transaction could not be initiated because of 404. Please try again.</title>
+					<link>https://wordpress.org/support/topic/transaction-could-not-be-initiated-because-of-404-please-try-again/</link>
+					<pubDate>Thu, 05 Oct 2023 09:58:49 +0000</pubDate>
+					<dc:creator>fexsite</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi our site has phonepe plugin installed and all the details like merchant id, salt key are correct we checked it several times, upon check the plugin it has some issues. Kindly see why this  &#8220;Transaction could not be initiated because of 404. Please try again.&#8221; is showing while doing the transection. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/when-phone-pe-support-easy-digital-download/</guid>
+					<title>[PhonePe Payment Solutions] When Phone Pe Support Easy Digital Download?</title>
+					<link>https://wordpress.org/support/topic/when-phone-pe-support-easy-digital-download/</link>
+					<pubDate>Fri, 08 Sep 2023 14:09:40 +0000</pubDate>
+					<dc:creator>kaushalyaduwansh</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">i want to use Phone pe on EDD</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/phone-pe-pluding-overrides-woocommerce-manual-order-refund/</guid>
+					<title>[PhonePe Payment Solutions] Phone Pe pluding overrides Woocommerce manual order refund</title>
+					<link>https://wordpress.org/support/topic/phone-pe-pluding-overrides-woocommerce-manual-order-refund/</link>
+					<pubDate>Fri, 11 Aug 2023 13:39:24 +0000</pubDate>
+					<dc:creator>nevi007</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">We are using Phone Pe Plugin version 2.06 for our website. This plugin overrides Woocommerce manual refund functionality with its own refund education framework. This is absolutely unhelpful. We are not able to update refund section on our website as a result. Phone Pe should either allow users to update manual refunds for orders, both full and partial refund, or they should not interfere with Woocommerce provided functionality of manual refunds, which works so well with UPI payment (the other payment mode we use). Can Phone Pe offer any solution? </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/continuous-php-warning/</guid>
+					<title>[PhonePe Payment Solutions] Continuous PHP Warning</title>
+					<link>https://wordpress.org/support/topic/continuous-php-warning/</link>
+					<pubDate>Thu, 20 Jul 2023 08:05:34 +0000</pubDate>
+					<dc:creator>Dishang Shah</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">[20-Jul-2023 07:49:41 UTC] PHP Warning: session_start(): Session cannot be started after headers have already been sent in /home/pjbioxhj/mywebsite.com/wp-content/plugins/phonepe-payment-solutions/index.php on line 37</p>
+
+
+
+<p class="wp-block-paragraph">This error generated error_log file in last 2 months upto 60MB.</p>
+
+
+
+<p class="wp-block-paragraph">so humble request to resolve this otherwise i have to stop accept payment using this gateway on my client sites.</p>
+
+
+
+<p class="wp-block-paragraph">thank you</p>
+
+
+<ul id="bbp-topic-revision-log-16908659" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16908659-item-16908661" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-pending-10/</guid>
+					<title>[PhonePe Payment Solutions] Payment Pending</title>
+					<link>https://wordpress.org/support/topic/payment-pending-10/</link>
+					<pubDate>Fri, 14 Jul 2023 08:30:36 +0000</pubDate>
+					<dc:creator>mohammadtaha9252nd</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi, I am getting issue with the payment pending by using the &#8220;PhonePe&#8221; payment gateway. As I received the payment in PhonePe app but in WooCommerce the channel does not update as it should.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-warning-425/</guid>
+					<title>[PhonePe Payment Solutions] PHP warning</title>
+					<link>https://wordpress.org/support/topic/php-warning-425/</link>
+					<pubDate>Mon, 08 May 2023 15:05:56 +0000</pubDate>
+					<dc:creator>industrialtex</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Please fix this PHP warning<br /><br />PHP Warning: session_start(): Session cannot be started after headers have already been sent in /wp-content/plugins/phonepe-payment-solutions/index.php on line 37</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/update-log-latest-wordpress-version/</guid>
+					<title>[PhonePe Payment Solutions] Update Log &#038; Latest WordPress Version</title>
+					<link>https://wordpress.org/support/topic/update-log-latest-wordpress-version/</link>
+					<pubDate>Wed, 19 Apr 2023 11:32:38 +0000</pubDate>
+					<dc:creator>industrialtex</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">Please provide update logs when the plugin is updated. Also please check and declare the compatibility with Latest WooCommerce and WordPress Versions</p>
+
+
+
+<p class="wp-block-paragraph">Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/prepaid-orders-are-marked-as-cod/</guid>
+					<title>[PhonePe Payment Solutions] PrePaid orders are marked as COD</title>
+					<link>https://wordpress.org/support/topic/prepaid-orders-are-marked-as-cod/</link>
+					<pubDate>Fri, 04 Nov 2022 17:29:09 +0000</pubDate>
+					<dc:creator>nirajnagar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Dear Support,</p>
+<p>We are using your plugin. We have observed that all the Prepaid orders are marked as COD inside shiprocket. This is with PhonePe only. With Razorpay there are no issues. </p>
+<p>Thanks,<br />
+Niraj</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

@@ -1,0 +1,196 @@
+{
+  "topic": "Rich Filters",
+  "count": 21,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Rich Filters",
+      "date": "2011-09-09",
+      "engagement": 226,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/7358775/java-gui-frameworks-what-to-choose-swing-swt-awt-swingx-jgoodies-javafx",
+      "snippet": "Java GUI frameworks. What to choose? Swing, SWT, AWT, SwingX, JGoodies, JavaFX, Apache Pivot?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Rich Filters",
+      "date": "2011-07-17",
+      "engagement": 126,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/6725234/whats-the-point-of-spring-mvcs-delegatingfilterproxy",
+      "snippet": "What&#39;s the point of Spring MVC&#39;s DelegatingFilterProxy?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Rich Filters",
+      "date": "2008-09-24",
+      "engagement": 104,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/127498/what-guidelines-for-html-email-design-are-there",
+      "snippet": "What guidelines for HTML email design are there?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Rich Filters",
+      "date": "2011-01-18",
+      "engagement": 88,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/4720079/django-query-filter-with-variable-column",
+      "snippet": "Django query filter with variable column"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters switched from",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50747186",
+      "snippet": "Ooof... that's an outdated list. The current _less worse_ compromise for code indented to be cross-ISA: plain and simple C with a bit of assembly (yeah, linux&#x2F;glibc did fail hard with all those because of the bazillion of required gcc extensions). It seems microsoft rust could be an alternative"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters price increase",
+      "date": "2026-12-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50724193",
+      "snippet": ">...If you tax companies, you are mostly taxing rich people, because they own most of the stock. No, that is generally not true. A recent study found that ~50% of the tax is paid by consumers through higher prices, with estimates also indicating burdens on workers (~28%) and shareholders (~20%). htt"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters too expensive",
+      "date": "2026-11-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50513716",
+      "snippet": "This kind of thing always confuses me, too. If they sell the domain or point it somewhere to monetize, then I sort of get it? I\u2019m sure some literal salon chain or some rich left-leaning person - an Arianna Huffington type - would be willing to spend for it. But if it goes NXDOMAIN like say, excite.c"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters too expensive",
+      "date": "2026-11-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50437643",
+      "snippet": "If I had a penny for every time a heat engineer's suggestion was discarded because it's too expensive, too time consuming to implement this late into the project or too impactful on weight or size I'd be rich already. The only guys I know that are ignored more than them are the EMI filter designers "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters switched from",
+      "date": "2026-11-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50411869",
+      "snippet": "I\u2019ve been using Pi since April. I switched from using copilot CLI which definitely isn\u2019t the most frontier harness going but was more \u201cfeature rich\u201d at the time than the stripped down feature set you get with Pi out the box. The bit I was instantly drawn to was how much access you are given to chang"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters too expensive",
+      "date": "2026-11-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50416969",
+      "snippet": "I\u2019ve tried this kind of format too but it didn\u2019t stick for me as i was missing the rich context the sessions were able to provide for me. Specifically the lack of diagrams and other nice formatting that is possible in HTML files. I also tried linear as a broker in between for a while but it just ble"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters price increase",
+      "date": "2026-10-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49917975",
+      "snippet": "Many have argued that Japan has always been difficult and xenophobic towards foreigners, but this was a bit restrained by their population crisis (from ageing and low birth rates), which forced turning towards tourism (with pretend friendly) and immigration for additional tax money and to plug holes"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters we pay someone",
+      "date": "2026-08-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49420321",
+      "snippet": "Capitalists don't believe in silly things like public infrastructure that might make the world better for everyone instead of making the wealthiest people wealthier. Reducing profit to save lives is socialism. Of course there will always be sound rationale: \"Don't they deserve to profit? These servi"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters would pay for",
+      "date": "2026-08-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49427419",
+      "snippet": "I think that main difference is, that you look at Europe from outside, I live here and talk to people from mentioned European countries living with these consequences and problems. One more typical example: we have no big AI company in the EU, because EU was busy being \"world first AI regulator\" bef"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters we pay someone",
+      "date": "2026-08-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49358316",
+      "snippet": "I think the evidence is quite clear that universal health care reduces aggregate costs, but the public cost in aggregate is enormous. 1. This means large new taxes for everyone. For those on lower incomes, they might end up better off. For those on middle-upper+ incomes, they will unequivocally end "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters we pay someone",
+      "date": "2026-04-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47880040",
+      "snippet": "> I'd like to see a spending breakdown. Because I live in a low cost-of-living city, locally I'm well within the top 1% of income earners here and within the top 5% nationally. My day-to-day life is not significantly different from my next door neighbors who earn 1&#x2F;4 or less than what I do. Whe"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters switched from",
+      "date": "2026-04-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47808315",
+      "snippet": "> Why would you want to work with a spreadsheet in the terminal when there's a perfectly capable spreadsheet application right there? Well, if these quick previews are such a vital thing, it would be odd to just support a handful of formats. Any format should be supported, then. Furthermore, it shou"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters would pay for",
+      "date": "2026-03-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47505647",
+      "snippet": "Twitter grasps at usefulness, mostly for engagement farming (those TUI dashboards with a thousand agents mucking around). Me and others I know use it for things similar to the following: - I get a lot of emails from various organisations about talks and events (today there was one by andrew barto). "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters alternative to",
+      "date": "2026-03-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47361363",
+      "snippet": "Having worked in IB &#x2F; PE my whole career (both buying & selling businesses and distressed debt, primarily in the middle market) it is always fun when my area of domain hits the front page and I can read the confident opinions folks have on my industry. I think most people in this thread are mis"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters too expensive",
+      "date": "2026-01-31",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46839647",
+      "snippet": "I've been messing with it the past couple days. I put it in a VM, on an untrusted subnet I keep around for agentic stuff. I see promise, but I'm not especially impressed right now. 1) Installation on a clean Ubuntu 24.04 system was messy. I eventually had codex do it for me. 2) It has a bunch of ski"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters switched from",
+      "date": "2026-01-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46568796",
+      "snippet": "Hey HN, We've been building Computer Agents for the past year, and today we're sharing it publicly. The problem we kept hitting: AI can reason impressively, but getting it to do anything meaningful requires duct-taping together a dozen tools. You prompt, copy the output, paste it somewhere, run it m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Rich Filters would pay for",
+      "date": "2026-01-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46449861",
+      "snippet": "Sure \"Real median household income has risen\" and other nice stats exist. And much of the society looks like they're OK. But the reality is this is extremely brittle. There is near-zero buffer for about half of the country's people. Only 55% of adults have enough savings to cover 3 months of expense"
+    }
+  ]
+}

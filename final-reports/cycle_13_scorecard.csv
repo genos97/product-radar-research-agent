@@ -1,0 +1,6 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C13-CAND-09,"Jira Standard Visual Rollup Hierarchy & Gantt (Forge)",INVESTIGATE FURTHER (Pre-Code Validation Required),80.3,High,8,8,8,7,8,9,8,7,9,9,"$180,000-$360,000","Atlassian Marketplace Forge (0% <$1M, $2.40/user/mo)"
+C13-CAND-10,"Tempo Timesheets asUser JQL Worklog Alternative",REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,"$0","N/A (Killed: Clockwork Pro $1.30/user/mo + Forge asUser async limit)"
+C13-CAND-03,"WPML WooCommerce Checkout & Bloat Alternative",REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,"$0","N/A (Killed: Polylang/TranslatePress + high support drag)"
+C13-CAND-05,"Polylang FSE Block-Theme Auto-Sync Alternative",REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,"$0","N/A (Killed: TranslatePress/Weglot + FSE-only churn)"
+C13-CAND-06,"WordPress Appointment & Booking Plugin",REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,"$0","N/A (Killed: LatePoint & FluentBooking own all-in-one slot)"

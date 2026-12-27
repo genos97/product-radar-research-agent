@@ -1,0 +1,94 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "high",
+            "volume",
+            "open",
+            "source"
+          ],
+          "value": "Hi HN, we’re Subomi and Emmanuel, founders of Convoy (<a href=\"https://getconvoy.io\" rel=\"nofollow\">https://getconvoy.io</a>). Convoy is an <em>open</em>-<em>source</em> webhooks service. We make it easy for developers to publish webhooks like Stripe and Twilio. Convoy is cloud-native so developers can deploy the container to wherever they host their applications.<p>Some time ago I built an API for local fintech companies alongside Emmanuel. While trying to sell this product, we were asked several times for webhooks. We didn't find a great tool that was easy to use, language-agnostic and cloud-native; something that could scale independently of our core service. We decided to build it ourselves.<p>Webhooks are the glue of the modern internet. They are used for asynchronous communication by API providers to notify apps/integrators about events that have occurred in their account. I like to say it as: if you make a payment on <em>Shopify</em> with Stripe’s checkout and Stripe fails to send a webhook event to <em>Shopify</em>’s servers about your payment, you won’t get a delivery of your package even though your card has been debited. This explains the importance of webhook events to many consumer apps.<p>Today, implementing a webhooks delivery system is a highly fragmented problem. Stripe's system is designed for security (with features like replay attacks, rolling secrets etc), Twilio for performance (with features like connection override), Pagerduty for flexibility (with features like payload filtering) and many more. We'd love to make these features available to everyone with Convoy. We're already helping a few companies solve problems they didn't know they had because of the visibility Convoy gives.<p>API providers need to push webhook events reliably. It’s a pain to build this from scratch. At first glance, it seems like good old HTTP POST, but with time it becomes more tricky as the requirements pile up: dealing with bad endpoints, pushing events to multiple endpoints as configured by your user,  rate-limiting of customer endpoints, security of delivery, UX for managing retries. We take care of all that and give you one less infrastructure to worry about.<p>Convoy is <em>open</em>-<em>source</em> software that exposes a REST API. Developers push events to it using the REST API (we aim to support other means of ingesting data in the future for <em>high volume</em> environments – this is a feature <em>Shopify</em> provides today) then we sign the payload, publish the events, apply retries, etc. We also provide a management UI to manually retry events to user endpoints.<p>Convoy consists of 3 core components—in addition to the REST API, there is a job queue and a storage layer. The REST API server is used to create applications, endpoints and events. The job queue currently supports 2 backends: in-memory and Redis. The storage layer currently supports 2 backends: on-disk and MongoDB. All events pushed to Convoy are saved to storage and enqueued on the job queue for workers to deliver.<p>Most of our users use our product to push webhook events to their customers’ endpoints. Customers also use Convoy as a broker for inter-service communication.<p>We make money by providing a managed service. We've been running the managed service for a while now and charge $1/5k events, but those details are not on our website yet.<p>The repository is available at <a href=\"https://github.com/frain-dev/convoy\" rel=\"nofollow\">https://github.com/frain-dev/convoy</a> and a getting started doc exists here: <a href=\"https://getconvoy.io/docs/guide\" rel=\"nofollow\">https://getconvoy.io/docs/guide</a>. Anyone can download the binary or Docker image from here: <a href=\"https://getconvoy.io/download\" rel=\"nofollow\">https://getconvoy.io/download</a> and run it wherever they choose - AWS, Azure, GCP, etc.<p>We’d love you to try it out and hear your thoughts! We’d also love to hear about your experiences building custom webhook software and the challenges you’ve faced?"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Launch HN: Convoy (YC W22) – <em>Open</em>-<em>source</em> cloud-native webhooks service"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://getconvoy.io"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_subomi",
+        "story_30469078",
+        "launch_hn"
+      ],
+      "children": [
+        30470615,
+        30471946,
+        30469601,
+        30471553,
+        30471564,
+        30470075,
+        30474009,
+        30476069,
+        30469950,
+        30472872,
+        30472155,
+        30472135,
+        30474241
+      ],
+      "created_at": "2022-02-25T16:35:40Z",
+      "created_at_i": 1645806940,
+      "num_comments": 53,
+      "objectID": "30469078",
+      "points": 88,
+      "story_id": 30469078,
+      "story_text": "Hi HN, we’re Subomi and Emmanuel, founders of Convoy (<a href=\"https:&#x2F;&#x2F;getconvoy.io\" rel=\"nofollow\">https:&#x2F;&#x2F;getconvoy.io</a>). Convoy is an open-source webhooks service. We make it easy for developers to publish webhooks like Stripe and Twilio. Convoy is cloud-native so developers can deploy the container to wherever they host their applications.<p>Some time ago I built an API for local fintech companies alongside Emmanuel. While trying to sell this product, we were asked several times for webhooks. We didn&#x27;t find a great tool that was easy to use, language-agnostic and cloud-native; something that could scale independently of our core service. We decided to build it ourselves.<p>Webhooks are the glue of the modern internet. They are used for asynchronous communication by API providers to notify apps&#x2F;integrators about events that have occurred in their account. I like to say it as: if you make a payment on Shopify with Stripe’s checkout and Stripe fails to send a webhook event to Shopify’s servers about your payment, you won’t get a delivery of your package even though your card has been debited. This explains the importance of webhook events to many consumer apps.<p>Today, implementing a webhooks delivery system is a highly fragmented problem. Stripe&#x27;s system is designed for security (with features like replay attacks, rolling secrets etc), Twilio for performance (with features like connection override), Pagerduty for flexibility (with features like payload filtering) and many more. We&#x27;d love to make these features available to everyone with Convoy. We&#x27;re already helping a few companies solve problems they didn&#x27;t know they had because of the visibility Convoy gives.<p>API providers need to push webhook events reliably. It’s a pain to build this from scratch. At first glance, it seems like good old HTTP POST, but with time it becomes more tricky as the requirements pile up: dealing with bad endpoints, pushing events to multiple endpoints as configured by your user,  rate-limiting of customer endpoints, security of delivery, UX for managing retries. We take care of all that and give you one less infrastructure to worry about.<p>Convoy is open-source software that exposes a REST API. Developers push events to it using the REST API (we aim to support other means of ingesting data in the future for high volume environments – this is a feature Shopify provides today) then we sign the payload, publish the events, apply retries, etc. We also provide a management UI to manually retry events to user endpoints.<p>Convoy consists of 3 core components—in addition to the REST API, there is a job queue and a storage layer. The REST API server is used to create applications, endpoints and events. The job queue currently supports 2 backends: in-memory and Redis. The storage layer currently supports 2 backends: on-disk and MongoDB. All events pushed to Convoy are saved to storage and enqueued on the job queue for workers to deliver.<p>Most of our users use our product to push webhook events to their customers’ endpoints. Customers also use Convoy as a broker for inter-service communication.<p>We make money by providing a managed service. We&#x27;ve been running the managed service for a while now and charge $1&#x2F;5k events, but those details are not on our website yet.<p>The repository is available at <a href=\"https:&#x2F;&#x2F;github.com&#x2F;frain-dev&#x2F;convoy\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;frain-dev&#x2F;convoy</a> and a getting started doc exists here: <a href=\"https:&#x2F;&#x2F;getconvoy.io&#x2F;docs&#x2F;guide\" rel=\"nofollow\">https:&#x2F;&#x2F;getconvoy.io&#x2F;docs&#x2F;guide</a>. Anyone can download the binary or Docker image from here: <a href=\"https:&#x2F;&#x2F;getconvoy.io&#x2F;download\" rel=\"nofollow\">https:&#x2F;&#x2F;getconvoy.io&#x2F;download</a> and run it wherever they choose - AWS, Azure, GCP, etc.<p>We’d love you to try it out and hear your thoughts! We’d also love to hear about your experiences building custom webhook software and the challenges you’ve faced?",
+      "title": "Launch HN: Convoy (YC W22) – Open-source cloud-native webhooks service",
+      "updated_at": "2024-09-20T10:37:52Z",
+      "url": "https://getconvoy.io"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+High-Volume+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 66,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 6,
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "total": 1
+    },
+    "fetch": {
+      "query": 39,
+      "scanning": 24,
+      "total": 64
+    },
+    "total": 66
+  },
+  "query": "Shopify High-Volume open source",
+  "serverTimeMS": 73
+}

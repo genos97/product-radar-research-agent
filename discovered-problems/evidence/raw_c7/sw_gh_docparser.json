@@ -1,0 +1,43 @@
+{
+  "topic": "Docparser",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "Docparser alternative OR expensive",
+      "date": "2026-12-09",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/Tencent/WeKnora/issues/6861",
+      "snippet": "[Bug]: Small icons leave broken image links in parsed documents - ### Affected Component Document Reader Service ### Bug Description WeKnora skips extracted images smaller than 64\u00d764 px as icons, which is intended. But the reference to each skipped icon stays in the chunk text as the parser's relati"
+    },
+    {
+      "source": "github_issues",
+      "query": "Docparser alternative OR expensive",
+      "date": "2026-11-11",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/QwenLM/Qwen-Agent/issues/1062",
+      "snippet": "BUG: DocParser never hits its own cache for single-chunk documents because the write key differs from the lookup key - ### Description `DocParser.call()` looks the parsed document up under `hash(url)_ ` and normally stores it under the same key. For a document that fits in one chunk (`total_token <="
+    },
+    {
+      "source": "github_issues",
+      "query": "Docparser alternative OR expensive",
+      "date": "2026-12-11",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/Workday/canvas-kit/issues/4324",
+      "snippet": "Remove TypeScript compiler import in canvas-kit-docs docParser - ## \ud83d\udc1b Bug Report `lib/widgets/enhancedComponent.tsx` imports `defaultJSDoc` from `docgen/docParser`: ```ts // modules/docs/lib/widgets/enhancedComponent.tsx import {defaultJSDoc} from '../../docgen/docParser'; ``` `defaultJSDoc` is a th"
+    },
+    {
+      "source": "github_issues",
+      "query": "Docparser alternative OR expensive",
+      "date": "2026-12-09",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/Tencent/WeKnora/issues/6859",
+      "snippet": "[Feature]: Make PaddleOCR-VL parser settings configurable - ### Affected Component Document Reader Service ### Problem Description The self-hosted PaddleOCR-VL engine sends a fixed set of recognition settings with every `/layout-parsing` request. Only seal and chart recognition can be changed in the"
+    }
+  ]
+}

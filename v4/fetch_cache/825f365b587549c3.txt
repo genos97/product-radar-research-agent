@@ -1,0 +1,189 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "gst",
+            "open",
+            "source"
+          ],
+          "value": "Mobaide is a free, <em>open</em> <em>source</em> app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to <em>open</em> SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own <em>git</em> worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone/browser (built-in <em>git</em> management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can <em>open</em> your localhost dev server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local <em>voice</em> recognition models that run on the CPU but they had very poor quality of <em>voice</em> recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added <em>git</em> management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is <em>open</em> <em>source</em>, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents' reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on GitHub (Apache-2.0). The apps and demos are here: <a href=\"https://mobaide.com\" rel=\"nofollow\">https://mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Mobaide – Use coding agents on all your computers without SSH"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/syrax90/mobaide"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_syrax90",
+        "story_51048820",
+        "show_hn"
+      ],
+      "children": [
+        51049725
+      ],
+      "created_at": "2026-12-25T12:30:32Z",
+      "created_at_i": 1798201832,
+      "num_comments": 0,
+      "objectID": "51048820",
+      "points": 4,
+      "story_id": 51048820,
+      "story_text": "Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to open SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own git worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone&#x2F;browser (built-in git management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can open your localhost dev server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added git management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is open source, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents&#x27; reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on GitHub (Apache-2.0). The apps and demos are here: <a href=\"https:&#x2F;&#x2F;mobaide.com\" rel=\"nofollow\">https:&#x2F;&#x2F;mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions.",
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "updated_at": "2026-12-25T16:02:46Z",
+      "url": "https://github.com/syrax90/mobaide"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "gst",
+            "open",
+            "source"
+          ],
+          "value": "Hey HN, we’re Charles and Dean. We’re building Vespin, an <em>open</em>-<em>source</em> Slack style app for working with your coding agents.<p>Demo: <a href=\"https://www.tella.com/video/vespin-demo-video-h1dia49f\" rel=\"nofollow\">https://www.tella.com/video/vespin-demo-video-h1dia49f</a><p>Playground: <a href=\"https://vespin.dev/demo\">https://vespin.dev/demo</a><p>Repo (Apache 2.0): <a href=\"https://github.com/ReviewStage/vespin\" rel=\"nofollow\">https://github.com/ReviewStage/vespin</a><p>When we worked on our last projects, we found it mentally tiring to work with multiple coding agents at once. The tools we tried all had the same problems: a never-ending sidebar of chats and agent transcripts that were too dense to read. Whenever we ran more than 3 agents at a time, we <em>got</em> burnt out just trying to keep up.<p>So we started building Vespin to find something that worked for us. After a lot of tinkering and failed designs (from a <em>voice</em> agent to a TikTok feed), we landed on an interface we think is fun and effective to work with. Here’s how it works:<p>- Every user gets a persistent agent called their “Chief of Staff.” It coordinates your work, delegates tasks to other agents, and monitors their progress.<p>- When something needs your attention, your Chief of Staff posts it to your Vespin inbox.<p>The main reasons people use Vespin over similar tools:<p>1. Your Chief of Staff handles the “admin” work around agents, so you can focus on the big picture and stay in a flow state.<p>2. It keeps context across your work, so you don’t have to repeat yourself to different agents.<p>3. It learns your work style and preferences over time, like a real human chief of staff.<p>4. Unlike a typical chat interface, the Slack-style threads keep conversations organized as you discuss multiple topics.<p>Some ways we’re seeing devs use Vespin:<p>1. Breaking up 1000-line PRs: the Chief of Staff splits large tasks into small incremental PRs and kicks off an agent for each one.<p>2. EM agents: long-lived agents that each own an area of the codebase (like infra, iOS, or docs) and have their own guardrails.<p>3. Automations: setting up triggers like Sentry alerts and having the Chief of Staff dispatch an agent to pull the logs and put up a fix.<p>Under the hood, Vespin runs the native Claude Code, Codex, and Antigravity harnesses, so you can bring your own subscriptions or API keys. Each agent runs in its own cloud sandbox by default so you can steer it from anywhere (or you can also bring your own host). The hosted version is free to use for now, but you’re more than welcome to fork or self-host it too.<p>We think Vespin is a step in the right direction, but there’s still a lot to figure out with how humans and coding agents should interact. We’d love to hear your feedback on how we can make it better!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Vespin – a Slack style workspace for coding agents"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://vespin.dev/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_dean_stratakos",
+        "story_50978303",
+        "show_hn"
+      ],
+      "children": [
+        50978513,
+        50979867,
+        50983440,
+        50981891,
+        50978624,
+        50981121,
+        50978916,
+        50992676,
+        50978337,
+        50992628,
+        50990252,
+        50983978,
+        51005369,
+        50990571,
+        50990322,
+        50985832,
+        50987895,
+        50989714,
+        50987653
+      ],
+      "created_at": "2026-12-20T16:06:19Z",
+      "created_at_i": 1797782779,
+      "num_comments": 17,
+      "objectID": "50978303",
+      "points": 16,
+      "story_id": 50978303,
+      "story_text": "Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents.<p>Demo: <a href=\"https:&#x2F;&#x2F;www.tella.com&#x2F;video&#x2F;vespin-demo-video-h1dia49f\" rel=\"nofollow\">https:&#x2F;&#x2F;www.tella.com&#x2F;video&#x2F;vespin-demo-video-h1dia49f</a><p>Playground: <a href=\"https:&#x2F;&#x2F;vespin.dev&#x2F;demo\">https:&#x2F;&#x2F;vespin.dev&#x2F;demo</a><p>Repo (Apache 2.0): <a href=\"https:&#x2F;&#x2F;github.com&#x2F;ReviewStage&#x2F;vespin\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;ReviewStage&#x2F;vespin</a><p>When we worked on our last projects, we found it mentally tiring to work with multiple coding agents at once. The tools we tried all had the same problems: a never-ending sidebar of chats and agent transcripts that were too dense to read. Whenever we ran more than 3 agents at a time, we got burnt out just trying to keep up.<p>So we started building Vespin to find something that worked for us. After a lot of tinkering and failed designs (from a voice agent to a TikTok feed), we landed on an interface we think is fun and effective to work with. Here’s how it works:<p>- Every user gets a persistent agent called their “Chief of Staff.” It coordinates your work, delegates tasks to other agents, and monitors their progress.<p>- When something needs your attention, your Chief of Staff posts it to your Vespin inbox.<p>The main reasons people use Vespin over similar tools:<p>1. Your Chief of Staff handles the “admin” work around agents, so you can focus on the big picture and stay in a flow state.<p>2. It keeps context across your work, so you don’t have to repeat yourself to different agents.<p>3. It learns your work style and preferences over time, like a real human chief of staff.<p>4. Unlike a typical chat interface, the Slack-style threads keep conversations organized as you discuss multiple topics.<p>Some ways we’re seeing devs use Vespin:<p>1. Breaking up 1000-line PRs: the Chief of Staff splits large tasks into small incremental PRs and kicks off an agent for each one.<p>2. EM agents: long-lived agents that each own an area of the codebase (like infra, iOS, or docs) and have their own guardrails.<p>3. Automations: setting up triggers like Sentry alerts and having the Chief of Staff dispatch an agent to pull the logs and put up a fix.<p>Under the hood, Vespin runs the native Claude Code, Codex, and Antigravity harnesses, so you can bring your own subscriptions or API keys. Each agent runs in its own cloud sandbox by default so you can steer it from anywhere (or you can also bring your own host). The hosted version is free to use for now, but you’re more than welcome to fork or self-host it too.<p>We think Vespin is a step in the right direction, but there’s still a lot to figure out with how humans and coding agents should interact. We’d love to hear your feedback on how we can make it better!",
+      "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+      "updated_at": "2026-12-26T05:32:03Z",
+      "url": "https://vespin.dev/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "gst",
+            "open",
+            "source"
+          ],
+          "value": "I chained a bunch of tools together to turn Claude/Codex/Gemini, etc., into a <em>voice</em> AI assistant.<p>Started by creating a dictation tool with <em>open</em>-<em>source</em> tools because who types? Added <em>voice</em> because the amount of content the AI outputs is insane. Then came the AI assistant rabbit hole - Call it Jarvis, call it a Star Trek computer, sure.<p>My major frustration with existing <em>voice</em> tools is that everyone around you needs to be quiet. There is no distinction between background voices, kids' voices, and my <em>voice</em> instructions; what if I was just mumbling to myself, screaming at the dog to drop it?.<p>HeyAtom runs in different modes - Keyboard shortcut: Hold down a key and give an instruction. Name mode: You say the name of your assistant and start talking, &quot;Hey Computer&quot;, &quot;Hey Intern&quot;, whatever you want to name your assistant<p>Ambient mode: is where most of the work is going now, where the AI assistant is just on, and you talk to it like another person in the room. It knows your <em>voice</em>; it processes enough context to understand whether the instructions are for it or to be ignored (Not perfect, yes, but we are getting there)<p>HeyAtom chains these tools together to build an ultimate Star Trek-style computer experience.\nBuild your own AI assistant character - You want that Claude Shakespearean tech bro to work with? Done. (Disclaimer: Your character might drive how they work - tech bros might move fast and break things, but at least it will be poetic)<p>Pair it with Herdr or another multiplexer, and you have a powerful AI assistant you can talk to to <em>get</em> stuff done.\n*Spin up an agent to research something; spin up another for code review. Summarise this website, organise my desktop.*<p>Please check it out and let me know what you think, because I'm researching it and releasing costly features and models around ambient mode. There is a price - with an extended trial into 2027.<p>(None of your data is collected for training models - outside of your own tools!)<p>Written by a human."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "invoice"
+          ],
+          "value": "Show HN: HeyAtom turning coding agent into a <em>voice</em> AI Assistant"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://heyatom.ai/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_mikezx",
+        "story_50739595",
+        "show_hn"
+      ],
+      "children": [
+        50918085,
+        50743714,
+        50742858
+      ],
+      "created_at": "2026-12-03T01:53:54Z",
+      "created_at_i": 1796262834,
+      "num_comments": 1,
+      "objectID": "50739595",
+      "points": 2,
+      "story_id": 50739595,
+      "story_text": "I chained a bunch of tools together to turn Claude&#x2F;Codex&#x2F;Gemini, etc., into a voice AI assistant.<p>Started by creating a dictation tool with open-source tools because who types? Added voice because the amount of content the AI outputs is insane. Then came the AI assistant rabbit hole - Call it Jarvis, call it a Star Trek computer, sure.<p>My major frustration with existing voice tools is that everyone around you needs to be quiet. There is no distinction between background voices, kids&#x27; voices, and my voice instructions; what if I was just mumbling to myself, screaming at the dog to drop it?.<p>HeyAtom runs in different modes - Keyboard shortcut: Hold down a key and give an instruction. Name mode: You say the name of your assistant and start talking, &quot;Hey Computer&quot;, &quot;Hey Intern&quot;, whatever you want to name your assistant<p>Ambient mode: is where most of the work is going now, where the AI assistant is just on, and you talk to it like another person in the room. It knows your voice; it processes enough context to understand whether the instructions are for it or to be ignored (Not perfect, yes, but we are getting there)<p>HeyAtom chains these tools together to build an ultimate Star Trek-style computer experience.\nBuild your own AI assistant character - You want that Claude Shakespearean tech bro to work with? Done. (Disclaimer: Your character might drive how they work - tech bros might move fast and break things, but at least it will be poetic)<p>Pair it with Herdr or another multiplexer, and you have a powerful AI assistant you can talk to to get stuff done.\n*Spin up an agent to research something; spin up another for code review. Summarise this website, organise my desktop.*<p>Please check it out and let me know what you think, because I&#x27;m researching it and releasing costly features and models around ambient mode. There is a price - with an extended trial into 2027.<p>(None of your data is collected for training models - outside of your own tools!)<p>Written by a human.",
+      "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "updated_at": "2026-12-25T06:21:15Z",
+      "url": "https://heyatom.ai/"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 192,
+  "nbPages": 64,
+  "page": 0,
+  "params": "query=Invoice+Gst+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 46,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 14,
+      "scanning": 30,
+      "total": 45
+    },
+    "total": 46
+  },
+  "query": "Invoice Gst open source",
+  "serverTimeMS": 47
+}

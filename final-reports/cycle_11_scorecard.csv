@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C11-CAND-11,"EU CRA SBOM/VEX & ENISA Article 14 Pipeline","INVESTIGATE FURTHER (Pre-Code Validation Required)",71.7,Medium-High,7.5,7.0,4.0,8.0,8.5,8.0,7.0,7.5,8.0,9.0,"$117,600-$235,200","Paddle ($49-$199/mo)"
+C11-CAND-10,"Jira Deterministic Epic/Issue Templates Forge App (BI half killed)","INVESTIGATE FURTHER (Pre-Code Validation Required)",71.1,Medium,7.5,5.5,8.0,4.5,6.5,8.0,9.0,8.5,9.0,7.5,"$162,000-$324,000","Atlassian Marketplace (Forge 0% <$1M)"
+C11-CAND-03,"HCP Terraform RUM Pricing Shock & Outage Credential Remediation","REJECT (P0)",0.0,High,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"$0","N/A"
+C11-CAND-09,"Atlassian Guard SCIM Federation & Jira Paid Add-on Breakage","REJECT (P0)",0.0,High,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"$0","N/A"

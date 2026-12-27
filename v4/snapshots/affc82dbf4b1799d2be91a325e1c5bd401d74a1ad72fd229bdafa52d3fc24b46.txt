@@ -1,0 +1,174 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "open",
+            "source"
+          ],
+          "value": "I am SUPER EXCITED to publish the 132nd episode of the Weaviate Podcast with Thomas van Dongen, head of AI engineering at Springer Nature!<p>Thomas is the creator of Pyversity, a fast, lightweight <em>open</em>-<em>source</em> python library for diversifying retrieval results!<p>Diversity is such an underrated topic in AI and Vector Databases. Whether searching through e-Commerce products or Scientific papers, we often want serendipity from our search engine, results that we were not expecting to find!<p>For example, say you ask &quot;Who has accomplish the most in professional sports?&quot;. A relevance optimized search system might <em>return</em> 10 results all about Michale Jordan... whereas a diversity enhanced system would produce information about Michael Jordan, Tom Brady, Tiger Woods, ...<p>Rather than just <em>return</em> the relevance ranked search results, Pyversity uses methods such as Maximal Marginal Relevnace (MMR) or Determinantal Point Process (DPP) to achieve diverse results.<p>I learned a lot from this conversation exploring the general topic of diversity in vector spaces, diversification strategies from Maximal Marginal Relevance (MMR) to Determinantal point process (DPP), and more, as well as Thomas' work and thoughts on AI in Scientific Literature!<p>I hope you find it interesting!<p>YouTube: https://www.youtube.com/watch?v=L2N1qvfP7tg<p><em>Spotify</em>: https://spotifycreators-web.app.link/e/FBaEZ9b5UYb"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Pyversity with Thomas van Dongen"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_CShorten",
+        "story_46193033",
+        "ask_hn"
+      ],
+      "created_at": "2025-12-08T15:05:45Z",
+      "created_at_i": 1765206345,
+      "num_comments": 0,
+      "objectID": "46193033",
+      "points": 2,
+      "story_id": 46193033,
+      "story_text": "I am SUPER EXCITED to publish the 132nd episode of the Weaviate Podcast with Thomas van Dongen, head of AI engineering at Springer Nature!<p>Thomas is the creator of Pyversity, a fast, lightweight open-source python library for diversifying retrieval results!<p>Diversity is such an underrated topic in AI and Vector Databases. Whether searching through e-Commerce products or Scientific papers, we often want serendipity from our search engine, results that we were not expecting to find!<p>For example, say you ask &quot;Who has accomplish the most in professional sports?&quot;. A relevance optimized search system might return 10 results all about Michale Jordan... whereas a diversity enhanced system would produce information about Michael Jordan, Tom Brady, Tiger Woods, ...<p>Rather than just return the relevance ranked search results, Pyversity uses methods such as Maximal Marginal Relevnace (MMR) or Determinantal Point Process (DPP) to achieve diverse results.<p>I learned a lot from this conversation exploring the general topic of diversity in vector spaces, diversification strategies from Maximal Marginal Relevance (MMR) to Determinantal point process (DPP), and more, as well as Thomas&#x27; work and thoughts on AI in Scientific Literature!<p>I hope you find it interesting!<p>YouTube: https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=L2N1qvfP7tg<p>Spotify: https:&#x2F;&#x2F;spotifycreators-web.app.link&#x2F;e&#x2F;FBaEZ9b5UYb",
+      "title": "Pyversity with Thomas van Dongen",
+      "updated_at": "2026-03-05T23:10:12Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "open",
+            "source"
+          ],
+          "value": "Long story short: Facebook Ads optimizes ad delivery based on ROAS (<em>return</em> on ad spent) but <em>return</em> is sales and not profits.<p>I <em>open</em> <em>source</em>d the data pipeline to do just that and explained it all here:<p><a href=\"https://medium.com/@theo_dot/how-we-increased-shopify-business-profits-by-42-in-3-months-using-data-d91de3add629\" rel=\"nofollow\">https://medium.com/@theo_dot/how-we-increased-<em>shopify</em>-busine...</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: We increased profits +42% for ecommerce with OSS data pipelines"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shopify"
+          ],
+          "value": "https://github.com/Snowboard-Software/dbt_airbyte_<em>shopify</em>_facebook_paypal_fedex_gls_ecommerce_profitability"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_tortuga42",
+        "story_40811652",
+        "show_hn"
+      ],
+      "children": [
+        40811733
+      ],
+      "created_at": "2024-06-27T15:38:44Z",
+      "created_at_i": 1719502724,
+      "num_comments": 1,
+      "objectID": "40811652",
+      "points": 2,
+      "story_id": 40811652,
+      "story_text": "Long story short: Facebook Ads optimizes ad delivery based on ROAS (return on ad spent) but return is sales and not profits.<p>I open sourced the data pipeline to do just that and explained it all here:<p><a href=\"https:&#x2F;&#x2F;medium.com&#x2F;@theo_dot&#x2F;how-we-increased-shopify-business-profits-by-42-in-3-months-using-data-d91de3add629\" rel=\"nofollow\">https:&#x2F;&#x2F;medium.com&#x2F;@theo_dot&#x2F;how-we-increased-shopify-busine...</a>",
+      "title": "Show HN: We increased profits +42% for ecommerce with OSS data pipelines",
+      "updated_at": "2024-09-20T17:19:25Z",
+      "url": "https://github.com/Snowboard-Software/dbt_airbyte_shopify_facebook_paypal_fedex_gls_ecommerce_profitability"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "open",
+            "source"
+          ],
+          "value": "Hello! For the past year I’ve been working on a fully-managed data warehouse built on Clickhouse. I built this because I was frustrated with how much work was required to run an OLAP database in prod: re-writing my app to do batch inserts, managing clusters and needing to look up special CREATE TABLE syntax every time I made a change. I found pricing for other warehouses confusing (what is a “credit” exactly?) and worried about getting capacity-planning wrong.<p>I was previously building accounting software for firms with millions of transactions. I desperately needed to move from Postgres to an OLAP database but didn’t know where to start. I eventually built abstractions around Clickhouse: My application code called an insert() function but in the background I had to stand up Kafka for streaming, bulk loading, DB drivers, Clickhouse configs, and manage schema changes.<p>This was all a big distraction when all I wanted was to save data and get it back. So I decided to build a better developer experience around it. The software is <em>open</em>-<em>source</em>: <a href=\"https://github.com/scratchdata/ScratchDB\">https://github.com/scratchdata/ScratchDB</a> and and the paid offering is a hosted version: <a href=\"https://www.scratchdb.com/\">https://www.scratchdb.com/</a>.<p>It's called “ScratchDB” because the idea is to make it easy to get started from scratch. It’s a massively simpler abstraction on top of Clickhouse.<p>ScratchDB provides two endpoints [1]: one to insert data and another to query. When you send any JSON, it automatically creates tables and columns based on the structure [2]. Because table creation is automated, you can just start sending data and the system will just work [3]. It also means you can use Scratch as any webhook destination without prior setup [4,5]. When you query, just pass SQL as a query param and it <em>returns</em> JSON.<p>It handles streaming and bulk loading data. When data is inserted, I append it to a file on disk, which is then bulk loaded into Clickhouse. The overall goal is for the platform to automatically handle managing shards and replicas.<p>The whole thing runs on regular servers. Hetzner has become our cloud of choice, along with Backblaze B2 and SQS. It is written in Go. From an architecture perspective I try to keep things simple - want folks to make economical use of their servers.<p>So far ScratchDB has ingested about 2 TB of data and 4,000 requests/second on about $100 worth of monthly server costs.<p>Feel free to download it and play around - if you’re interested in this stuff then I’d love to chat! Really looking for feedback on what is hard about analytical databases and what would make the developer experience easier!<p>[1] <a href=\"https://scratchdb.com/docs\">https://scratchdb.com/docs</a><p>[2] <a href=\"https://scratchdb.com/blog/flatten-json/\">https://scratchdb.com/blog/flatten-json/</a><p>[3] <a href=\"https://scratchdb.com/blog/scratchdb-email-signups/\">https://scratchdb.com/blog/scratchdb-email-signups/</a><p>[4] <a href=\"https://scratchdb.com/blog/stripe-data-ingest/\">https://scratchdb.com/blog/stripe-data-ingest/</a><p>[5] <a href=\"https://scratchdb.com/blog/shopify-data-ingest/\">https://scratchdb.com/blog/<em>shopify</em>-data-ingest/</a>"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: ScratchDB – <em>Open</em>-<em>Source</em> Snowflake on ClickHouse"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/scratchdata/ScratchDB"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_memset",
+        "story_38038239",
+        "show_hn"
+      ],
+      "children": [
+        38042892,
+        38042000,
+        38042978,
+        38042817,
+        38038468,
+        38045290,
+        38041920,
+        38052448,
+        38042460,
+        38045020,
+        38043348,
+        38047489,
+        38051282,
+        38046421,
+        38041892,
+        38042522
+      ],
+      "created_at": "2023-10-27T13:34:06Z",
+      "created_at_i": 1698413646,
+      "num_comments": 56,
+      "objectID": "38038239",
+      "points": 261,
+      "story_id": 38038239,
+      "story_text": "Hello! For the past year I’ve been working on a fully-managed data warehouse built on Clickhouse. I built this because I was frustrated with how much work was required to run an OLAP database in prod: re-writing my app to do batch inserts, managing clusters and needing to look up special CREATE TABLE syntax every time I made a change. I found pricing for other warehouses confusing (what is a “credit” exactly?) and worried about getting capacity-planning wrong.<p>I was previously building accounting software for firms with millions of transactions. I desperately needed to move from Postgres to an OLAP database but didn’t know where to start. I eventually built abstractions around Clickhouse: My application code called an insert() function but in the background I had to stand up Kafka for streaming, bulk loading, DB drivers, Clickhouse configs, and manage schema changes.<p>This was all a big distraction when all I wanted was to save data and get it back. So I decided to build a better developer experience around it. The software is open-source: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;scratchdata&#x2F;ScratchDB\">https:&#x2F;&#x2F;github.com&#x2F;scratchdata&#x2F;ScratchDB</a> and and the paid offering is a hosted version: <a href=\"https:&#x2F;&#x2F;www.scratchdb.com&#x2F;\">https:&#x2F;&#x2F;www.scratchdb.com&#x2F;</a>.<p>It&#x27;s called “ScratchDB” because the idea is to make it easy to get started from scratch. It’s a massively simpler abstraction on top of Clickhouse.<p>ScratchDB provides two endpoints [1]: one to insert data and another to query. When you send any JSON, it automatically creates tables and columns based on the structure [2]. Because table creation is automated, you can just start sending data and the system will just work [3]. It also means you can use Scratch as any webhook destination without prior setup [4,5]. When you query, just pass SQL as a query param and it returns JSON.<p>It handles streaming and bulk loading data. When data is inserted, I append it to a file on disk, which is then bulk loaded into Clickhouse. The overall goal is for the platform to automatically handle managing shards and replicas.<p>The whole thing runs on regular servers. Hetzner has become our cloud of choice, along with Backblaze B2 and SQS. It is written in Go. From an architecture perspective I try to keep things simple - want folks to make economical use of their servers.<p>So far ScratchDB has ingested about 2 TB of data and 4,000 requests&#x2F;second on about $100 worth of monthly server costs.<p>Feel free to download it and play around - if you’re interested in this stuff then I’d love to chat! Really looking for feedback on what is hard about analytical databases and what would make the developer experience easier!<p>[1] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;docs\">https:&#x2F;&#x2F;scratchdb.com&#x2F;docs</a><p>[2] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;flatten-json&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;flatten-json&#x2F;</a><p>[3] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;scratchdb-email-signups&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;scratchdb-email-signups&#x2F;</a><p>[4] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;stripe-data-ingest&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;stripe-data-ingest&#x2F;</a><p>[5] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;shopify-data-ingest&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;shopify-data-ingest&#x2F;</a>",
+      "title": "Show HN: ScratchDB – Open-Source Snowflake on ClickHouse",
+      "updated_at": "2025-01-05T08:08:17Z",
+      "url": "https://github.com/scratchdata/ScratchDB"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 3,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+Returns+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 60,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 23
+    },
+    "fetch": {
+      "query": 23,
+      "scanning": 34,
+      "total": 58
+    },
+    "total": 60
+  },
+  "query": "Shopify Returns open source",
+  "serverTimeMS": 61
+}

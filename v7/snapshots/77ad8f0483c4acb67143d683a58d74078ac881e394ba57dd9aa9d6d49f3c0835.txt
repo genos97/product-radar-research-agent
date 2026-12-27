@@ -1,0 +1,1 @@
+Fixed-Amount Discounts in WooCommerce When Customers Switch Currency. How to keep a "$10 off" discount correct when a currency switcher is active: store the amount in the base currency, convert at the active rate, round to the display currency's decimals, cap it and test it.

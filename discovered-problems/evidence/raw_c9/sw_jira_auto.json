@@ -1,0 +1,70 @@
+{
+  "topic": "Jira Automation",
+  "count": 7,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Automation",
+      "date": "2009-02-05",
+      "engagement": 30,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/517575/atlassian-crowd-experiences",
+      "snippet": "Atlassian Crowd experiences?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Automation",
+      "date": "2016-11-20",
+      "engagement": 29,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/40705032/is-it-possible-to-paste-image-into-jupyter-notebook",
+      "snippet": "Is it possible to PASTE image into Jupyter Notebook?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Automation",
+      "date": "2014-05-19",
+      "engagement": 21,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/23737169/managing-osgi-dependency-hell",
+      "snippet": "Managing OSGi Dependency Hell"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Jira Automation",
+      "date": "2012-11-09",
+      "engagement": 18,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/13303073/dependencies-analysis-tool-updating-regression-test-cases",
+      "snippet": "Dependencies analysis tool - updating regression test cases"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Jira Automation alternative to",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50990256",
+      "snippet": "All of that exists. There are many cheaper alternatives to Jira, like there are many cheaper alternatives to SAP. Yet many companies still use their services. Like the vibe coded Craft suite has shown, the 80&#x2F;20 rule holds up really well. Devs look at Jira like it's just a slightly more elabora"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Jira Automation would pay for",
+      "date": "2026-06-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48696589",
+      "snippet": "> Implication 1: Lower entry barrier makes software lower-respect field Maybe? This one's kind of subjective. I'm sure there are some people who will feel this way, and many who won't. Do you respect artists less, now that you can make AI images? As for pay, it seems unlikely to me that the job titl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Jira Automation too expensive",
+      "date": "2026-05-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48264907",
+      "snippet": "I can see very naive points here: * \"Corporate hackers\" is a... not a very common thing. In the corporate world most programmers do what they are told to do and nothing more. Initiative is punishable. * API wrappers aren't actually good. Not to mention that the API itself is very poor. JIRA has a tr"
+    }
+  ]
+}

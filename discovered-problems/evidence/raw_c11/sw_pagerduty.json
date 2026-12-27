@@ -1,0 +1,52 @@
+{
+  "topic": "PagerDuty",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PagerDuty",
+      "date": "2018-10-15",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/52814410/publish-aws-sns-message-to-pagerduty",
+      "snippet": "Publish AWS SNS message to Pagerduty"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PagerDuty",
+      "date": "2015-02-15",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/28527038/go-one-channel-with-multiple-listeners",
+      "snippet": "Go: one channel with multiple listeners"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PagerDuty",
+      "date": "2019-03-26",
+      "engagement": 12,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/55361769/docker-and-file-locking",
+      "snippet": "Docker and file locking"
+    },
+    {
+      "source": "hacker_news",
+      "query": "PagerDuty switched from",
+      "date": "2026-04-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47742753",
+      "snippet": "> The product has always felt obvious to us: teams waste 45+ minutes per incident just context-switching between Grafana, AWS Console, PagerDuty, and Slack before they even start debugging. We collapsed that. This sounds more like a symptom than the actual problem. They shouldn't have to context swi"
+    },
+    {
+      "source": "hacker_news",
+      "query": "PagerDuty too expensive",
+      "date": "2026-02-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47087344",
+      "snippet": "Pagerduty: They haven't yet hit that point where PD doubles the prices for them. Or they don't have everyone on the platform, it will be their next Datadog (too expensive)"
+    }
+  ]
+}

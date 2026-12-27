@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T23:07:48-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14959695806"
+        },
+        "title": {
+          "label": "Booking"
+        },
+        "content": {
+          "label": "Great Dashboard and all info just a click away. Booking made very user friendly and simple. \nAfter booking all info about your travel , like updates are shared.👍",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T23:02:07-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14959683468"
+        },
+        "title": {
+          "label": "Non-intelligent IA"
+        },
+        "content": {
+          "label": "Customer Support in App leads to a call & the call leads to Customer Support. No one to listen to issues. Very bad customer service.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T20:41:39-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14959369594"
+        },
+        "title": {
+          "label": "Extremely disappointing customer support!"
+        },
+        "content": {
+          "label": "Booked a Madurai–Hyderabad train ticket under the Confirm or 3X Refund scheme, but my ticket remains RAC even after chart preparation.\n\nThe journey is over 24 hours, and getting support is a nightmare. The IVR never connects to a human agent, while the AI chatbot keeps looping without understanding or resolving the issue.\n\nWhat’s the point of offering premium guarantees if customers are left helpless when things go wrong?\n\nVery frustrating experience. MMT seriously needs to improve its customer support and accountability. Would reconsider using this platform again.\n.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T11:47:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14957963641"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Superior",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T10:59:48-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14957822307"
+        },
+        "title": {
+          "label": "Worst Service"
+        },
+        "content": {
+          "label": "Worst service one can give is by MMT !!!! Be aware while booking",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T10:55:52-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14957810273"
+        },
+        "title": {
+          "label": "Hard to use app"
+        },
+        "content": {
+          "label": "After adding AI, it is too hard to use your app. Now everything is handled through AI search and that is time-consuming and sometimes a waste of time. I need to search for a hotel in a simple way.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T07:27:57-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14957150800"
+        },
+        "title": {
+          "label": "Waste of Precious Time"
+        },
+        "content": {
+          "label": "Don’t book here they take your money & they will refund you after 20 days",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T22:44:18-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14955785700"
+        },
+        "title": {
+          "label": "Stupid developer head"
+        },
+        "content": {
+          "label": "Why does app has to refresh when we keep it open to show ticket? When mobile network isn’t there and app gets refreshed you are stuck at entrance. Keep the ticket page static. Use your head.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T20:38:59-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14955520196"
+        },
+        "title": {
+          "label": "Stay in Lords Inn Ahmedabad"
+        },
+        "content": {
+          "label": "Avery good and well maintained hotel at the heart of Ahmedabad,with great support staffs , Speacially Vedant at the front desk.Food was awesome",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T20:35:13-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14955511961"
+        },
+        "title": {
+          "label": "Worst support"
+        },
+        "content": {
+          "label": "Worst support worst agents worst work \nHorrible service and I received mail also but again the same they won’t respond and hell app it is\n#Better to not use\n#BetterdontuseMMT",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T18:20:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14955203756"
+        },
+        "title": {
+          "label": "Wonderful service"
+        },
+        "content": {
+          "label": "Satisfied",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T11:29:41-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14954178221"
+        },
+        "title": {
+          "label": "They don’t have genuien customer support or they don’t care there customers in person."
+        },
+        "content": {
+          "label": "They don’t have genuien customer support or they don’t care there customers in person. They only depend on AI thats it they are charging 25% extra after you proceed with booking (today same experience 12k around hotel rates were showing when i booked 15k+ spent thats the loop hole i felt",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T11:25:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14954165021"
+        },
+        "title": {
+          "label": "Associated with some of the worst bus services"
+        },
+        "content": {
+          "label": "Make my trip is associated with some of the worst bus services , these bus charges premium but lack in basic hygiene and facilities , never start on time or reach destination on time , the service operators are also rude and doesn’t respond  , makemytrip should do background check and have some conditions or certain level of standards for bus operators to get listed in them , I see here many local operators are registered and they lack basic standards few of my worst experiences are with varnika travels, SGT travels , Lakshmi travels etc .. , seats or not clean there are mosquitoes and bed bugs but no operator cares",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T08:54:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14953698619"
+        },
+        "title": {
+          "label": "Fraud App"
+        },
+        "content": {
+          "label": "MMT is such a fraud app, it is just a middleman between you and your travel. It’s useless and reckless. Looks like fires all his agents and only AI is left here. And if you talk yo that AI it keeps you inside a never ending loop and makes you frustrated. I have decided to stop using this broker agent. Shameless.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T08:44:25-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14953663516"
+        },
+        "title": {
+          "label": "Love . ❤️"
+        },
+        "content": {
+          "label": "I am very happy to use MMT. It makes your booking experience hassle free. One stop shop for all the travel related. Flights to bus to trains to hotels to booking holidays. It’s very user friendly and convenient. Thank you for the services you provide. It has made my life very simple. ♥️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T08:06:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14953537168"
+        },
+        "title": {
+          "label": "Worse customer care"
+        },
+        "content": {
+          "label": "My bus driver suddenly changed pick up location and reason is traffic in Delhi; as if i am recalling for the first time ; i was ok to wait for 15:20 mins but make my trip and it’s horrible customer care told that they can’t do anything about it: it’s my choice whether to travel or not; pathetic service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T07:55:09-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14953496972"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T06:13:27-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14953144740"
+        },
+        "title": {
+          "label": "Disappointed with the promises MMT made and delivered."
+        },
+        "content": {
+          "label": "I had a worse experience in Phuket where the hotel provided was no less than a PG/hostel whereas I signed up for a better room and they ruined my new year and honeymoon trip. With utter waste support management and no resolution.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T03:26:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14952620314"
+        },
+        "title": {
+          "label": "Extremely Disappointing Experience with MakeMyTrip – Andaman Holiday Package"
+        },
+        "content": {
+          "label": "I had one of the worst travel experiences with MakeMyTrip. The hotel booking in Andaman was not actually confirmed with the hotel, despite it being clearly listed as confirmed in our itinerary. This caused unnecessary stress and inconvenience during our holiday.\n\nWhat made the experience even worse was MakeMyTrip’s extremely poor customer support. When I contacted the support team for help during the trip, they refused to provide proper assistance and left us to deal with the situation ourselves.\n\nTo make matters worse, despite the failure to provide the promised hotel booking, MakeMyTrip also failed to process my refund.\n\nA holiday package is supposed to provide peace of mind, not create stress and frustration. MakeMyTrip failed on its basic commitments of providing confirmed bookings, reliable customer support, and responsible refund handling.\n\nI strongly advise others to think twice before booking holiday packages through MakeMyTrip. Based on my experience, I would not recommend their holiday package services.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T01:21:30-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14952302003"
+        },
+        "title": {
+          "label": "Started avoiding mmt"
+        },
+        "content": {
+          "label": "When access to talking to humans in customer care is not even an easy option and talking to dumb chat bots the only way to reach even urgent queries, this is no more a reliable, fast, dependable trip partner. Moving away from mmt to other trip planner who provide easy access to talk to human planners and give a helping hand instantly when called.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T01:04:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14952262525"
+        },
+        "title": {
+          "label": "Discount codes issue"
+        },
+        "content": {
+          "label": "Codes don’t work for most of the hotels.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T23:37:09-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14952063115"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T22:49:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14951958983"
+        },
+        "title": {
+          "label": "Deceptive practices"
+        },
+        "content": {
+          "label": "Deceptive practise followed by mmt.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T07:15:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14949366700"
+        },
+        "title": {
+          "label": "Worst decision of life"
+        },
+        "content": {
+          "label": "I had opted for make my trip based on feedback from friends, but it turned out to be the worst decision of my life. Had trusted them with my honeymoon trip. There was absolutely no coordination with the trip coordinator , we received no prior tour plan intimation regarding the next day’s outing, which ended up in utter inconvenience. Had expected a much better experience from such a reputed travel group.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T06:02:34-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14949108055"
+        },
+        "title": {
+          "label": "Worst Experience"
+        },
+        "content": {
+          "label": "Booked a cab and it got cancelled automatically, I paid advance and the amount is not refunded and there is no proper source to connect with costumer support too.. only AI chat bot is replying, over call also no support, call gets disconnected when I opt for my cancelled booking… WORST TO THE CORE",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T04:48:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14948859192"
+        },
+        "title": {
+          "label": "Hotel booking"
+        },
+        "content": {
+          "label": "Nice experience, very good and accurate property selection with appropriate rates. Thanks MMT",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T04:34:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14948812767"
+        },
+        "title": {
+          "label": "Trip"
+        },
+        "content": {
+          "label": "Very Useful",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T03:44:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14948660311"
+        },
+        "title": {
+          "label": "Very nice"
+        },
+        "content": {
+          "label": "Superb",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T03:34:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14948631434"
+        },
+        "title": {
+          "label": "More than 10 years of trust and great services for me"
+        },
+        "content": {
+          "label": "More than 10 years trust and great services for me",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T00:09:10-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14948118358"
+        },
+        "title": {
+          "label": "Fraud company"
+        },
+        "content": {
+          "label": "I have booked my flight from Mmt and after 2 Days I canceled it directly from indigo. \n\nWhen i canceled it they said they are proceeding the refund amount of 13895/- from there end now Mmt has refund only 4890/- they are telling airline has charged the penalty around 8k but they have provided with the transaction number for amount 13k \n\nDon’t use Mmt better to book it from airline directly so that we can have proper refund.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T23:12:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14947991792"
+        },
+        "title": {
+          "label": "Using MakeMyTrip from last 15 years"
+        },
+        "content": {
+          "label": "Using MakeMyTrip from last 15 years turning disappointing day after day . The support team is useless even though you call them 100 times they won’t reach out to you some support people like Deepanshi rawat is total nuts they will ask the query 100 times but forget about the resolution just keep on calling them and they will keep on disconnection . Really sad to see it has gone through garbage hole",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T22:49:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14947941595"
+        },
+        "title": {
+          "label": "Very good"
+        },
+        "content": {
+          "label": "Easy to operate system",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T21:16:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14947734731"
+        },
+        "title": {
+          "label": "Worst experience"
+        },
+        "content": {
+          "label": "My experience with MakeMyTrip has been disappointing. The app is not very user-friendly when it comes to updating account details, especially the registered email address. There is no proper option to edit or change the primary email ID, and reaching customer support for assistance is also quite difficult. I hope MakeMyTrip improves its customer support and makes basic account management easier for users.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T20:26:39-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14947620493"
+        },
+        "title": {
+          "label": "⭐ Very Disappointing Experience with MakeMyTrip – Refund Not Received!"
+        },
+        "content": {
+          "label": "⭐ Very Disappointing Experience with MakeMyTrip – Refund Not Received!\n\nI had a very bad experience with MakeMyTrip. My flight was cancelled by the airline, but even after the cancellation, I have still not received my refund.\n\nIt is extremely disappointing that customers have to wait endlessly for their own money. MakeMyTrip is quick to take payments and bookings, but when it comes to refunds, there is no proper response or timely resolution.\n\nThis kind of service is completely unacceptable. Customers should not have to repeatedly follow up to get their money back.\n\nI strongly request MakeMyTrip to process my pending refund immediately. I would not recommend MakeMyTrip to anyone until they improve their customer service and refund process.\n\nVery poor service. Extremely disappointed!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T13:00:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14946439073"
+        },
+        "title": {
+          "label": "Support is garbage"
+        },
+        "content": {
+          "label": "They have a chor bazaar copy of AI agent which is all you get when you are in trouble. The Buses and Hotels registered here are those which don’t get screened anywhere else probably! Their Buses - you will see people sleeping on corridors. Don’t give blanket to their passengers etc",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T10:10:25-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14945915439"
+        },
+        "title": {
+          "label": "UI is pathetic with default cab selection with flights"
+        },
+        "content": {
+          "label": "Why are you showing flight with cabs by default? It complicates the fare breakup and makes me feel like uninstalling your app and using other app. Maybe there is a way to remove cab while searching for flights but it’s not easy to find that filter. Hence it is the worst thing from MMT.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T07:38:39-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14945392437"
+        },
+        "title": {
+          "label": "Peace full booking"
+        },
+        "content": {
+          "label": "Excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T05:28:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14944932658"
+        },
+        "title": {
+          "label": "Super stay app"
+        },
+        "content": {
+          "label": "Super booking for stay app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T04:54:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14944817901"
+        },
+        "title": {
+          "label": "Worst booking site ever"
+        },
+        "content": {
+          "label": "This company is openly a thief , I do not want to use it ever again! It gave me a Flight ticket with 30 kgs ticket and they booked 20 kgs with the flight and I had carried 25 kg baggage. I had to pay out of my pocket - about 10k INR for the extra baggage of 5 kgs, and I had called from the airport checking what to do about the charges , they advised me to pay and then share the receipt of payment and will be reimbursed  , I got about 2.5k INR from these guys and had to call about 8 different times. I stopped following up later. \nBunch of thieves , you will be robbed if you use their services",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T04:39:38-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14944769253"
+        },
+        "title": {
+          "label": "Very bad service mera 5158 rupya 3 din se rakha h or customer support se baat nhi ho rha h lootera h"
+        },
+        "content": {
+          "label": "Koi mat use karna lootera company hai mera paisa refund nhi kar rha 5158 or customer support v nhi lagta h AI se kya baat kare",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T04:21:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14944711754"
+        },
+        "title": {
+          "label": "Constant promotional notifications, infuriating"
+        },
+        "content": {
+          "label": "Turning them off in the apps settings does nothing. Fix that and I’ll change my rating",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T02:17:11-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14944365450"
+        },
+        "title": {
+          "label": "Useless AI chatbot Myra"
+        },
+        "content": {
+          "label": "The bot will never understand the real problem and you can never speak to a human being about your booking issues. There is no way to escalate an issue now",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T09:37:50-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14941702631"
+        },
+        "title": {
+          "label": "Travel"
+        },
+        "content": {
+          "label": "Good provision",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T08:41:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14941505757"
+        },
+        "title": {
+          "label": "Santa"
+        },
+        "content": {
+          "label": "7",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T08:16:14-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14941413758"
+        },
+        "title": {
+          "label": "Non reliable"
+        },
+        "content": {
+          "label": "A very unethical platform which you never can rely on, it’s been 20 days since I filed a complaint after my flight has been canceled and till today no any response from them.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T08:05:35-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14941375515"
+        },
+        "title": {
+          "label": "WORST APP - DON'T USE MAKEMYTRIP - FRAUD\n\nDon't use MakeMyTrip! All public please delete this app im"
+        },
+        "content": {
+          "label": "WORST APP - DON'T USE MAKEMYTRIP - FRAUD\n\nDon't use MakeMyTrip! All public please delete this app immediately!\n\nMy flight was cancelled by airline. My refund Rs.22,559 - PNR OJPZSH is pending from 20 days.\n\nI called 5 times. Every time they attend call, but when I start explaining my problem, they REJECT / CUT my call.\n\nMakeMyTrip is just a middle-man between customer and airline. They take money fast, but for refund they do nothing.\n\nThey don't help customer, they only help airline.\n\nPlease all public - Don't book from MakeMyTrip. Book directly from airline website. Delete MakeMyTrip app immediately.\n\nWorst service ever!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T06:10:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14940956640"
+        },
+        "title": {
+          "label": "Very poor service"
+        },
+        "content": {
+          "label": "There is an issue i am observing due to the GST invoice . I have also mailed u 2 time’s talked with the customer support. They are not helping also. They are not treating and helping their customers. Very poor service.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-21T03:07:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14940369634"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "It’s help to all",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T23:30:16-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14939837583"
+        },
+        "title": {
+          "label": "The app is now completely ruined. Please think 10 times before booking from this site"
+        },
+        "content": {
+          "label": "I had booked a hotel stay on the day i needed to check in. However, no booking came at the hotel. I was like fine let me call customer care. It took me more than 1.5 hrs to get to speak to an agent. I even contacted the Instagram team for the same. Finally upon speaking to the agent, he asked me to wait for more time to get it resolved, at around 7 PM my booking was waitlisted. The insta team did not respond only. Then i got through another agent, and let him know the same. Mind you i was tired from my journey, and had nowhere to go. After speaking to another agent, i asked him to speak to his senior or provide me a refund or a different accommodation as it had been very late and we were exhausted by then. The other agent again told me that they are unable to contact the property, and to wait another 45 mins. I have a call recording for the same. NOW, AT 12:15 AM, they mail me stating that they couldn’t connect with the property, and will speak to me the next day. *12:15 AM* AND I WAS CHECKING OUT THE PROPERTY THE NEXT DAYYYYYY!!!! \nThankfully, the hotel got the reservation info by 10 pm somehow and we got a place to stay. However, if they didn’t get the booking we would’ve been doomed. So, book from any other site at a higher cost if needed to avoid the hassle as in case something goes wrong they will maybe help once your trip is over. That too just a refund. Please please please be careful before booking from this site.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T22:46:41-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "10.9.0"
+        },
+        "id": {
+          "label": "14939740178"
+        },
+        "title": {
+          "label": "Bad experience"
+        },
+        "content": {
+          "label": "I booked a flight with MMT which was insured . I paid extra for that . Due to unforeseen situation I missed my flight. Alas… eventually I was denied insurance citing reasons which were stupid. This is s scam . Be aware !!!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/in/review?id=530488359&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:26:35-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/id=530488359/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=530488359/sortby=mostrecent/xml?urlDesc=/customerreviews/id=530488359/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=10/id=530488359/sortby=mostrecent/xml?urlDesc=/customerreviews/id=530488359/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=1/id=530488359/sortby=mostrecent/xml?urlDesc=/customerreviews/id=530488359/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/in/rss/customerreviews/page=2/id=530488359/sortby=mostrecent/xml?urlDesc=/customerreviews/id=530488359/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/customerreviews/id=530488359/sortBy=mostRecent/json"
+    }
+  }
+}

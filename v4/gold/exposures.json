@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "cycles": "2-13",
+  "by_source": {
+    "app_store_us": 78,
+    "apple_app_store": 12,
+    "atlassian_marketplace_paid": 117,
+    "chrome_web_store": 13,
+    "github_issues": 25,
+    "google_play_reviews": 57,
+    "hacker_news": 183,
+    "mozilla_amo_reviews": 10,
+    "shopify_app_store": 199,
+    "stackexchange_stackoverflow": 4,
+    "vscode_marketplace": 52,
+    "wordpress_plugins": 10,
+    "wordpress_reviews": 20,
+    "wordpress_reviews_rss": 62,
+    "wordpress_support_forum": 1,
+    "xero_app_store": 10
+  }
+}

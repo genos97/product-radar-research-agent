@@ -1,0 +1,40 @@
+{
+  "query": "Cin7 Brightpearl Loop Returns",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "google_play_reviews",
+      "query": "Cin7 Brightpearl Loop Returns",
+      "target_product": "Loop: The Matchmaking App (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=me.loopmein.app",
+      "date": "2026-12-13",
+      "installs_or_engagement": "10,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "garbage app and stupid concept. first you have to add friends, then you have to wait for them to add you back. This app will not show you a single other user unless you pay $30. its pretty useless and I don't get it"
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "Cin7 Brightpearl Loop Returns",
+      "target_product": "Loop: The Matchmaking App (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=me.loopmein.app",
+      "date": "2026-11-23",
+      "installs_or_engagement": "10,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Edit: Still terrible with broken paywall structure. You pay to barely increase your chances of a match. 0 stars if I could give it. Restricting free users to 1 friend intro/day, manual search, zero group access, showing groups on Discover but matches not allowed. Premium is $15/mo (billed annually) "
+    },
+    {
+      "source_platform": "google_play_reviews",
+      "query": "Cin7 Brightpearl Loop Returns",
+      "target_product": "Loop: The Matchmaking App (10,000+)",
+      "url": "https://play.google.com/store/apps/details?id=me.loopmein.app",
+      "date": "2026-08-12",
+      "installs_or_engagement": "10,000+",
+      "rating": "1\u2605",
+      "spend_signal": "mobile_prosumer_complaint",
+      "verbatim_quote": "Waste of money. If you want your friends to set you up, just ask them to set you up - no need to pay a random app a subscription fee for a kindness they are not really involved in."
+    }
+  ]
+}

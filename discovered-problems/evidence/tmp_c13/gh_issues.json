@@ -1,0 +1,242 @@
+[
+  {
+    "query": "factur-x woocommerce OR stripe OR error",
+    "date": "2026-06-05",
+    "comments": 5,
+    "url": "https://github.com/cvlhofrederic-art/fixit-production/pull/408",
+    "title": "chore(main): release 1.0.0",
+    "snippet": "chore(main): release 1.0.0 \u2014 :robot: I have created a release *beep* *boop* ---   ## 1.0.0 (2026-12-25)   ### Features  * **btp:** Contas \u2014 conta rembours\u00e9e fig\u00e9e, confirmation sans justificatif, orientation des photos ([33e780a](https://github.com/cvlhofrederic-art/fixit-production/commit/33e780a35"
+  },
+  {
+    "query": "factur-x woocommerce OR stripe OR error",
+    "date": "2026-12-25",
+    "comments": 9,
+    "url": "https://github.com/strackfeldt/beleglint/pull/34",
+    "title": "Create ZUGFeRD and Factur-X PDFs",
+    "snippet": "Create ZUGFeRD and Factur-X PDFs \u2014 Based on #37, which has to go in first.  ## What users can do  The new entry `beleglint/pdf` has two functions:  - `embedInvoice(pdf, xml)` puts a CII invoice into an existing PDF and makes it a ZUGFeRD 2.6 / Factur-X 1.10 file in PDF/A-3b. - `createInvoicePdf(xml,"
+  },
+  {
+    "query": "factur-x woocommerce OR stripe OR error",
+    "date": "2026-12-25",
+    "comments": 9,
+    "url": "https://github.com/strackfeldt/beleglint/pull/37",
+    "title": "Recognise the invoice in a PDF by its root element",
+    "snippet": "Recognise the invoice in a PDF by its root element \u2014 Below #34.  ## The problem  To find the invoice among the attachments of a PDF, beleglint searched the first 4 KB for a tag such as `<rsm:CrossIndustryInvoice`, with a prefix of letters, digits and underscores only. So it missed valid invoices:  -"
+  },
+  {
+    "query": "factur-x woocommerce OR stripe OR error",
+    "date": "2026-12-25",
+    "comments": 1,
+    "url": "https://github.com/tim-riep/pdx/pull/2",
+    "title": "pdx 0.4.0: remove e-invoices, extend the FO subset, check conformance in CI",
+    "snippet": "pdx 0.4.0: remove e-invoices, extend the FO subset, check conformance in CI \u2014 Version 0.4.0. Removes e-invoices, widens the supported XSL-FO subset and makes conformance part of CI.  ## Changes - **E-invoices removed** (ZUGFeRD, Factur-X) from the engine, templates, Designer and documentation. - **M"
+  },
+  {
+    "query": "factur-x woocommerce OR stripe OR error",
+    "date": "2026-12-25",
+    "comments": 1,
+    "url": "https://github.com/thomasdefossez/Klub/pull/33",
+    "title": "Factures \u00e9lectroniques des m\u00e9dias avec Super PDP",
+    "snippet": "Factures \u00e9lectroniques des m\u00e9dias avec Super PDP \u2014 <!-- claude-projects-attribution: {\"github_login\":\"thomasdefossez\"} --> _Requested by **thomas** \u00b7 [project thread](https://claude.ai/code/project/chan_01EeqscJUF7YoCAUtrT9rhxn?thread=cmsg_01EeqscJUF7YoCAUtrT9rhxnF6TeJM2xnEE75zT9JMNUDi)_  Un m\u00e9dia r"
+  },
+  {
+    "query": "woocommerce wholesale role cache OR checkout broken",
+    "date": "2026-12-15",
+    "comments": 916,
+    "url": "https://github.com/aumbhinc/aumkeeper/issues/776",
+    "title": "Operation Aum Alive \u2014 Fable / ChatGPT engineering coordination and dispatch ledger",
+    "snippet": "Operation Aum Alive \u2014 Fable / ChatGPT engineering coordination and dispatch ledger \u2014 Founder directive under #640. Fable: establish nine implementation agents and one additional communications liaison. Confirm actual runtime capacity and agent IDs; do not claim agents are active without evidence. As"
+  },
+  {
+    "query": "woocommerce wholesale role cache OR checkout broken",
+    "date": "2026-10-30",
+    "comments": 1163,
+    "url": "https://github.com/darrinbaldwindev/20i-Hosting/issues/10",
+    "title": "P2 HostShop: non-public reseller site copy and G-06 acceptance skeleton (no activation)",
+    "snippet": "P2 HostShop: non-public reseller site copy and G-06 acceptance skeleton (no activation) \u2014 ### Current Headless staging source custody \u2014 3 November 2026 Brisbane (nested JSON failure repair)  - **Exact current source:** [Headless draft PR #5](https://github.com/darrinbaldwindev/GlobalShopCo-Headless/"
+  },
+  {
+    "query": "woocommerce wholesale role cache OR checkout broken",
+    "date": "2026-08-18",
+    "comments": 550,
+    "url": "https://github.com/HiQS-Labs/rebalanceOS/issues/76",
+    "title": "health: deep work",
+    "snippet": "health: deep work \u2014 > **Seen:** 3\u00d7 \u00b7 Last: 2026-08-19T15:25:03Z \u00b7 Device: noels-Mac-Studio.local  <!-- health-check-id: deep work -->  ## Rebalance health: `deep work`  **Status:** `WARNING`   **Detected:** 2026-08-18T21:26:15Z   **Source:** rebalance-doctor   **Device:** `noels-Mac-Studio.local`  *"
+  },
+  {
+    "query": "woocommerce wholesale role cache OR checkout broken",
+    "date": "2026-11-30",
+    "comments": 208,
+    "url": "https://github.com/rgollhofer-wq/Answer-Engine-/issues/7",
+    "title": "BBL provider evidence sources \u2014 rights, licensing and availability verification",
+    "snippet": "BBL provider evidence sources \u2014 rights, licensing and availability verification \u2014 ## PS-20261130-BBL-SOURCE-EVIDENCE | P1, after release blockers Distinct gap: PR #4 documents zero category terms/business posts on the staging clone and no verified provider match; PR #5 documents recovered conversati"
+  },
+  {
+    "query": "woocommerce wholesale role cache OR checkout broken",
+    "date": "2026-08-04",
+    "comments": 669,
+    "url": "https://github.com/ai-anant/codevigilant_semgrep_rules/issues/1",
+    "title": "\ud83d\udee1\ufe0f Semgrep Rules vs WordPress CVEs \u2014 Detection Matrix",
+    "snippet": "\ud83d\udee1\ufe0f Semgrep Rules vs WordPress CVEs \u2014 Detection Matrix \u2014 ## Purpose  This issue serves as the central tracking matrix for WordPress plugin/theme CVEs and whether our semgrep rules would have caught them.  Each new WordPress vulnerability found by our automated monitoring system will be logged here as"
+  },
+  {
+    "query": "b2bking OR \"wholesale suite\" broken OR error",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/mw10013/rigging/pull/130",
+    "title": "fix: keep staging's secret out of production deploys, and name what is wrong with package.json",
+    "snippet": "fix: keep staging's secret out of production deploys, and name what is wrong with package.json \u2014 Before: when the `RIGGING_PRODUCTION` secret was missing or empty, a push to `production` deployed production with staging's keys. And when `package.json` held a wrong `rigging` key or broken JSON, `rigg"
+  },
+  {
+    "query": "b2bking OR \"wholesale suite\" broken OR error",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/aewing/bloodletter/pull/20",
+    "title": "Reword the other 51 lessons, and correct what was wrong in them",
+    "snippet": "Reword the other 51 lessons, and correct what was wrong in them \u2014 This rewrites the text of the 51 lessons in \"Structs and enums\" to \"Standard library\", with their exercise prompts, as [aewing/bloodletter#19](https://github.com/aewing/bloodletter/pull/19) did for \"Basics\".  ## Mistakes it fixes  - S"
+  },
+  {
+    "query": "b2bking OR \"wholesale suite\" broken OR error",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/crutcher/verne/pull/2202",
+    "title": "lower: the dominance invariant, proved for `for` as its pilot (#2035, part 5)",
+    "snippet": "lower: the dominance invariant, proved for `for` as its pilot (#2035, part 5) \u2014 Part 5 of #2035, piece 2: the invariant that lowering keeps so that every SSA use is dominated, proved for `for` as the pilot. It builds on #2194 (ir's `slice-dominates`).  **`crates/verne/lower/proofs/Dominate.antt`** ("
+  },
+  {
+    "query": "b2bking OR \"wholesale suite\" broken OR error",
+    "date": "2026-12-24",
+    "comments": 2,
+    "url": "https://github.com/bogdan-alexandrescu/SwarmCloud/pull/700",
+    "title": "Claude Code 2.1.358: the CLI that knows claude-opus-5-6, ahead of the model pin",
+    "snippet": "Claude Code 2.1.358: the CLI that knows claude-opus-5-6, ahead of the model pin \u2014 **This branch starts from the image-scan pull request's branch (pins and acceptances, head `5deae0f`), not from main, because both edit `images/agent-runtime-base/Dockerfile` and `docs/versions.md`. Only the last commi"
+  },
+  {
+    "query": "b2bking OR \"wholesale suite\" broken OR error",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/ownrun/myctx/pull/217",
+    "title": "Rewrite the guides around what readers want to do",
+    "snippet": "Rewrite the guides around what readers want to do \u2014 ## What changed and why?  The guides explained rules but often not what to click or type. Reviewers read them as four people: someone installing myctx, an operator, a person without technical background and an engineer checking the security claims."
+  },
+  {
+    "query": "atlassian forge approval OR checklist OR redaction",
+    "date": "2026-10-01",
+    "comments": 164,
+    "url": "https://github.com/jondmarien/ai-ugc-pipeline/pull/39",
+    "title": "chore: RSS draft posts - 2026-10-01",
+    "snippet": "chore: RSS draft posts - 2026-10-01 \u2014 Auto-generated draft posts from Discord RSS channel.  Human approval required before render/publish. <!-- devin-review-badge-begin -->  ---  <a href=\"https://app.devin.ai/review/jondmarien/ai-ugc-pipeline/pull/39\" target=\"_blank\"><picture><source media=\"(prefers"
+  },
+  {
+    "query": "atlassian forge approval OR checklist OR redaction",
+    "date": "2026-12-25",
+    "comments": 4,
+    "url": "https://github.com/forge-sql-orm/atlassian-runtime-bridge/pull/135",
+    "title": "chore(deps): autoupdate 2026-12-25",
+    "snippet": "chore(deps): autoupdate 2026-12-25 \u2014 Automated dependency update produced by `.github/workflows/autoupdate.yml` via `scripts/update-dependencies.sh`. Will auto-merge once required checks pass (see `.github/workflows/automerge.yml`)."
+  },
+  {
+    "query": "atlassian forge approval OR checklist OR redaction",
+    "date": "2026-11-27",
+    "comments": 2109,
+    "url": "https://github.com/AlexBorovinskiy/home-workouts/issues/3",
+    "title": "[TEAM] \u041e\u0431\u0449\u0438\u0439 \u0436\u0443\u0440\u043d\u0430\u043b \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 3D-\u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0435\u043b\u043e\u0432\u0435\u043a\u0430",
+    "snippet": "[TEAM] \u041e\u0431\u0449\u0438\u0439 \u0436\u0443\u0440\u043d\u0430\u043b \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 3D-\u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0435\u043b\u043e\u0432\u0435\u043a\u0430 \u2014 ## \u0420\u0435\u0448\u0435\u043d\u0438\u0435 \u0432\u043b\u0430\u0434\u0435\u043b\u044c\u0446\u0430 \u043e\u0442 26.12.2026 \u00b7 \u041a\u043e\u043e\u0440\u0434\u0438\u043d\u0430\u0446\u0438\u044f \u0438 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c  \u042d\u0442\u0438 \u043f\u043e\u043f\u0440\u0430\u0432\u043a\u0438 \u0438\u043c\u0435\u044e\u0442 \u043f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442 \u043f\u0440\u0438 \u0440\u0430\u0441\u0445\u043e\u0436\u0434\u0435\u043d\u0438\u0438 \u0441 \u043f\u0440\u0435\u0436\u043d\u0438\u043c \u043f\u043e\u0440\u044f\u0434\u043a\u043e\u043c \u0440\u0430\u0431\u043e\u0442\u044b. \u041f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442\u044b P0 \u0438 P1, \u043a\u0440\u0438\u0442\u0435\u0440\u0438\u0438 \u043f\u0440\u0438\u0451\u043c\u043a\u0438 \u0438 \u043f\u0440\u0438\u0432\u0430\u0442\u043d\u043e\u0441\u0442\u044c \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u044e\u0442\u0441\u044f.  - **\u041d\u043e\u0440\u0434.** \u041e\u0442\u0441\u043b\u0435\u0436\u0438\u0432\u0430\u0439 \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 \u043f\u0440\u0438\u043e\u0440\u0438\u0442\u0435\u0442\u043d\u044b\u0445 \u0437\u0430\u0434"
+  },
+  {
+    "query": "atlassian forge approval OR checklist OR redaction",
+    "date": "2024-04-29",
+    "comments": 0,
+    "url": "https://github.com/backstage/community-plugins/issues/392",
+    "title": "Dependency Dashboard",
+    "snippet": "Dependency Dashboard \u2014 > [!NOTE] > This PR body was truncated due to platform limits.  This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.  ## Repository Problems  Renovate tried to run"
+  },
+  {
+    "query": "atlassian forge approval OR checklist OR redaction",
+    "date": "2024-12-06",
+    "comments": 1979,
+    "url": "https://github.com/chatmcp/mcpso/issues/1",
+    "title": "Submit Your MCP Servers here",
+    "snippet": "Submit Your MCP Servers here \u2014 Leave your MCP Servers links. We will make it visiable on https://mcp.so"
+  },
+  {
+    "query": "ppwr OR \"declaration of conformity\" compliance",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/docxology/curriculum/issues/32",
+    "title": "[medium] Replace docs/api placeholders with an API reference",
+    "snippet": "[medium] Replace docs/api placeholders with an API reference \u2014 ## Problem docs/api contains only README.md and AGENTS.md; there is no reference for the course-generation modules and scripts.  ## Evidence `docs/api` has 2 files (README/AGENTS); src/ has 106 Python files (generators, llm client, valid"
+  },
+  {
+    "query": "ppwr OR \"declaration of conformity\" compliance",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/docxology/MetaInformAnt/issues/247",
+    "title": "[medium] Add docs/api directory for the 29-module package surface",
+    "snippet": "[medium] Add docs/api directory for the 29-module package surface \u2014 ## Problem  The repository documents getting started, domain guides, and an agent guide, but has no `docs/api/` reference directory for its 29-module `src/metainformant` package.  ## Evidence  - At origin/main `3359a1efd` the docs t"
+  },
+  {
+    "query": "ppwr OR \"declaration of conformity\" compliance",
+    "date": "2026-12-25",
+    "comments": 0,
+    "url": "https://github.com/docxology/curriculum/issues/31",
+    "title": "[medium] Configure lint/type/coverage gates and add CHANGELOG/REUSE metadata",
+    "snippet": "[medium] Configure lint/type/coverage gates and add CHANGELOG/REUSE metadata \u2014 ## Problem pyproject has no ruff config, no coverage fail_under threshold, no license field and CITATION.cff has no version; no CHANGELOG or REUSE map exists.  ## Evidence Scanner: pyproject has pytest_cfg=True, cov_floor"
+  },
+  {
+    "query": "ppwr OR \"declaration of conformity\" compliance",
+    "date": "2026-12-25",
+    "comments": 1,
+    "url": "https://github.com/georgetown-mdi/alcove/pull/3584",
+    "title": "Stop pointing people at the launchers",
+    "snippet": "Stop pointing people at the launchers \u2014 ## Summary  Stop sending people to the launchers, `Start-Alcove.ps1` and `start-alcove.sh`. The console, the partner's instruction sheet and the guides show `docker run` commands, and send a person with a Windows network folder to the setup script. A second pu"
+  },
+  {
+    "query": "ppwr OR \"declaration of conformity\" compliance",
+    "date": "2026-12-05",
+    "comments": 16,
+    "url": "https://github.com/nova-izuki/izuki/pull/268",
+    "title": "Background mode never touches the person's cursor, keys or window (#228)",
+    "snippet": "Background mode never touches the person's cursor, keys or window (#228) \u2014 Owner request (2026-12-05): Control my screen in Background mode must leave the cursor and active window alone; Freebuff tests independently. Claimed on #228.  **Before:** `execution_mode: background` only skipped the overlay"
+  },
+  {
+    "query": "\"vendor risk\" OR \"certificate of insurance\" OR \"contract lifecycle\"",
+    "date": "2026-12-24",
+    "comments": 0,
+    "url": "https://github.com/DanielMulec/DM_Bench/issues/1",
+    "title": "Way to the first usable vertical slice of DM Bench",
+    "snippet": "Way to the first usable vertical slice of DM Bench \u2014 ## Destination  A spec for the first vertical slice of DM Bench, published as a GitHub issue and ready to build. In that vertical slice Daniel finishes one real task on this repo inside DM Bench on the MacBook, with Claude Code and no terminal, an"
+  },
+  {
+    "query": "\"vendor risk\" OR \"certificate of insurance\" OR \"contract lifecycle\"",
+    "date": "2026-11-20",
+    "comments": 646,
+    "url": "https://github.com/Prasanna666666/Prasanna/pull/8",
+    "title": "Genesis: Stage 2 foundation (core/) and canonical documents (docs/genesis/)",
+    "snippet": "Genesis: Stage 2 foundation (core/) and canonical documents (docs/genesis/) \u2014 ## Atlas \u2014 shared working PR  **Draft, unmerged, not ready for release.**  ### Single source of truth - [Current acceptance register](https://github.com/Prasanna666666/Prasanna/blob/genesis-stage2-foundation/docs/genesis/C"
+  },
+  {
+    "query": "\"vendor risk\" OR \"certificate of insurance\" OR \"contract lifecycle\"",
+    "date": "2026-10-13",
+    "comments": 352,
+    "url": "https://github.com/StegVerse-Labs/.github/issues/3183",
+    "title": "PARENT: End-to-end GitHub Governance + StegOps CRM commercial product launch and revenue",
+    "snippet": "PARENT: End-to-end GitHub Governance + StegOps CRM commercial product launch and revenue \u2014 ## Current coordination state \u2014 READ BEFORE INVOCATION **COORDINATION INTAKE \u2014 not Registry-admitted, not COSV-assigned, not release-ready.** Do not infer a product launch or revenue from creation of this issu"
+  },
+  {
+    "query": "\"vendor risk\" OR \"certificate of insurance\" OR \"contract lifecycle\"",
+    "date": "2026-11-12",
+    "comments": 2,
+    "url": "https://github.com/apache/seatunnel/pull/13260",
+    "title": "[Feature][CLI] Add MartLLM gateway LLM provider",
+    "snippet": "[Feature][CLI] Add MartLLM gateway LLM provider \u2014 **Update 2026-11-28: UberLLM is now MartLLM.** Same service, same accounts and API keys; the new site is https://martllm.com and the API base URL is https://api.martllm.com/v1 (the old uberllm.dev addresses keep working). The provider is now `martllm"
+  },
+  {
+    "query": "\"vendor risk\" OR \"certificate of insurance\" OR \"contract lifecycle\"",
+    "date": "2026-12-25",
+    "comments": 1,
+    "url": "https://github.com/uuzor/star-market/pull/1",
+    "title": "Add complete Polymarket to Stellar market stack",
+    "snippet": "Add complete Polymarket to Stellar market stack \u2014 This PR was created by an AI agent (OpenHands) on behalf of the user.  Imports the whole project into `star-market`, including both the Polygon side and the Stellar side.  ## Included  **Polygon / EVM** - `PolymarketResultRelay.sol` and the 43-byte `"
+  }
+]

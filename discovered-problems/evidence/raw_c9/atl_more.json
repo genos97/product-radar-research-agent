@@ -1,0 +1,20 @@
+{
+  "query": "atlassian",
+  "count": 1,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "atlassian",
+      "target_product": "Custom Charts for Jira -Reports, Dashboards, Graphs & Tables",
+      "url": "https://marketplace.atlassian.com/apps/1220925/com.oldstreetsolutions.atlassian.jira.custom-charts?tab=reviews",
+      "date": "2025-08-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "A more expensive option with less functionality than Rich Filters. The simple filter doesn't allow me to limit the options of a Jira field dropdown, I also can't apply additional filters on a gadget linked to a simple filter. The gadgets also take quite a long time to load. Safe some money and..."
+    }
+  ]
+}

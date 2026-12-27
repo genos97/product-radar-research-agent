@@ -1,0 +1,14 @@
+timestamp	eval_version	target	n_signals	real_pain_rate	money_signal_rate	pr_pull_caught	pii_findings	f1_pain	f1_money
+2026-12-26T08:33:29.824474+00:00	2.0	signals_gold.csv	323	1.0	0.1424	0	0	0.8125	0.4746
+2026-12-26T09:02:44.589965+00:00	2.0	evidence.jsonl	24	1.0	0.0	0	0	NA	NA
+2026-12-26T09:03:56.809940+00:00	2.0	evidence.jsonl	48	1.0	0.0	0	0	NA	NA
+2026-12-26T09:04:49.440966+00:00	2.0	evidence.jsonl	52	1.0	0.0	0	0	NA	NA
+2026-12-26T09:06:03.792599+00:00	2.0	evidence.jsonl	68	1.0	0.0	0	0	NA	NA
+2026-12-26T09:13:59.946207+00:00	2.0	evidence.jsonl	235	1.0	0.0	0	0	NA	NA
+2026-12-26T09:15:13.654079+00:00	2.0	evidence.jsonl	262	1.0	0.0	0	0	NA	NA
+2026-12-26T09:15:53.535177+00:00	2.0	evidence.jsonl	311	1.0	0.0	0	0	NA	NA
+2026-12-26T09:37:11.899208+00:00	2.0	signals_gold.csv	323	1.0	0.1424	0	0	0.8125	0.4746
+2026-12-26T09:39:28.963603+00:00	2.0	evidence.jsonl	418	1.0	0.0861	0	0	NA	NA
+2026-12-26T09:41:03.981630+00:00	2.0	evidence.jsonl	539	1.0	0.0965	0	0	NA	NA
+2026-12-26T09:42:25.313251+00:00	2.0	evidence.jsonl	634	0.9984	0.0994	0	0	NA	NA
+2026-12-26T09:43:29.689035+00:00	2.0	evidence.jsonl	739	0.9973	0.1083	0	0	NA	NA

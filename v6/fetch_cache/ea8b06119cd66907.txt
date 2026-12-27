@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22switched+from%22+OR+%22alternative+to%22+quickbooks+OR+xero&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 44,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 128,
+      "roundTrip": 24
+    },
+    "fetch": {
+      "query": 43,
+      "total": 44
+    },
+    "total": 44
+  },
+  "query": "\"switched from\" OR \"alternative to\" quickbooks OR xero",
+  "serverTimeMS": 173
+}

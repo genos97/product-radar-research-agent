@@ -1,0 +1,111 @@
+[
+  {
+    "cand_id": "V7-CAND-401-05",
+    "problem_statement": "hotel denied check-in, saying, \"we don't have your booking\". Since that day, I'm chasing MMT for refund, interestingly I'm still chasing, it's more than a month now. And they have the worst customer care team now. This i",
+    "who_pays": "Indian travelers & corporate travel bookers",
+    "evidence_ids": [
+      "EV-v7_run_401-GPIN1-004",
+      "EV-v7_run_401-GPIN1-005",
+      "EV-v7_run_401-GPIN2-003",
+      "EV-v7_run_401-GPIN2-004",
+      "EV-v7_run_401-GPIN2-005",
+      "EV-v7_run_401-GPIN3-001",
+      "EV-v7_run_401-GPIN3-002",
+      "EV-v7_run_401-GPIN3-004",
+      "EV-v7_run_401-GPIN4-002",
+      "EV-v7_run_401-GPIN4-003",
+      "EV-v7_run_401-GPIN4-005",
+      "EV-v7_run_401-IOS1-002",
+      "EV-v7_run_401-IOS1-005",
+      "EV-v7_run_401-IOS2-004",
+      "EV-v7_run_401-IOS2-006",
+      "EV-v7_run_401-IOS3-001",
+      "EV-v7_run_401-IOS3-002",
+      "EV-v7_run_401-IOS3-004",
+      "EV-v7_run_401-V7-CAND-401-05-GP1-007",
+      "EV-v7_run_401-V7-CAND-401-05-GP1-008",
+      "EV-v7_run_401-V7-CAND-401-05-GP1-009",
+      "EV-v7_run_401-V7-CAND-401-05-GP2-006",
+      "EV-v7_run_401-V7-CAND-401-05-GP2-007",
+      "EV-v7_run_401-V7-CAND-401-05-GP2-008",
+      "EV-v7_run_401-V7-CAND-401-05-GP2-009",
+      "EV-v7_run_401-V7-CAND-401-05-GP2-010",
+      "EV-v7_run_401-V7-CAND-401-05-IOS2-008",
+      "EV-v7_run_401-V7-CAND-401-05-IOS2-009",
+      "EV-v7_run_401-V7-CAND-401-05-IOS2-010",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-005",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-006",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-007",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-008",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-009",
+      "EV-v7_run_401-V7-CAND-401-05-GP3-010",
+      "EV-v7_run_401-V7-CAND-401-05-IOS3-007",
+      "EV-v7_run_401-V7-CAND-401-05-IOS3-008",
+      "EV-v7_run_403-GPIN1-001",
+      "EV-v7_run_403-GPIN1-002",
+      "EV-v7_run_403-GPIN1-004"
+    ],
+    "claim_ids": [
+      "CL-v7_run_401-V7-CAND-401-05-01",
+      "CL-v7_run_401-V7-CAND-401-05-02"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-402-02",
+    "problem_statement": "Five years with Klaviyo, and no way to stop overpaying. We have used Klaviyo for five years. For the last twelve months we paid the 210k tier, USD 2,300 a month, for a list where most profiles had not bought from us in o",
+    "who_pays": "Email marketers, D2C brands & CRM agencies",
+    "evidence_ids": [
+      "EV-v7_run_401-V7-CAND-401-03-SH1-001",
+      "EV-v7_run_401-V7-CAND-401-03-SH1-002",
+      "EV-v7_run_401-V7-CAND-401-03-SH1-003",
+      "EV-v7_run_402-USIOS1-001",
+      "EV-v7_run_402-SHOP1-001",
+      "EV-v7_run_402-SHOP1-002",
+      "EV-v7_run_402-SHOP1-006",
+      "EV-v7_run_402-SHOP2-002",
+      "EV-v7_run_402-SHOP2-003",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-004",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-005",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-006",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-007",
+      "EV-v7_run_402-V7-CAND-402-02-SH1-008",
+      "EV-v7_run_402-V7-CAND-402-02-SH3-007",
+      "EV-v7_run_402-V7-CAND-402-02-SH3-008",
+      "EV-v7_run_402-V7-CAND-402-02-USIOS1-008",
+      "EV-RT-v7_run_402-V7-CAND-402-02-HN-003"
+    ],
+    "claim_ids": [
+      "CL-v7_run_402-V7-CAND-402-02-01",
+      "CL-v7_run_402-V7-CAND-402-02-02"
+    ]
+  },
+  {
+    "cand_id": "V7-CAND-403-13",
+    "problem_statement": "Block from more then 3 years: My Paytm account has been blocked for the past 3 years due to alleged unusual activity. Despite repeated emails, tweets, and attempts to contact customer support, I have received no response",
+    "who_pays": "Indian consumers & small merchants",
+    "evidence_ids": [
+      "EV-v7_run_401-IOS4-001",
+      "EV-v7_run_402-IOS3-004",
+      "EV-v7_run_402-V7-CAND-402-08-GP3-010",
+      "EV-v7_run_402-V7-CAND-402-08-IOS3-009",
+      "EV-v7_run_403-GPIN4-001",
+      "EV-v7_run_403-GPIN4-006",
+      "EV-v7_run_403-IOS4-006",
+      "EV-v7_run_403-V7-CAND-403-13-GP1-007",
+      "EV-v7_run_403-V7-CAND-403-13-IOS1-004",
+      "EV-v7_run_403-V7-CAND-403-13-IOS1-005",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-003",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-004",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-006",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-007",
+      "EV-v7_run_403-V7-CAND-403-13-GP2-010",
+      "EV-v7_run_403-V7-CAND-403-13-IOS2-007",
+      "EV-v7_run_403-V7-CAND-403-13-GP3-003",
+      "EV-v7_run_403-V7-CAND-403-13-GP3-008"
+    ],
+    "claim_ids": [
+      "CL-v7_run_403-V7-CAND-403-13-01",
+      "CL-v7_run_403-V7-CAND-403-13-02"
+    ]
+  }
+]

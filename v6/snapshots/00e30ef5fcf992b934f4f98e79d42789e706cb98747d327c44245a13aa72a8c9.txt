@@ -1,0 +1,1 @@
+Managing a handful of DigitalOcean Droplets with one tagged API call. I tagged three DigitalOcean Droplets and compared one tagged API call against three individual ones for powering them off: both reached the same state in about 14 seconds, but one of them needed three times fewer requests.

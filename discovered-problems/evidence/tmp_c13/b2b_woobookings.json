@@ -1,0 +1,65 @@
+{
+  "query": "WooCommerce Bookings",
+  "count": 5,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "WooCommerce Bookings",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2026-01-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "In general, for a small company it is not bad. The main drawback is that inventory management (Custody Verifications) is implemented extremely poorly, inconvenient, opaque, without reports."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "WooCommerce Bookings",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-09-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Tempo is out of order day-to-day. Our employees hate it. JS errors are everywhere you look. We are looking for another solution."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "WooCommerce Bookings",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-07-23",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After the latest update, Tempo has become completely unusable for me. Instead of accessing my time tracking, I'm greeted with \"Choose which apps you would like on your Jira instance.\" As a regular user, I don't manage Jira apps, so I'm effectively locked out of the product. The most frustrating..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "WooCommerce Bookings",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-06-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Product is fine, only downside is breaking any JQL queries on worklog authors, because on jira side each worklog gets loged asApp and not asUser, so every worklog on JQL side is done by Tempo Service. This could be easily avoided by using asUser. Impact: JQL is broken \u2014 worklogAuthor =..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "WooCommerce Bookings",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-02-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It's ok but really needs a detailed UX overhaul. One (current) example: you cannot set global billing rates with a date associated to them. ie your billing rate applies to when you set it. You cannot schedule it ahead or fix it in retrospect."
+    }
+  ]
+}

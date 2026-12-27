@@ -1,0 +1,172 @@
+{
+  "query": "tempo",
+  "count": 15,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-09-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Tempo is out of order day-to-day. Our employees hate it. JS errors are everywhere you look. We are looking for another solution."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-07-23",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After the latest update, Tempo has become completely unusable for me. Instead of accessing my time tracking, I'm greeted with \"Choose which apps you would like on your Jira instance.\" As a regular user, I don't manage Jira apps, so I'm effectively locked out of the product. The most frustrating part"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Timesheets by Tempo - Jira Time Tracking",
+      "url": "https://marketplace.atlassian.com/apps/6572/is.origo.jira.tempo-plugin?tab=reviews",
+      "date": "2026-06-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Product is fine, only downside is breaking any JQL queries on worklog authors, because on jira side each worklog gets loged asApp and not asUser, so every worklog on JQL side is done by Tempo Service. This could be easily avoided by using asUser. Impact: JQL is broken \u2014 worklogAuthor = currentUser()"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Gantt Charts for Structure PPM - Jira Roadmaps | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1217809/com.almworks.structure.gantt?tab=reviews",
+      "date": "2026-05-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "To Whom It May Concern, I am writing to formally express my extreme dissatisfaction with the Gantt Charts for Structure PPM (Jira Roadmaps) by Tempo app on our Jira Cloud site. The Problem We purchased and installed this app (Standard plan, 37 users). The subscription is active, the billing is confi"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2026-09-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We have been using Financial Manager for over two years now. We have encountered several issues with it, particularly the following points: - The UX/UI is confusing and inconsistent. - Some functions are confusing (e.g. why do the reports list all the tickets with 0 hours in a month, rather than jus"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2025-07-23",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "All of the functionality is great and needed, but it feels too separated and hard to get around. There was a large UI update along with Jira's new UI, and that has made it confusing to find the things I need as items are labelled the same in different sections of that App"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2025-06-04",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It's fine, but quite limited. As this is a paid software, one would expect much more frequent release of features"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2025-05-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Does not work at all, as the other commenter said. It loads a blank screen. The 'Manage apps' page keeps crashing. on the Jira 'Manage apps' page Their support center is a maze of questions before I can get any help, and they'll probably comment on this to say I did something wrong/didn't file a tic"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2025-04-28",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Tempo Timesheets and Capacity Planner products are very helpful in monitoring our performance and resource planning. Mobile app can be further improved. Reporting functions can also be improved visually especially for executive reporting."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2025-03-03",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'm very encouraged by the initial functionality of Tempo Financial Manager. The report creator's intuitive design allows for quick generation of essential financial overviews, which is a significant time-saver. Tempo Financial Manager is still in its developmental stages and I've seen some bugs, bu"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Financial Manager - Jira Project Cost Tracking | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1221748/io.tempo.cost-tracker?tab=reviews",
+      "date": "2024-11-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Tempo financial manager has a good start. I really like the simplistic reports creator & current features in general. It seems like a pilot software with many functionalities that still might be developed. I saw that Tempo team is really responsive to the feedback and I believe this tool has a great"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Capacity Planner - Jira Team & Resource Management | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1211881/com.tempoplugin.tempo-planner?tab=reviews",
+      "date": "2026-03-03",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I have been a Tempo user for more than one organization for quite some time, however, I have just become a Tempo Admin recently. I can ensure that tempo Planning does what it was designed to. Their reports are consistent even between inconsistent teams and the interface is simple enough to ensure th"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Capacity Planner - Jira Team & Resource Management | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1211881/com.tempoplugin.tempo-planner?tab=reviews",
+      "date": "2025-08-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Their acquisition strategy is \"great\" - we were unable to book a demo because we had already bought the license. The documentation is misleading, a whole lot of features and functions only work if you also have the Tempo Timesheets license."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Capacity Planner - Jira Team & Resource Management | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1211881/com.tempoplugin.tempo-planner?tab=reviews",
+      "date": "2025-06-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After install nothing works. Global permissions are set. Nothing visible, no settings, no config. What's going on?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "tempo",
+      "target_product": "Custom Charts for Confluence - Jira Dashboard Report | Tempo",
+      "url": "https://marketplace.atlassian.com/apps/1220493/com.oldstreetsolutions.atlassian.confluence.custom-charts?tab=reviews",
+      "date": "2025-11-19",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Hi. Are you planning to adapt the plugin to the main version of Confluence 10 (data center)?"
+    }
+  ]
+}

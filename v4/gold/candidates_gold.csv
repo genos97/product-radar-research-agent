@@ -1,0 +1,17 @@
+candidate_id,cycle,name,lane,verdict,reject_reason,v3_score_100
+C2-CAND-07,2,MailPatch,A_indie_b2b,PASS,,80.1
+C3-CAND-01,3,Jira QA-Seat-Only Test Management,A_indie_b2b,PASS,,84.3
+C3-CAND-03,3,Jira Active-Tracker Timesheets & Export,A_indie_b2b,PASS,,74.3
+C3-CAND-07,3,WooStripe Watchdog & Dispute Layer,A_indie_b2b,PASS,,71.2
+C4-CAND-02,4,GitHub Actions macOS Runner & Xcode Cache Optimizer,A_indie_b2b,PASS,,77.3
+C4-CAND-09,4,Shopify Deterministic Human-First Storefront Chat & FAQ Widget,A_indie_b2b,PASS,,75.6
+C5-CAND-01,5,Shopify Returns & RMA Flat-Rate BYO-Carrier Portal,A_indie_b2b,PASS,,82.2
+C5-CAND-07,5,Shopify-to-QBO/Xero Deterministic Zero-Drop Sync,A_indie_b2b,PASS,,71.5
+C6-CAND-01,6,Vimeo Studio Refugee Flat-Rate B2B Video Hosting,A_indie_b2b,PASS,,73.6
+C7-CAND-02,7,Shopify Supplier & POS Inventory Sync,A_indie_b2b,PASS,,71.3
+C8-CAND-05,8,Post-Sage Inventory Forecasting & Stocky Sunset Replacement,A_indie_b2b,PASS,,81.9
+C9-CAND-07,9,Shopify B2B Wholesale Pricing & Checkout Breakage,A_indie_b2b,PASS,,85.1
+C10-CAND-09,10,Shopify High-Volume Shipping Rules & GMC Parity Engine,A_indie_b2b,PASS,,74.6
+C11-CAND-11,11,EU CRA SBOM/VEX & ENISA Article 14 Pipeline,A_indie_b2b,PASS,,71.7
+C11-CAND-10,11,Jira Deterministic Epic/Issue Templates Forge App,A_indie_b2b,PASS,,71.1
+C13-CAND-09,13,Jira Standard Visual Rollup Hierarchy & Gantt (Forge),A_indie_b2b,PASS,,80.3

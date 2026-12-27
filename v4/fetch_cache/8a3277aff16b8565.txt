@@ -1,0 +1,74 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "ap",
+            "open",
+            "source"
+          ],
+          "value": "Some constructive critique for the authors.<p>Would definitely help to have more information about the functionality other than 9 paragraphs on the front page. GL, chart of accounts, AR, <em>AP</em>, inventory, <em>invoices</em>, purchase orders, financial reporting (income statement/balance sheet/cash flow), etc etc. Preferably with screenshots and links to some walk-troughs.<p>Would definitely help to add comparison to other solutions (including OSS) out there. I used frontaccouting back in 2010s and was mostly satisfied with it (it is not free or <em>open</em> <em>source</em> but does have &quot;community edition&quot; which is). There's gnucash, plain text accounting, ERPNext, and probably dozens of others... How are you different/better?<p>People already mentioned discord support. I know people hate BBs these days and consider them old-fashioned, but they do provide one central point to see the latest announcements, questions sorted by area (installation vs accounting vs upgrade etc), links to articles and any other useful resources. Discord lacks all of this, and requires de-anonymization and can restrict your access to the platform on a whim. Non-starter for a lot of people.<p>Just my 2c."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "An <em>open</em>-<em>source</em> alternative to QuickBooks"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://bigcapital.ly"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_octobus2021",
+        "story_36118990"
+      ],
+      "comment_text": "Some constructive critique for the authors.<p>Would definitely help to have more information about the functionality other than 9 paragraphs on the front page. GL, chart of accounts, AR, AP, inventory, invoices, purchase orders, financial reporting (income statement&#x2F;balance sheet&#x2F;cash flow), etc etc. Preferably with screenshots and links to some walk-troughs.<p>Would definitely help to add comparison to other solutions (including OSS) out there. I used frontaccouting back in 2010s and was mostly satisfied with it (it is not free or open source but does have &quot;community edition&quot; which is). There&#x27;s gnucash, plain text accounting, ERPNext, and probably dozens of others... How are you different&#x2F;better?<p>People already mentioned discord support. I know people hate BBs these days and consider them old-fashioned, but they do provide one central point to see the latest announcements, questions sorted by area (installation vs accounting vs upgrade etc), links to articles and any other useful resources. Discord lacks all of this, and requires de-anonymization and can restrict your access to the platform on a whim. Non-starter for a lot of people.<p>Just my 2c.",
+      "created_at": "2023-05-30T13:04:29Z",
+      "created_at_i": 1685451869,
+      "objectID": "36124386",
+      "parent_id": 36118990,
+      "story_id": 36118990,
+      "story_title": "An open-source alternative to QuickBooks",
+      "story_url": "https://bigcapital.ly",
+      "updated_at": "2024-09-20T14:11:58Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Invoice+Ap+open+source&tags=comment&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 121,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 238,
+      "roundTrip": 19
+    },
+    "fetch": {
+      "query": 111,
+      "scanning": 6,
+      "total": 118
+    },
+    "initQuery": 1,
+    "total": 121
+  },
+  "query": "Invoice Ap open source",
+  "serverTimeMS": 360
+}

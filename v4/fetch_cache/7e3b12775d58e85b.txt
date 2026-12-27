@@ -1,0 +1,111 @@
+{
+  "items": [
+    {
+      "tags": [
+        "dns",
+        "spf",
+        "google-workspace",
+        "postmark",
+        "dmarc"
+      ],
+      "question_score": 10,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 50469686,
+      "item_type": "question",
+      "score": 10,
+      "last_activity_date": 1597069880,
+      "creation_date": 1526997714,
+      "body": "I have a domain registered at  that I use with a G Suite account and also to send email from SES and mailchimp.\nMy DNS records look correct to me (Mailchimp instructions):\n\n@  TXT  &quot;v=spf1 include:_spf.google.com include:amazonses.com include:servers.mcsv.net ~all&quot;\n\nI use postmark&#39;s nifty service to get a weekly DMARC digest, and they report this error for mailchimp emails:\n\nmcsv.net is authorized to send on behalf of mydomain.com, however it looks like SPF is still failing DMARC’s alignment test. DMARC looks at the Return-Path of a message to make sure the domain there matches the domain in your From address. If the Return-Path path doesn’t match your From address, those messages will fail DMARC’s SPF alignment test. Check with this source because you may need to set up a custom Return-Path.\n\nHere are relevant headers from a mailchimp email:\n\nDo I have an error in setup (either DNS or Mailchimp) that causes SPF DMARC alignment to fail?  Or is this something that isn&#39;t supported by Mailchimp?",
+      "excerpt": "<span class=\"highlight\">DMARC</span> looks at the Return-Path of a message to make sure the domain there matches the domain in your From address. &hellip; <span class=\"highlight\">DMARC</span> alignment to fail? &hellip; ",
+      "title": "DMARC/SPF configuration error"
+    },
+    {
+      "tags": [
+        "email",
+        "authentication",
+        "spf",
+        "dkim",
+        "dmarc"
+      ],
+      "question_score": 7,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 33288490,
+      "item_type": "question",
+      "score": 7,
+      "last_activity_date": 1741684791,
+      "creation_date": 1445539723,
+      "body": "We recently implemented a DMARC record for our domain:\n\n\n(quarantine 100% of non-authenticated emails and send aggregate report to &quot;me&quot;)\n\n\nThat address is included in our SPF record:\n\n&quot;v=spf1 ...[SNIP reference for other mail servers SNIP]... ip4:[ip address for the mail relay] ~all&quot;\n\nWhen I send an invite using the vendor&#39;s service, the message is quarantined.\n\nWhen I view the aggregate DMARC report I see that the invite:\n\n\nis recognized as being from an SPF-Authorized Server\npasses raw DKIM authentication for the mail relay domain (smtp3.mailrelaydomain.it)\nFails DMARC authentication for both DKIM and SPF for mydomain\n\n\nHere is a sample headers from an invite.\n\nBEGIN SAMPLE EMAIL HEADER\n\n\n\nI believe the issue is related to the from domain in the message not matching the domain for the message envelope; however, the vendor is unable to change their settings (i.e., envelope will always be from the vendor domain) so any chance of this working with DMARC will have to come from my end.\n\nKnowing that the SPF record can (and does) identify the invite as being from an SPF-Authorized Server, are there any other settings or records I can add to also ensure DMARC authentication for invites from the vendor?\n\nHaving read several online articles and &quot;DMARC -spf and DKIM record queries&quot; I suspect I am out of luck, but need to ask the question plainly/specific to my situation just to be sure. \n\nThanks",
+      "excerpt": "When I view the aggregate <span class=\"highlight\">DMARC</span> report I see that the invite:\n\n\nis recognized as being from an <span class=\"highlight\">SPF</span>-Authorized Server",
+      "title": "DMARC/SPF/DKIM not authenticating with third-party mail"
+    },
+    {
+      "tags": [
+        "spf",
+        "dkim",
+        "dmarc"
+      ],
+      "question_score": 6,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 30962169,
+      "item_type": "question",
+      "score": 6,
+      "last_activity_date": 1707989631,
+      "creation_date": 1434870875,
+      "body": "I have a scenario with 3rd party vendors… Our company has a lot of 3rd party mail services. I have set up the dmarc with p – none and SPF records were updated with known sending servers. \nCould you please clarify a statement which I read in Dmarc.org site about making 3rd party vendors Dmarc compliant.\n1. Either add the 3rd party sending servers to our spf records\n2. Or share your DKIM private key to them\n\n\nSecondly, DKIM checks from address or envelope from address? How does it work when we share the private key to our vendor.",
+      "excerpt": "I have set up the <span class=\"highlight\">dmarc</span> with p – none and <span class=\"highlight\">SPF</span> records were updated with known sending servers. &hellip; Could you please clarify a statement which I read in Dmarc.org site about making 3rd party vendors <span class=\"highlight\">Dmarc</span> compliant.\n1. Either add the 3rd party sending servers to our <span class=\"highlight\">spf</span> records\n2. &hellip; ",
+      "title": "DMARC -spf and DKIM record queries"
+    },
+    {
+      "tags": [
+        "spf",
+        "dmarc"
+      ],
+      "question_score": 3,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 70000805,
+      "item_type": "question",
+      "score": 3,
+      "last_activity_date": 1637314651,
+      "creation_date": 1637136628,
+      "body": "My daily DMARC contains the following record.\nCan somebody explain the SPF failure?\nAll looks set up correctly on my domain and also the spf validation further in the record passes. I&#39;m a bit puzzled.\n\nThe policy records in the report are as follows:\n",
+      "excerpt": "My daily <span class=\"highlight\">DMARC</span> contains the following record.\nCan somebody explain the <span class=\"highlight\">SPF</span> failure?\nAll looks set up correctly on my domain and also the <span class=\"highlight\">spf</span> validation further in the record passes. &hellip; &lt;record&gt;\n    &lt;row&gt;\n      &lt;source_ip&gt;AN-IP-ADDRESS&lt;/source_ip&gt;\n      &lt;count&gt;1&lt;/count&gt;\n      &lt;policy_evaluated&gt;\n        &lt;disposition&gt;none&lt;/disposition&gt;\n        &lt;dkim&gt;pass&lt;/dkim&gt;\n        &lt;<span class=\"highlight\">spf</span>&gt;fail&lt;/<span class=\"highlight\">spf</span>&gt; &hellip; ",
+      "title": "how to explain this DMARC SPF failure?"
+    },
+    {
+      "tags": [
+        "email",
+        "spf",
+        "dkim",
+        "dmarc"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 68860454,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1644177176,
+      "creation_date": 1629453821,
+      "body": "Although it is not possible to implement a complete DMARC policy with only SPF, due to forwarded emails, is it still possibible to implement a proper DMARC policy with only DKIM?",
+      "excerpt": "Although it is not possible to implement a complete <span class=\"highlight\">DMARC</span> policy with only <span class=\"highlight\">SPF</span>, due to forwarded emails, is it still possibible to implement a proper <span class=\"highlight\">DMARC</span> policy with only DKIM? &hellip; ",
+      "title": "DMARC without SPF"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 127
+}

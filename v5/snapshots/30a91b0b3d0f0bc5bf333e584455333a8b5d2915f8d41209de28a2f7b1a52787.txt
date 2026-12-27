@@ -1,0 +1,1 @@
+Ten paying clients later.: Fatal error: Call to a member function set_defaults() on a non-object in /home/noeltock/public_html/wp-content/plugins/google-analytics-for-wordpress/googleanalytics.php on line 1517 Hope they're not paying for WordPress consulting.

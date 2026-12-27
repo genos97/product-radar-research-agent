@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Vimeo+Studio+Refugee+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 131,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 63,
+      "roundTrip": 23
+    },
+    "fetch": {
+      "query": 130,
+      "total": 130
+    },
+    "total": 131
+  },
+  "query": "Vimeo Studio Refugee pricing OR manual",
+  "serverTimeMS": 194
+}

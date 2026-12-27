@@ -1,0 +1,128 @@
+{
+  "query": "jira",
+  "count": 11,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Power BI Connector for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1221150/com.alphaserve.powerbi-connector-jira?tab=reviews",
+      "date": "2026-05-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Quando utilizo a op\u00e7\u00e3o Create Data Source em Jira Work Management (Basic), filtro apenas os projetos que desejo e adiciono todas as issues. Depois, ao visualizar o Preview, o Issue Filters aparece corretamente, exibindo somente os projetos que escolhi. Por\u00e9m, ap\u00f3s salvar, ao verificar o Issue Filter"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Power BI Connector for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1221150/com.alphaserve.powerbi-connector-jira?tab=reviews",
+      "date": "2025-07-28",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I appreciate the extended reporting I get from using Power BI, and this connector makes the process of transferring the data easy. It's easy to set up, but I recommend using an NPSA that's transferrable."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Checklists for Jira (Pro) by HeroCoders",
+      "url": "https://marketplace.atlassian.com/apps/1213231/com.gebsun.plugins.jira.issuechecklist?tab=reviews",
+      "date": "2026-01-18",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Would like to see the checklist items or status in card view/Kanban"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "ScriptRunner for Jira",
+      "url": "https://marketplace.atlassian.com/apps/6820/com.onresolve.jira.groovy.groovyrunner?tab=reviews",
+      "date": "2026-09-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'd really love to use scriptrunner again, but the EULA has some of the biggest red flags I've ever seen, especially regarding liability, unitlaterally changing terms and conditions, security and indemnity. Our legal team could never agree to these..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Issue Templates for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211044/com.intenso.jira.issue-templates?tab=reviews",
+      "date": "2026-10-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "For some crazy reason, tasks are created out of order, and we have to waste so much time reordering 60+ tasks for each new Epic created. Please fix!"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Issue Templates for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211044/com.intenso.jira.issue-templates?tab=reviews",
+      "date": "2026-02-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Was working last year, with some bumps here and there. But completely degraded and broken experience. Half of what we set up no longer works. And the workaround provided addressed part of the issues and defeated the purpose of using it in the first place. Issues continue to persist and remain unreso"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Issue Templates for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211044/com.intenso.jira.issue-templates?tab=reviews",
+      "date": "2026-02-03",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The templates worked ok for a while, we have been using them for over a year now and you have to keep an eye on them because they can be finnicky. Over the last week, all the sudden our templates stopped working. We cloned them and that seemed to resolve issues for a few hours but now it is creating"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Issue Templates for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211044/com.intenso.jira.issue-templates?tab=reviews",
+      "date": "2026-01-19",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "hard to use at first. but customer support is all time!!!! just hit them up and they will get you sorted!"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "draw.io Diagrams for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211413/com.mxgraph.jira.plugins.drawio?tab=reviews",
+      "date": "2026-07-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The JIRA app appears to have stopped working, as we can't get it to create new diagrams within JIRA. draw.io is not listed under the \"+\" button in dialogs, and not under `attachments->create`. The entry under the leftside panel only lists exisiting diagrams, which can be then edited. Looks like the "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Jira Misc Custom Fields (JMCF)",
+      "url": "https://marketplace.atlassian.com/apps/27136/com.innovalog.jmcf.jira-misc-custom-fields?tab=reviews",
+      "date": "2024-06-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Has EXTREMELY limited scripting capabilities in Jira Cloud, scripting is apparently limited to these API methods https://appfire.atlassian.net/wiki/spaces/JMCFC/pages/731676729/Scripted+Field#API-access - All issue fields - api.issue.getField - Users - api.jira.getUser - Groups - api.jira.getGroup a"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jira",
+      "target_product": "Timesheet Tracking for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1216988/com.tda.timesheet.report?tab=reviews",
+      "date": "2026-04-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "They just ruined my day by merging ticket number with title in the issues export and display. I had to extract the list of tickets from the filter html... This is not the first time a UI \"improvement\" ruins my workflow. In the past they limited the work description width and you had to click on it t"
+    }
+  ]
+}

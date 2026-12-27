@@ -1,0 +1,15 @@
+{
+  "run_id": "v5_run_203",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [],
+  "decisions": [
+    {
+      "cand_id": "V5-CAND-202-08",
+      "state": "KILLED",
+      "reason": "Upheld evidence-backed P0 (1)",
+      "elo": 1476.39,
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "tags": [
+        "email",
+        "server",
+        "spam-prevention",
+        "dkim"
+      ],
+      "question_score": -1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 65430867,
+      "item_type": "question",
+      "score": -1,
+      "last_activity_date": 1792070176,
+      "creation_date": 1608757105,
+      "body": "The project I&#39;m working on is a newsletter builder, and I&#39;m on its final steps. Now I need to verify spf dkim and dmark (which I don&#39;t know what they mean or how they work). Then I also need to check if my email is considered as spam or if any of the news contains spam (separately). I tried to read the documentation of 2 great spamcheckers (spamassassin and rspamd) and I couldn&#39;t understand anything about how they are supposed to be integrated on my project. I think all my problems are due to my lack of knowledge related to emails/email servers and stuff related. I&#39;d really appreciate if someone could enlight me about what are the steps that I need to do, if I really need to setup an email server to test this out and how to do it etc. etc. I&#39;m really in the dark here. I know the enterprise I&#39;m doing this work for already was sending emails from their domain but I don&#39;t think they gave me access to that.",
+      "excerpt": "Now I need to verify <span class=\"highlight\">spf</span> dkim and dmark (which I don&#39;t know what they mean or how they work). &hellip; ",
+      "title": "How to check the deliverability of my outgoing email (spam, dkim, dmarc, spf)"
+    },
+    {
+      "tags": [
+        "email",
+        "dns",
+        "google-workspace",
+        "dkim",
+        "dmarc"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 58926839,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1574420424,
+      "creation_date": 1574138955,
+      "body": "If I have a domain example.com that is using gsuite (DNS settings at registrar has gmail cnames, spf &amp; txt records etc) and I have another service sending on behalf of the domain (Klaviyo). Do the gmail DKIM and DMARC settings help to strengthen the deliverability of those emails sent by the other service (Klaviyo)?",
+      "excerpt": "If I have a domain example.com that is using gsuite (DNS settings at registrar has gmail cnames, <span class=\"highlight\">spf</span> &amp; txt records etc) and I have another service sending on behalf of the domain (Klaviyo). &hellip; Do the gmail DKIM and <span class=\"highlight\">DMARC</span> settings help to strengthen the <span class=\"highlight\">deliverability</span> of those emails sent by the other service (Klaviyo)? &hellip; ",
+      "title": "If my domain is using gsuite and I am using gmail&#39;s DKIM, will that DKIM setting be used by another sender on my spf? ie. Klaviyo?"
+    },
+    {
+      "tags": [
+        "spf",
+        "dkim",
+        "mx-record",
+        "dmarc"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 71114333,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1644852814,
+      "creation_date": 1644852814,
+      "body": "I have a domain, let&#39;s say, example.com hosted on a provider (fast comet). The A record points to a specific and external IP where a website is hosted and the MX record points to an external email provider (it points to example.com.mx.one.com).\nThe problem is, I currently need to create the SPF, DKIM and DMARC records so we can validate a mailing list service use of the example.com domain.\nOn the fast comet Cpanel, I don&#39;t have any SPF nor TXT record BUT on  I get\n\nOn fast comet&#39;s CPanel Email deliverability tab I have the following message for both SPF and DKIM:\n\n“SPF” is not properly configured for this domain. To properly\nconfigure your SPF record, you must include the following mechanisms:\nThis system does not control DNS for the “example.com” domain. You can\ninstall the suggested “SPF” record locally. However, this server is\nnot the authoritative nameserver. If you install this record, this\nchange will not be effective. Contact the person responsible for the\n“ns4.mysafedns.com”, “ns3.mysafedns.com”, “ns1.mysafedns.com”, and\n“ns2.mysafedns.com” nameservers and request that they update the “SPF”\nrecord with the following...\n\nI already checked and those nameservers belong to fast comet and are the default ones.\nI am at a loss for what should I do. I already did this procedure on a domain that is on fast comet as well (and has the same nameservers) but uses fast comet&#39;s email service and it all went well.\nHow/Where can I create these records? Where is that SPF record stored if I can&#39;t see it on either fast comet nor one.com&#39;s panel?",
+      "excerpt": "The problem is, I currently need to create the <span class=\"highlight\">SPF</span>, DKIM and <span class=\"highlight\">DMARC</span> records so we can validate a mailing list service use of the example.com domain. &hellip; CPanel Email <span class=\"highlight\">deliverability</span> tab I have the following message for both <span class=\"highlight\">SPF</span> and DKIM:\n\n“<span class=\"highlight\">SPF</span>” is not properly configured for this domain. &hellip; ",
+      "title": "How to set up SPF, DKIM and DMARC when using a different email provider?"
+    },
+    {
+      "tags": [
+        "amazon-web-services",
+        "smtp",
+        "cpanel",
+        "amazon-lightsail",
+        "webmail"
+      ],
+      "question_score": -1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 79535492,
+      "item_type": "question",
+      "score": -1,
+      "last_activity_date": 1742987546,
+      "creation_date": 1742967768,
+      "body": "If anyone know this issue, please assists\nTried adding the port 25 to the instance outbound and inbound security settings.\nAdded PTR record, Validated account with DKIM,SPF,DMARC as well.",
+      "excerpt": "I having issues with the email <span class=\"highlight\">deliverability</span>. Recently migrated my website and emails from a shred environment to AWS lightsail instance. And configured the DNS using the Route53 service of AWS. &hellip; Added PTR record, Validated account with DKIM,<span class=\"highlight\">SPF</span>,<span class=\"highlight\">DMARC</span> as well. &hellip; ",
+      "title": "Issues with email-AWS Lightsail"
+    },
+    {
+      "tags": [
+        "php",
+        "laravel",
+        "laravel-4"
+      ],
+      "question_score": 61,
+      "is_accepted": false,
+      "answer_id": 79851311,
+      "is_answered": false,
+      "question_id": 23980979,
+      "item_type": "answer",
+      "score": 0,
+      "last_activity_date": 1766164454,
+      "creation_date": 1766164454,
+      "body": "In my case, the issue was caused by missing or incorrectly configured SPF, DKIM, and DMARC records on my Bluehost hosting account.\nI had to contact their support team to correct the DNS records, and after that, email sending from my Laravel application worked as expected.\n\nSPF lists allowed senders\nDKIM adds a digital signature\nDMARC tells receivers what to do with failing emails.\n\nSPF, DKIM, and DMARC are&#160;essential email authentication standards (DNS records) that verify legitimate emails from your domain, preventing spoofing and improving deliverability in Gmail and elsewhere.\nMajor email providers like&#160;Google,&#160;Yahoo, and&#160;Microsoft (Outlook/Hotmail)&#160;are very strict and now require SPF, DKIM, and DMARC for bulk senders to combat spam, making these authentication protocols essential for good deliverability.\nYou can check your email score from here: https://www.mail-tester.com/\n\nMail-tester is a free online tool that analyzes your emails to check their spam score and deliverability.\nIt gives your email a score (out of 10) and a detailed report on why your message might land in spam or the inbox.\nYou send a test email to a unique address it provides, and it checks your server, IP, authentication (SPF, DKIM, DMARC), content, links, and blacklists to help you optimize your emails before sending them to real customers.\n",
+      "excerpt": "<span class=\"highlight\">SPF</span> lists allowed senders\nDKIM adds a digital signature\n<span class=\"highlight\">DMARC</span> tells receivers what to do with failing emails. &hellip; <span class=\"highlight\">SPF</span>, DKIM, and <span class=\"highlight\">DMARC</span> are&#160;essential email authentication standards (DNS records) that verify legitimate emails from your domain, preventing spoofing and improving <span class=\"highlight\">deliverability</span> in Gmail and elsewhere. &hellip; ",
+      "title": "Laravel not sending email and not giving errors"
+    },
+    {
+      "tags": [
+        "email",
+        "gmail",
+        "spam",
+        "sendgrid",
+        "spf"
+      ],
+      "question_score": 8,
+      "is_accepted": false,
+      "answer_id": 57351865,
+      "is_answered": false,
+      "question_id": 15652585,
+      "item_type": "answer",
+      "score": 0,
+      "last_activity_date": 1564975708,
+      "creation_date": 1564975708,
+      "body": "This has nothing to do with shared hosting, dedicated IP, DKIM set up or not, or if your content looks spammy.\nThe only culprit here is that your SPF contains 10+ mechanisms and/or modifiers that do DNS lookups. The SPF spec imposes this limit to prevent DDoS attacks.\nYou can use an online SPF checker to check the DNS lookup count in your SPF record: Online SPF checker\nWhen &quot;SPF PermError: too many DNS lookups&quot; is returned during an SPF check, DMARC treats that as fail since it&#39;s a permanent error, and all SPF permanent errors are interpreted as fail by DMARC. This can have a negative impact on your email deliverability and you should seek a solution to this problem.\nI&#39;ve written a post on this topic: SPF PermError: too many DNS lookups",
+      "excerpt": "You can use an online <span class=\"highlight\">SPF</span> checker to check the DNS lookup count in your <span class=\"highlight\">SPF</span> record: Online <span class=\"highlight\">SPF</span> checker\nWhen &quot;<span class=\"highlight\">SPF</span> PermError: too many DNS lookups&quot; is returned during an <span class=\"highlight\">SPF</span> check, <span class=\"highlight\">DMARC</span> treats that as fail &hellip; since it&#39;s a permanent error, and all <span class=\"highlight\">SPF</span> permanent errors are interpreted as fail by <span class=\"highlight\">DMARC</span>. &hellip; ",
+      "title": "PermError SPF Permanent Error: Too many DNS lookup"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 130
+}

@@ -1,0 +1,140 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "open",
+            "source"
+          ],
+          "value": "Long story short: Facebook Ads optimizes ad delivery based on ROAS (<em>return</em> on ad spent) but <em>return</em> is sales and not profits.<p>I <em>open</em> <em>source</em>d the data pipeline to do just that and explained it all here:<p><a href=\"https://medium.com/@theo_dot/how-we-increased-shopify-business-profits-by-42-in-3-months-using-data-d91de3add629\" rel=\"nofollow\">https://medium.com/@theo_dot/how-we-increased-<em>shopify</em>-busine...</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: We increased profits +42% for ecommerce with OSS data pipelines"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shopify"
+          ],
+          "value": "https://github.com/Snowboard-Software/dbt_airbyte_<em>shopify</em>_facebook_paypal_fedex_gls_ecommerce_profitability"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_tortuga42",
+        "story_40811652",
+        "show_hn"
+      ],
+      "children": [
+        40811733
+      ],
+      "created_at": "2024-06-27T15:38:44Z",
+      "created_at_i": 1719502724,
+      "num_comments": 1,
+      "objectID": "40811652",
+      "points": 2,
+      "story_id": 40811652,
+      "story_text": "Long story short: Facebook Ads optimizes ad delivery based on ROAS (return on ad spent) but return is sales and not profits.<p>I open sourced the data pipeline to do just that and explained it all here:<p><a href=\"https:&#x2F;&#x2F;medium.com&#x2F;@theo_dot&#x2F;how-we-increased-shopify-business-profits-by-42-in-3-months-using-data-d91de3add629\" rel=\"nofollow\">https:&#x2F;&#x2F;medium.com&#x2F;@theo_dot&#x2F;how-we-increased-shopify-busine...</a>",
+      "title": "Show HN: We increased profits +42% for ecommerce with OSS data pipelines",
+      "updated_at": "2024-09-20T17:19:25Z",
+      "url": "https://github.com/Snowboard-Software/dbt_airbyte_shopify_facebook_paypal_fedex_gls_ecommerce_profitability"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "returns",
+            "open",
+            "source"
+          ],
+          "value": "Hello! For the past year I’ve been working on a fully-managed data warehouse built on Clickhouse. I built this because I was frustrated with how much work was required to run an OLAP database in prod: re-writing my app to do batch inserts, managing clusters and needing to look up special CREATE TABLE syntax every time I made a change. I found pricing for other warehouses confusing (what is a “credit” exactly?) and worried about getting capacity-planning wrong.<p>I was previously building accounting software for firms with millions of transactions. I desperately needed to move from Postgres to an OLAP database but didn’t know where to start. I eventually built abstractions around Clickhouse: My application code called an insert() function but in the background I had to stand up Kafka for streaming, bulk loading, DB drivers, Clickhouse configs, and manage schema changes.<p>This was all a big distraction when all I wanted was to save data and get it back. So I decided to build a better developer experience around it. The software is <em>open</em>-<em>source</em>: <a href=\"https://github.com/scratchdata/ScratchDB\">https://github.com/scratchdata/ScratchDB</a> and and the paid offering is a hosted version: <a href=\"https://www.scratchdb.com/\">https://www.scratchdb.com/</a>.<p>It's called “ScratchDB” because the idea is to make it easy to get started from scratch. It’s a massively simpler abstraction on top of Clickhouse.<p>ScratchDB provides two endpoints [1]: one to insert data and another to query. When you send any JSON, it automatically creates tables and columns based on the structure [2]. Because table creation is automated, you can just start sending data and the system will just work [3]. It also means you can use Scratch as any webhook destination without prior setup [4,5]. When you query, just pass SQL as a query param and it <em>returns</em> JSON.<p>It handles streaming and bulk loading data. When data is inserted, I append it to a file on disk, which is then bulk loaded into Clickhouse. The overall goal is for the platform to automatically handle managing shards and replicas.<p>The whole thing runs on regular servers. Hetzner has become our cloud of choice, along with Backblaze B2 and SQS. It is written in Go. From an architecture perspective I try to keep things simple - want folks to make economical use of their servers.<p>So far ScratchDB has ingested about 2 TB of data and 4,000 requests/second on about $100 worth of monthly server costs.<p>Feel free to download it and play around - if you’re interested in this stuff then I’d love to chat! Really looking for feedback on what is hard about analytical databases and what would make the developer experience easier!<p>[1] <a href=\"https://scratchdb.com/docs\">https://scratchdb.com/docs</a><p>[2] <a href=\"https://scratchdb.com/blog/flatten-json/\">https://scratchdb.com/blog/flatten-json/</a><p>[3] <a href=\"https://scratchdb.com/blog/scratchdb-email-signups/\">https://scratchdb.com/blog/scratchdb-email-signups/</a><p>[4] <a href=\"https://scratchdb.com/blog/stripe-data-ingest/\">https://scratchdb.com/blog/stripe-data-ingest/</a><p>[5] <a href=\"https://scratchdb.com/blog/shopify-data-ingest/\">https://scratchdb.com/blog/<em>shopify</em>-data-ingest/</a>"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "open",
+            "source"
+          ],
+          "value": "Show HN: ScratchDB – <em>Open</em>-<em>Source</em> Snowflake on ClickHouse"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/scratchdata/ScratchDB"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_memset",
+        "story_38038239",
+        "show_hn"
+      ],
+      "children": [
+        38042892,
+        38042000,
+        38042978,
+        38042817,
+        38038468,
+        38045290,
+        38041920,
+        38052448,
+        38042460,
+        38045020,
+        38043348,
+        38047489,
+        38051282,
+        38046421,
+        38041892,
+        38042522
+      ],
+      "created_at": "2023-10-27T13:34:06Z",
+      "created_at_i": 1698413646,
+      "num_comments": 56,
+      "objectID": "38038239",
+      "points": 261,
+      "story_id": 38038239,
+      "story_text": "Hello! For the past year I’ve been working on a fully-managed data warehouse built on Clickhouse. I built this because I was frustrated with how much work was required to run an OLAP database in prod: re-writing my app to do batch inserts, managing clusters and needing to look up special CREATE TABLE syntax every time I made a change. I found pricing for other warehouses confusing (what is a “credit” exactly?) and worried about getting capacity-planning wrong.<p>I was previously building accounting software for firms with millions of transactions. I desperately needed to move from Postgres to an OLAP database but didn’t know where to start. I eventually built abstractions around Clickhouse: My application code called an insert() function but in the background I had to stand up Kafka for streaming, bulk loading, DB drivers, Clickhouse configs, and manage schema changes.<p>This was all a big distraction when all I wanted was to save data and get it back. So I decided to build a better developer experience around it. The software is open-source: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;scratchdata&#x2F;ScratchDB\">https:&#x2F;&#x2F;github.com&#x2F;scratchdata&#x2F;ScratchDB</a> and and the paid offering is a hosted version: <a href=\"https:&#x2F;&#x2F;www.scratchdb.com&#x2F;\">https:&#x2F;&#x2F;www.scratchdb.com&#x2F;</a>.<p>It&#x27;s called “ScratchDB” because the idea is to make it easy to get started from scratch. It’s a massively simpler abstraction on top of Clickhouse.<p>ScratchDB provides two endpoints [1]: one to insert data and another to query. When you send any JSON, it automatically creates tables and columns based on the structure [2]. Because table creation is automated, you can just start sending data and the system will just work [3]. It also means you can use Scratch as any webhook destination without prior setup [4,5]. When you query, just pass SQL as a query param and it returns JSON.<p>It handles streaming and bulk loading data. When data is inserted, I append it to a file on disk, which is then bulk loaded into Clickhouse. The overall goal is for the platform to automatically handle managing shards and replicas.<p>The whole thing runs on regular servers. Hetzner has become our cloud of choice, along with Backblaze B2 and SQS. It is written in Go. From an architecture perspective I try to keep things simple - want folks to make economical use of their servers.<p>So far ScratchDB has ingested about 2 TB of data and 4,000 requests&#x2F;second on about $100 worth of monthly server costs.<p>Feel free to download it and play around - if you’re interested in this stuff then I’d love to chat! Really looking for feedback on what is hard about analytical databases and what would make the developer experience easier!<p>[1] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;docs\">https:&#x2F;&#x2F;scratchdb.com&#x2F;docs</a><p>[2] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;flatten-json&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;flatten-json&#x2F;</a><p>[3] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;scratchdb-email-signups&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;scratchdb-email-signups&#x2F;</a><p>[4] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;stripe-data-ingest&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;stripe-data-ingest&#x2F;</a><p>[5] <a href=\"https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;shopify-data-ingest&#x2F;\">https:&#x2F;&#x2F;scratchdb.com&#x2F;blog&#x2F;shopify-data-ingest&#x2F;</a>",
+      "title": "Show HN: ScratchDB – Open-Source Snowflake on ClickHouse",
+      "updated_at": "2025-01-05T08:08:17Z",
+      "url": "https://github.com/scratchdata/ScratchDB"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Shopify+Returns+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 122,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 84,
+      "roundTrip": 32
+    },
+    "fetch": {
+      "query": 78,
+      "scanning": 42,
+      "total": 121
+    },
+    "total": 122
+  },
+  "query": "Shopify Returns open source",
+  "serverTimeMS": 207
+}

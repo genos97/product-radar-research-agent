@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C5-CAND-01,Shopify Returns & RMA Flat-Rate BYO-Carrier Portal,INVESTIGATE FURTHER (Pre-Code Validation Required),82.2,High,9,8,8,6.5,9,9,8,8,9,8,"$263,736-$527,472","Shopify App Store Billing (0% <$1M, $49-$99/mo)"
+C5-CAND-07,Shopify-to-QBO/Xero Deterministic Zero-Drop Sync,INVESTIGATE FURTHER (Pre-Code Validation Required),71.5,Medium-High,8,4,6,8.5,9,9,6,7,8,8,"$210,000-$420,000","Shopify Billing (0% <$1M) / Paddle ($39-$89/mo)"
+C5-CAND-03,Shopify Returns Default Opt-In Coverage & Tax Math,REJECT (P0),64.7,High,5,8,7,5,5,8,9,8,4,5,"$0","N/A (Killed P0)"
+C5-CAND-02,Shopify Returns Label Cancellation-in-Transit & MCF Sync,REJECT (P0),61.0,Medium-High,7,6,5,5,7,8,5,6,7,5,"$0","N/A (Killed P0)"

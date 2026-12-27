@@ -1,0 +1,8 @@
+timestamp	eval_version	target	n_signals	real_pain_rate	money_signal_rate	praise_caught	fine_fp_caught	cluster_purity_median	pii_findings	precision_pain	f1_pain	precision_money	f1_money
+2026-12-26T14:01:27.399921+00:00	3.0	signals_gold_v5.csv	473	0.2114	0.0211	51	6	NA	0	0.8	0.4834	0.4	0.1379
+2026-12-26T14:02:55.538174+00:00	3.0	evidence.jsonl	116	0.3621	0.0172	0	8	1.0	0	NA	NA	NA	NA
+2026-12-26T14:04:24.259088+00:00	3.0	evidence.jsonl	265	0.3208	0.0226	0	13	1.0	0	NA	NA	NA	NA
+2026-12-26T14:05:32.664694+00:00	3.0	evidence.jsonl	378	0.2937	0.0212	0	17	1.0	0	NA	NA	NA	NA
+2026-12-27T16:27:09.900273+00:00	3.0	evidence.jsonl	453	0.3113	0.0132	0	22	1.0	0	NA	NA	NA	NA
+2026-12-27T16:31:41.556173+00:00	3.0	evidence.jsonl	521	0.3109	0.0154	0	22	1.0	0	NA	NA	NA	NA
+2026-12-27T16:32:36.752121+00:00	3.0	evidence.jsonl	599	0.3005	0.0134	0	24	1.0	0	NA	NA	NA	NA

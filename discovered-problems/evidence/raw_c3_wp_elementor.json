@@ -1,0 +1,95 @@
+{
+  "query": "elementor",
+  "count": 8,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Elementor Agent Ready Website Builder (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/bloated-and-bugged-2/",
+      "date": "Tue, 22 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Elementor Agent Ready Website Builder] Bloated and bugged (2 stars): Replies: 1 Rating: 2 stars I will never understand why people use this. The previous famous editor was significantly better, with frontend editor and way less bloated and buggy. ACF does a great job too, but if you know nothing ab"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Elementor Agent Ready Website Builder (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/forced-to-upgrade/",
+      "date": "Fri, 04 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Elementor Agent Ready Website Builder] Forced to upgrade ?? (1 star): Replies: 1 Rating: 1 star Trying to update Elementor subscription to update details but account shows no active subscription and only a \u2018Get Started\u2019 pathway. AI Chat cant help and no other direct support options."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Elementor Agent Ready Website Builder (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/i-would-rather-not/",
+      "date": "Wed, 02 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Elementor Agent Ready Website Builder] I would rather not (1 star): Replies: 1 Rating: 1 star expensive and bulky"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Elementor Agent Ready Website Builder (10,000,000+ installs)",
+      "url": "https://wordpress.org/support/topic/frustrating-and-time-lost/",
+      "date": "Tue, 01 Dec 2026",
+      "installs_or_engagement": "10,000,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Elementor Agent Ready Website Builder] A time saver, but also frustrating (2 stars): Replies: 1 Rating: 2 stars Elementor can be great\u2014there\u2019s tons of templates available online to get a website up quickly. Elementor can also be frustrating and have poor performance. Sometimes I will save a page wi"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress (300,000+ installs)",
+      "url": "https://wordpress.org/support/topic/update-process-is-intentionally-deceptive/",
+      "date": "Thu, 13 Aug 2026",
+      "installs_or_engagement": "300,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress] Update process is intentionally deceptive. (1 star): Replies: 0 Rating: 1 star For a plugin listed in the official WordPress repository, users should not be pushed with messages like \u201cUpgrade to Pro to receive"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress (300,000+ installs)",
+      "url": "https://wordpress.org/support/topic/updating-convoluted/",
+      "date": "Fri, 07 Aug 2026",
+      "installs_or_engagement": "300,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress] Updating convoluted (1 star): Replies: 0 Rating: 1 star You shouldn\u2019t have to \u201cUpgrade to pro receive automatic updates.\u201d Sometimes an update will be available via the normal WordPress way in the dashboard. Mo"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress (300,000+ installs)",
+      "url": "https://wordpress.org/support/topic/useful-but-mediocre-integration-silent-downgrades/",
+      "date": "Sun, 14 Jun 2026",
+      "installs_or_engagement": "300,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress] Useful but mediocre integration + silent downgrades (3 stars): Replies: 0 Rating: 3 stars This plugin is useful, but in my opinion the integration in elementor page builder could be better. Menus confuse somet"
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "elementor",
+      "target_product": "Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress (300,000+ installs)",
+      "url": "https://wordpress.org/support/topic/annoying-and-distracting-plugin-behaviour/",
+      "date": "Thu, 16 Oct 2025",
+      "installs_or_engagement": "300,000+ installs",
+      "rating": "1-3\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress] Annoying and distracting plugin behaviour (1 star): Replies: 2 Rating: 1 star Used to be decent, now it\u2019s just full of bright yellow ads and pop-ups pushing the Pro version. Totally kills focus while working i"
+    }
+  ]
+}

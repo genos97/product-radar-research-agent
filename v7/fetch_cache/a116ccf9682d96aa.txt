@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-03T14:59:51-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "269.1.0"
+        },
+        "id": {
+          "label": "14868306628"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "The Jira mobile edition is really helpful for me to work and reply to\nClients even I don’t have laptop",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T11:41:29-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "269.1.0"
+        },
+        "id": {
+          "label": "14854911036"
+        },
+        "title": {
+          "label": "Work Program"
+        },
+        "content": {
+          "label": "Don’t ask me to review a work based program, I have to use this, don’t interrupt me.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-23T03:53:49-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "268.1.2"
+        },
+        "id": {
+          "label": "14824248453"
+        },
+        "title": {
+          "label": "Needs Translate Button"
+        },
+        "content": {
+          "label": "Great app, honestly it’s better than the website. The only comment I would make it that it needs to have a translate function built in. When corresponding with foreign colleagues who speak a different language. Right now I have to copy the comment and go paste it into Google Translate",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-04T15:23:14-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "267.1.0"
+        },
+        "id": {
+          "label": "14751562681"
+        },
+        "title": {
+          "label": "Okay"
+        },
+        "content": {
+          "label": "App works as well as the website version. My only issue is that you can’t move a ticket to a different space on the app and it’s VERY frustrating!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-29T09:10:20-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "267.1.0"
+        },
+        "id": {
+          "label": "14726247567"
+        },
+        "title": {
+          "label": "Horrible Ticket System"
+        },
+        "content": {
+          "label": "User interface has to be one of the worst I have dealt with…huge learning curve",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-23T16:39:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "266.2.0"
+        },
+        "id": {
+          "label": "14703179946"
+        },
+        "title": {
+          "label": "Work"
+        },
+        "content": {
+          "label": "Work uses Jira.  Have hated Jira for over 10 years and hate it still today.  The product has no redeeming qualities and serves to degrade efficiency and productivity in every process it’s used in.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-16T13:34:17-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "266.2.0"
+        },
+        "id": {
+          "label": "14674828661"
+        },
+        "title": {
+          "label": "FFs"
+        },
+        "content": {
+          "label": "After I login, I am prompted to setup notifications again. Doesn’t matter what I select, I can’t get past this window.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-08T11:23:33-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "265.0.0"
+        },
+        "id": {
+          "label": "14642987593"
+        },
+        "title": {
+          "label": "Enhancement request"
+        },
+        "content": {
+          "label": "App works fine but I have a minor complaint about the UI. On iPad, ticket cards are too easily dismissed by the slightest gesture. When I open a ticket as a popover, then try to scroll, the card is dismissed if my scroll gesture goes slightly off axis. It is very frustrating.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-08T07:29:55-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "265.0.0"
+        },
+        "id": {
+          "label": "14642229056"
+        },
+        "title": {
+          "label": "I just want to move a ticket from one board to another"
+        },
+        "content": {
+          "label": "Maybe that’s possible but it’s not clear how. Maybe there’s a help function that’d explain how to do this but that too was hard to find. I gave up.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-30T23:41:46-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "265.0.0"
+        },
+        "id": {
+          "label": "14613847531"
+        },
+        "title": {
+          "label": "Rating blocks work"
+        },
+        "content": {
+          "label": "Rating window pops up and won’t close or let go of UI focus without rating.\n1 star for literally preventing work.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-28T19:28:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "265.0.0"
+        },
+        "id": {
+          "label": "14605585250"
+        },
+        "title": {
+          "label": "Much better than the web app"
+        },
+        "content": {
+          "label": "I’ve been amazed at how much better this app is than the web app you get in the browser. It’s fast, looks nice, and seems to have all the features I need. Pleasantly surprised!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-22T02:38:16-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "264.0.0"
+        },
+        "id": {
+          "label": "14579410387"
+        },
+        "title": {
+          "label": "Garbage attempt at a mobile app by Atlassian"
+        },
+        "content": {
+          "label": "Too many issues, where to start:  1.  The comment editor when using numbered lists never works / renders as expected & keeps trying to restart numbering at “1. ”??  Even if one tries to NOT use a double space after “1.”, the “WYSI(N)WYG” editor upon comment save insists on turning everything into numerous “1. “ lists!  ARGH!  2.  If you are dumb enough to use the numbered lists, it will refuse to show or enable indentation till you have some text entered on the line (even if the UI shows a number to the left!) - annoying!  \n3.  Most of the functionality in the app is focused on useless managerial-like “feed” view NOISE from other people!  Remove this junk!  The mobile app should be designed so that it optimizes to: a. easily search to pull up any ticket &, b. focus on tickets that the user owns/is interacting with WITHOUT requiring a pre-configured server-side filter/list!  (User should be able to set local views), c. Quickly pull up tagged/mentioned tickets.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-19T15:50:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "264.0.0"
+        },
+        "id": {
+          "label": "14570069811"
+        },
+        "title": {
+          "label": "FinThink Inc. Loves Jira!"
+        },
+        "content": {
+          "label": "The best work management tool out there!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-11T10:55:40-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "263.0.2"
+        },
+        "id": {
+          "label": "14537933620"
+        },
+        "title": {
+          "label": "great"
+        },
+        "content": {
+          "label": "awesome app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-09T06:38:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "263.0.2"
+        },
+        "id": {
+          "label": "14529217929"
+        },
+        "title": {
+          "label": "useful af"
+        },
+        "content": {
+          "label": "dura is incredibly useful for managing your workload",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-06T07:49:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "263.0.0"
+        },
+        "id": {
+          "label": "14517856389"
+        },
+        "title": {
+          "label": "The app is terrible on iOS"
+        },
+        "content": {
+          "label": "I have used Jira for over a decade normally a huge fan. This iOS is all over the place.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-09T18:25:13-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "261.3.0"
+        },
+        "id": {
+          "label": "14408706920"
+        },
+        "title": {
+          "label": "Tried to use the insulate my other didn’t work"
+        },
+        "content": {
+          "label": "Turns out the tickets aren’t paper",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-05T21:02:38-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "261.2.0"
+        },
+        "id": {
+          "label": "14393502245"
+        },
+        "title": {
+          "label": "www.paulwalkerfoundation.org"
+        },
+        "content": {
+          "label": "www.paulwalkerfoundation.org",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-18T07:02:56-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "259.1.0"
+        },
+        "id": {
+          "label": "14318444940"
+        },
+        "title": {
+          "label": "Project  manager"
+        },
+        "content": {
+          "label": "Is super tool for jobs sides",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-08T16:40:15-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "259.0.0"
+        },
+        "id": {
+          "label": "14279872225"
+        },
+        "title": {
+          "label": "Terrible experience"
+        },
+        "content": {
+          "label": "Unable to switch sites. No matter what I do it remembers the wrong site. I chose the wrong one because there was no description (very bad UX design), just a random suffix. Then I cannot switch out of the bad account. No matter what I try, it takes me right back. Log out, delete cookies for Safari, delete/reinstall app. This is the worst app experience I can remember.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-26T08:35:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "258.0.0"
+        },
+        "id": {
+          "label": "14229116308"
+        },
+        "title": {
+          "label": "Great on desktop and on the go"
+        },
+        "content": {
+          "label": "I really love that I can quickly get a view of my projects even on the go. Functionality is very similar to the full desktop version.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-22T13:07:26-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "258.0.0"
+        },
+        "id": {
+          "label": "14214144755"
+        },
+        "title": {
+          "label": "Last update - worse ever"
+        },
+        "content": {
+          "label": "In the last update I can’t copy links. I can’t see settings because I don’t have enable notifications. I can’t see latest tickets created.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-17T13:28:05-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "257.1.0"
+        },
+        "id": {
+          "label": "14194809734"
+        },
+        "title": {
+          "label": "Can’t read text"
+        },
+        "content": {
+          "label": "Our company uses Jira for ticketing system. We are unable to read text from users in dark mode on iOS.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-10T18:28:26-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "257.1.0"
+        },
+        "id": {
+          "label": "14168164507"
+        },
+        "title": {
+          "label": "It’s okay, I guess."
+        },
+        "content": {
+          "label": "I mean, it could be worse.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-07T19:26:32-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "257.0.0"
+        },
+        "id": {
+          "label": "14156798461"
+        },
+        "title": {
+          "label": "Let us run the iPad app on Mac!"
+        },
+        "content": {
+          "label": "After the really amazing native Mac app was killed I keep hoping they enable the iPad app to run on Mac.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-02T07:38:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "256.0.0"
+        },
+        "id": {
+          "label": "14135441357"
+        },
+        "title": {
+          "label": "Mobile app is good"
+        },
+        "content": {
+          "label": "It notifies all relevant activities on tasks im associated withwith.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-02T06:44:28-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "256.0.0"
+        },
+        "id": {
+          "label": "14135253003"
+        },
+        "title": {
+          "label": "Using Jira in app"
+        },
+        "content": {
+          "label": "Experience of Jira in app for enterprise is quite challenging we need to login multiple times",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-01T19:04:07-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "256.0.0"
+        },
+        "id": {
+          "label": "14133519328"
+        },
+        "title": {
+          "label": "No Flexibility"
+        },
+        "content": {
+          "label": "Chose a site during first download and now it won’t let me change sites even though I know I have access to others. Tried redownloading app, clearing data, and different devices nothing worked and documentation about the app is horrible on their site",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-28T07:01:26-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "256.0.0"
+        },
+        "id": {
+          "label": "14115749414"
+        },
+        "title": {
+          "label": "Internal forms don’t work"
+        },
+        "content": {
+          "label": "I can never fill out an internal form on the app. I always have to use the web version and when I begin filling out the form in Safari, the webpage always crashes.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-09T09:34:17-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "254.0.0"
+        },
+        "id": {
+          "label": "14045802270"
+        },
+        "title": {
+          "label": "Bugs everywhere"
+        },
+        "content": {
+          "label": "Move an item in the same column to order by priority? Reverts back.  This thing is so buggy it's unusable",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-05T08:20:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "254.0.0"
+        },
+        "id": {
+          "label": "14031272099"
+        },
+        "title": {
+          "label": "Broken half the times"
+        },
+        "content": {
+          "label": "Get better engineers pleaseeee",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-01T15:43:30-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "254.0.0"
+        },
+        "id": {
+          "label": "14017982606"
+        },
+        "title": {
+          "label": "nice app! very convenient!"
+        },
+        "content": {
+          "label": "Very nice app that helps me manage things to do!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-30T22:27:48-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "254.0.0"
+        },
+        "id": {
+          "label": "14015214141"
+        },
+        "title": {
+          "label": "Verification code doesn’t come until 10 mins later"
+        },
+        "content": {
+          "label": "Verification code doesn’t come until 10 mins later - this is super inconvenient and sometime the system ask you twice for the verification code. Super unnecessary.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-26T21:52:52-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "253.2.0"
+        },
+        "id": {
+          "label": "14001297052"
+        },
+        "title": {
+          "label": "Won’t work on iOS beta"
+        },
+        "content": {
+          "label": "Locks you out if using developer or public betas. Makes work more difficult if your job is to provide future software feedback and report concerns. At least give me 1 click to open a browser to the work link I just clicked on that bought me to the app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-13T14:31:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "252.1.0"
+        },
+        "id": {
+          "label": "13954932339"
+        },
+        "title": {
+          "label": "Updates keep getting worse"
+        },
+        "content": {
+          "label": "Text is now unreadable from mobile on dark mode, the text is dark blue with black background, obviously was not tested.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-12T15:05:27-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "252.1.0"
+        },
+        "id": {
+          "label": "13951596449"
+        },
+        "title": {
+          "label": "This tool is a lifesaver."
+        },
+        "content": {
+          "label": "Helps me keep track of all my workload and saves me from chaos",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-30T23:21:03-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "252.0.0"
+        },
+        "id": {
+          "label": "13905934381"
+        },
+        "title": {
+          "label": "Multiple links, multiple codes, multiple companies, multiple projects"
+        },
+        "content": {
+          "label": "Can’t even activate. As I try, I get several login codes concurrently. Hassle to go back and forth on my phone to set up one founder who has multiple startups launching and scaling. Which single login with dashboard bite to my portfolio companies was possible.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-23T04:50:07-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "251.2.0"
+        },
+        "id": {
+          "label": "13878241442"
+        },
+        "title": {
+          "label": "Does not recognize latest iOS release"
+        },
+        "content": {
+          "label": "Current version of Jira app does not recognize the latest security release from Apple and believes it is beta SW and will not let you use the app.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-13T18:29:58-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "250.2.0"
+        },
+        "id": {
+          "label": "13845549996"
+        },
+        "title": {
+          "label": "Confusing"
+        },
+        "content": {
+          "label": "This app is confusing, hard to work around and is forgettable. Also, the CEO is an unlikable and cruel human who will sacrifice employees to make an extra buck.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-04T12:03:19-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "250.2.0"
+        },
+        "id": {
+          "label": "13813899035"
+        },
+        "title": {
+          "label": "I can’t find any tickets"
+        },
+        "content": {
+          "label": "I can never find the tickets I’m looking for. People also don’t add enough details in the ticket so I’m asking them anyways",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-17T06:47:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "249.3.0"
+        },
+        "id": {
+          "label": "13759228860"
+        },
+        "title": {
+          "label": "Constant authentication is annoying"
+        },
+        "content": {
+          "label": "This needs to be fixed every time I try to open an app. I have to log login and then I have to kill the app before I can actually get in after logging in because it’s locked on the sign in Verification page. It’s not even this difficult to log into my banking and investment accounts.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-11T05:25:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "248.2.0"
+        },
+        "id": {
+          "label": "13737576681"
+        },
+        "title": {
+          "label": "Awesome"
+        },
+        "content": {
+          "label": "I use the iOS app 2 hours a day for working instead of the Windows version. The Smartphone app is more productive",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-26T05:03:03-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "247.1.0"
+        },
+        "id": {
+          "label": "13677661087"
+        },
+        "title": {
+          "label": "Not all options works"
+        },
+        "content": {
+          "label": "Not all options works trying to add some folders to quick access but it not letting me \nIn general it’s not convenient app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-14T14:36:56-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "245.2.0"
+        },
+        "id": {
+          "label": "13634023147"
+        },
+        "title": {
+          "label": "Stop bugging me"
+        },
+        "content": {
+          "label": "This app pushed TWO near-simultaneous interrupting overlays at me. One demanding that turn on push notifications and one demanding that I review the app. Horrible experience. Just let me use an app for two seconds to get a task done. Not recommended!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-12T22:37:45-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "245.2.0"
+        },
+        "id": {
+          "label": "13627691348"
+        },
+        "title": {
+          "label": "A Cut Above The Rest."
+        },
+        "content": {
+          "label": "The platform is a cut above the rest.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-11T14:28:07-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "245.2.0"
+        },
+        "id": {
+          "label": "13622813620"
+        },
+        "title": {
+          "label": "Asslassian"
+        },
+        "content": {
+          "label": "Bane of my existence",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-18T06:38:33-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "245.2.0"
+        },
+        "id": {
+          "label": "13527629573"
+        },
+        "title": {
+          "label": "Unusable"
+        },
+        "content": {
+          "label": "“Update required to access Jira, you’re using beta software.” Did you really think it was a good idea to block app developers from using Jira, the target audience, who are always running the iOS beta?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-17T00:07:54-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "245.2.0"
+        },
+        "id": {
+          "label": "13522970527"
+        },
+        "title": {
+          "label": "Lite"
+        },
+        "content": {
+          "label": "Nice",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-11T08:58:12-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "245.1.0"
+        },
+        "id": {
+          "label": "13501739655"
+        },
+        "title": {
+          "label": "Useful but inferior to the web interface"
+        },
+        "content": {
+          "label": "The design choices in this app are bizarre.  Knowledge on how to use the web interface does not help in learning how to use the mobile interface.  Key features are missing like automations and plugins.  Formatting is a subset of what is available on the web.  Updates are slower than the web.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-12-04T12:31:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "244.2.0"
+        },
+        "id": {
+          "label": "13475278975"
+        },
+        "title": {
+          "label": "Спасибо!"
+        },
+        "content": {
+          "label": "Спасибо за тахикардию в мобильной форме! Люблю ❤️",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=1006972087&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T09:14:49-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=us&id=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/id=1006972087/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1006972087/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1006972087/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=1006972087/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1006972087/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=1006972087/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1006972087/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=2/id=1006972087/sortby=mostrecent/xml?urlDesc=/customerreviews/id=1006972087/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/id=1006972087/sortBy=mostRecent/json"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "topic": "hubspot",
+  "count": 17,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "hubspot",
+      "date": "2017-10-06",
+      "engagement": 33,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/46598777/check-internet-connection-in-web-using-angular-4",
+      "snippet": "Check internet connection in web using Angular 4"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "hubspot",
+      "date": "2018-05-16",
+      "engagement": 28,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/50366525/my-form-submission-get-blocked-because-the-frame-is-sandboxed-and-the-allow-for",
+      "snippet": "My form submission get blocked because the frame is sandboxed and the &#39;allow-forms&#39; permission is not set"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "hubspot",
+      "date": "2018-02-09",
+      "engagement": 27,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/48703671/how-to-prevent-contact-form-7-from-sending-emails",
+      "snippet": "How to prevent Contact Form 7 from sending emails"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "hubspot",
+      "date": "2019-03-29",
+      "engagement": 26,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/55422353/is-there-a-way-to-set-css-properties-like-display-using-cypress-commands",
+      "snippet": "Is there a way to set CSS properties like `display` using Cypress commands?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot would pay for",
+      "date": "2026-11-10",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50440765",
+      "snippet": "There is no transaction fee (or \"convenience fee\") in Vancouver. \"Like PayByPhone, there are no added fees for using HotSpot to pay for parking.\"[1] (2026) It definitely happens in some cities and with private operators. It shouldn't and there used to be a strong reason why. When we were still rolli"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot too expensive",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50426688",
+      "snippet": "Interesting... Upon reflection, I feel like it's a \"yes, and\" proposition coming down to failure mode. [Type A] Constant use a constant power level: Quantum world rules would dominate. When run hot, electron tunneling will kill off individual transistors, and AFAIK that is a cascading failure mode o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot would pay for",
+      "date": "2026-09-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49874023",
+      "snippet": "Kristen Nygaard would have turned 100 last month, so here's a history of object-oriented programming as a series of subtractions, each one taking away something the previous generation thought was essential. Nygaard and Ole-Johan Dahl built Simula at the Norwegian Computing Center to simulate things"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot too expensive",
+      "date": "2026-09-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49738521",
+      "snippet": "> For example, when developing two modules (possibly even by different teams), all they know about each other is a lean interface, without any implementation details. However, the compiler might know everything. You're talking about abstraction at the code level; I'm talking about abstraction at the"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot still doing this in Excel",
+      "date": "2026-09-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49569473",
+      "snippet": "Thank you, It's been on my mental to-do list to do a 911 test call (with pre-authorization from my 911 center) from the device at some point, but I've been procrastinating. I decided to try this today. I didn't expect updates to get in the way because they are usually not required immediately. For e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot alternative to",
+      "date": "2026-08-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49237558",
+      "snippet": "I am building Bloomberry, an alternative to tools like Builtwith for finding companies that use a specific enterprise tech, as soon as we detect them Most tools just focus on frontend tech like Shopify or Wordpress. Bloomberry shows you who uses backend tools like Hubspot, or Workday, or Gitlab for "
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot alternative to",
+      "date": "2026-08-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49149392",
+      "snippet": "I am building Bloomberry to help GTM teams find companies that started using over 1600 enterprise technology products (ie Hubspot or Workday) it\u2019s an alternative to tools like Builtwith but focused much more on non-frontend tools https:&#x2F;&#x2F;bloomberry.com"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot would pay for",
+      "date": "2026-07-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49105080",
+      "snippet": "Hi again, author here. First of all, slau, I'm sorry about what you had to go through. I know exactly what it's like, because my family lived it last Thursday. Aldea del Fresno, in Madrid, sits right next to the village where the biggest fire in local history started, and they were evacuated. The da"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot would pay for",
+      "date": "2026-07-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49092148",
+      "snippet": "> Important: Does this include taxes and the many \"regulatory offset fees\" or whatever they call them? My numbers do include everything. Yes. Breakdown per line: UNLIMITED PLUS $55 Auto Pay & paper-free discount -$10 LOYAL $20 FOR 12 MO -$20 Surcharges $4.57 Taxes & gov fees $1.48 Total $31.05 Veriz"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot alternative to",
+      "date": "2026-07-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48885447",
+      "snippet": "I am building Bloomberry ( https:&#x2F;&#x2F;bloomberry.com ), an alternative to tools like BuiltWith&#x2F;Wappalyzer to provide sales signals when companies subscribe or churn from over 1600 B2B tech products. Think backend&#x2F;backoffice tools like Hubspot CRM, or Netsuite, or Microsoft 365, rath"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot too expensive",
+      "date": "2026-06-30",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48731689",
+      "snippet": "Hi everyone, Kjell here. This is a \"small\" side project that I have been working on for a couple of months. The reason I started it was because I had to do cold outreach on another project that I was working on earlier this year. HubSpot was too expensive, so I hacked a small outreach tool together "
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot switched from",
+      "date": "2026-06-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48451641",
+      "snippet": "SF has worked very hard to cultivate that reputation, and at the end of the day they're mostly an overpriced application host. Once you communicate to the stakeholders that what they have in SF is just another application, and not actually \"special\", the conversations become a lot easier to have. Th"
+    },
+    {
+      "source": "hacker_news",
+      "query": "hubspot alternative to",
+      "date": "2026-05-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48187864",
+      "snippet": "I am building an alternative to Builtwith for finding companies that use any technology (ie. crms such as Hubspot or Salesforce, or AI tools like Claude) https:&#x2F;&#x2F;bloomberry.com"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "query": "Elements Copy",
+  "count": 4,
+  "errors": [
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Elements Copy",
+      "target_product": "Clone Plus for Jira",
+      "url": "https://marketplace.atlassian.com/apps/44043/org.swift.jira.clone-plus?tab=reviews",
+      "date": "2026-04-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Difficult to work how this app is meant to work. Appeared buggy and limited in function. Support was available and tried to help, but ultimately I went with a different solution that just worked"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Elements Copy",
+      "target_product": "Elements Connect (external data fields for Jira)",
+      "url": "https://marketplace.atlassian.com/apps/23337/com.valiantys.jira.plugins.SQLFeed?tab=reviews",
+      "date": "2026-02-18",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "IT gets data well enough, and we've been using it for years, but recently, in the last year, it's gone down several times, leaving us dead in the water. I appreciate the functionality, but I need reliability, too."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Elements Copy",
+      "target_product": "Space Sync for Confluence (Copy & Publish Pages over Sites)",
+      "url": "https://marketplace.atlassian.com/apps/1225377/com.ricksoft-inc.plugins.space-sync-for-confluence?tab=reviews",
+      "date": "2026-12-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "App seems broken. Added the app to help with migrating thousands of pages between spaces since Confluence's copy feature is terrible. The placement is really odd with bulk sync (in the settings), but that's fine if it worked. The app states to create a new sync under the manual tab, but there's..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "Elements Copy",
+      "target_product": "Space Sync for Confluence (Copy & Publish Pages over Sites)",
+      "url": "https://marketplace.atlassian.com/apps/1225377/com.ricksoft-inc.plugins.space-sync-for-confluence?tab=reviews",
+      "date": "2025-08-07",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We\u2019ve been testing the latest version of Space Sync and have encountered several significant limitations when trying to synchronize a large number of pages: The page selection for synchronization no longer allows adding pages to the destination space \u2014 only the individual page duplication..."
+    }
+  ]
+}

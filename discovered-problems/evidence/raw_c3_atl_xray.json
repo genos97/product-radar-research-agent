@@ -1,0 +1,117 @@
+{
+  "query": "xray",
+  "count": 10,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "Xray - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1211769/com.xpandit.plugins.xray?tab=reviews",
+      "date": "2026-12-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Hi Team, We recently encountered the following warning in Jira: \"Xray - Test Management for Jira might change or stop working because it runs on a platform we\u2019ll no longer support after January 2027. If you rely on this app, contact the developer to ask about their plans or contact your site admin.\""
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "Xray Enterprise - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1229688/com.xblend.plugins.xray-enterprise?tab=reviews",
+      "date": "2024-11-27",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Don't work with cloud version................... I lost my time with this one."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "Xray Enterprise - Test Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1229688/com.xblend.plugins.xray-enterprise?tab=reviews",
+      "date": "2024-11-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It's ridiculous. Don't get how to use it. After installation nothing happens. All tutorials on youtube are obsolete and talks about \"Xray Test Management for Jira\" which not available for cloud. Total garbage."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Copilot for Xray",
+      "url": "https://marketplace.atlassian.com/apps/1235447/io.reqtech.tccopilotxray?tab=reviews",
+      "date": "2025-10-07",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "great AI addon to Xray. Same features as the Zephyr AI app. But prefer to work with Zephyr."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator for Testrail|Xray|Zephyr|Native",
+      "url": "https://marketplace.atlassian.com/apps/1235008/jira-cloud-ai-testcase-generator?tab=reviews",
+      "date": "2026-01-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Why won't it let me select my project and create the test cases under it ? It just creates a completely new project and starts throwing generated test under it ?"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator for Testrail|Xray|Zephyr|Native",
+      "url": "https://marketplace.atlassian.com/apps/1235008/jira-cloud-ai-testcase-generator?tab=reviews",
+      "date": "2025-07-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "It appears to write test cases only based on whatever is in the issue's Description field. This is an issue for us as most of our requirements are in other additional fields, so the test cases are extremely simple and limited. There is no way to indicate in the settings which fields the app should u"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2026-01-30",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I tried various times but not sure how I can save time with this. I still find it more efficient to write ma test cases and leverage on my test case library."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2025-09-24",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Bad test case quality. Leaves 0 space for configuration, cannot choose the number of test cases or the test case type. Doesn't always work as well"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2025-08-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The quality of test cases is really bad, regardless of how well defined the user story is."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "xray",
+      "target_product": "AI Test Case Generator | Unlimited for Jira, Xray and Zephyr",
+      "url": "https://marketplace.atlassian.com/apps/1232448/com.bakeqa.ai.testcasegenerator?tab=reviews",
+      "date": "2024-05-01",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Recently started using the trial version and works fine but here is a quick feedback which will enable this tool to go beyond than just generating test cases - When a Test cases is generate the content is under 'Description' instead of being under 'Test Detail' Section which is not helpful when runn"
+    }
+  ]
+}

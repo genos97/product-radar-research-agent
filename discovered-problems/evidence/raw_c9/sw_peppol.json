@@ -1,0 +1,61 @@
+{
+  "topic": "Peppol",
+  "count": 6,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Peppol",
+      "date": "2025-11-18",
+      "engagement": 4,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/79823263/xml-signature-validation-failing-using-signedxml",
+      "snippet": "XML signature validation failing using SignedXML"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Peppol",
+      "date": "2019-01-24",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/54341450/how-should-i-represent-a-ubl-order-line-with-a-negative-amount",
+      "snippet": "How should I represent a UBL order line with a negative amount?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Peppol",
+      "date": "2018-09-12",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/52292085/c-xml-serialization-namespaces-in-xmlelement",
+      "snippet": "C# XML serialization namespaces in XmlElement"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Peppol alternative to",
+      "date": "2026-12-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50882723",
+      "snippet": "We continued our work on https:&#x2F;&#x2F;www.abejora.com It's a time tracking alternative to Clockify, Harvest, and others. Our primary focus is to delivery good value for democratic prices, something that we feel those large companies forgot about lately. Our most recent addition has been a rewor"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Peppol price increase",
+      "date": "2026-11-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50423835",
+      "snippet": "We experienced the same thing. The cost of moving is high because you have been on their platform for years. The cost of staying is high because of the price increases. Either choice feels bad. We decided to move in the end to our self-built platform [1]. As a software company we had the experience "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Peppol too expensive",
+      "date": "2026-05-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48320775",
+      "snippet": "I'm very much pro EU, and I don't want to deviate from the OP's excellent original article too much, but here are few Belgium specific examples. Not too many of them hold for all EU member states, but those would still make for significant hurdles: - You need to formally set up as a company. Where a"
+    }
+  ]
+}

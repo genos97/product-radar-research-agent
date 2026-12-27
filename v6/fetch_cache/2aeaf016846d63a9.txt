@@ -1,0 +1,173 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\n<em>Willing</em> to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, <em>Shopify</em>, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé/CV: <a href=\"https://www.adrian-alvarez.com/en\" rel=\"nofollow\">https://www.adrian-alvarez.com/en</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (December 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_n4n1t0",
+        "story_50716605"
+      ],
+      "children": [
+        50768856,
+        50831221
+      ],
+      "comment_text": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\nWilling to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, Shopify, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé&#x2F;CV: <a href=\"https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en\" rel=\"nofollow\">https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en</a>",
+      "created_at": "2026-12-02T14:35:29Z",
+      "created_at_i": 1796222129,
+      "objectID": "50729526",
+      "parent_id": 50716605,
+      "story_id": 50716605,
+      "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+      "updated_at": "2026-12-10T00:00:11Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (October 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_hemanshu412",
+        "story_49922568"
+      ],
+      "comment_text": "",
+      "created_at": "2026-10-03T15:04:32Z",
+      "created_at_i": 1791039872,
+      "objectID": "49944930",
+      "parent_id": 49922568,
+      "story_id": 49922568,
+      "story_title": "Ask HN: Who wants to be hired? (October 2026)",
+      "updated_at": "2026-10-03T15:05:51Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Gurugram, India<p>Remote: Yes - remote only<p><em>Willing</em> to relocate: No<p>Technologies: TypeScript, React, Next.js, Node.js, Fastify, Python, Rust, PostgreSQL, MongoDB, Redis, Docker. Agent work: Claude Code, Cursor, MCP, Anthropic + OpenAI APIs, agent orchestration, evaluation harnesses. Also <em>Shopify</em> (Python connectors, inventory and placement CRUD), Solidity/Solana.<p>Resume: <a href=\"https://www.ayushbaluni.in\" rel=\"nofollow\">https://www.ayushbaluni.in</a>\nGitHub: <a href=\"https://github.com/aayushbaluni\" rel=\"nofollow\">https://github.com/aayushbaluni</a>\nLinkedIn: <a href=\"https://linkedin.com/in/ayush-baluni\" rel=\"nofollow\">https://linkedin.com/in/ayush-baluni</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (August 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ayushbaluni",
+        "story_49156682"
+      ],
+      "comment_text": "Location: Gurugram, India<p>Remote: Yes - remote only<p>Willing to relocate: No<p>Technologies: TypeScript, React, Next.js, Node.js, Fastify, Python, Rust, PostgreSQL, MongoDB, Redis, Docker. Agent work: Claude Code, Cursor, MCP, Anthropic + OpenAI APIs, agent orchestration, evaluation harnesses. Also Shopify (Python connectors, inventory and placement CRUD), Solidity&#x2F;Solana.<p>Resume: <a href=\"https:&#x2F;&#x2F;www.ayushbaluni.in\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ayushbaluni.in</a>\nGitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;aayushbaluni\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;aayushbaluni</a>\nLinkedIn: <a href=\"https:&#x2F;&#x2F;linkedin.com&#x2F;in&#x2F;ayush-baluni\" rel=\"nofollow\">https:&#x2F;&#x2F;linkedin.com&#x2F;in&#x2F;ayush-baluni</a>",
+      "created_at": "2026-08-06T06:11:29Z",
+      "created_at_i": 1785996689,
+      "objectID": "49193076",
+      "parent_id": 49156682,
+      "story_id": 49156682,
+      "story_title": "Ask HN: Who wants to be hired? (August 2026)",
+      "updated_at": "2026-08-06T06:17:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "free"
+          ],
+          "value": "Ask HN: <em>Free</em>lancer? Seeking <em>free</em>lancer? (April 2024)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jrvarela56",
+        "story_39894819"
+      ],
+      "comment_text": "",
+      "created_at": "2024-04-01T19:08:20Z",
+      "created_at_i": 1711998500,
+      "objectID": "39897880",
+      "parent_id": 39894819,
+      "story_id": 39894819,
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (April 2024)",
+      "updated_at": "2024-09-20T16:47:06Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 9,
+  "nbPages": 3,
+  "page": 0,
+  "params": "query=Shopify+Billing+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 185,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 102,
+      "scanning": 81,
+      "total": 184
+    },
+    "total": 185
+  },
+  "query": "Shopify Billing open source free",
+  "serverTimeMS": 187
+}

@@ -1,0 +1,175 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "I heavily dislike the subscription model, but I don't feel like it impacts my life. I have only used two services so far: Netflix and Humble Bundle.<p>I picked Netflix because after hearing about it for years and having some people swear by it I decided to finally try it out. It wasn't worth it, most of the content I was interested in was on other services so I stopped and went back to TPB because every other streaming service has the same problem and I refuse to partake in such a broken system.<p>Humble Bundle was a quite good deal for a while. While there's a subscription it's not really a classic subscription model, as you get to keep the games. They even had a pause option so it was possible to skip months that did not interest you. Unfortunately at one point they lowered the price and started shifting the <em>billing</em> days in order to confuse the clients. They've billed me twice for the stuff I didn't really want and after that I've realized I have been pausing Humble Bundle for the past year or so, so I just unsubscribed. I don't miss it at all.<p>The rest? I don't really need <em>Spotify</em>, I'm building back a curated stash of MP3s like it's the early 2000s and for everything else YouTube is good enough for me. Each other piece of software I use is either <em>free</em> or <em>open</em> <em>source</em>. I can't recall any moment in the past 10 years where I would think something along the lines of &quot;a subscription to X would make my life so much easier&quot;.<p>The only software I feel like I might be interested in that is subscription-only might be Adobe products. The problem here is that the prices on their page are either in EUR or USD and none of this is a currency I earn money in. This means the pricing is very inadequate considering the average purchasing power of Western Europe or the USA, so it feels very overpriced. It doesn't help that this kind of pricing is bound to exchange rates, which means there's no real way to calculate the exact cost."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Anyone tired of everything being a subscription now?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ManlyBread",
+        "story_34041962"
+      ],
+      "comment_text": "I heavily dislike the subscription model, but I don&#x27;t feel like it impacts my life. I have only used two services so far: Netflix and Humble Bundle.<p>I picked Netflix because after hearing about it for years and having some people swear by it I decided to finally try it out. It wasn&#x27;t worth it, most of the content I was interested in was on other services so I stopped and went back to TPB because every other streaming service has the same problem and I refuse to partake in such a broken system.<p>Humble Bundle was a quite good deal for a while. While there&#x27;s a subscription it&#x27;s not really a classic subscription model, as you get to keep the games. They even had a pause option so it was possible to skip months that did not interest you. Unfortunately at one point they lowered the price and started shifting the billing days in order to confuse the clients. They&#x27;ve billed me twice for the stuff I didn&#x27;t really want and after that I&#x27;ve realized I have been pausing Humble Bundle for the past year or so, so I just unsubscribed. I don&#x27;t miss it at all.<p>The rest? I don&#x27;t really need Spotify, I&#x27;m building back a curated stash of MP3s like it&#x27;s the early 2000s and for everything else YouTube is good enough for me. Each other piece of software I use is either free or open source. I can&#x27;t recall any moment in the past 10 years where I would think something along the lines of &quot;a subscription to X would make my life so much easier&quot;.<p>The only software I feel like I might be interested in that is subscription-only might be Adobe products. The problem here is that the prices on their page are either in EUR or USD and none of this is a currency I earn money in. This means the pricing is very inadequate considering the average purchasing power of Western Europe or the USA, so it feels very overpriced. It doesn&#x27;t help that this kind of pricing is bound to exchange rates, which means there&#x27;s no real way to calculate the exact cost.",
+      "created_at": "2022-12-19T10:59:57Z",
+      "created_at_i": 1671447597,
+      "objectID": "34050742",
+      "parent_id": 34041962,
+      "story_id": 34041962,
+      "story_title": "Ask HN: Anyone tired of everything being a subscription now?",
+      "updated_at": "2024-09-20T12:51:38Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\n<em>Willing</em> to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, <em>Shopify</em>, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé/CV: <a href=\"https://www.adrian-alvarez.com/en\" rel=\"nofollow\">https://www.adrian-alvarez.com/en</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (December 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_n4n1t0",
+        "story_50716605"
+      ],
+      "children": [
+        50768856,
+        50831221
+      ],
+      "comment_text": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\nWilling to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, Shopify, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé&#x2F;CV: <a href=\"https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en\" rel=\"nofollow\">https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en</a>",
+      "created_at": "2026-12-02T14:35:29Z",
+      "created_at_i": 1796222129,
+      "objectID": "50729526",
+      "parent_id": 50716605,
+      "story_id": 50716605,
+      "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+      "updated_at": "2026-12-10T00:00:11Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (October 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_hemanshu412",
+        "story_49922568"
+      ],
+      "comment_text": "",
+      "created_at": "2026-10-03T15:04:32Z",
+      "created_at_i": 1791039872,
+      "objectID": "49944930",
+      "parent_id": 49922568,
+      "story_id": 49922568,
+      "story_title": "Ask HN: Who wants to be hired? (October 2026)",
+      "updated_at": "2026-10-03T15:05:51Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Location: Gurugram, India<p>Remote: Yes - remote only<p><em>Willing</em> to relocate: No<p>Technologies: TypeScript, React, Next.js, Node.js, Fastify, Python, Rust, PostgreSQL, MongoDB, Redis, Docker. Agent work: Claude Code, Cursor, MCP, Anthropic + OpenAI APIs, agent orchestration, evaluation harnesses. Also <em>Shopify</em> (Python connectors, inventory and placement CRUD), Solidity/Solana.<p>Resume: <a href=\"https://www.ayushbaluni.in\" rel=\"nofollow\">https://www.ayushbaluni.in</a>\nGitHub: <a href=\"https://github.com/aayushbaluni\" rel=\"nofollow\">https://github.com/aayushbaluni</a>\nLinkedIn: <a href=\"https://linkedin.com/in/ayush-baluni\" rel=\"nofollow\">https://linkedin.com/in/ayush-baluni</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (August 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ayushbaluni",
+        "story_49156682"
+      ],
+      "comment_text": "Location: Gurugram, India<p>Remote: Yes - remote only<p>Willing to relocate: No<p>Technologies: TypeScript, React, Next.js, Node.js, Fastify, Python, Rust, PostgreSQL, MongoDB, Redis, Docker. Agent work: Claude Code, Cursor, MCP, Anthropic + OpenAI APIs, agent orchestration, evaluation harnesses. Also Shopify (Python connectors, inventory and placement CRUD), Solidity&#x2F;Solana.<p>Resume: <a href=\"https:&#x2F;&#x2F;www.ayushbaluni.in\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ayushbaluni.in</a>\nGitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;aayushbaluni\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;aayushbaluni</a>\nLinkedIn: <a href=\"https:&#x2F;&#x2F;linkedin.com&#x2F;in&#x2F;ayush-baluni\" rel=\"nofollow\">https:&#x2F;&#x2F;linkedin.com&#x2F;in&#x2F;ayush-baluni</a>",
+      "created_at": "2026-08-06T06:11:29Z",
+      "created_at_i": 1785996689,
+      "objectID": "49193076",
+      "parent_id": 49156682,
+      "story_id": 49156682,
+      "story_title": "Ask HN: Who wants to be hired? (August 2026)",
+      "updated_at": "2026-08-06T06:17:07Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 8,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=Shopify+Billing+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 71,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "merge": {
+        "total": 1
+      },
+      "total": 2
+    },
+    "fetch": {
+      "query": 34,
+      "scanning": 34,
+      "total": 69
+    },
+    "total": 71
+  },
+  "query": "Shopify Billing open source free",
+  "serverTimeMS": 72
+}

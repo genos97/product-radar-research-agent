@@ -1,0 +1,169 @@
+{
+  "topic": "docusign",
+  "count": 18,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "docusign switched from",
+      "date": "2026-12-24",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=51031704",
+      "snippet": "That brings me down to if anyone remembers Aaron Swartz? Have you ever heard of RSS or web.py? If Python is really your main stack, web.py might be familiar. Even though it wasn't his initial project going into that first YC batch, Aaron jumped into a little thing called Reddit that you might have h"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign too expensive",
+      "date": "2026-01-16",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=46647591",
+      "snippet": "Hello HN, I'm Benoit, a CEO based in Kyoto. I built ClientsOK because I was frustrated with the current state of e-signatures. I needed to timestamp and secure IP&#x2F;contracts frequently, but existing solutions like DocuSign were either too expensive ($45&#x2F;mo for features I barely use) or lack"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-10-12",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50056991",
+      "snippet": "Countersigned \u2013 Free Alternative to Docusign"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign switched from",
+      "date": "2026-03-07",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47284089",
+      "snippet": "Hi HN, I\u2019ve noticed a common problem: even highly skilled professionals spend years working hard but often guess their way through career decisions \u2014 what skills to learn, when to switch jobs, how to prepare for interviews, or whether their resume even tells the right story. I\u2019ve seen this firsthand"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-02-26",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47163473",
+      "snippet": "Hey HN, I built SignForge as a free alternative to DocuSign&#x2F;PandaDoc for freelancers and small businesses who just need to get documents signed without the $30&#x2F;month tax. How it works: Upload a PDF \u2192 drag signature&#x2F;date&#x2F;text fields onto it \u2192 send to signer via email \u2192 they sign w"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign switched from",
+      "date": "2026-01-29",
+      "engagement": 2,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=46816648",
+      "snippet": "Hey HN I\u2019ve been building Yanna, and the simplest way to explain it is: It\u2019s Cursor for documents. Not \u201cAI writes a doc and you copy&#x2F;paste it into Google Docs and then into DocuSign.\u201d More like: you open a document, and the AI is inside the editor with you \u2014 helping you draft, rewrite, spot iss"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-09-11",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=49658842",
+      "snippet": "While launching products, I needed a lead form on our website. Google Forms had everything I wanted: easy setup, Google Sheets integration. But embedded on our site it looked like a patchwork. So I restyled it with CSS to match our branding. I launched that CSS hack as an addon and thousands of cust"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-04-24",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47892994",
+      "snippet": "I built a simpler e-sign + document generation tool. Goal was to remove subscriptions and make it accessible globally. Would love feedback from the community."
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign too expensive",
+      "date": "2026-01-15",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=46634178",
+      "snippet": "Hey HN, I'm Roma, 21, from Bucharest, Romania. At 20 I was running a 12-person design studio doing \u20ac250K&#x2F;year. Then I lost \u20ac50K+ to clients who never paid. No contracts, just trust. Studio collapsed, I took \u20ac40K in debt. That experience led me to build Accordio \u2013 an AI-powered contract and paym"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052863",
+      "snippet": "These arguments are getting a little tired. I have improved my skill with AI - I\u2019ve gotten better at using it in a way that doesn\u2019t feel like I\u2019m losing touch with the fundamental substance of what I\u2019m working with (which is easy to do if you use it in slop-cannon or pure \u201cvibe\u201d mode) I am so much m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51024525",
+      "snippet": "Yes, you're missing context. The person 'alerted them' to several dozen trivial problems at once, got mad when the maintainers did not immediately drop everything to address them, threw temper tantrums in a couple of different platforms, then 'alerted them' to several actually-serious problems, publ"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign switched from",
+      "date": "2026-11-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50405521",
+      "snippet": "This is a fun blog idea, I'm going to steal it. I've been running a software engineering co-op for the last 5 years using only self hosted and FOSS software (outside of our email server and discord). The bulk of it is run through ERPnext, which handles timesheets, invoices (client and member side), "
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-10-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50044079",
+      "snippet": "I work in drug discovery and AI and his slide about cancer medicine isn't very well informed. We have models and narratives about how drugs work, but they are woefully incomplete. I ask nearly every doctor&#x2F;researched in the medical field: if you had a AI-created drug that tremendously improved "
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-06-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48614942",
+      "snippet": "Hard disagree. Just because you don\u2019t understand the rationale of a law doesn\u2019t mean it is arbitrary and disconnected from your safety or best interest. I\u2019ll give a concrete example. In law school I was hired to write a memo on a traffic circle. There was a very deliberate and effective approach to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-06-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48423510",
+      "snippet": "$20 for an everything tool is a steal. It\u2019s a steal at 10x the price. I\u2019ll happily accept best effort in exchange for it being so cheap that I can throw it at any trivial annoyance. It\u2019s worth keeping in mind that the alternative is not really that I learn to fix the printer. It\u2019s that I forgo print"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign alternative to",
+      "date": "2026-04-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47747383",
+      "snippet": "Hey Team, working on a project that makes it easier to track time on Mac. - There's a desktop app tracking the title bar and time you spend in each app. - You can use this 100% free, or sync this back to https:&#x2F;&#x2F;heygopher.ai to match the time up with your active projects. - if you use HeyG"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-02-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46860049",
+      "snippet": "I've been making computers obey for close to four decades, and after a stint as developing CTO&#x2F;'Founder' in a startup-like environment I'm on the lookout for something new. With me you'll get risk-averse compliant systems and product development with a taste for elegance tempered by both busine"
+    },
+    {
+      "source": "hacker_news",
+      "query": "docusign would pay for",
+      "date": "2026-01-01",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46457029",
+      "snippet": "Nextgrid hit the nail on the head. If you are being an honest customer, but a company is attempting to \"blackmail\" you into paying bogus or \"run up\" charges like Google Adwords, which multiple reports indicate they are more than 70% bot generated hits, you can sue them in your local jurisdiction, he"
+    }
+  ]
+}

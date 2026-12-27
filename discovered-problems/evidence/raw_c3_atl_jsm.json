@@ -1,0 +1,117 @@
+{
+  "query": "jsm",
+  "count": 10,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "Smart Forms for Jira (JSM, JWM, Confluence & JPD Feedback)",
+      "url": "https://marketplace.atlassian.com/apps/1227085/jetforms?tab=reviews",
+      "date": "2026-01-14",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "[Edit] Very responsive support and fast turnaround time on fixing reported bugs. I find the forms are minimally better than the native Jira forms: inability to use dynamic fields like user pickers, tickets, etc, severely limits its usefulness."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "Smart Forms for Jira (JSM, JWM, Confluence & JPD Feedback)",
+      "url": "https://marketplace.atlassian.com/apps/1227085/jetforms?tab=reviews",
+      "date": "2025-11-18",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The customization on the app is done very well with ease of use for non-users outside our organization."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "Smart Forms for Jira (JSM, JWM, Confluence & JPD Feedback)",
+      "url": "https://marketplace.atlassian.com/apps/1227085/jetforms?tab=reviews",
+      "date": "2025-11-06",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Smart Forms has allowed us to share forms externally to a lot of different people and orgs. Although there has been some downtime, the support team at SaaSJet is always very quick and responsive."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "Smart Forms for Jira (JSM, JWM, Confluence & JPD Feedback)",
+      "url": "https://marketplace.atlassian.com/apps/1227085/jetforms?tab=reviews",
+      "date": "2025-11-06",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We have started using jira forms at work and this has helped us a lot to make sure everyone follows the same process."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2026-01-12",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "In general, for a small company it is not bad. The main drawback is that inventory management (Custody Verifications) is implemented extremely poorly, inconvenient, opaque, without reports."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2025-10-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Hasta el momento me funciona muy bien, completa los informes valores, de pronto al modulo de mantenimiento le falta algo mas detalle, pero bien"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2025-09-25",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I have only been playing with it for a few days and it does seem to be a very nice app. I find that you are locked into required fields where these requirements may not be needed or that you have to pick from the list of assets, consumables etc but are not able to add to this area. I am looking forw"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "IT Assets, License - Asset Management for Jira, JSM, ITSM",
+      "url": "https://marketplace.atlassian.com/apps/1228867/com.devsamurai.plugin.jira.asset?tab=reviews",
+      "date": "2025-04-17",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Every time I add a license, Asset IT prompts me to rate it\u00e2\u0080\u0094even though I consistently select \"Don't remind me again\" and skip the prompt. Unfortunately, the message keeps appearing. This is frustrating and disruptive to the workflow. One star until this issue is resolved."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "view26 Charts, Portal Reports & Dashboards for JSM",
+      "url": "https://marketplace.atlassian.com/apps/1217341/com.view26.servicedesk-report.jira?tab=reviews",
+      "date": "2025-04-28",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "App randomly does not work from time to time. Comes back on eventuality , but is a huge issue when trying to work with clients. EDIT: Issue has not been resolved, request for support have been ignored. Lowering this rating from 2 star to 1. EDIT 2:Issue has been resolved and the team is reporting NO"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "jsm",
+      "target_product": "Snipe-IT for Jira (Asset Management, JSM Assets, ITSM, ITAM)",
+      "url": "https://marketplace.atlassian.com/apps/1220964/com.codefortynine.asset-sync-for-jira?tab=reviews",
+      "date": "2022-05-27",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Set this up with Snipe-IT and connected to our Jira Sandbox, works as expected, I really like it. Problem is the cost. We have over 5k users in Atlassian who only access Confluence docs or submit Service Management help tickets, but only have about 50 actual Jira SM Agents working tickets, so $11,00"
+    }
+  ]
+}

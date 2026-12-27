@@ -1,0 +1,43 @@
+{
+  "topic": "accessiBe",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "accessiBe alternative OR expensive",
+      "date": "2026-12-15",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/amnezia-vpn/amnezia-client/issues/3592",
+      "snippet": "All AmneziaWG protocols are blocked for Ubuntu 25 in Russia(Rostelecom provider) GHSA-xg65-3846-5w4m opened 2 minutes ago by Tusenka - Description Summary All AmneziaWG protocols are blocked for Ubuntu 25 in Russia(Rostelecom provider). I could use ssh for that ip freely. Details 1.Run AmnesiaWG Con"
+    },
+    {
+      "source": "github_issues",
+      "query": "accessiBe alternative OR expensive",
+      "date": "2026-02-17",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/Ditectrev/ditectrev.com/issues/5",
+      "snippet": "Accessibility plugin - In the past we had https://oswaldlabs.com/platform/agastya/, but login https://admin.oswaldlabs.com/auth/login is no longer working, and we need to find alternative such as [accessiBe](https://accessibe.com), etc."
+    },
+    {
+      "source": "github_issues",
+      "query": "accessiBe alternative OR expensive",
+      "date": "2023-06-04",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/palmtopj/tech4all/issues/15",
+      "snippet": "accessibe plan - Jason to sign up for free 7day trial on 7th"
+    },
+    {
+      "source": "github_issues",
+      "query": "accessiBe alternative OR expensive",
+      "date": "2023-04-21",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/saumya077/accessibe-plugin/issues/1",
+      "snippet": "Enhancing Website Accessibility with AccessiBe Plugin: A User-Friendly Solution - Websites are a vital component of every company's success in today's digital age. But not every user has equal access to these websites. Because many websites lack accessibility features, it may be difficult for people"
+    }
+  ]
+}

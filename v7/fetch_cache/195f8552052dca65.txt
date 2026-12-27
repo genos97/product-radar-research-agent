@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=makemytrip+OR+goibibo+OR+cleartrip+refund+india&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 34,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 18
+    },
+    "fetch": {
+      "query": 33,
+      "total": 33
+    },
+    "total": 34
+  },
+  "query": "makemytrip OR goibibo OR cleartrip refund india",
+  "serverTimeMS": 36
+}

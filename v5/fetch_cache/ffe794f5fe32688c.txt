@@ -1,0 +1,1253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &amp; More] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/wp-mail-smtp/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/wp-mail-smtp/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:29:55 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/handling-of-bcc-addresses/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Handling of Bcc addresses</title>
+					<link>https://wordpress.org/support/topic/handling-of-bcc-addresses/</link>
+					<pubDate>Sun, 20 Dec 2026 18:46:06 +0000</pubDate>
+					<dc:creator>Mike Witt</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Does WP Mail SMTP batch emails to different addresses at the same domain, if those addresses appear on the Bcc line? Or does it send separate mails for every Bcc address?</p>
+
+
+
+<p class="wp-block-paragraph">It also occurs to me that WP Mail SMTP might not to anything with the BCC line but just pass it on to the next provider. Just trying to find out what you do with it, if anything.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/charitable-marked-two-donor-receipts-as-sent-how-can-we-verify-smtp-acceptance/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Charitable marked two donor receipts as sent. How can we verify SMTP acceptance?</title>
+					<link>https://wordpress.org/support/topic/charitable-marked-two-donor-receipts-as-sent-how-can-we-verify-smtp-acceptance/</link>
+					<pubDate>Fri, 11 Dec 2026 17:03:49 +0000</pubDate>
+					<dc:creator>williamhgreen</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello WP Mail SMTP Support,</p>
+
+
+
+<p class="wp-block-paragraph">I’m co-president of the Marty Hancock Scholarship Fund. A donor made two PayPal donations and received neither receipt. Our mail provider searched for both recipient addresses and reported finding no record of either message.</p>
+
+
+
+<p class="wp-block-paragraph">Our live WordPress site runs WP Mail SMTP 4.11.0 and Charitable Pro 1.8.21. We use&nbsp;<strong>Other SMTP</strong>&nbsp;on port&nbsp;<strong>465</strong>&nbsp;with&nbsp;<strong>SSL</strong>. The forced From address matches the SMTP username.</p>
+
+
+
+<p class="wp-block-paragraph">Here’s what we found. All times are Eastern.</p>
+
+
+
+<ul>
+<li><strong>December 9:</strong> WP Mail SMTP recorded “SMTP Error: Could not authenticate.” This was the most recent error we found in its debug log.</li>
+
+
+
+<li><strong>December 10, 1:03 p.m.:</strong> A manual resend triggered a PHP error in our theme while Charitable was building the receipt. The code at that line has since changed.</li>
+
+
+
+<li><strong>December 11, 10:41:32 and 10:41:34 a.m.:</strong> Charitable recorded a successful send for each receipt. Neither arrived, and we found no corresponding WP Mail SMTP error.</li>
+
+
+
+<li><strong>December 11:</strong> We received the Email Detective report. It scored the test <strong>1.6 out of 10</strong>, rated authentication and spam <strong>Good</strong>, and flagged <strong>Blacklist</strong> as the only problem. The summary did not identify the list or the affected IP address or domain.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>Is there an existing record we can check to see whether WP Mail SMTP handled those two messages and whether our SMTP server accepted them?</strong>&nbsp;If those details weren’t recorded, please tell us exactly how to capture the server’s final response during one controlled test to our own mailbox. We’d like to trace the failure without asking the donor to pay again or sending duplicate receipts.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you,<br /><strong>Bill Green</strong><br />Co-President, Marty Hancock Scholarship Fund, Inc.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/where-is-my-license-key-2/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Where is my license key?</title>
+					<link>https://wordpress.org/support/topic/where-is-my-license-key-2/</link>
+					<pubDate>Mon, 30 Nov 2026 22:56:33 +0000</pubDate>
+					<dc:creator>bassman5710</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Where is my license key?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gmail-oauth-callback-support-for-local-docker-wordpress/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Gmail OAuth callback support for local Docker WordPress</title>
+					<link>https://wordpress.org/support/topic/gmail-oauth-callback-support-for-local-docker-wordpress/</link>
+					<pubDate>Tue, 24 Nov 2026 02:05:35 +0000</pubDate>
+					<dc:creator>sesjav</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph"><strong>Subject: Gmail OAuth callback support for local Docker WordPress</strong></p>
+
+
+
+<p class="wp-block-paragraph">Hello WP Mail SMTP Support,</p>
+
+
+
+<p class="wp-block-paragraph">We are using WP Mail SMTP Lite with the Google / Gmail mailer on our production WordPress website. The Gmail OAuth connection is working correctly.</p>
+
+
+
+<p class="wp-block-paragraph">We also have an isolated local WordPress installation running in Docker at:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="http://127.0.0.1:18084" rel="ugc">http://127.0.0.1:18084</a></p>
+
+
+
+<p class="wp-block-paragraph">The Google / Gmail mailer displays this authorized redirect URI:</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://connect.wpmailsmtp.com/google/" rel="ugc">https://connect.wpmailsmtp.com/google/</a></p>
+
+
+
+<p class="wp-block-paragraph">Could you please clarify:</p>
+
+
+
+<ol start="1">
+<li>Does the manual Gmail OAuth setup support a local WordPress installation using HTTP and 127.0.0.1?</li>
+
+
+
+<li>Can the same Google Cloud OAuth client be used to authorize a separate local WordPress installation without disconnecting or affecting the existing production connection?</li>
+
+
+
+<li>Are there any recommended steps for recording a genuine Google OAuth consent flow for Google&#8217;s sensitive-scope verification without interrupting the production mail service?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We will not share OAuth client secrets or access tokens.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-errors-while-deleting-actionscheduler-actions-2/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] PHP Errors while deleting ActionScheduler actions</title>
+					<link>https://wordpress.org/support/topic/php-errors-while-deleting-actionscheduler-actions-2/</link>
+					<pubDate>Sat, 07 Nov 2026 15:11:45 +0000</pubDate>
+					<dc:creator>circularrevolution</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">I recently got a PHP error &#8220;Uncaught InvalidArgumentException: Unidentified action XXX: we were unable to delete this action&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Without delving too deep in the code, it seems that this might be due to some concurrent execution, possibly of an ajax request with a cron job.</p>
+
+
+
+<p class="wp-block-paragraph">If so, I think it would make sense to catch that error and turn it into a warning, for the logs.</p>
+
+
+
+<p class="wp-block-paragraph">Url: /wp-admin/admin-ajax.php?action=as_async_request_queue_runner&amp;nonce=xxx</p>
+
+
+
+<p class="wp-block-paragraph">Call stack:</p>
+
+
+
+<pre class="wp-block-code"><code>#0 /var/www/website/wp-content/plugins/wp-mail-smtp/src/Tasks/Task.php(420): ActionScheduler_DBStore-&gt;delete_action()<br />#1 /var/www/website/wp-content/plugins/wp-mail-smtp/src/Tasks/Queue/SendEnqueuedEmailTask.php(95): WPMailSMTP\\Tasks\\Task-&gt;remove_completed()<br />#2 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): WPMailSMTP\\Tasks\\Queue\\SendEnqueuedEmailTask-&gt;cleanup()<br />#3 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#4 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#5 /var/www/website/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_QueueRunner.php(192): do_action()<br />#6 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): ActionScheduler_QueueRunner-&gt;run()<br />#7 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#8 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#9 /var/www/website/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_AsyncRequest_QueueRunner.php(48): do_action()<br />#10 /var/www/website/wp-content/plugins/woocommerce/includes/libraries/wp-async-request.php(147): ActionScheduler_AsyncRequest_QueueRunner-&gt;handle()<br />#11 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): WP_Async_Request-&gt;maybe_handle()<br />#12 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#13 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#14 /var/www/website/wordpress/wp-admin/admin-ajax.php(207): do_action()</code></pre>
+
+
+
+<p class="wp-block-paragraph">plugin version: 4.10.3, on WP 7.1.4</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-errors-while-deleting-actionscheduler-actions/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] PHP Errors while deleting ActionScheduler actions</title>
+					<link>https://wordpress.org/support/topic/php-errors-while-deleting-actionscheduler-actions/</link>
+					<pubDate>Sat, 07 Nov 2026 14:50:52 +0000</pubDate>
+					<dc:creator>circularrevolution</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I recently got an error &#8220;Uncaught InvalidArgumentException: Unidentified action&#8221; in ActionScheduler_DBStore.php line 879, due to WPMailSMTP apparently trying to delete a non-existing action.</p>
+
+
+
+<p class="wp-block-paragraph">I suppose that this error could be caught and demoted to a warning? I did not delve deeply in the code to figure out if this is really the case, but I imagine that this might be due to some parallel execution, maybe of a cron-job and ajax call&#8230;</p>
+
+
+
+<p class="wp-block-paragraph">Plugin version: 4.10.3, on WooCommerce 11.2.1, WP 7.1.4, Actionscheduler 4.1.0</p>
+
+
+
+<p class="wp-block-paragraph">Url: /wp-admin/admin-ajax.php?action=as_async_request_queue_runner&amp;nonce=&#8230;</p>
+
+
+
+<p class="wp-block-paragraph">Call stack:</p>
+
+
+
+<pre class="wp-block-code"><code>#0 /var/www/website/wp-content/plugins/wp-mail-smtp/src/Tasks/Task.php(420): ActionScheduler_DBStore-&gt;delete_action()<br />#1 /var/www/website/wp-content/plugins/wp-mail-smtp/src/Tasks/Queue/SendEnqueuedEmailTask.php(95): WPMailSMTP\\Tasks\\Task-&gt;remove_completed()<br />#2 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): WPMailSMTP\\Tasks\\Queue\\SendEnqueuedEmailTask-&gt;cleanup()<br />#3 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#4 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#5 /var/www/website/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_QueueRunner.php(192): do_action()<br />#6 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): ActionScheduler_QueueRunner-&gt;run()<br />#7 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#8 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#9 /var/www/website/wp-content/plugins/woocommerce/packages/action-scheduler/classes/ActionScheduler_AsyncRequest_QueueRunner.php(48): do_action()<br />#10 /var/www/website/wp-content/plugins/woocommerce/includes/libraries/wp-async-request.php(147): ActionScheduler_AsyncRequest_QueueRunner-&gt;handle()<br />#11 /var/www/website/wordpress/wp-includes/class-wp-hook.php(353): WP_Async_Request-&gt;maybe_handle()<br />#12 /var/www/website/wordpress/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br />#13 /var/www/website/wordpress/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br />#14 /var/www/website/wordpress/wp-admin/admin-ajax.php(207): do_action()</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/google-warning-message-2/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Google Warning Message</title>
+					<link>https://wordpress.org/support/topic/google-warning-message-2/</link>
+					<pubDate>Tue, 03 Nov 2026 18:14:38 +0000</pubDate>
+					<dc:creator>fssbob</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">For every site where I have WP Mail SMTP installed (and using Google to send mail), I&#8217;ve received an email like the following from Google:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;In accordance with OAuth 2.0 Policies, the following projects that you manage have OAuth clients that have been inactive for at least 5 months. Inactive clients will be deleted in 30 days unless you take action.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">And then it lists the Google Cloud Project used by WP Mail SMTP.</p>
+
+
+
+<p class="wp-block-paragraph">Google AI Mode says: &#8220;This confirms 100% that you are seeing a massive, widespread Google Cloud system bug that began rolling out today.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m hoping that Google recognizes and fixes this in time. If not, I suspect it would be a disaster for the me and the tens or hundreds of thousands of other users using WP Mail SMTP with Google.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/connecting-to-gmail-account/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Connecting to Gmail account..</title>
+					<link>https://wordpress.org/support/topic/connecting-to-gmail-account/</link>
+					<pubDate>Mon, 26 Oct 2026 21:07:50 +0000</pubDate>
+					<dc:creator>WPWanderer</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Trying to connect a GMAIL account. The app seems to be stuck in testing mode.</p>
+
+
+
+<p class="wp-block-paragraph">There seems to be a &#8220;new step.&#8221; where I have to fill out a branding page. Logo, domain name, privacy domain before taking the app out of testing. Can you confirm this? Advise? I wasn&#8217;t sure if I should use my website domain here or your redirect URL domain here.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gmail-mailer-works-now/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Gmail mailer works now</title>
+					<link>https://wordpress.org/support/topic/gmail-mailer-works-now/</link>
+					<pubDate>Sun, 25 Oct 2026 11:16:56 +0000</pubDate>
+					<dc:creator>loysight</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">My problem was the wrong redirect URI in Google Cloud. After copying the exact one from the plugin settings, everything works. Leaving this here in case someone else has the same issue.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/resend-spf-and-mx-warnings-in-wp-mail-smtp-free-version/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Resend SPF and MX Warnings in WP Mail SMTP Free Version</title>
+					<link>https://wordpress.org/support/topic/resend-spf-and-mx-warnings-in-wp-mail-smtp-free-version/</link>
+					<pubDate>Thu, 22 Oct 2026 20:36:15 +0000</pubDate>
+					<dc:creator>sarfrazraza</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello WP Mail SMTP Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">I am using WP Mail SMTP version 4.10.3 (Free) with Resend on my client&#8217;s website, bossbioscience.com.</p>
+
+
+
+<p class="wp-block-paragraph">Resend shows that the DKIM record and both sending CNAME records are verified. However, WP Mail SMTP still shows warnings that the required SPF and MX records are missing.</p>
+
+
+
+<p class="wp-block-paragraph">I tested the email by sending it to Gmail. The email arrived successfully, and Gmail&#8217;s Show Original page shows SPF: PASS, DKIM: PASS, and DMARC: PASS.</p>
+
+
+
+<p class="wp-block-paragraph">My client&#8217;s business email uses Microsoft Outlook. I want to resolve these warnings without affecting Outlook email.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please explain why these warnings appear and how I can safely resolve them?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-version-compatibility-report-shows-errors-deprecations/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] PHP version compatibility &#8212; report shows errors/deprecations</title>
+					<link>https://wordpress.org/support/topic/php-version-compatibility-report-shows-errors-deprecations/</link>
+					<pubDate>Thu, 22 Oct 2026 12:05:27 +0000</pubDate>
+					<dc:creator>crea8ive53</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I ran the PHP Compatability Scanner on the WP Mail SMTP Free version 4.10.3 (latest version as of 2026/10/22) and the following issues were reported with PHP 8.2&#8230; (oldest supported PHP version).</p>
+
+
+
+<p class="wp-block-paragraph">FILE: &#8230;ugins/wp-mail-smtp/vendor_prefixed/symfony/polyfill-intl-idn/bootstrap.php &#8212;&#8212;&#8212; FOUND 2 ERRORS AFFECTING 2 LINES &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;</p>
+
+
+
+<p class="wp-block-paragraph"> 133 | ERROR | The constant &#8220;INTL_IDNA_VARIANT_2003&#8221; is deprecated since PHP | | 7.2 and removed since PHP 8.0</p>
+
+
+
+<p class="wp-block-paragraph"> 136 | ERROR | The constant &#8220;INTL_IDNA_VARIANT_2003&#8221; is deprecated since PHP | | 7.2 and removed since PHP 8.0</p>
+
+
+
+<p class="wp-block-paragraph"> &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8211;</p>
+
+
+
+<p class="wp-block-paragraph">FILE: &#8230;-mail-smtp/vendor_prefixed/symfony/polyfill-intl-normalizer/Normalizer.php &#8212;&#8212; FOUND 0 ERRORS AND 1 WARNING AFFECTING 1 LINE &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;-</p>
+
+
+
+<p class="wp-block-paragraph">134 | WARNING | INI directive &#8216;mbstring.func_overload&#8217; is deprecated since PHP | | 7.2 and removed since PHP 8.0</p>
+
+
+
+<p class="wp-block-paragraph"> &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8211;</p>
+
+
+
+<p class="wp-block-paragraph">FILE: &#8230;ins/wp-mail-smtp/vendor_prefixed/google/apiclient/src/Service/Resource.php &#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;&#8212;- FOUND 0 ERRORS AND 1 WARNING AFFECTING 1 LINE &#8212;&#8212;&#8212;&#8212;&#8212;</p>
+
+
+
+<p class="wp-block-paragraph">31 | WARNING | &#8216;resource&#8217; is a soft reserved keyword as of PHP version 7.0 and | | should not be used to name a class, interface or trait or as | | part of a namespace (class declaration)</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/domain-checker-http-429-php-warnings-and-slow-database-query/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Domain checker HTTP 429, PHP warnings and slow database query</title>
+					<link>https://wordpress.org/support/topic/domain-checker-http-429-php-warnings-and-slow-database-query/</link>
+					<pubDate>Thu, 22 Oct 2026 08:05:55 +0000</pubDate>
+					<dc:creator>mademoiselle23</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I’m experiencing two issues with WP Mail SMTP Lite, using the “Other SMTP” mailer.</p>
+
+
+
+<ol>
+<li>Domain checker: HTTP 429 and PHP warnings</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">The test email arrives immediately, but WP Mail SMTP displays a warning that deliverability should be improved. The “Domain check results” section is empty.</p>
+
+
+
+<p class="wp-block-paragraph">Query Monitor reports:</p>
+
+
+
+<p class="wp-block-paragraph">GET <a href="https://connect.wpmailsmtp.com/domain-check/" rel="nofollow ugc">https://connect.wpmailsmtp.com/domain-check/</a><br />HTTP 429 Too Many Requests</p>
+
+
+
+<p class="wp-block-paragraph">It also reports these PHP warnings:</p>
+
+
+
+<p class="wp-block-paragraph">Warning: Trying to access array offset on value of type null<br />Location: wp-content/plugins/wp-mail-smtp/src/Admin/DomainChecker.php:295<br />Caller: WPMailSMTP\Admin\DomainChecker-&gt;get_results_html()</p>
+
+
+
+<p class="wp-block-paragraph">Deprecated: preg_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated<br />Location: wp-includes/kses.php:2025<br />Component: wp-mail-smtp</p>
+
+
+
+<p class="wp-block-paragraph">The domain-check request is triggered by WPMailSMTP\TestEmail\TestEmail-&gt;send().</p>
+
+
+
+<p class="wp-block-paragraph">I found this earlier report with similar symptoms, where your team confirmed an issue with the domain checker API:<br /><a href="https://wordpress.org/support/topic/trying-to-access-array-offset-on-value-of-type-null-39/" rel="ugc">https://wordpress.org/support/topic/trying-to-access-array-offset-on-value-of-type-null-39/</a></p>
+
+
+
+<p class="wp-block-paragraph">Is there currently an issue with your API or its rate limiting? Could you also investigate why the plugin produces PHP warnings and an empty results section when this request fails?</p>
+
+
+
+<ol start="2">
+<li>Slow database query on the WordPress dashboard</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Separately, Query Monitor flags this database query as slow:</p>
+
+
+
+<p class="wp-block-paragraph">SHOW TABLES LIKE &#8216;wp_wpmailsmtp_debug_events&#8217;;</p>
+
+
+
+<p class="wp-block-paragraph">Recorded query duration: 0.2542 seconds.<br />Total dashboard page generation time for that request: approximately 1.57 seconds.<br />Query caller: Unknown.</p>
+
+
+
+<p class="wp-block-paragraph">Detailed email-sending debugging is already disabled. The debug events screen lists 36 errors; the latest displayed event is dated September 4, 2026, before the current issues.</p>
+
+
+
+<p class="wp-block-paragraph">Is this table-existence check expected to run on the dashboard? Is there a known issue involving this query, and what diagnostics would help identify the cause of its execution time?</p>
+
+
+
+<p class="wp-block-paragraph">Environment:</p>
+
+
+
+<ul>
+<li>PHP 8.2.34</li>
+
+
+
+<li>WP Mail SMTP Lite</li>
+
+
+
+<li>Mailer: Other SMTP</li>
+
+
+
+<li>Hosting: o2switch</li>
+
+
+
+<li>Diagnostics: Query Monitor</li>
+
+
+
+<li>WordPress and plugins recently updated; no confirmed causal link</li>
+
+
+
+<li>Test email successfully received</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">I can provide screenshots and additional diagnostics. Please advise on the appropriate next steps.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/access-blocked-wpmailsmtp-com-has-not-completed-the-google-verification-process-10/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Access blocked: wpmailsmtp.com has not completed the Google verification process</title>
+					<link>https://wordpress.org/support/topic/access-blocked-wpmailsmtp-com-has-not-completed-the-google-verification-process-10/</link>
+					<pubDate>Thu, 22 Oct 2026 01:09:03 +0000</pubDate>
+					<dc:creator>katana1984</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">I&#8217;m trying to connect WP Mail SMTP to Google but I get the following error:</p>
+
+
+
+<p class="wp-block-paragraph">Access blocked: wpmailsmtp.com has not completed the Google verification process</p>
+
+
+
+<p class="wp-block-paragraph">wpmailsmtp.com has not completed the Google verification process. The app is currently being tested, and can only be accessed by developer-approved testers. If you think you should have access, contact the developer</p>
+
+
+
+<p class="wp-block-paragraph">.</p>
+
+
+
+<p class="wp-block-paragraph">If you are a developer of wpmailsmtp.com, see error details</p>
+
+
+
+<p class="wp-block-paragraph">.</p>
+
+
+
+<p class="wp-block-paragraph">Error 403: access_denied</p>
+
+
+
+<p class="wp-block-paragraph">Any idea on what to do?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/connection-disconnect-oauth-connection/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Connection disconnect OAuth connection</title>
+					<link>https://wordpress.org/support/topic/connection-disconnect-oauth-connection/</link>
+					<pubDate>Wed, 21 Oct 2026 08:25:15 +0000</pubDate>
+					<dc:creator>chrillenilsson</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I manage to set it up, and it works fine&#8230; But after a few days, the connection fails, and I have to reconnect the OAuth connection.</p>
+
+
+
+<p class="wp-block-paragraph">Then it works for a few days, and then the connection breaks.</p>
+
+
+
+<p class="wp-block-paragraph">I have set it up with my Gmail. What can I do to prevent the connection from disconnection?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/whitelist-path-agent-for-kinsta-host/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Whitelist path/agent for Kinsta (host)?</title>
+					<link>https://wordpress.org/support/topic/whitelist-path-agent-for-kinsta-host/</link>
+					<pubDate>Mon, 19 Oct 2026 03:47:46 +0000</pubDate>
+					<dc:creator>aresoneday</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I am using WP Mail SMTP using Google. Everything looks good but the send test email continues to fail. I contacted host Kinsta to resolve. On Kinsta I&#8217;m using a feature called Challenge Bots which could be the cause. Kinsta replied: &#8220;an you please check with their plugin support if we can whitelist a path or a User Agent so that their request would not be challenged?&#8221;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/state-token-does-not-match-issue/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] State token does not match Issue</title>
+					<link>https://wordpress.org/support/topic/state-token-does-not-match-issue/</link>
+					<pubDate>Mon, 12 Oct 2026 13:42:55 +0000</pubDate>
+					<dc:creator>Martin Kilarski</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">Since last week, the emailed stopped being sent, and when I try to reauthenticate with Google / Gmail I keep getting the &#8220;State token does not match&#8221; error on a white screen.</p>
+
+
+
+<p class="wp-block-paragraph">After a few days of trying to figure it out, clearing cache, generating new ID and secret, trying connecting with different email address on Gmail, I run out of things to try.</p>
+
+
+
+<p class="wp-block-paragraph">Any suggestions how proceed from here? I would appreciate it a lot.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/failed-to-send-500-internal-server-error/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Failed to send: 500: Internal Server Error</title>
+					<link>https://wordpress.org/support/topic/failed-to-send-500-internal-server-error/</link>
+					<pubDate>Thu, 08 Oct 2026 08:52:56 +0000</pubDate>
+					<dc:creator>ArcticFritid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">After yesterday update to latest version i have been getting error on transactional emails &#8220;failed to send: 500: Internal Server Error&#8221;. Nothing to find in server logs that could better explain the error.</p>
+
+
+
+<p class="wp-block-paragraph">When i deactivate your plugin emails goes out as normal with no errors.</p>
+
+
+
+<p class="wp-block-paragraph">Brgds<br />Rune</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/emails-to-yahoo-addresses-rejected-after-updating-wp-mail-smtp-to-4-10-0/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Emails to Yahoo addresses rejected after updating WP Mail SMTP to 4.10.0</title>
+					<link>https://wordpress.org/support/topic/emails-to-yahoo-addresses-rejected-after-updating-wp-mail-smtp-to-4-10-0/</link>
+					<pubDate>Tue, 06 Oct 2026 14:41:17 +0000</pubDate>
+					<dc:creator>puckyto53</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">I have recently updated WP Mail SMTP to version 4.10.0, and since the update, emails sent to Yahoo addresses are being rejected.</p>
+
+
+
+<p class="wp-block-paragraph">This issue did not occur with the previous version of the plugin. As far as I can tell, the only change I made was updating WP Mail SMTP to version 4.10.0.</p>
+
+
+
+<p class="wp-block-paragraph">Emails to other email providers appear to be working normally, but messages sent to Yahoo addresses are rejected with the following error message:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>554 Message not allowed &#8211; [PH01] Email not accepted for policy reasons.</strong></p>
+
+
+
+<p class="wp-block-paragraph">Could you please let me know if there are any known issues with Yahoo in version 4.10.0, or if there are any new settings or configuration requirements I should be aware of?</p>
+
+
+
+<p class="wp-block-paragraph">I would be happy to provide the SMTP logs, email headers, or any other information you may need to investigate the issue.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your help.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/4-10-0-fatal-error-class-normalizer-not-found-breaks-posts-pages-on-wp/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] 4.10.0: Fatal error &#8220;Class &#8216;Normalizer&#8217; not found&#8221; breaks Posts/Pages on WP</title>
+					<link>https://wordpress.org/support/topic/4-10-0-fatal-error-class-normalizer-not-found-breaks-posts-pages-on-wp/</link>
+					<pubDate>Fri, 02 Oct 2026 08:07:38 +0000</pubDate>
+					<dc:creator>kkspn</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">After updating WP Mail SMTP to 4.10.0, the Posts and Pages screens show the WordPress critical error on our site. The fatal error occurs in the bundled polyfill:</p>
+
+
+
+<p class="wp-block-paragraph">wp-mail-smtp/vendor_prefixed/symfony/polyfill-intl-idn/Idn.php:264<br />Uncaught Error: Class &#8216;Normalizer&#8217; not found</p>
+
+
+
+<p class="wp-block-paragraph">It is triggered when All in One SEO 5.0.2.1 calls idn_to_ascii() on a server without the PHP intl extension (PHP 7.4.30). Rolling back to 4.9.0 fixes it.</p>
+
+
+
+<p class="wp-block-paragraph">Full details, stack trace and a suggested fix are in this GitHub issue:<br /><a href="https://github.com/awesomemotive/WP-Mail-SMTP/issues/164" rel="nofollow ugc">https://github.com/awesomemotive/WP-Mail-SMTP/issues/164</a></p>
+
+
+
+<p class="wp-block-paragraph">Could you look into this? Many shared hosting users cannot enable the intl extension themselves.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/notice-function-wp_scriptsadd-was-called-incorrectly-2/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Notice: Function WP_Scripts::add was called incorrectly.</title>
+					<link>https://wordpress.org/support/topic/notice-function-wp_scriptsadd-was-called-incorrectly-2/</link>
+					<pubDate>Wed, 30 Sep 2026 20:07:56 +0000</pubDate>
+					<dc:creator>thatsgame1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Error: &#8220;<strong>Notice</strong>: Function WP_Scripts::add was called <strong>incorrectly</strong>. The script with the handle &#8220;wpforms-elementor&#8221; was enqueued with dependencies that are not registered: wpforms. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/" rel="ugc">Debugging in WordPress</a> for more information. (This message was added in version 6.9.1.) in <strong>/home/jb5zkkm/public_html/wp-includes/functions.php</strong> on line <strong>6260</strong>&#8220;</p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">WordPress: Version 7.1.2<br />WPForms Lite: Version 2.0.2.1<br />Elementor: Version 4.3.3<br />WP Mail SMTP: Version 4.10.0</p>
+
+
+
+<p class="wp-block-paragraph">This happened after Elementor update</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/not-receiving-notification-at-domain-mailbox-for-form-entries/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] not receiving notification at domain mailbox for form entries</title>
+					<link>https://wordpress.org/support/topic/not-receiving-notification-at-domain-mailbox-for-form-entries/</link>
+					<pubDate>Wed, 30 Sep 2026 11:51:58 +0000</pubDate>
+					<dc:creator>thepathofmindfulness</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I created a form (reserve your spot workshop) some time ago. I tested the form a few rounds, everything went well. </p>
+
+
+
+<p class="wp-block-paragraph">Two weeks ago I stop receiving notification from form in my domain mailbox. </p>
+
+
+
+<p class="wp-block-paragraph">Run a few troubleshoots:</p>
+
+
+
+<ol>
+<li>added more (send to) email addresses to notification. Test the form and I received notification in external mailbox (Gmail) but not domain mailbox.</li>
+
+
+
+<li>test my domain emails: 
+<ul>
+<li>sending (and receiving) internally to domain emails, worked </li>
+
+
+
+<li>sending (and receiving ) from domain mail to external email, worked</li>
+</ul>
+</li>
+
+
+
+<li>NOT getting notification at domain mailbox from Form. </li>
+</ol>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/recipient-address-rejected-450-4-7-1-monthly-message-limit-exceeded/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Recipient address rejected: 450 4.7.1 Monthly message limit exceeded</title>
+					<link>https://wordpress.org/support/topic/recipient-address-rejected-450-4-7-1-monthly-message-limit-exceeded/</link>
+					<pubDate>Fri, 25 Sep 2026 14:14:30 +0000</pubDate>
+					<dc:creator>robertfeis</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi there,</p>
+
+
+
+<p class="wp-block-paragraph">I have an issue with the mail sening, saysing that the maximum number of mails is exceeded:</p>
+
+
+
+<p class="wp-block-paragraph">&#8220;Recipient address rejected: 450 4.7.1 Monthly message limit exceeded&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">How can I change that?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks for your help</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wordpress-7-1-php-8-3-and-8-4-compatibility-inquiry-2/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] WordPress 7.1 &#038; PHP 8.3 and 8.4 Compatibility Inquiry</title>
+					<link>https://wordpress.org/support/topic/wordpress-7-1-php-8-3-and-8-4-compatibility-inquiry-2/</link>
+					<pubDate>Thu, 24 Sep 2026 07:02:58 +0000</pubDate>
+					<dc:creator>inclusiveweb</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">We are upgrading our server infrastructure to WordPress 7.1 running on PHP 8.3 and PHP 8.4.</p>
+
+
+
+<p class="wp-block-paragraph">We currently use your &#8220;WP Mail SMTP&#8221; plugin (v4.9.0) and need to confirm its compatibility before executing the upgrade. Could you please let us know:</p>
+
+
+
+<ol>
+<li>Is version v4.9.0 fully tested and stable on PHP 8.3 and PHP 8.4?</li>
+
+
+
+<li>Are there any known PHP Deprecated warnings or strict-typing issues under these versions?</li>
+
+
+
+<li>Is it fully compatible with WordPress 7.1 core architecture?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Our company policy requires developer verification before shifting live server environments. Thank you for your assistance!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-deprecated-warning-in-debug-log-after-upgrade-from-php-7-to-8-4/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] PHP Deprecated warning in debug log after upgrade from PHP 7 to 8.4</title>
+					<link>https://wordpress.org/support/topic/php-deprecated-warning-in-debug-log-after-upgrade-from-php-7-to-8-4/</link>
+					<pubDate>Wed, 23 Sep 2026 22:16:23 +0000</pubDate>
+					<dc:creator>breckf</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi Guys,</p>
+
+
+
+<p class="wp-block-paragraph">Updated a client site last night to your latest plugin version 4.9.0 and also updated PHP on the server from 7.4 to 8.4. Client is now getting the below deprecation warning regularly in the debug log. </p>
+
+
+
+<p class="wp-block-paragraph"><code>PHP Deprecated: WPMailSMTP\Providers\Sendlayer\QuickConnectUsage::maybe_flag_limit_reached(): Implicitly marking parameter $connection as nullable is deprecated, the explicit nullable type must be used instead in /home/site/public_html/wp-content/plugins/wp-mail-smtp/src/Providers/Sendlayer/QuickConnectUsage.php on line 393</code> </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/mails-are-no-longer-arriving-not-even-being-triggered/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Mails are no longer arriving (not even being triggered)</title>
+					<link>https://wordpress.org/support/topic/mails-are-no-longer-arriving-not-even-being-triggered/</link>
+					<pubDate>Sat, 19 Sep 2026 02:07:49 +0000</pubDate>
+					<dc:creator>mousertwo</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I used to have all new orders and orders update mails arrive to both clients and admin, but now, nothing is arriving. </p>
+
+
+
+<p class="wp-block-paragraph">I use WP Mail SMTP and YayMail. The mails were working fine and then suddenly, they stopped. My husband (who manages the orders) doesn&#8217;t know where it happened. </p>
+
+
+
+<p class="wp-block-paragraph">Today, with a friend, we did SO many tests and it still doesn&#8217;t work. Here I leave our findings and my current WP Mail SMTP configuration.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://ibb.co/GKfhVSB" rel="nofollow ugc">https://ibb.co/GKfhVSB</a></p>
+
+
+
+<pre class="wp-block-code"><code>We have already confirmed that WP Mail SMTP works correctly. Test emails are sent successfully through relay-hosting.secureserver.net.<br /><br />However, WooCommerce transactional emails such as new_order and customer_on_hold_order are not using the standard wp_mail() / WP Mail SMTP path.<br /><br />We instrumented the WooCommerce woocommerce_mail_callback filter and found that GoDaddy replaces the default mail callback with:<br /><br />GoDaddy\WordPress\MWC\Core\Features\EmailNotifications\WooCommerce\EmailCatcher::__invoke<br /><br />For real orders, our logs show:<br /><br />email=new_order | callback=GoDaddy\WordPress\MWC\Core\Features\EmailNotifications\WooCommerce\EmailCatcher::__invoke<br /><br />email=new_order | result=true<br /><br />email=customer_on_hold_order | callback=GoDaddy\WordPress\MWC\Core\Features\EmailNotifications\WooCommerce\EmailCatcher::__invoke<br /><br />email=customer_on_hold_order | result=true<br /><br />WooCommerce reports these emails as sent, but the recipients do not receive them, and they do not appear in WP Mail SMTP debug events.<br /><br />Other WordPress emails, such as low-stock notifications, do use wp_mail() and are successfully logged and delivered through WP Mail SMTP.</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/gmail-oauth-error-400-redirect_uri_mismatch/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Gmail OAuth Error 400: redirect_uri_mismatch</title>
+					<link>https://wordpress.org/support/topic/gmail-oauth-error-400-redirect_uri_mismatch/</link>
+					<pubDate>Fri, 18 Sep 2026 19:30:55 +0000</pubDate>
+					<dc:creator>scratchmommy</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">I&#8217;m using WP Mail SMTP 4.9.0 with the Google/Gmail mailer and manual OAuth setup. Reauthorization fails with Google Error 400: <code>redirect_uri_mismatch</code>.</p>
+
+
+
+<p class="wp-block-paragraph">My Google OAuth client is a Web Application, is enabled and in Production, and its Authorized Redirect URI is exactly:</p>
+
+
+
+<p class="wp-block-paragraph"><code>https://connect.wpmailsmtp.com/google/</code></p>
+
+
+
+<p class="wp-block-paragraph">That same URI appears in WP Mail SMTP.</p>
+
+
+
+<p class="wp-block-paragraph">The Client ID configured in WP Mail SMTP matches the OAuth client in my Google Cloud project.</p>
+
+
+
+<p class="wp-block-paragraph">However, Google&#8217;s OAuth error page after authorization shows a <strong>different Client ID</strong>, beginning with <code>59408480254-...</code>.</p>
+
+
+
+<p class="wp-block-paragraph">Can you confirm whether that second Client ID belongs to the WP Mail SMTP <code>connect.wpmailsmtp.com</code> intermediary, and why Google is reporting a redirect URI mismatch when my configured redirect URI matches exactly?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wp-mail-smtp-sends-website-email-to-gmail-accounts-but-not-hotmail-accounts/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] WP Mail SMTP sends website email to Gmail accounts but not Hotmail accounts</title>
+					<link>https://wordpress.org/support/topic/wp-mail-smtp-sends-website-email-to-gmail-accounts-but-not-hotmail-accounts/</link>
+					<pubDate>Tue, 15 Sep 2026 19:56:15 +0000</pubDate>
+					<dc:creator></dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">I installed WP Mail SMTP plug in on my Godaddy hosted WordPress website to send WP Give donation receipts to donors. Now  Gmail donors get their receipts, but Hotmail donors don&#8217;t. </p>
+
+
+
+<p class="wp-block-paragraph">When I donate specifying my Gmail email address as the donor email, I get the receipt. When I donate using my Hotmail email address as the donor email, I don&#8217;t get the donation receipt. Is there a fix?</p>
+
+
+
+<p class="wp-block-paragraph">Am accessing my website on Windows 11 laptop with Chrome browser.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/moved-my-site-to-siteground/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Moved my site to SiteGround</title>
+					<link>https://wordpress.org/support/topic/moved-my-site-to-siteground/</link>
+					<pubDate>Mon, 07 Sep 2026 13:43:05 +0000</pubDate>
+					<dc:creator>ltodd</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Move Life Faith Truth to SiteGround but WP Mail SMTP is not letting go of the Bluehost Settings. I have deleted the account in Bluehost, deleted the txt files/mx files. Still will not update to SiteGround Email.</p>
+
+
+
+<p class="wp-block-paragraph">Any suggestions please.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/duplicate-email-sending-with-paypal-payments/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] Duplicate email sending with PayPal payments</title>
+					<link>https://wordpress.org/support/topic/duplicate-email-sending-with-paypal-payments/</link>
+					<pubDate>Fri, 04 Sep 2026 11:47:18 +0000</pubDate>
+					<dc:creator>ribalto</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<pre class="wp-block-code"><code>I am experiencing an issue where WooCommerce order emails are being sent twice — both to the customer and to the shop manager — for some orders paid via PayPal (WooCommerce PayPal Payments plugin).<br /><br />Environment:<br /><br />WordPress 7.0.4<br />WooCommerce 11.0.1<br />Easy WP SMTP Lite (latest)<br />WP Mail Logging (latest)<br />PHP 8.3<br />LiteSpeed server with LiteSpeed Cache plugin<br />WP-Cron disabled (DISABLE_WP_CRON = true), replaced by a system cron job running every 5 minutes<br /><br />What happens:<br /><br />Occasionally, when a customer completes an order using PayPal, two identical emails are sent — one to the customer (order confirmation) and one to the shop manager (new order notification). The issue is sporadic, not reproducible on demand.<br /><br />After checking the email log (WP Mail Logging), I found that in some cases the two duplicate emails have an identical timestamp, which suggests the same wp_mail() call is being delivered twice by the SMTP layer, rather than wp_mail() being called twice by WordPress.<br /><br />The issue appears to be specific to PayPal payments. Orders paid via other methods (e.g. Stripe, bank transfer) do not seem to be affected.<br /><br />What I have already ruled out:<br /><br />WP-Cron double trigger: replaced native WP-Cron with a system cron job; the issue persists<br />WordPress or WooCommerce code: the email content is generated once (identical HTML including timestamp); the duplication happens at the sending stage<br /><br />Question:<br /><br />Is there a known issue with Easy WP SMTP Lite sending duplicate emails in certain SMTP timing conditions, for example when the connection is slow or when PHP execution is interrupted mid-send (as can happen during a PayPal redirect/return flow)?<br /><br />Any guidance would be appreciated. Thank you.</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wpsmtp-not-sending-mail-when-says-it-did/</guid>
+					<title>[WP Mail SMTP by WPForms - SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP &#038; More] WPSMTP not sending mail when says it did.</title>
+					<link>https://wordpress.org/support/topic/wpsmtp-not-sending-mail-when-says-it-did/</link>
+					<pubDate>Thu, 03 Sep 2026 04:55:28 +0000</pubDate>
+					<dc:creator>devteamplus</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">I&#8217;ve setup WP SMTP mail, and have sent a test message. It says that it has been successfully sent, but it&#8217;s never received, and not in SPAM.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

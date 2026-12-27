@@ -1,0 +1,119 @@
+owner_goal: "Find products a 1-3 person team can build and sell, that real people already pay for or lose money over."
+
+anti_regression_mandate:
+  why_v1_to_v3_failed: "Generic AI wrappers, tiny micro-patches, and consumer complaint-forwarding apps with zero verified willingness-to-pay."
+  why_v4_failed: "Diluted *_general catch-all buckets, 5-star WordPress praise leaks, 'works fine'/$1.8B macro-news money FPs, 0 Lane B ranked, 0 Red-Team kills."
+  why_v5_failed: "0 RANKED due to over-relying on free developer bug trackers (GitHub Issues, StackOverflow, WP Support Forums) where users file tech bugs instead of budget-holding buyers losing real money (1.8% money yield; 'Subscription' plugin-name FPs)."
+  v6_mandate: "Mine proven commercial spend & money-bleed sources (Shopify App Store 1-2 star reviews, Google Play India reviews, RemoteOK B2B ops jobs, HN spend/price-hike comments, paid AMO, DEV.to) + enforce Commercial Spend Gate (>=2 verified money quotes from commercial sources; P0_BUG_TRACKER_ONLY kill) + sequential k=2 Harness2 + F0b auto-reaudit + F10b MVP specs."
+
+lanes:
+  A_indie_b2b:
+    budget_share: 0.40
+    buyers:
+      - small businesses
+      - prosumers
+      - developers
+    distribution:
+      - app marketplaces
+      - SEO
+      - free micro-tools
+      - communities
+    billing:
+      - merchant-of-record
+      - marketplace billing
+    scorecard_weights: v3_default
+
+  B_india_consumer_smb:
+    budget_share: 0.40
+    buyers:
+      - Indian consumers
+      - families
+      - small shops and sellers
+    distribution:
+      - WhatsApp groups
+      - communities
+      - creators
+      - word of mouth
+      - search
+    billing:
+      - UPI AutoPay
+      - one-time UPI
+      - Razorpay
+    accepts_consumer_complaints: true
+    scorecard_weights:
+      Dem: 15
+      Sev: 15
+      Freq: 10
+      Att: 10
+      Dist: 10
+      Wedge: 10
+      Conv: 10
+      Time: 10
+      Tech: 5
+      Price: 5
+
+  C_exploration:
+    budget_share: 0.20
+    rule: "anything outside A and B; judged on novelty and evidence depth"
+    scorecard_weights: v3_default
+
+scorecard_presets:
+  v3_default:
+    Dem: 15
+    Att: 15
+    Dist: 15
+    Wedge: 12
+    Sev: 10
+    Freq: 10
+    Conv: 8
+    Tech: 5
+    Price: 5
+    Time: 5
+
+hard_limits:
+  max_team: 3
+  first_version_weeks: 8
+  no_regulated_licence_needed: true
+  product_personal_data: allowed_with_consent_and_legal_review
+
+system_rules:
+  no_personal_data_storage: true
+
+v5_quality_gates:
+  min_cluster_purity: 0.75
+  lead_min_cluster_purity: 0.70
+  ban_general_catchall_clusters: true
+  min_domain_relevant_money_signals: 3
+  reserve_underrepresented_lane_slot: true
+
+harness2:
+  mode: "sequential"
+  k: 2
+
+mvp_spec_on_ranked: true
+
+cadence:
+  cycles_per_week: 3
+  cycle_time_budget_minutes: 180
+  weekly_loop_budget_minutes: 380
+  budget_unit: "mining minutes (wall-clock)"
+
+targets_per_cycle:
+  max_investigations: 3
+  min_independent_signals_per_investigated_candidate: 15
+  min_groups_per_investigated_candidate: 5
+  min_sources_per_investigated_candidate: 3
+
+validation:
+  human_test_hours_per_week: 2
+  max_unrun_approved_tests: 3
+  test_types:
+    paid_preorder: { north_star: true, min: ">=3 preorders from >=50 targeted visitors" }
+    deposit: { north_star: true, min: ">=3 deposits from >=30 approached buyers" }
+    paid_pilot: { north_star: true, min: ">=2 paying pilots from >=20 approached businesses" }
+    signed_loi: { north_star: true, min: ">=2 signed LOIs with stated price from >=20 approached businesses" }
+    waitlist_page: { north_star: false, min: ">=40 signups and >=8% from >=500 targeted visitors" }
+    concierge_free: { north_star: false, min: ">=4 of 5 users finish and ask to continue" }
+    community_post: { north_star: false, min: ">=15 direct requests across >=3 communities" }
+    free_micro_tool: { north_star: false, min: ">=100 uses and >=10% asking for a paid version" }
+    outreach: { north_star: false, min: ">=5 of 20 replies asking for a demo or a price" }

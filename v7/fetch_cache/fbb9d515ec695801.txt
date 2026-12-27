@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=mailchimp+OR+klaviyo+pricing+active+profiles&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 36,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 15,
+      "roundTrip": 14
+    },
+    "fetch": {
+      "query": 36,
+      "total": 36
+    },
+    "total": 36
+  },
+  "query": "mailchimp OR klaviyo pricing active profiles",
+  "serverTimeMS": 52
+}

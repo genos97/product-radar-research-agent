@@ -1,0 +1,177 @@
+[
+  {
+    "query": "\"Factur-X\"",
+    "date": "2026-12-06",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=50782963",
+    "text": "RentnerPDF 1.1.0 adds Factur-X and XRechnung from one invoice model"
+  },
+  {
+    "query": "\"Factur-X\"",
+    "date": "2026-05-25",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=48263771",
+    "text": "Eleata: Validate Peppol/XRechnung/Factur-X EU e-invoices in CI with fix hints"
+  },
+  {
+    "query": "\"Factur-X\"",
+    "date": "2020-03-04",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=22480131",
+    "text": "The ZUGFeRD and Factur-X Formats for Electronic Invoices"
+  },
+  {
+    "query": "\"Factur-X\"",
+    "date": "2026-08-27",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=49465380",
+    "text": "Author here. Most .NET HTML-to-PDF options are either a headless-Chromium wrapper (150-400 MB, multi-second cold starts, painful or blocked on Azure Functions Windows Consumption) or an AGPL/commercial library with a dependency tree. Bhowra.Ink is a from-scratch pure-C# engine: one managed .NET 8 DLL of 913 KB, zero NuGet dependencies, no native bi"
+  },
+  {
+    "query": "\"e-invoicing\" France",
+    "date": "2026-08-08",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=49222690",
+    "text": "Location: France (Geneva border), relocating to SE Asia Remote: Yes, any timezone Willing to relocate: Yes, moving to UTC+7/+8 within ~3 months Technologies: TypeScript, Node.js, NestJS, Next.js, React, PHP, PostgreSQL, Prisma, REST, OAuth 2.0, Stripe Connect, EVM/web3. Microsoft 365, Entra ID, Graph API, PowerShell, Azure. R\u00e9sum\u00e9/CV: https://built"
+  },
+  {
+    "query": "\"e-invoicing\" France",
+    "date": "2025-12-12",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=46250291",
+    "text": "What was unclear in that article is that the XML is usually embedded in the invoice. For instance, Factur-X is the mandatory format in Germany, and it's a PDF which contains a metadata block with a XML EN16931 content. This XML will usually not be read by the companies that pay the invoice. For instance, in France by the end of 2027, every business"
+  },
+  {
+    "query": "\"e-invoicing\" France",
+    "date": "2025-01-22",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=42790588",
+    "text": "Germany and France, at least, don\u2019t have the issues mentioned here, as our e-invoicing standard is XML based (apparently now also compatible with PEPPOL XML) and doesn\u2019t require an extra network with service fees or certifications."
+  },
+  {
+    "query": "\"e-invoicing\" France",
+    "date": "2024-03-01",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=39566112",
+    "text": "On personal data, meaning data I control, I have most of my digital life in org-mode, from videos (clickable links running mplayer against the relevant files) to mails (notmuch:/notmuch-search: links) passing from pdfs and mere text notes. For data I do not really control I simply suffer. My banks offer horrible MANUAL ways to export transactions, "
+  },
+  {
+    "query": "\"e-invoicing\" France",
+    "date": "2022-08-26",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=32604720",
+    "text": "I don't know if it's related (but the goal is clearly the same : more transparency and state agency over money exchanges, probably genuine side bonus : less paperwork for everyone ) but France is currently rolling out mandatory digital invoicing. Today when producing/receiving a bill (wish is mandatory and heavily regulated) either paper or digital"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-08-28",
+    "points": 50,
+    "url": "https://news.ycombinator.com/item?id=49485504",
+    "text": "PPWR lands another blow to an precarious tabletop industry"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-30",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50701040",
+    "text": "WEEE focuses on the real producers so a shop/reseller has to handle new only replacements and recycling. Same for PPWR, which also has many exemptions. But yeah they must check their producers, which honestly as a consumer I can only welcome - I see the Swiss Galaxus selling Chinese garbage at premium prices and ignoring feedback."
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-30",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50697959",
+    "text": "My understanding is that WEEE (Waste from Electrical and Electronic Equipment) regulation and PPWR (Packaging and Packaging Waste Regulation) both apply from the first package/device placed on the EU market. What makes you believe they don't apply to small operators?"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-30",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50694646",
+    "text": "I run an EU-based business. I can't sell a hardware device because of the recent ridiculous PPWR regulation (packaging waste) that requires me to register and sign waste processing agreements in 27 countries. It's a complete showstopper at this point. I also can't sell to individuals (B2C), because the overhead of VAT MOSS (managing VAT for all cou"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50692889",
+    "text": "I've done some research about the requirement to register in all countries separately, and I tend to agree with your assessment. We had similar issues recently with PPWR (Verpackungsverordnung), which severely limits access to the single market for small to medium sized companies. If I remember correctly they promised a fix for it, and currently ev"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50691626",
+    "text": "> Have GDPR, DSA, DMA, AI Act, DORA, DGA, CSDDD, ERCA, CSRD, SFDR, CBAM, PPWR, GPSR, and NIS2 improved your life? Yes."
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50691507",
+    "text": "It's bittersweet to see a fellow EU entrepreneur acknowledging that regulation may have gone too far. Don't get me wrong. I also love the EU. But we really need to get our shit together. Double down on the four freedoms: the free movement of goods, persons, services, and capital. A single market of economic integration, scale and removed barriers w"
+  },
+  {
+    "query": "\"PPWR\"",
+    "date": "2026-11-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50691474",
+    "text": "This is very reminiscent of the recent EU Packaging and Packaging Waste Regulation (PPWR) debacle [1]. The conclusion is pretty much the same: big players (retailers in the case of PPWR, telcos in TFA) use EU regulations as a moat for their businesses. I wouldn't be so quick to put this down to corruption in Brussels rather than naivety. It's easy "
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2025-05-11",
+    "points": 3,
+    "url": "https://news.ycombinator.com/item?id=43952280",
+    "text": "Scaling 3M Tables: How TiDB Powers Atlassian Forge's SaaS Platform"
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2026-11-12",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=50466850",
+    "text": "Five Atlassian Forge traps the docs don't mention"
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2026-12-04",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=50755373",
+    "text": "Location: Portland, Oregon Remote: Yes Willing to relocate: Maybe. Depends on where you are, and on the package. ;) Technologies: Claude Code, spec-driven development, MCP, multi-agent workflows, Playwright end-to-end tests, automated unit test suites, CI quality gates, Atlassian Forge, Google Workspace add-ons, Microsoft 365, SQL R\u00e9sum\u00e9/CV: https:"
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2026-05-21",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=48225035",
+    "text": "Sync-o is an Atlassian Forge app I built as a side project. Basically it watches Jira tickets, and when they transition to Done, it drafts a surgical update to whatever Confluence page links back. It automatically posts a comment with the link to the version history so that it's easy to see what changed in the page. As a PM I always struggled with "
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2026-04-17",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=47810040",
+    "text": "WebGL, WASM, Forge, Websockets, ioquake3 conspire to bring multiplayer deathmatch to Jira users everywhere (Confluence, too.) First came Doom, then Quake, Quake 2 and now Quake 3 with multiplayer. Playable Quake III demo packaged as an Atlassian Forge Custom UI app. The default build includes the Quake III demo data in static/quake3/engine/ioquake3"
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2025-06-29",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=44416849",
+    "text": "Not sure yet but I want to build some Atlassian Forge apps."
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2023-11-30",
+    "points": 1,
+    "url": "https://news.ycombinator.com/item?id=38474142",
+    "text": "With the recent Okta hacks [0] I wanted to build a basic app to help scrub sensitive data out of HAR files attached to Jira tickets. Built on top of Atlassian's Forge platform so that the processing happens entirely within their infra and doesn't need to hit any external systems. Underlying cleaning code is actually using the work done by Cloudflar"
+  },
+  {
+    "query": "\"Atlassian Forge\"",
+    "date": "2020-01-04",
+    "points": 2,
+    "url": "https://news.ycombinator.com/item?id=21952993",
+    "text": "Atlassian Introduces Forge, a New Way to Build Serverless Cloud Apps"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 6,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=upi+autopay+mandate+OR+razorpay+india&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 34,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 24
+    },
+    "fetch": {
+      "query": 32,
+      "total": 33
+    },
+    "total": 34
+  },
+  "query": "upi autopay mandate OR razorpay india",
+  "serverTimeMS": 35
+}

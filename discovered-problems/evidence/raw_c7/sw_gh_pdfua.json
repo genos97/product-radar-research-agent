@@ -1,0 +1,43 @@
+{
+  "topic": "PDF/UA",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "PDF/UA alternative OR expensive",
+      "date": "2026-12-04",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/SableLang/PDF/issues/26",
+      "snippet": "Pdf.Conformance: PDF/UA-1 - ## Summary Accessible PDF. With `pdfUaConformance` set to `PdfUa1`, `generatePdf` writes a file that conforms to PDF/UA-1 (ISO 14289-1): every piece of content tagged in a logical structure or marked as an artifact, figures and formulas with alternative text, headings, li"
+    },
+    {
+      "source": "github_issues",
+      "query": "PDF/UA alternative OR expensive",
+      "date": "2026-11-25",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/smaug42/limarepdf/issues/266",
+      "snippet": "PDF/UA with an accessibility checker - Make documents accessible: check a document against PDF/UA and WCAG, fix what fails, and save PDF/UA documents with tags, reading order, language and alternative text. **Now:** LimarePDF has no accessibility check, and can't add or edit tags, reading order or a"
+    },
+    {
+      "source": "github_issues",
+      "query": "PDF/UA alternative OR expensive",
+      "date": "2026-11-12",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/creatoan/scenet/issues/413",
+      "snippet": "A tagged, accessible PDF (PDF/UA) - ## Context #284 noted that the PDF's live-text layer \"is also where PDF accessibility starts (PDF/UA), which pairs with #76\". The SVG output is accessible; the PDF has no tags, no reading order and no alternative text. ## What to do 1. Read the current PDF/UA requ"
+    },
+    {
+      "source": "github_issues",
+      "query": "PDF/UA alternative OR expensive",
+      "date": "2026-12-07",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/storytold/designcraft/issues/3838",
+      "snippet": "Enhanced Tagged PDF Export, PDF/UA Validation and Accessibility Preflight - ### Preliminary remarks This proposal was prepared with the assistance of OpenAI's ChatGPT, following several discussions about PDF accessibility, semantic document structures and automated document processing. While transit"
+    }
+  ]
+}

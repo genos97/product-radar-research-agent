@@ -1,0 +1,318 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hi HN, I'm Hallie, founder of Koody. Today, I'm launching Koody for Business: AI-powered <em>accounting</em>, bookkeeping, and <em>tax</em> prep software for sole proprietors and small businesses.<p>For years, I used <em>accounting</em> software for my business. I went into it to create invoices, categorize and reconcile transactions, and work with my accountant to prepare our books. I often dreaded having to do it. There were so many transactions to <em>get</em> through in a handful of different currencies, and I found the whole process draining.<p>The software I used (and refuse to name) worked really well. It was capable <em>accounting</em> software, and I'm not trying to suggest otherwise. But for me, <em>accounting</em> had become a bit like going to the dentist. You know it's necessary and useful, but that doesn't stop you from feeling anxious about it <em>or</em> wishing you didn't have to go.<p>What makes this personal is that I've always been good at <em>accounting</em>. Throughout secondary school, I was the best student in every financial <em>accounting</em> class. I was also the class prefect, so I would regularly collect everyone's homework and take it to the staff room for submission. My <em>accounting</em> teacher used to ask me to put mine on top because she used it as a marking guide.<p>I then went on to study finance in undergrad and eventually earned an MBA. So <em>accounting</em> isn't an unfamiliar subject to me, yet dealing with my own books made me extremely sad and anxious.<p>I'm building Koody for Business because I want business owners to see <em>accounting</em> through my original lens: something simple and enjoyable that doesn't require a degree to understand.<p>Koody automatically categorizes business income and expenses and uses those transactions to produce cash flow insights, profit and loss reports, and records for Schedule C and <em>tax</em> prep.<p>There are two workspaces: personal and business. The business workspace lets you manage your business finances separately from your personal finances, even when you use the same bank account for both, as many sole proprietors do. You can keep each transaction in the appropriate workspace, so personal spending stays out of your business reports. You can use Koody just for your business, just for your personal finances, <em>or</em> for both.<p>Give Koody for Business a try at koody.com/business. I'd love to hear what you think."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Koody for Business – AI bookkeeping for people who aren't accountants"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://koody.com/business"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Halimah",
+        "story_50168525",
+        "show_hn"
+      ],
+      "children": [
+        50173925,
+        50269202,
+        50255429
+      ],
+      "created_at": "2026-10-20T16:09:44Z",
+      "created_at_i": 1792512584,
+      "num_comments": 2,
+      "objectID": "50168525",
+      "points": 2,
+      "story_id": 50168525,
+      "story_text": "Hi HN, I&#x27;m Hallie, founder of Koody. Today, I&#x27;m launching Koody for Business: AI-powered accounting, bookkeeping, and tax prep software for sole proprietors and small businesses.<p>For years, I used accounting software for my business. I went into it to create invoices, categorize and reconcile transactions, and work with my accountant to prepare our books. I often dreaded having to do it. There were so many transactions to get through in a handful of different currencies, and I found the whole process draining.<p>The software I used (and refuse to name) worked really well. It was capable accounting software, and I&#x27;m not trying to suggest otherwise. But for me, accounting had become a bit like going to the dentist. You know it&#x27;s necessary and useful, but that doesn&#x27;t stop you from feeling anxious about it or wishing you didn&#x27;t have to go.<p>What makes this personal is that I&#x27;ve always been good at accounting. Throughout secondary school, I was the best student in every financial accounting class. I was also the class prefect, so I would regularly collect everyone&#x27;s homework and take it to the staff room for submission. My accounting teacher used to ask me to put mine on top because she used it as a marking guide.<p>I then went on to study finance in undergrad and eventually earned an MBA. So accounting isn&#x27;t an unfamiliar subject to me, yet dealing with my own books made me extremely sad and anxious.<p>I&#x27;m building Koody for Business because I want business owners to see accounting through my original lens: something simple and enjoyable that doesn&#x27;t require a degree to understand.<p>Koody automatically categorizes business income and expenses and uses those transactions to produce cash flow insights, profit and loss reports, and records for Schedule C and tax prep.<p>There are two workspaces: personal and business. The business workspace lets you manage your business finances separately from your personal finances, even when you use the same bank account for both, as many sole proprietors do. You can keep each transaction in the appropriate workspace, so personal spending stays out of your business reports. You can use Koody just for your business, just for your personal finances, or for both.<p>Give Koody for Business a try at koody.com&#x2F;business. I&#x27;d love to hear what you think.",
+      "title": "Show HN: Koody for Business – AI bookkeeping for people who aren't accountants",
+      "updated_at": "2026-11-18T18:06:22Z",
+      "url": "https://koody.com/business"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hey HN,<p>I'm a solo developer based in Zeeland, The Netherlands.  I've been building Odeva, a property management system for holiday parks, vacation rentals, and campgrounds. It's a headless-first tool that's built specifically for the small-to-mid independent operators that legacy PMS vendors ignore. Still deciding on open-sourcing the project.<p>The problem: Most park management software was built 10+ years ago, designed for enterprise procurement, not for the receptionist <em>or</em> park manager who might not need all the bells and whistles. A 50-unit holiday park ends up paying €15K-70K/year across their PMS, channel manager, payment processing, owner portal, guest app, <em>accounting</em> integrations, and the manual labor of making it all work together. Small parks just eat the cost <em>or</em> cobble together spreadsheets. The result is that no PMS wants to help the little guys, and you end up with a package that is too expensive for them.<p>What I've built so far (alpha since May 2026, in production with early users):<p>- Planning board with drag-and-drop, visual availability, group reservations<p>- Mollie + Stripe payments with automatic refunds<p>- Guest portal for self-service check-in/out<p>- Owner settlements and revenue reporting<p>- Night register export for Dutch municipality compliance<p>- App marketplace with public/authorized API keys, webhooks, and a public GraphQL API<p>- MCP endpoint so AI agents can discover and interact with the API<p>- Sales channels management (Booking.com, Airbnb sync groundwork is done, but no organizations are currently testing this)<p>- Stay rules, pricing overrides, option/reservation lifecycle<p>The API is public and documented. There's a WordPress plugin for parks that run on WP, and a drop-in JS widget for anything else. The admin is multilingual (EN/NL/DE). There's a basic web editor to <em>get</em> you started quickly as well.<p>One nerdy thing I'm particularly proud of: I open-sourced a <em>Tax</em> Conformance Kit (<a href=\"https://codeberg.org/odeva/tax-conformance-kit\" rel=\"nofollow\">https://codeberg.org/odeva/<em>tax</em>-conformance-kit</a>) for Dutch tourist <em>tax</em>. Tourist <em>tax</em> rules are municipality-level, change frequently, and nobody can explain them consistently.<p>The stack is Ruby/Rails API, Astro website on Cloudflare Workers, deployed via Kamal to a Tailscale network. So far I had no issues with feature creep, and I think this was the right choice. I might migrate to Bunny.net soon.<p>If it weren't obvious, I was kind of inspired by Shopify's stack. I have worked on platinum-level Shopify apps before, and got to learn about the internals at Shopify while doing so. I think they do a pretty good job there! Shopify handles similar issues well by letting you start small, and having you choose Apps, details etc. on the go. That way you can go vertical for any niche feature you need. Similarly, they provide metafields that you can design yourself, so I do not need to setup ~200 amenities.<p>My main motivator was that me building something I think this industry needs. It was a challenge to see when I would hit a wall. Currently that wall is a lack of testers :)<p>I'd love feedback from anyone who's built booking/reservation systems, dealt with hospitality software, <em>or</em> has opinions on headless PMS architecture. Also happy to talk about the <em>tax</em> conformance approach. I think the &quot;legal rules as testable data&quot; pattern has applications beyond tourist <em>tax</em>, but I might be biased.<p>Regarding features, there's a <i>long long</i> TODO.md, but my ears are always open for voices!<p>Site: <a href=\"https://www.odeva.app\" rel=\"nofollow\">https://www.odeva.app</a><p>API docs: <a href=\"https://www.odeva.app/docs/api/\" rel=\"nofollow\">https://www.odeva.app/docs/api/</a><p><em>Tax</em> Conformance Kit: <a href=\"https://codeberg.org/odeva/tax-conformance-kit\" rel=\"nofollow\">https://codeberg.org/odeva/<em>tax</em>-conformance-kit</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Odeva Booking – A unified PMS for holiday parks and campgrounds"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_ramon156",
+        "story_48376362",
+        "show_hn"
+      ],
+      "children": [
+        48385627
+      ],
+      "created_at": "2026-06-02T21:11:42Z",
+      "created_at_i": 1780434702,
+      "num_comments": 0,
+      "objectID": "48376362",
+      "points": 2,
+      "story_id": 48376362,
+      "story_text": "Hey HN,<p>I&#x27;m a solo developer based in Zeeland, The Netherlands.  I&#x27;ve been building Odeva, a property management system for holiday parks, vacation rentals, and campgrounds. It&#x27;s a headless-first tool that&#x27;s built specifically for the small-to-mid independent operators that legacy PMS vendors ignore. Still deciding on open-sourcing the project.<p>The problem: Most park management software was built 10+ years ago, designed for enterprise procurement, not for the receptionist or park manager who might not need all the bells and whistles. A 50-unit holiday park ends up paying €15K-70K&#x2F;year across their PMS, channel manager, payment processing, owner portal, guest app, accounting integrations, and the manual labor of making it all work together. Small parks just eat the cost or cobble together spreadsheets. The result is that no PMS wants to help the little guys, and you end up with a package that is too expensive for them.<p>What I&#x27;ve built so far (alpha since May 2026, in production with early users):<p>- Planning board with drag-and-drop, visual availability, group reservations<p>- Mollie + Stripe payments with automatic refunds<p>- Guest portal for self-service check-in&#x2F;out<p>- Owner settlements and revenue reporting<p>- Night register export for Dutch municipality compliance<p>- App marketplace with public&#x2F;authorized API keys, webhooks, and a public GraphQL API<p>- MCP endpoint so AI agents can discover and interact with the API<p>- Sales channels management (Booking.com, Airbnb sync groundwork is done, but no organizations are currently testing this)<p>- Stay rules, pricing overrides, option&#x2F;reservation lifecycle<p>The API is public and documented. There&#x27;s a WordPress plugin for parks that run on WP, and a drop-in JS widget for anything else. The admin is multilingual (EN&#x2F;NL&#x2F;DE). There&#x27;s a basic web editor to get you started quickly as well.<p>One nerdy thing I&#x27;m particularly proud of: I open-sourced a Tax Conformance Kit (<a href=\"https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit\" rel=\"nofollow\">https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit</a>) for Dutch tourist tax. Tourist tax rules are municipality-level, change frequently, and nobody can explain them consistently.<p>The stack is Ruby&#x2F;Rails API, Astro website on Cloudflare Workers, deployed via Kamal to a Tailscale network. So far I had no issues with feature creep, and I think this was the right choice. I might migrate to Bunny.net soon.<p>If it weren&#x27;t obvious, I was kind of inspired by Shopify&#x27;s stack. I have worked on platinum-level Shopify apps before, and got to learn about the internals at Shopify while doing so. I think they do a pretty good job there! Shopify handles similar issues well by letting you start small, and having you choose Apps, details etc. on the go. That way you can go vertical for any niche feature you need. Similarly, they provide metafields that you can design yourself, so I do not need to setup ~200 amenities.<p>My main motivator was that me building something I think this industry needs. It was a challenge to see when I would hit a wall. Currently that wall is a lack of testers :)<p>I&#x27;d love feedback from anyone who&#x27;s built booking&#x2F;reservation systems, dealt with hospitality software, or has opinions on headless PMS architecture. Also happy to talk about the tax conformance approach. I think the &quot;legal rules as testable data&quot; pattern has applications beyond tourist tax, but I might be biased.<p>Regarding features, there&#x27;s a <i>long long</i> TODO.md, but my ears are always open for voices!<p>Site: <a href=\"https:&#x2F;&#x2F;www.odeva.app\" rel=\"nofollow\">https:&#x2F;&#x2F;www.odeva.app</a><p>API docs: <a href=\"https:&#x2F;&#x2F;www.odeva.app&#x2F;docs&#x2F;api&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.odeva.app&#x2F;docs&#x2F;api&#x2F;</a><p>Tax Conformance Kit: <a href=\"https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit\" rel=\"nofollow\">https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit</a>",
+      "title": "Show HN: Odeva Booking – A unified PMS for holiday parks and campgrounds",
+      "updated_at": "2026-06-05T14:16:48Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hi HN,<p>I’m an indie dev, and as my tech stack grew, so did the number of SaaS subscriptions and invoices. Every month, I’d <em>get</em> a chaotic pile of PDFs and image receipts. I absolutely hate bookkeeping. It breaks my flow state, and honestly, the last thing I want to do on a weekend is open an Excel spreadsheet to manually input <em>tax</em> data.<p>So I built Recite.\nOriginally, it was just a simple web app that used vision models to parse receipts into clean CSV. But I realized I didn't even want to log into my own web app.<p>So I pivoted and turned it into a Public APIs/agent skill and an MCP server. Now, I just download all my invoices into a single local folder and tell my agent (I use OpenClaw), &quot;Process my receipts.&quot;<p>The agent hits the Recite API, reads the images/PDFs, categorizes them using standard <em>accounting</em> logic, renames the files by date, and generates a structured CSV for me. I literally don't look at spreadsheets anymore.<p>How to use it:<p>Public API: Because we all love APIs.\nAgent Skill: The easiest way to let your agent do the work in environments like OpenClaw <em>or</em> Claude Desktop.\nMCP Server: If you want more control and want to build your own custom agentic workflows.<p>I’m currently focused on maxing out accuracy and keeping costs as close to zero as possible. There’s a generous free tier for indie devs because I know the pain.<p>I would love for you to try hooking it up to your agents and see if it saves you as much time as it saves me. Any feedback on the API <em>or</em> the categorization logic is highly appreciated!<p>Website: <a href=\"https://recite.rivra.dev/\" rel=\"nofollow\">https://recite.rivra.dev/</a><p>API Docs: <a href=\"https://recite.rivra.dev/docs/api\" rel=\"nofollow\">https://recite.rivra.dev/docs/api</a><p>MCP Setup: <a href=\"https://recite.rivra.dev/help#mcp-server\" rel=\"nofollow\">https://recite.rivra.dev/help#mcp-server</a><p>GitHub Skill: <a href=\"https://github.com/rivradev/recite-agent-skill\" rel=\"nofollow\">https://github.com/rivradev/recite-agent-skill</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Recite – I built an Skill and MCP so my AI agent does my bookkeeping"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/rivradev/recite-agent-skill"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_rivradev",
+        "story_47248983",
+        "show_hn"
+      ],
+      "created_at": "2026-03-04T15:32:56Z",
+      "created_at_i": 1772638376,
+      "num_comments": 0,
+      "objectID": "47248983",
+      "points": 3,
+      "story_id": 47248983,
+      "story_text": "Hi HN,<p>I’m an indie dev, and as my tech stack grew, so did the number of SaaS subscriptions and invoices. Every month, I’d get a chaotic pile of PDFs and image receipts. I absolutely hate bookkeeping. It breaks my flow state, and honestly, the last thing I want to do on a weekend is open an Excel spreadsheet to manually input tax data.<p>So I built Recite.\nOriginally, it was just a simple web app that used vision models to parse receipts into clean CSV. But I realized I didn&#x27;t even want to log into my own web app.<p>So I pivoted and turned it into a Public APIs&#x2F;agent skill and an MCP server. Now, I just download all my invoices into a single local folder and tell my agent (I use OpenClaw), &quot;Process my receipts.&quot;<p>The agent hits the Recite API, reads the images&#x2F;PDFs, categorizes them using standard accounting logic, renames the files by date, and generates a structured CSV for me. I literally don&#x27;t look at spreadsheets anymore.<p>How to use it:<p>Public API: Because we all love APIs.\nAgent Skill: The easiest way to let your agent do the work in environments like OpenClaw or Claude Desktop.\nMCP Server: If you want more control and want to build your own custom agentic workflows.<p>I’m currently focused on maxing out accuracy and keeping costs as close to zero as possible. There’s a generous free tier for indie devs because I know the pain.<p>I would love for you to try hooking it up to your agents and see if it saves you as much time as it saves me. Any feedback on the API or the categorization logic is highly appreciated!<p>Website: <a href=\"https:&#x2F;&#x2F;recite.rivra.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;recite.rivra.dev&#x2F;</a><p>API Docs: <a href=\"https:&#x2F;&#x2F;recite.rivra.dev&#x2F;docs&#x2F;api\" rel=\"nofollow\">https:&#x2F;&#x2F;recite.rivra.dev&#x2F;docs&#x2F;api</a><p>MCP Setup: <a href=\"https:&#x2F;&#x2F;recite.rivra.dev&#x2F;help#mcp-server\" rel=\"nofollow\">https:&#x2F;&#x2F;recite.rivra.dev&#x2F;help#mcp-server</a><p>GitHub Skill: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;rivradev&#x2F;recite-agent-skill\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;rivradev&#x2F;recite-agent-skill</a>",
+      "title": "Show HN: Recite – I built an Skill and MCP so my AI agent does my bookkeeping",
+      "updated_at": "2026-03-05T23:41:28Z",
+      "url": "https://github.com/rivradev/recite-agent-skill"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hey everyone,<p>I built Indiebooks.io . A free bookkeeping app that automatically organizes your finances and fills out CRA/IRS <em>tax</em> forms for you. It’s built for freelancers, indie devs, and small business owners in Canada and the US who want to stay compliant without spending weekends in spreadsheets.<p>What it does\n- Tracks income &amp; expenses automatically\n- Handles <em>GST</em>/HST, PST, QST (yes, even Quebec math)\n- Supports US taxes and state sales <em>tax</em>\n- Auto-fills CRA/IRS <em>tax</em> forms so you can just review and file\n- Lets you ask AI things like “What’s my profit this quarter?”\n- 100% free — no limits, no credit card (might have to limit actual receipts image uploads if storage becomes too expansive)<p>Why I made it:<p>Bookkeeping tools are either too expensive <em>or</em> too complicated, especially for small businesses. I wanted something that just works, stays compliant, and doesn’t make you learn <em>accounting</em> to use it.<p>Tech bits\n- Built with NextJS, AWS, a bit of supabase, and a bunch of automations for <em>tax</em> logic\n- Handles messy edge cases like multi-province taxes and mixed personal/business expenses\n- AI is constrained to actual numbers in your books (no hallucinated profit lol)<p>Would love feedback on:\n- Anything confusing <em>or</em> missing in the UI\n- <em>Tax</em> edge cases you think it should handle\n- Ideas for integrations (bank connections, Stripe, etc.)\n- What would make you actually switch to it?<p>It’s still early, but you can try it here: <a href=\"https://indiebooks.io/\" rel=\"nofollow\">https://indiebooks.io/</a><p>Would love to hear what you think, especially if you’re running a small business in Canada <em>or</em> the US.<p>Thanks!<p>-Max"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "tax"
+          ],
+          "value": "Show HN: Indiebooks – Free bookkeeping that auto-fills CRA/IRS <em>tax</em> forms"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://indiebooks.io"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_maxjasper",
+        "story_45534790",
+        "show_hn"
+      ],
+      "children": [
+        45611271,
+        45570506
+      ],
+      "created_at": "2025-10-10T01:59:21Z",
+      "created_at_i": 1760061561,
+      "num_comments": 4,
+      "objectID": "45534790",
+      "points": 7,
+      "story_id": 45534790,
+      "story_text": "Hey everyone,<p>I built Indiebooks.io . A free bookkeeping app that automatically organizes your finances and fills out CRA&#x2F;IRS tax forms for you. It’s built for freelancers, indie devs, and small business owners in Canada and the US who want to stay compliant without spending weekends in spreadsheets.<p>What it does\n- Tracks income &amp; expenses automatically\n- Handles GST&#x2F;HST, PST, QST (yes, even Quebec math)\n- Supports US taxes and state sales tax\n- Auto-fills CRA&#x2F;IRS tax forms so you can just review and file\n- Lets you ask AI things like “What’s my profit this quarter?”\n- 100% free — no limits, no credit card (might have to limit actual receipts image uploads if storage becomes too expansive)<p>Why I made it:<p>Bookkeeping tools are either too expensive or too complicated, especially for small businesses. I wanted something that just works, stays compliant, and doesn’t make you learn accounting to use it.<p>Tech bits\n- Built with NextJS, AWS, a bit of supabase, and a bunch of automations for tax logic\n- Handles messy edge cases like multi-province taxes and mixed personal&#x2F;business expenses\n- AI is constrained to actual numbers in your books (no hallucinated profit lol)<p>Would love feedback on:\n- Anything confusing or missing in the UI\n- Tax edge cases you think it should handle\n- Ideas for integrations (bank connections, Stripe, etc.)\n- What would make you actually switch to it?<p>It’s still early, but you can try it here: <a href=\"https:&#x2F;&#x2F;indiebooks.io&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;indiebooks.io&#x2F;</a><p>Would love to hear what you think, especially if you’re running a small business in Canada or the US.<p>Thanks!<p>-Max",
+      "title": "Show HN: Indiebooks – Free bookkeeping that auto-fills CRA/IRS tax forms",
+      "updated_at": "2026-03-05T22:49:12Z",
+      "url": "https://indiebooks.io"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hi HN, We’re Mahmoud and Alan, building Cyberdesk (<a href=\"https://www.cyberdesk.io/\">https://www.cyberdesk.io/</a>), a deterministic computer use agent for automating Windows desktop applications. Developers use us to automate repetitive tasks in legacy software in healthcare, <em>accounting</em>, construction, and more, by executing clicks and keystrokes directly into the desktop.<p>Here’s a couple demos of Cyberdesk’s computer use agent:<p>A fast file import automation into a legacy desktop app: <a href=\"https://youtu.be/H_lRzrCCN0E\" rel=\"nofollow\">https://youtu.be/H_lRzrCCN0E</a><p>Working on a monster of a Windows monolith called OpenDental (showcases agent learning process as well): <a href=\"https://youtu.be/nXiJDebOJD0\" rel=\"nofollow\">https://youtu.be/nXiJDebOJD0</a>.<p>Filing a W-2 <em>tax</em> form: <a href=\"https://youtu.be/6VNEzHdc8mc\" rel=\"nofollow\">https://youtu.be/6VNEzHdc8mc</a><p>Many industries are stuck with legacy Windows desktop applications, with staff plagued by repetitive tasks that are incredibly time consuming. Vendors offering automations for these end up writing brittle Robotic Process Automation (RPA) scripts <em>or</em> hiring off-shore teams for manual task execution. RPA often breaks due to inevitable UI changes <em>or</em> unexpected popups like a Windows update <em>or</em> a random in-app notification. Off-shore teams are often unreliable and costlier than software, plus they’re not always an option for regulated industries.<p>I previously built RPA scripts impacting 20K+ employees at a Fortune 100 company where I experienced first hand RPA’s brittleness and inflexibility. It was obvious to me that this was a bandaid solution to an unsolved problem. Alan was building a computer use agent for his previous startup and realized its huge potential to automate a ton of manual computer tasks across many industries, so we started working on Cyberdesk.<p>Computer use models can struggle with abstract, long-horizon tasks, but they excel at making context-aware decisions on a screen-by-screen basis, so they’re a good fit for automating these desktop apps.<p>The key to reliability is crafting prompts that are highly specific and well thought out. Much like with ChatGPT, vague <em>or</em> ambiguous prompts won’t <em>get</em> you the results you want. This is especially true in computer use because the model is processing nearly an entire desktop screen’s worth of extra visual information; without precise instructions, it doesn’t know which details to focus on <em>or</em> how to act.<p>Unlike RPA, Cyberdesk’s agents don’t blindly replay clicks. They read the screen state before every action and self-correct when flows drift (pop-ups, latency, UI changes). Unlike off-the-shelf computer use AIs, Cyberdesk runs deterministically in production: the agent primarily\nfollows the steps it has learned and only falls back to reasoning when anomalies occur. Cyberdesk learns workflows from natural-language instructions, capturing nuance and handling dynamic tasks - far beyond what a simple screen recording of a few runs can encode.<p>This approach is good for both reliability and cost: reliability, because we fall back to a computer use model in unexpected situations; and cost because the computer use models are expensive and we only use them when we need to. Otherwise we leverage faster, more affordable visual LLMs for checking the screen state step-by-step during deterministic runs. Our agents are also equipped with tools like failsafes, data extraction, screen evaluation to handle dynamic and sensitive situations.<p>How it works: you install our open source driver on any Windows machine (<a href=\"https://github.com/cyberdesk-hq/cyberdriver\" rel=\"nofollow\">https://github.com/cyberdesk-hq/cyberdriver</a>). It communicates with our backend to receive commands (click, type, scroll, screenshot) and sends back data (screenshots, API responses, etc). You give our computer use agent a detailed natural language description of the process for a given task, just like an SOP for an employee learning a new task for the first time. The agent then leverages computer use AI models to learn the steps and memorizes them by saving each screenshot alongside its action (click on these coordinates, type XYZ, wait for page to load, etc).<p>The agent deterministically runs through these steps to run fast and predictably. In order to account for popups and UI changes, our agent checks the live screen state against the memorized state to determine whether it’s safe to proceed with the memorized step. If no major changes prevent safe execution of the memorized step, it proceeds; otherwise, it falls back to a computer use model with context on past actions and the remaining task.<p>Customers are currently using us for manual tasks like importing and exporting files from legacy desktop applications, booking appointments for patients on a desktop PMS, and data entry for filling our forms like patient profiles and such in an EMR.<p>We don't have a self-serve option yet but we'd love to onboard you manually. Book a demo here to learn more! (<a href=\"https://www.cyberdesk.io/\">https://www.cyberdesk.io/</a>) \nIf you’d rather wait for the self-serve option a little later down the line, please do submit your email here (<a href=\"https://forms.gle/HfQLxMXKcv9Eh8Gs8\" rel=\"nofollow\">https://forms.gle/HfQLxMXKcv9Eh8Gs8</a>) so you can be notified as soon as that’s ready. \nYou can also check out our docs here: <a href=\"https://docs.cyberdesk.io/\">https://docs.cyberdesk.io/</a>.<p>We’d absolutely love to hear your thoughts on our approach and on desktop automation for legacy industries!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_mahmoud-almadi",
+        "story_44901528",
+        "launch_hn"
+      ],
+      "children": [
+        44905715,
+        44904287,
+        44908304,
+        44901807,
+        44905929,
+        44912181,
+        44914143,
+        44902519,
+        44927297,
+        44906390,
+        44928327,
+        44906604,
+        44915966,
+        44907842,
+        44903180,
+        44903943,
+        44917864,
+        44903947
+      ],
+      "created_at": "2025-08-14T15:24:53Z",
+      "created_at_i": 1755185093,
+      "num_comments": 63,
+      "objectID": "44901528",
+      "points": 73,
+      "story_id": 44901528,
+      "story_text": "Hi HN, We’re Mahmoud and Alan, building Cyberdesk (<a href=\"https:&#x2F;&#x2F;www.cyberdesk.io&#x2F;\">https:&#x2F;&#x2F;www.cyberdesk.io&#x2F;</a>), a deterministic computer use agent for automating Windows desktop applications. Developers use us to automate repetitive tasks in legacy software in healthcare, accounting, construction, and more, by executing clicks and keystrokes directly into the desktop.<p>Here’s a couple demos of Cyberdesk’s computer use agent:<p>A fast file import automation into a legacy desktop app: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;H_lRzrCCN0E\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;H_lRzrCCN0E</a><p>Working on a monster of a Windows monolith called OpenDental (showcases agent learning process as well): <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;nXiJDebOJD0\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;nXiJDebOJD0</a>.<p>Filing a W-2 tax form: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;6VNEzHdc8mc\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;6VNEzHdc8mc</a><p>Many industries are stuck with legacy Windows desktop applications, with staff plagued by repetitive tasks that are incredibly time consuming. Vendors offering automations for these end up writing brittle Robotic Process Automation (RPA) scripts or hiring off-shore teams for manual task execution. RPA often breaks due to inevitable UI changes or unexpected popups like a Windows update or a random in-app notification. Off-shore teams are often unreliable and costlier than software, plus they’re not always an option for regulated industries.<p>I previously built RPA scripts impacting 20K+ employees at a Fortune 100 company where I experienced first hand RPA’s brittleness and inflexibility. It was obvious to me that this was a bandaid solution to an unsolved problem. Alan was building a computer use agent for his previous startup and realized its huge potential to automate a ton of manual computer tasks across many industries, so we started working on Cyberdesk.<p>Computer use models can struggle with abstract, long-horizon tasks, but they excel at making context-aware decisions on a screen-by-screen basis, so they’re a good fit for automating these desktop apps.<p>The key to reliability is crafting prompts that are highly specific and well thought out. Much like with ChatGPT, vague or ambiguous prompts won’t get you the results you want. This is especially true in computer use because the model is processing nearly an entire desktop screen’s worth of extra visual information; without precise instructions, it doesn’t know which details to focus on or how to act.<p>Unlike RPA, Cyberdesk’s agents don’t blindly replay clicks. They read the screen state before every action and self-correct when flows drift (pop-ups, latency, UI changes). Unlike off-the-shelf computer use AIs, Cyberdesk runs deterministically in production: the agent primarily\nfollows the steps it has learned and only falls back to reasoning when anomalies occur. Cyberdesk learns workflows from natural-language instructions, capturing nuance and handling dynamic tasks - far beyond what a simple screen recording of a few runs can encode.<p>This approach is good for both reliability and cost: reliability, because we fall back to a computer use model in unexpected situations; and cost because the computer use models are expensive and we only use them when we need to. Otherwise we leverage faster, more affordable visual LLMs for checking the screen state step-by-step during deterministic runs. Our agents are also equipped with tools like failsafes, data extraction, screen evaluation to handle dynamic and sensitive situations.<p>How it works: you install our open source driver on any Windows machine (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;cyberdesk-hq&#x2F;cyberdriver\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;cyberdesk-hq&#x2F;cyberdriver</a>). It communicates with our backend to receive commands (click, type, scroll, screenshot) and sends back data (screenshots, API responses, etc). You give our computer use agent a detailed natural language description of the process for a given task, just like an SOP for an employee learning a new task for the first time. The agent then leverages computer use AI models to learn the steps and memorizes them by saving each screenshot alongside its action (click on these coordinates, type XYZ, wait for page to load, etc).<p>The agent deterministically runs through these steps to run fast and predictably. In order to account for popups and UI changes, our agent checks the live screen state against the memorized state to determine whether it’s safe to proceed with the memorized step. If no major changes prevent safe execution of the memorized step, it proceeds; otherwise, it falls back to a computer use model with context on past actions and the remaining task.<p>Customers are currently using us for manual tasks like importing and exporting files from legacy desktop applications, booking appointments for patients on a desktop PMS, and data entry for filling our forms like patient profiles and such in an EMR.<p>We don&#x27;t have a self-serve option yet but we&#x27;d love to onboard you manually. Book a demo here to learn more! (<a href=\"https:&#x2F;&#x2F;www.cyberdesk.io&#x2F;\">https:&#x2F;&#x2F;www.cyberdesk.io&#x2F;</a>) \nIf you’d rather wait for the self-serve option a little later down the line, please do submit your email here (<a href=\"https:&#x2F;&#x2F;forms.gle&#x2F;HfQLxMXKcv9Eh8Gs8\" rel=\"nofollow\">https:&#x2F;&#x2F;forms.gle&#x2F;HfQLxMXKcv9Eh8Gs8</a>) so you can be notified as soon as that’s ready. \nYou can also check out our docs here: <a href=\"https:&#x2F;&#x2F;docs.cyberdesk.io&#x2F;\">https:&#x2F;&#x2F;docs.cyberdesk.io&#x2F;</a>.<p>We’d absolutely love to hear your thoughts on our approach and on desktop automation for legacy industries!",
+      "title": "Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps",
+      "updated_at": "2026-05-22T17:36:40Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "accounting",
+            "or",
+            "gst",
+            "or",
+            "tax"
+          ],
+          "value": "Hi HN,\nLong time reader here. I am posting for the first time. I am building a SaaS after leaving my job in 2024. I was at one of the FAANG (sweat shop one). After FAANG I joined a mid-size company in Texas. I left on my own accord after seeing how terrible decision it was to leave FAANG. I was an engineer turned manager at both companies. I am not against managing but I am old enough now to be in L5 SWE role.<p>I am coming to realization that job was more comfortable than building the startup. I haven't stopped working for last 6 months and consistently worked 15-16 hours. I have to do so many things such as write code to some extent, sales, marketing, administrative work, compliance, keeping track of accounts, managing churn. It just never ends.<p>It's been a hell of experience but we (team of 2) are not even bringing in survival money. We had two customers and lost one recently. What a shame!<p>We raised money from an unknown VC group (sub $100k) but it has been total disaster. They actually pulled us down, misguided us, and demanded things that we do things &quot;their&quot; way. I wish I had never applied <em>or</em> took funding. It has left a bitter taste in my mouth regarding VC. They have no network and in fact they bad mouthed us to a few investors we met with that resulted in some investers ghosting us completely.<p>Now, we are facing a dilemma. We are giving it one last push before we shut things down. Here is the problem -\n1.  We are in the domain where we have no expertise in. We are technologists and generalists (Data, ML, AI, Python, C++). Implementation and technical solutions are never problem for us. We can build.<p>2. I have read and come to realization that without network there is no business. Either you have existing network of founders, customers <em>or</em> you make one through VCs like YC. How sweet is that anything you build you have buyers lined up <em>or</em> at least providing great advice and early validation.<p>Should we pivot to completely new domain? We dont have expertise in one particular domains area (<em>accounting</em>, <em>tax</em>, supply chain etc.), but we have good knowledge of technology software (think data pipelines, ML, AI models). If we do software for software (e.g. Cursor, Lovable), we worry that closed source might hurt us. Do you think having open source would be a better path for making money?<p>We can back to job market but things are not green on other side and it is taking 6 months <em>or</em> so for people to <em>get</em> jobs based on my reading. I want to try one last time.<p>We are stuck without much guidance. What would be your recommendation?"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "or",
+            "or"
+          ],
+          "value": "Ask HN: How to make money with SaaS without network <em>or</em> VC funding?"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_squareloop",
+        "story_44460574",
+        "ask_hn"
+      ],
+      "children": [
+        44467979,
+        44462497,
+        44460979,
+        44460765,
+        44464277,
+        44470107,
+        44474706,
+        44461459
+      ],
+      "created_at": "2025-07-04T02:09:17Z",
+      "created_at_i": 1751594957,
+      "num_comments": 8,
+      "objectID": "44460574",
+      "points": 6,
+      "story_id": 44460574,
+      "story_text": "Hi HN,\nLong time reader here. I am posting for the first time. I am building a SaaS after leaving my job in 2024. I was at one of the FAANG (sweat shop one). After FAANG I joined a mid-size company in Texas. I left on my own accord after seeing how terrible decision it was to leave FAANG. I was an engineer turned manager at both companies. I am not against managing but I am old enough now to be in L5 SWE role.<p>I am coming to realization that job was more comfortable than building the startup. I haven&#x27;t stopped working for last 6 months and consistently worked 15-16 hours. I have to do so many things such as write code to some extent, sales, marketing, administrative work, compliance, keeping track of accounts, managing churn. It just never ends.<p>It&#x27;s been a hell of experience but we (team of 2) are not even bringing in survival money. We had two customers and lost one recently. What a shame!<p>We raised money from an unknown VC group (sub $100k) but it has been total disaster. They actually pulled us down, misguided us, and demanded things that we do things &quot;their&quot; way. I wish I had never applied or took funding. It has left a bitter taste in my mouth regarding VC. They have no network and in fact they bad mouthed us to a few investors we met with that resulted in some investers ghosting us completely.<p>Now, we are facing a dilemma. We are giving it one last push before we shut things down. Here is the problem -\n1.  We are in the domain where we have no expertise in. We are technologists and generalists (Data, ML, AI, Python, C++). Implementation and technical solutions are never problem for us. We can build.<p>2. I have read and come to realization that without network there is no business. Either you have existing network of founders, customers or you make one through VCs like YC. How sweet is that anything you build you have buyers lined up or at least providing great advice and early validation.<p>Should we pivot to completely new domain? We dont have expertise in one particular domains area (accounting, tax, supply chain etc.), but we have good knowledge of technology software (think data pipelines, ML, AI models). If we do software for software (e.g. Cursor, Lovable), we worry that closed source might hurt us. Do you think having open source would be a better path for making money?<p>We can back to job market but things are not green on other side and it is taking 6 months or so for people to get jobs based on my reading. I want to try one last time.<p>We are stuck without much guidance. What would be your recommendation?",
+      "title": "Ask HN: How to make money with SaaS without network or VC funding?",
+      "updated_at": "2026-01-11T01:17:26Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 23,
+  "nbPages": 4,
+  "page": 0,
+  "params": "query=accounting+OR+gst+OR+tax&tags=story&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 93,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 20
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 2,
+        "total": 2
+      }
+    },
+    "fetch": {
+      "query": 15,
+      "scanning": 76,
+      "total": 92
+    },
+    "total": 93
+  },
+  "query": "accounting OR gst OR tax",
+  "serverTimeMS": 96
+}

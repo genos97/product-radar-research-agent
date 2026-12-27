@@ -1,0 +1,43 @@
+{
+  "topic": "Cyber Resilience Act",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "Cyber Resilience Act alternative OR expensive",
+      "date": "2026-12-14",
+      "engagement": 2,
+      "scope": "issue",
+      "url": "https://github.com/lioramilbaum/pharos/issues/27",
+      "snippet": "Assess EU Cyber Resilience Act (CRA) requirements and positioning - ## What the CRA is The EU Cyber Resilience Act (Regulation (EU) 2024/2847) sets cybersecurity requirements for products with digital elements placed on the EU market, software included. - **10 December 2024:** the regulation entered"
+    },
+    {
+      "source": "github_issues",
+      "query": "Cyber Resilience Act alternative OR expensive",
+      "date": "2026-11-15",
+      "engagement": 2,
+      "scope": "issue",
+      "url": "https://github.com/UMMgl/ha-arpav-meteo-idro/issues/18",
+      "snippet": "Cyber Resilience Act (EU 2024/2847) compliance - Track the requirements of the **EU Cyber Resilience Act** (Regulation (EU) 2024/2847) for ARPAV Meteo e Idro. Timeline: in force since 10 December 2024; vulnerability and incident reporting obligations apply from **11 September 2026**; all other oblig"
+    },
+    {
+      "source": "github_issues",
+      "query": "Cyber Resilience Act alternative OR expensive",
+      "date": "2026-12-15",
+      "engagement": 1,
+      "scope": "issue",
+      "url": "https://github.com/xila-project/workspace/issues/70",
+      "snippet": "Prepare Xila for integrators under the Cyber Resilience Act - ## Problem The EU Cyber Resilience Act (Regulation (EU) 2024/2847) applies to products with digital elements that are sold in the EU. Its reporting obligations apply since 11 September 2026. Its main obligations, including security update"
+    },
+    {
+      "source": "github_issues",
+      "query": "Cyber Resilience Act alternative OR expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/seba-dvd/Straja/issues/39",
+      "snippet": "Product documents for the EU Cyber Resilience Act - ### Why A paid service offered through the free app probably makes Straja a product under EU rules. Reporting duties then start with the first sale, and from 11 December 2027 documents and security updates are required. A lawyer has to confirm this"
+    }
+  ]
+}

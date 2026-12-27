@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 4,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=India+B2B+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 51,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 14
+    },
+    "fetch": {
+      "query": 49,
+      "total": 50
+    },
+    "total": 51
+  },
+  "query": "India B2B open source free",
+  "serverTimeMS": 53
+}

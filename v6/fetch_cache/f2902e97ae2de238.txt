@@ -1,0 +1,87 @@
+{
+  "items": [
+    {
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 66901119,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1617349017,
+      "creation_date": 1617266202,
+      "body": "I&#39;m using razorpay_flutter, to integrate Payments, my problem is, if I select UPI as a payment option, and while the payment is getting processed, if I cancel the payment, it still goes in PaymentSuccessResponse. According to documentation of razorpay, if Payment is cancelled by user means, it should go in PaymentFailureResponse.\nHere&#39;s my code:\n",
+      "excerpt": "I&#39;m using razorpay_flutter, to integrate Payments, my problem is, if I select <span class=\"highlight\">UPI</span> as a payment option, and while the payment is getting processed, if I cancel the payment, it still goes in PaymentSuccessResponse &hellip; According to documentation of <span class=\"highlight\">razorpay</span>, if Payment is cancelled by user means, it should go in PaymentFailureResponse. &hellip; ",
+      "title": "Not able to cancel UPI payments Razorpay Flutter"
+    },
+    {
+      "tags": [
+        "android",
+        "razorpay"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 69787048,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1635686007,
+      "creation_date": 1635684771,
+      "body": "I am working on the android studio when I am trying payment gateway integration using Razorpay. when I am using the card payment method it is working fine but whenever using the UPI payment method it gives the following error.\n",
+      "excerpt": "I am working on the android studio when I am trying payment gateway integration using <span class=\"highlight\">Razorpay</span>. when I am using the card payment method it is working fine but whenever using the <span class=\"highlight\">UPI</span> payment method it gives &hellip; ",
+      "title": "upi payment getting error in razorpay android integration"
+    },
+    {
+      "tags": [
+        "react-native",
+        "razorpay",
+        "upi"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 61538818,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1598949782,
+      "creation_date": 1588320130,
+      "body": "I am trying to implement UPI payment in my react native app but my app is crashing on successful payment. I have already implemented card payment and that works perfectly but the app is crashing in the case of UPI payment, even though I am getting a successful payment alert. I am using the customui SDK for implementing Razorpay payments. I am not getting any kind of exception or error so I am stuck. Any help would be appreciated. Thank you.\n\nRazorpay Code\n\n",
+      "excerpt": "I am trying to implement <span class=\"highlight\">UPI</span> payment in my react native app but my app is crashing on successful payment. &hellip; I am using the customui SDK for implementing <span class=\"highlight\">Razorpay</span> payments. I am not getting any kind of exception or error so I am stuck. Any help would be appreciated. Thank you. &hellip; ",
+      "title": "Why does react native app crash after confirming upi payment with razorpay?"
+    },
+    {
+      "tags": [
+        "asp.net",
+        "asp.net-core",
+        "webapi",
+        "razorpay",
+        "upi"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 65558271,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1731166666,
+      "creation_date": 1609739886,
+      "body": "I want to integrate web api of RazorPay by which I will get the bank details by providing the IFSC code.\nI have a code which works fine in ASP.Net Core but not working in ASP.Net 4.7.\nASP.Net core code:\n\nSource URL: https://www.techstackexperts.com/2020/05/complete-example-of-razorpay-api-to-get.html?showComment=1609738264273#c1227651246871561148\nin  I am getting an error. Please advise, asp.net relevant code for the same.",
+      "excerpt": "I want to integrate web api of <span class=\"highlight\">RazorPay</span> by which I will get the bank details by providing the IFSC code.\nI have a code which works fine in ASP.Net Core but not working in ASP.Net 4.7. &hellip; apiResponse = await response.Content.ReadAsStringAsync();\n    bank = JsonConvert.DeserializeObject&lt;BankModel&gt;(apiResponse);\n  }\n}\n}\n\nSource URL: https://www.techstackexperts.com/2020/05/complete-example-of-<span class=\"highlight\">razorpay</span>-api-to-get.html &hellip; ",
+      "title": "Integrate RazorPay UPI in ASP.Net to fetch bank details by IFSC code"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 283
+}

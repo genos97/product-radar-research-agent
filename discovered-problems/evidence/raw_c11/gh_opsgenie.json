@@ -1,0 +1,43 @@
+{
+  "topic": "Opsgenie",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "github_issues",
+      "query": "Opsgenie alternative OR expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/StyxWorks/hermes/issues/246",
+      "snippet": "Add provider: Opsgenie - Tracking issue for **Opsgenie**, part of #116 (DevOps, Incident Management & Project Tracking). ## Why it is tracked - Available in Shoutrrr (`S` in the epic) ## Proposed scope - [ ] Research the API: authentication, payload format, size limits, rate limits, retry safety - ["
+    },
+    {
+      "source": "github_issues",
+      "query": "Opsgenie alternative OR expensive",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/nypoet/flarehook/issues/64",
+      "snippet": "Opsgenie destination - Create and close alerts through the Alert API, with the fingerprint as alias."
+    },
+    {
+      "source": "github_issues",
+      "query": "Opsgenie alternative OR expensive",
+      "date": "2026-11-02",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/Shama489/Data_Monitoring_Tool/issues/159",
+      "snippet": "mplement Generic Webhook and Incident Management Integrations (PagerDuty/Opsgenie) - Currently, the platform supports Email, SMS, WhatsApp, Slack, and Microsoft Teams notifications. However, it lacks generic webhook support and dedicated integrations with incident management platforms. Implement an "
+    },
+    {
+      "source": "github_issues",
+      "query": "Opsgenie alternative OR expensive",
+      "date": "2026-10-24",
+      "engagement": 0,
+      "scope": "issue",
+      "url": "https://github.com/CoderHariswar/resilio-ai/issues/8",
+      "snippet": "[provider] Opsgenie notifier - Add `resilio/providers/notifications/opsgenie.py` using the Opsgenie Alert API (`POST /v2/alerts`, close the alert on RESOLVED). `teams.py` and `pagerduty.py` are good templates; use the incident id as the Opsgenie `alias` so updates dedupe. Guide: [CONTRIBUTING.md](ht"
+    }
+  ]
+}

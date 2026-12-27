@@ -1,0 +1,55 @@
+{
+  "topic": "mailchimp",
+  "checked_at_utc": "2026-12-25T19:58:18Z",
+  "autocomplete": {
+    "mailchimp alternative": {
+      "suggestions": [
+        "mailchimp alternatives",
+        "mailchimp alternatives free",
+        "mailchimp alternatives for nonprofits",
+        "mailchimp alternatives uk",
+        "mailchimp alternatives for small business",
+        "mailchimp alternatives canada",
+        "mailchimp alternatives open source",
+        "what is the best alternative to mailchimp"
+      ]
+    },
+    "mailchimp pricing": {
+      "suggestions": [
+        "mailchimp pricing plans",
+        "mailchimp pricing india",
+        "mailchimp pricing tiers",
+        "mailchimp pricing uk",
+        "mailchimp pricing canada",
+        "mailchimp pricing nz",
+        "mailchimp pricing nonprofit",
+        "mailchimp pricing plans nonprofit"
+      ]
+    },
+    "best mailchimp tool": {
+      "suggestions": []
+    },
+    "how to automate mailchimp": {
+      "suggestions": [
+        "how to automate mailchimp",
+        "how to automate emails in mailchimp"
+      ]
+    }
+  },
+  "hn_velocity": {
+    "last_12m_hits": 125,
+    "prior_12m_hits": 114,
+    "yoy_ratio": 1.1,
+    "direction": "stable",
+    "errors": []
+  },
+  "competitor_urls": [
+    {
+      "url": "https://mailchimp.com/pricing/",
+      "http_status": 200,
+      "reachable": true,
+      "error": null,
+      "text_preview": "Mailchimp Pricing Plans | Get Started Today | Mailchimp Skip to main content Industries and Solutions Industries and Solutions See what\u2019s new Industry Restaurants Entertainment + Leisure Non-profit Ecommerce Small Business Professional Services Mid Market Solutions Email marketing WhatsApp marketing New! Mobile messaging tools AI marketing tools Marketing automations Content creation tools Social media marketing Reporting and analytics Lead generation platform Templates All audience tools See all features and solutions Help Center Case Studies Events Professional Services Hire an Expert Person"
+    }
+  ]
+}

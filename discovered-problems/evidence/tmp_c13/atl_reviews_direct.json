@@ -1,0 +1,90 @@
+[
+  {
+    "addon": "Structure by Tempo",
+    "key": "com.almworks.jira.structure",
+    "stars": 3,
+    "date": "2025-06-16",
+    "url": "https://marketplace.atlassian.com/apps/1210617?tab=reviews",
+    "quote": "This app makes an amazing job in order to have an overview over our Jira issues. It is really simple to use for the basic use-cases. Formulas can be tricky to build but AI helps a lot there. We recently moved from Data Center to the Cloud and there are quite some limitations in the Cloud version whi"
+  },
+  {
+    "addon": "Structure by Tempo",
+    "key": "com.almworks.jira.structure",
+    "stars": 1,
+    "date": "2025-04-15",
+    "url": "https://marketplace.atlassian.com/apps/1210617?tab=reviews",
+    "quote": "Not working properly do not detect de start date and end date of each topic."
+  },
+  {
+    "addon": "Structure by Tempo",
+    "key": "com.almworks.jira.structure",
+    "stars": 1,
+    "date": "2025-03-20",
+    "url": "https://marketplace.atlassian.com/apps/1210617?tab=reviews",
+    "quote": ""
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 2,
+    "date": "2026-04-14",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "5 Months jira 11 and no update for this plugin :-( We need this app! We cant update all our instances cause of missing compatibility"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 3,
+    "date": "2026-04-01",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "On Datacenter this app was essential for us, due to its dynamic filtering on dashboards without those standard Jira static filters, that you must use in Gadgets. This makes the basic issue search/filtering largely obsolete. However in Jira Cloud we encountered massive performance issues with this ap"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 3,
+    "date": "2026-03-30",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "Great app, but support for Jira 11 has been missing for months. Our users currently have to use the default dashboards and would like to see rich filters brought back. We hope a compatible version will be released as soon as possible. Update: After a half-year delay a compatible new version has been"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 1,
+    "date": "2026-03-06",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "I see several posts online where this app has not been updated for Jira 11.3. It's been months since Jira 11.3, and this app is core for our setup. Without it, we would have to get different addons to create queues, or rely on the garbage native Jira dashboards. Really hope they publish some sort of"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 1,
+    "date": "2026-03-06",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": "We've been using Rich Filter since before it was bought by AppFire. In January we've updated our JIRA instance to 11.3.1 and its March and they still don't have a release \"because of wider version adoption\". We are facing huge disruptions in reporting because of this and they are not even willing to"
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 1,
+    "date": "2025-12-16",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": ""
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 1,
+    "date": "2025-03-31",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": ""
+  },
+  {
+    "addon": "Rich Filters for Jira Dashboards",
+    "key": "com.qotilabs.jira.rich-filters-plugin",
+    "stars": 2,
+    "date": "2025-02-12",
+    "url": "https://marketplace.atlassian.com/apps/1214789?tab=reviews",
+    "quote": ""
+  }
+]

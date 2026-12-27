@@ -1,0 +1,42 @@
+{
+  "query": "invoicing",
+  "count": 3,
+  "errors": [
+    "source_diversity_warning: only 3 distinct platforms (atlassian_marketplace_paid,mozilla_amo_reviews,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "invoicing",
+      "target_product": "Time Tracker for Jira Cloud & DC",
+      "url": "https://marketplace.atlassian.com/apps/294/jira-timesheet-plugin?tab=reviews",
+      "date": "2026-07-28",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I've been using it for almost eight months, but it has been giving intermittent issues. The logging time widget won't load up under the issues, and the time tracking report does not load up. For the last two days, it's not just intermittent. It's dead, and nothing is being loaded at all."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "invoicing",
+      "target_product": "Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools (20,000+ installs)",
+      "url": "https://wordpress.org/support/topic/bug-not-fixed-no-support/",
+      "date": "2026-12-10",
+      "installs_or_engagement": "20,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_verbatim_complaint",
+      "verbatim_quote": "[Booster for WooCommerce \u2013 PDF Invoices, Abandoned Cart, Variation Swatches & 100+ Tools] Bug not fixed, no support (1 star): Replies: 0 Rating: 1 star We reported bug 17th of Aug 2026. The bug report was well documented and included all essential for fix. First we received replies with promises for"
+    },
+    {
+      "source_platform": "mozilla_amo_reviews",
+      "query": "invoicing",
+      "target_product": "Copyfish (15,018 daily users)",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/copyfish-ocr-software/reviews/",
+      "date": "2025-10-01",
+      "installs_or_engagement": "15,018 daily users",
+      "rating": "1\u2605",
+      "spend_signal": "browser_ext_verbatim_complaint",
+      "verbatim_quote": "Prevents page elements from showing/loading, prevents proper login in accounts etc."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+id,concept,verdict,score_100,evidence_confidence,dem_15,att_15,dist_15,wedge_12,sev_10,freq_10,conv_8,tech_5,price_5,time_5,est_som_arr,mor_stack
+C7-CAND-02,Shopify Supplier & POS Inventory Sync (Dry-Run + Rollback),INVESTIGATE FURTHER (Pre-Code Validation Required),71.3,Medium,8.0,5.0,6.0,6.0,8.5,9.0,7.0,7.5,9.5,8.0,$117.6k-$234.4k,Shopify App Store (0% <$1M + 2.9% proc.)
+C7-CAND-01,Shopify Bulk CSV/Metafield Ops (Matrixify Wedge),REJECT (P0),0.0,Medium-High,0,0,0,0,0,0,0,0,0,0,$107.6k-$217.6k,Shopify App Store (0% <$1M + 2.9% proc.)
+C7-CAND-07,Atlassian Forge PDF/Word Exporter (Better PDF/Xporter Wedge),REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,$79.8k-$157.5k,Atlassian Forge (0% <$1M)
+C7-CAND-03,WordPress Woo/ACF CSV/XML Exporter (WP All Import Wedge),REJECT (P0),0.0,High,0,0,0,0,0,0,0,0,0,0,$41.7k-$83.3k,Paddle / Polar.sh / Dodo Payments

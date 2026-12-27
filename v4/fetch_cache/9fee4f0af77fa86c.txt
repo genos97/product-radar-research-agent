@@ -1,0 +1,396 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "I develop alongside a coding agent and I work from <em>GitHub</em> <em>Issues</em>. Handing an issue to the agent meant gh, and gh meant invented flags, retries, and fetching the same issue twice because it had forgotten. How to drive a <em>general</em>-purpose CLI is not what I want in a rules file. That file should hold what is specific to the project.<p>What I actually want is narrower than a tool: the agent should read <em>issues</em>, and it should not be able to touch them. So ghfs mounts your <em>issues</em> as read-only files. There is no path from ghfs to <em>GitHub</em> that writes, so nothing the agent does through the mount can change an issue. One caveat, stated once: the token comes from <em>GitHub</em>'s device flow with repo scope, so read-only is enforced by ghfs rather than by the token, and the security page on the site covers what that does and does not mean.<p>In practice, .ghfs/<em>github</em>/<em>issues</em>/open/42.md is a file. It is there before the task starts, so the agent opens it like any other file and never fetches anything mid-task. It does not sync in real time. What is on disk is as recent as the last fetch.<p>It is Go and FUSE. macOS needs Apple Silicon, macOS 26 or later, and macFUSE 5.4.0, which is a narrow requirement and I would rather you know it here than at the mount. Linux needs libfuse3. Windows works inside WSL 2.<p>One thing the benchmark showed that I did not design: given the files, the agent read the surrounding <em>issues</em> on its own, so multi-issue work cost about 49% more tokens across ten runs. What it does with that context depends on how you prompt it far more than on ghfs, so I am not claiming an effect either way. Every run is on the benchmarks page.<p>It is paid: free for one repository, $5/month or $48/year for unlimited repositories. It is not open source. I have watched enough maintainers wear themselves out that I would rather charge for it and keep it alive. Today it is <em>GitHub</em> <em>Issues</em> only. What is planned next, and which plan it lands in, is on the site's roadmap and <em>pricing</em> pages, with no dates attached.<p>If you try it on a real issue of yours, I would like to hear what got in the way."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github",
+            "issues"
+          ],
+          "value": "Show HN: ghfs – A read-only FUSE filesystem that keeps <em>GitHub</em> <em>issues</em> on disk"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://ghfs.dev/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ghfs_dev",
+        "story_49796385"
+      ],
+      "comment_text": "I develop alongside a coding agent and I work from GitHub Issues. Handing an issue to the agent meant gh, and gh meant invented flags, retries, and fetching the same issue twice because it had forgotten. How to drive a general-purpose CLI is not what I want in a rules file. That file should hold what is specific to the project.<p>What I actually want is narrower than a tool: the agent should read issues, and it should not be able to touch them. So ghfs mounts your issues as read-only files. There is no path from ghfs to GitHub that writes, so nothing the agent does through the mount can change an issue. One caveat, stated once: the token comes from GitHub&#x27;s device flow with repo scope, so read-only is enforced by ghfs rather than by the token, and the security page on the site covers what that does and does not mean.<p>In practice, .ghfs&#x2F;github&#x2F;issues&#x2F;open&#x2F;42.md is a file. It is there before the task starts, so the agent opens it like any other file and never fetches anything mid-task. It does not sync in real time. What is on disk is as recent as the last fetch.<p>It is Go and FUSE. macOS needs Apple Silicon, macOS 26 or later, and macFUSE 5.4.0, which is a narrow requirement and I would rather you know it here than at the mount. Linux needs libfuse3. Windows works inside WSL 2.<p>One thing the benchmark showed that I did not design: given the files, the agent read the surrounding issues on its own, so multi-issue work cost about 49% more tokens across ten runs. What it does with that context depends on how you prompt it far more than on ghfs, so I am not claiming an effect either way. Every run is on the benchmarks page.<p>It is paid: free for one repository, $5&#x2F;month or $48&#x2F;year for unlimited repositories. It is not open source. I have watched enough maintainers wear themselves out that I would rather charge for it and keep it alive. Today it is GitHub Issues only. What is planned next, and which plan it lands in, is on the site&#x27;s roadmap and pricing pages, with no dates attached.<p>If you try it on a real issue of yours, I would like to hear what got in the way.",
+      "created_at": "2026-09-22T03:12:58Z",
+      "created_at_i": 1790046778,
+      "objectID": "49796397",
+      "parent_id": 49796385,
+      "story_id": 49796385,
+      "story_title": "Show HN: ghfs – A read-only FUSE filesystem that keeps GitHub issues on disk",
+      "story_url": "https://ghfs.dev/",
+      "updated_at": "2026-09-29T14:26:28Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "Are you talking about Argo Tunnel or something else? Argo Tunnel was made free this year [1]. I don't think you even need a Cloudflare account. Also, I don't believe UDP by itself is supported yet (only QUIC &amp; TCP) according to the <em>github</em> <em>issue</em> [2]. Is it possible there was a miscommunication. Our PMs love to talk to potential customers of products we're building so that we make sure we're building what you want &amp; engaging with you when we have it ready as early beta users.<p>&quot;<em>General</em> CDN stuff&quot; is a bit too vague so I'm not really sure what you're referring to. I'm also not really sure what &quot;get past the published <em>pricing</em>&quot; means or how that relates to features being &quot;locked&quot; behind sales calls.<p>I'm sincerely trying to understand your experience and any suggestions you have to understand how I can push internally for us to be better and I appreciate your time in any responses you provide.<p>[1] <a href=\"https://blog.cloudflare.com/a-free-argo-tunnel-for-your-next-project/\" rel=\"nofollow\">https://blog.cloudflare.com/a-free-argo-tunnel-for-your-next...</a>\n[2] <a href=\"https://github.com/cloudflare/cloudflared/issues/215\" rel=\"nofollow\">https://<em>github</em>.com/cloudflare/cloudflared/<em>issues</em>/215</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Debunking Cloudflare’s recent performance tests"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.fastly.com/blog/debunking-cloudflares-recent-performance-tests"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_vlovich123",
+        "story_29465729"
+      ],
+      "children": [
+        29471640
+      ],
+      "comment_text": "Are you talking about Argo Tunnel or something else? Argo Tunnel was made free this year [1]. I don&#x27;t think you even need a Cloudflare account. Also, I don&#x27;t believe UDP by itself is supported yet (only QUIC &amp; TCP) according to the github issue [2]. Is it possible there was a miscommunication. Our PMs love to talk to potential customers of products we&#x27;re building so that we make sure we&#x27;re building what you want &amp; engaging with you when we have it ready as early beta users.<p>&quot;General CDN stuff&quot; is a bit too vague so I&#x27;m not really sure what you&#x27;re referring to. I&#x27;m also not really sure what &quot;get past the published pricing&quot; means or how that relates to features being &quot;locked&quot; behind sales calls.<p>I&#x27;m sincerely trying to understand your experience and any suggestions you have to understand how I can push internally for us to be better and I appreciate your time in any responses you provide.<p>[1] <a href=\"https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;a-free-argo-tunnel-for-your-next-project&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.cloudflare.com&#x2F;a-free-argo-tunnel-for-your-next...</a>\n[2] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;cloudflared&#x2F;issues&#x2F;215\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;cloudflare&#x2F;cloudflared&#x2F;issues&#x2F;215</a>",
+      "created_at": "2021-12-07T06:18:23Z",
+      "created_at_i": 1638857903,
+      "objectID": "29469546",
+      "parent_id": 29469258,
+      "story_id": 29465729,
+      "story_title": "Debunking Cloudflare’s recent performance tests",
+      "story_url": "https://www.fastly.com/blog/debunking-cloudflares-recent-performance-tests",
+      "updated_at": "2024-09-20T10:00:22Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "I've started hosting some really small projects with Microsoft's Visual Studio Online (&quot;Team Services&quot; now). It's surprising what you get for free.<p><a href=\"https://www.visualstudio.com/pricing/visual-studio-team-services-pricing-vs\" rel=\"nofollow\">https://www.visualstudio.com/<em>pricing</em>/visual-studio-team-serv...</a><p>Work's blessed me with an MSDN Enterprise subscription, so I get some extra bells and whistles. Discounting the extras, it's a hosted version of TFS for free (for five developers + unlimited &quot;stakeholders&quot;). Which is great if you have bug bears about <em>GitHub</em>'s <em>issue</em> tracking.<p><a href=\"https://www.visualstudio.com/features/agiletools-vs\" rel=\"nofollow\">https://www.visualstudio.com/features/agiletools-vs</a><p>It's not going to replace <em>GitHub</em> for me, yet. I think Microsoft said it themselves when they started hosting projects on <em>GitHub</em> instead of Codeplex: &quot;<em>GitHub</em> is where the community is.&quot;<p>EDIT: I should say, VSO/VSTS is really focused towards .NET development. It has some special Java support, too, and beyond that it's <em>general</em> purpose enough to work with other languages."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "<em>GitHub</em> lock-in?"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "http://agateau.com/2016/<em>github</em>-lock-in"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_taspeotis",
+        "story_11138201"
+      ],
+      "children": [
+        11140501
+      ],
+      "comment_text": "I&#x27;ve started hosting some really small projects with Microsoft&#x27;s Visual Studio Online (&quot;Team Services&quot; now). It&#x27;s surprising what you get for free.<p><a href=\"https:&#x2F;&#x2F;www.visualstudio.com&#x2F;pricing&#x2F;visual-studio-team-services-pricing-vs\" rel=\"nofollow\">https:&#x2F;&#x2F;www.visualstudio.com&#x2F;pricing&#x2F;visual-studio-team-serv...</a><p>Work&#x27;s blessed me with an MSDN Enterprise subscription, so I get some extra bells and whistles. Discounting the extras, it&#x27;s a hosted version of TFS for free (for five developers + unlimited &quot;stakeholders&quot;). Which is great if you have bug bears about GitHub&#x27;s issue tracking.<p><a href=\"https:&#x2F;&#x2F;www.visualstudio.com&#x2F;features&#x2F;agiletools-vs\" rel=\"nofollow\">https:&#x2F;&#x2F;www.visualstudio.com&#x2F;features&#x2F;agiletools-vs</a><p>It&#x27;s not going to replace GitHub for me, yet. I think Microsoft said it themselves when they started hosting projects on GitHub instead of Codeplex: &quot;GitHub is where the community is.&quot;<p>EDIT: I should say, VSO&#x2F;VSTS is really focused towards .NET development. It has some special Java support, too, and beyond that it&#x27;s general purpose enough to work with other languages.",
+      "created_at": "2016-02-20T03:02:32Z",
+      "created_at_i": 1455937352,
+      "objectID": "11138542",
+      "parent_id": 11138201,
+      "story_id": 11138201,
+      "story_title": "GitHub lock-in?",
+      "story_url": "http://agateau.com/2016/github-lock-in",
+      "updated_at": "2024-09-19T22:51:14Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "a few questions: is there a <em>general</em> FAQ besides the one about <em>pricing</em>?<p>does sourcehut have tools to import assets like wiki, <em>issues</em>, etc, from <em>github</em>/gitlab besides the git repository?<p>what payment options do you offer? credit card, paypal, crypto?<p>is there a trial period? basically, can i import my projects and make sure everything is working the way i need to before i start paying (with the expectation that if i am not satisfied, the projects will be deleted again)<p>if i decide to selfhost sourcehut, can i easily replicate all my projects from public sourcehut? (the promise of full data autonomy suggests that this may be a feature in the future)<p>is 2FA required or optional?<p>is it possible to pay for other peoples projects? like gandi and some other domain hosting services allow anyone to pay for any domain, even if they don't own it, such a feature would be very useful for project hosting too.<p>it would allow small projects to receive &quot;donations&quot; in form of hosting credit, or allow a project community to continue managing a project even if the account manager is unavailable."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Gitlab plans to delete dormant projects in free accounts [rumor]"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.theregister.com/2022/08/04/gitlab_data_retention_policy/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_em-bee",
+        "story_32338481"
+      ],
+      "children": [
+        32343138
+      ],
+      "comment_text": "a few questions: is there a general FAQ besides the one about pricing?<p>does sourcehut have tools to import assets like wiki, issues, etc, from github&#x2F;gitlab besides the git repository?<p>what payment options do you offer? credit card, paypal, crypto?<p>is there a trial period? basically, can i import my projects and make sure everything is working the way i need to before i start paying (with the expectation that if i am not satisfied, the projects will be deleted again)<p>if i decide to selfhost sourcehut, can i easily replicate all my projects from public sourcehut? (the promise of full data autonomy suggests that this may be a feature in the future)<p>is 2FA required or optional?<p>is it possible to pay for other peoples projects? like gandi and some other domain hosting services allow anyone to pay for any domain, even if they don&#x27;t own it, such a feature would be very useful for project hosting too.<p>it would allow small projects to receive &quot;donations&quot; in form of hosting credit, or allow a project community to continue managing a project even if the account manager is unavailable.",
+      "created_at": "2022-08-04T13:43:24Z",
+      "created_at_i": 1659620604,
+      "objectID": "32342784",
+      "parent_id": 32341790,
+      "story_id": 32338481,
+      "story_title": "Gitlab plans to delete dormant projects in free accounts [rumor]",
+      "story_url": "https://www.theregister.com/2022/08/04/gitlab_data_retention_policy/",
+      "updated_at": "2024-09-20T11:42:29Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "This is great news. Now I can utilize any CDN provider that supports S3. Like bunny.net [1] which has image optimization, just like Supabase does but with better <em>pricing</em> and features.<p>I have been developing with Supabase past two months. I would say there are still some rough corners in <em>general</em> and some basic features missing. Example Supabase storage has no direct support for metadata [2][3].<p>Overall I like the launch week and development they are doing. But more attention to basic features and little details would be needed because implementing workarounds for basic stuff is not ideal.<p>[1] <a href=\"https://bunny.net/\" rel=\"nofollow\">https://bunny.net/</a>  \n[2] <a href=\"https://github.com/orgs/supabase/discussions/5479\">https://<em>github</em>.com/orgs/supabase/discussions/5479</a>  \n[3] <a href=\"https://github.com/supabase/storage/issues/439\">https://<em>github</em>.com/supabase/storage/<em>issues</em>/439</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Supabase Storage now supports the S3 protocol"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://supabase.com/blog/s3-compatible-storage"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_devjume",
+        "story_40083807"
+      ],
+      "children": [
+        40084782,
+        40099211
+      ],
+      "comment_text": "This is great news. Now I can utilize any CDN provider that supports S3. Like bunny.net [1] which has image optimization, just like Supabase does but with better pricing and features.<p>I have been developing with Supabase past two months. I would say there are still some rough corners in general and some basic features missing. Example Supabase storage has no direct support for metadata [2][3].<p>Overall I like the launch week and development they are doing. But more attention to basic features and little details would be needed because implementing workarounds for basic stuff is not ideal.<p>[1] <a href=\"https:&#x2F;&#x2F;bunny.net&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;bunny.net&#x2F;</a>  \n[2] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;supabase&#x2F;discussions&#x2F;5479\">https:&#x2F;&#x2F;github.com&#x2F;orgs&#x2F;supabase&#x2F;discussions&#x2F;5479</a>  \n[3] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;supabase&#x2F;storage&#x2F;issues&#x2F;439\">https:&#x2F;&#x2F;github.com&#x2F;supabase&#x2F;storage&#x2F;issues&#x2F;439</a>",
+      "created_at": "2024-04-19T09:11:33Z",
+      "created_at_i": 1713517893,
+      "objectID": "40084701",
+      "parent_id": 40083807,
+      "story_id": 40083807,
+      "story_title": "Supabase Storage now supports the S3 protocol",
+      "story_url": "https://supabase.com/blog/s3-compatible-storage",
+      "updated_at": "2024-09-20T16:53:02Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "I'm getting <i>into</i> indie game development. I know next to nothing on game dev, but figured i'd still reply since this specific part interests me quite a bit.<p>&gt; How do you manage / version assets? Git? Git LFS? ...?<p>Recently i started working and planning on a 2D game. However i wanted 3D assets, and so the process was very asset and pipeline heavy. As such i wanted my code to always match concrete versions of asset sources - blender/etc - and so i searched around. Git LFS fit wonderfully, with one <em>issue</em>: It's centralized.<p><em>Github</em>'s Git LFS support is iffy. Their <em>pricing</em> is harsh (imo, for an indie dev) and i couldn't find ways to prune history to save cost. Likewise the entire design of Git LFS requires a centralized server, something i didn't understand.<p>So since i have a passion and existing projects in various Content Addressable Stores, i decided to attempt to make my own &quot;Git LFS&quot; with a more natural Git-like behavior. Eg syncs over SSH, not requiring servers, etc. I don't want to link it here (anonymous account), but even if i did i wouldn't advise anyone use it - it's a toy project more than anything.<p>With that said i found the <em>general</em> workflow of Git LFS to be excellent for this purpose (minus the flaws i mentioned). Tracking binary assets worked wonderfully and allowed my code to always match explicit versions of the asset sources - making my pipeline feel very repeatable.<p>I am a single dev on the game project so i didn't test the binary [un]locking features though - but i hear good things there."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Unreal Engine 4.26"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://docs.unrealengine.com/en-US/WhatsNew/Builds/ReleaseNotes/4_26/index.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_adkadskhj",
+        "story_25290359"
+      ],
+      "children": [
+        25292143
+      ],
+      "comment_text": "I&#x27;m getting <i>into</i> indie game development. I know next to nothing on game dev, but figured i&#x27;d still reply since this specific part interests me quite a bit.<p>&gt; How do you manage &#x2F; version assets? Git? Git LFS? ...?<p>Recently i started working and planning on a 2D game. However i wanted 3D assets, and so the process was very asset and pipeline heavy. As such i wanted my code to always match concrete versions of asset sources - blender&#x2F;etc - and so i searched around. Git LFS fit wonderfully, with one issue: It&#x27;s centralized.<p>Github&#x27;s Git LFS support is iffy. Their pricing is harsh (imo, for an indie dev) and i couldn&#x27;t find ways to prune history to save cost. Likewise the entire design of Git LFS requires a centralized server, something i didn&#x27;t understand.<p>So since i have a passion and existing projects in various Content Addressable Stores, i decided to attempt to make my own &quot;Git LFS&quot; with a more natural Git-like behavior. Eg syncs over SSH, not requiring servers, etc. I don&#x27;t want to link it here (anonymous account), but even if i did i wouldn&#x27;t advise anyone use it - it&#x27;s a toy project more than anything.<p>With that said i found the general workflow of Git LFS to be excellent for this purpose (minus the flaws i mentioned). Tracking binary assets worked wonderfully and allowed my code to always match explicit versions of the asset sources - making my pipeline feel very repeatable.<p>I am a single dev on the game project so i didn&#x27;t test the binary [un]locking features though - but i hear good things there.",
+      "created_at": "2020-12-03T17:23:58Z",
+      "created_at_i": 1607016238,
+      "objectID": "25291520",
+      "parent_id": 25291129,
+      "story_id": 25290359,
+      "story_title": "Unreal Engine 4.26",
+      "story_url": "https://docs.unrealengine.com/en-US/WhatsNew/Builds/ReleaseNotes/4_26/index.html",
+      "updated_at": "2024-09-20T07:31:16Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": ""
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Payments Startup Stripe (YC S10) Joins the Billion Dollar Club"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://online.wsj.com/news/articles/SB10001424052702304632204579337043662898228"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_steveklabnik",
+        "story_7106377"
+      ],
+      "children": [
+        7107746
+      ],
+      "comment_text": "",
+      "created_at": "2014-01-23T04:12:27Z",
+      "created_at_i": 1390450347,
+      "objectID": "7106958",
+      "parent_id": 7106586,
+      "story_id": 7106377,
+      "story_title": "Payments Startup Stripe (YC S10) Joins the Billion Dollar Club",
+      "story_url": "http://online.wsj.com/news/articles/SB10001424052702304632204579337043662898228",
+      "updated_at": "2024-09-19T20:20:04Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "issues",
+            "pricing"
+          ],
+          "value": "I’m genuinely excited about this. The <em>GitHub</em> actions platform is genuinely bad compared to circle or Travis but they’ve been totally crowded out because <em>GitHub</em> was just so easy to use. This has led to plenty of security <em>issues</em> and a <em>general</em> lack of innovation in the ci space. Hopefully by this <em>pricing</em> structure change we’ll see more investment in ci tooling across the industry"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github",
+            "pricing"
+          ],
+          "value": "<em>Pricing</em> Changes for <em>GitHub</em> Actions"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github",
+            "pricing"
+          ],
+          "value": "https://resources.<em>github</em>.com/actions/2026-<em>pricing</em>-changes-for-<em>github</em>-actions/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_roxolotl",
+        "story_46291156"
+      ],
+      "children": [
+        46293614
+      ],
+      "comment_text": "I’m genuinely excited about this. The GitHub actions platform is genuinely bad compared to circle or Travis but they’ve been totally crowded out because GitHub was just so easy to use. This has led to plenty of security issues and a general lack of innovation in the ci space. Hopefully by this pricing structure change we’ll see more investment in ci tooling across the industry",
+      "created_at": "2025-12-16T18:13:26Z",
+      "created_at_i": 1765908806,
+      "objectID": "46292035",
+      "parent_id": 46291156,
+      "story_id": 46291156,
+      "story_title": "Pricing Changes for GitHub Actions",
+      "story_url": "https://resources.github.com/actions/2026-pricing-changes-for-github-actions/",
+      "updated_at": "2026-03-05T23:13:41Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 20,
+  "nbPages": 3,
+  "page": 0,
+  "params": "query=General+Github+Issues+pricing&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 75,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 2,
+      "roundTrip": 17
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 3,
+          "total": 3
+        },
+        "total": 4
+      },
+      "total": 4
+    },
+    "fetch": {
+      "query": 21,
+      "scanning": 48,
+      "total": 70
+    },
+    "total": 75
+  },
+  "query": "General Github Issues pricing",
+  "serverTimeMS": 79
+}

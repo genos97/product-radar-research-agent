@@ -1,0 +1,97 @@
+{
+  "topic": "mailchimp",
+  "count": 10,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "mailchimp would pay for",
+      "date": "2026-12-21",
+      "engagement": 5,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50983673",
+      "snippet": "Hello Hacker News, I wanted to share my theory on the future of SaaS and share a project I've been working on for the last year. It is a mixture of a hand-coded and a vibe-coded app. I've been looking at how much software has matured in the last decade and realized that it's now possible to charge u"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-03-28",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47551534",
+      "snippet": "I have been doing programmatic SEO for over 5 years. I have done this for several websites till date. Usually we create pages based on use-case, industry, platform, country, alternative and so on. For an email marketing company, I would create pages like email marketing for restuarant or email marke"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-04-26",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47912544",
+      "snippet": "Hi HN, I wanted a minimal alternative to heavier landing page builders. So I built a tool that generates hosted email signup pages. You don\u2019t need a website integration to use it: no SDK, no embed snippet, no API endpoints. You can just share your generated hosted signup page URL. The goal is that s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-03-03",
+      "engagement": 1,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=47234112",
+      "snippet": "Hey HN, I built this because I think $500 for litmus just to check whether my emails would break in Outlook. After Sinch acquired them and pushed prices even higher, I started wondering how much of that could be a library instead of a SaaS dashboard. Turns out: most of it. @emailens&#x2F;engine is a"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp switched from",
+      "date": "2026-11-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50586146",
+      "snippet": "Giving up the play store isn't as big of a deal as people make it. With F-Droid and friends, you can download and update pretty much any app you want (outside of the financial mafia s&#x2F;w, for which you can still use the browser). It seems like maybe it's time for GrapheneOS to switch support to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp price increase",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50570415",
+      "snippet": "I think what parent comment is pointing out is that Bending Spoon comes in, lays everyone off, uses their own main office to essentially zombie-ify the product. It remains as it is. But they eliminate any free or freemium tier (Intuit pretty much already did that with Mailchimp so no harm there), ra"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50574667",
+      "snippet": "Other than the deliverability tricks used in terms of sending domains etc., SaaS companies like these are about to get massively disrupted with vibe-coded alternatives. For at least the last 5 years it's been clear that Mailchimp's software was way too simple for the pricing they have. I'm looking f"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-11-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50574381",
+      "snippet": "Given that Mailchimp has now received the Bending Spoons kiss of death, what are easy-to-migrate-to alternatives?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp would pay for",
+      "date": "2026-07-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49095244",
+      "snippet": "I used to pay Mailchimp $100+&#x2F;month and would write 3-4 articles per month. It seemed illogical to me how much mailchimp would charge. I now have a substack + a wordpress website. An article goes to both places, and substack acts as a subscriber growth + email distribution tool for me."
+    },
+    {
+      "source": "hacker_news",
+      "query": "mailchimp alternative to",
+      "date": "2026-01-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46795569",
+      "snippet": "I was working on a WordPress project where I needed a few simple forms \u2014 contact, login&#x2F;registration, and payment forms for a SaaS workflow. Existing plugins like WPForms and Gravity Forms are great, but they felt heavy for my use case: too many features loaded by default, bloated JS&#x2F;CSS, "
+    }
+  ]
+}

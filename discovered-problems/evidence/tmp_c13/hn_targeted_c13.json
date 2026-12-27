@@ -1,0 +1,1378 @@
+[
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=51019616",
+    "date": "2026-12-23",
+    "points": 0,
+    "quote": "What's do you think is the main reason for various teams switching from Zendesk? Pricing or lack of flexibility?"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50756245",
+    "date": "2026-12-04",
+    "points": 0,
+    "quote": "We used to have PagerDuty, UptimeRobot, Zendesk/Intercom, Mailchimp, etc. Today, we have none of that we have simple Go + HTMX + SQLite = zero cost."
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50738906",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "We used to have PagerDuty, UptimeRobot, Zendesk/Intercom, Mailchimp, etc. Today, we have none of that; we have simple Go + HTMX + SQLite = zero cost. It's been running in production for close to a year, and everyone is happy! Now, people ask, \"Who will maintain it?\" We do not use 90% of the features"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50724737",
+    "date": "2026-12-02",
+    "points": 0,
+    "quote": ">Tons of doomer conversations in every possible post in here, reddit and other social media made me question if we're really all seeing the world for what it is or whether we're stuck in a bubble of our own making. We used to have PagerDuty, UptimeRobot, Zendesk/Intercom, Mailchimp, etc. Today, we h"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50588447",
+    "date": "2026-11-21",
+    "points": 0,
+    "quote": "Oddly enough, I think security by obscurity works well against AI attackers. At least for now. I've seen a real attack recently and the attackers are mostly just scanning for access to well-understood systems. They won't dig too far into your bespoke stuff. But if they find a Zendesk API key, your Z"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50437446",
+    "date": "2026-11-10",
+    "points": 0,
+    "quote": "Location: Nigeria (UTC+1) Remote: Yes \u2013 Open to international remote opportunities. Willing to relocate: Yes \u2013 Open to opportunities with relocation packages. Looking for: Customer Success Manager / Specialist / Associate, Client Onboarding Specialist, Implementation Specialist, Account Manager, Cus"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50418247",
+    "date": "2026-11-08",
+    "points": 0,
+    "quote": "I have been in enterprise for couple decades now, learnt and experienced the challenges/gaps between the specs vs implementation, the asks vs the real needs in the space of identity, security and access Product: webfrolic.com Demo: demo.webfrolic.com What it is? Consider Okta (Workforce identity)+ A"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50373350",
+    "date": "2026-11-05",
+    "points": 0,
+    "quote": "It's being sold everywhere to people fed up with dealing with other people who waste their time. Because that really IS a problem. Most (Note: Not all!) questions you get when you work in a \"customer service\" role come from lazy, unobservant, or dumb people. So pre-AI, a large business needs an army"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49575781",
+    "date": "2026-09-05",
+    "points": 0,
+    "quote": "Bought the rtx 6000 pros one per month starting in January- since they doubled in price I wish I just used a line of credit back in Jan to buy all of them. For me it\u2019s about keeping internal company content internal. Slack channels etc with tools for teams to use. Triage tools for Zendesk etc."
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49561719",
+    "date": "2026-09-04",
+    "points": 0,
+    "quote": "The three products you named each had a sharp, different target. Zendesk for support teams, Jira for engineering orgs, Linear for startup product teams. What's missing from your post is who your target is. Who is the real target of the thing you're building? Not \"we want to be an alternative to thes"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49242674",
+    "date": "2026-08-10",
+    "points": 0,
+    "quote": "Working on https://libredesk.io A free Intercom, Zendesk alternative."
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48989594",
+    "date": "2026-07-21",
+    "points": 0,
+    "quote": "Extracting feedback from agent conversations is harder than it looks because users don't give explicit feedback \u2014 they rephrase their query, which is implicit negative feedback, or they accept the output and move on, which is implicit positive. The signal-to-noise ratio in natural conversation is ~5"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48684136",
+    "date": "2026-06-26",
+    "points": 0,
+    "quote": "Looks interesting, recently there have been few good companies in this space like pylon, sierra and https://www.kapture.cx/zendesk-alternative/"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48541449",
+    "date": "2026-06-15",
+    "points": 0,
+    "quote": "Intercom is a great example of a feature that in theory could have expanded into a more full product but stayed laser focused on that smaller vision instead. Nothing necessarily wrong with that as they did not allow themselves to become fully enshittified. Still it would be cool if they had really e"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48365098",
+    "date": "2026-06-02",
+    "points": 0,
+    "quote": "Location: NM, USA Remote: Yes (strongly preferred); open to hybrid/onsite for the right role Willing to relocate: Yes, for the right role (US or Canada) Technologies: LLM agents, MCP (Model Context Protocol), Anthropic & OpenAI APIs, agentic systems, n8n, Python / SQL / TypeScript / Go (AI-assisted)"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48331553",
+    "date": "2026-05-30",
+    "points": 0,
+    "quote": "I've replaced all of these with Go + SQLite: 1. Intercom 2. Zendesk 3. Email marketing 4. Kanban 5. Todo 6. Our billing stack 7. Our issue tracker 8. Our forum 9. Uptime monitor 10. PagerDuty (clone) I have dozens of products I sell, so I thought: why not build everything ourselves? All of these run"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48312841",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "Funny timing for this article to appear on the front page as I was just thinking of Zendesk today. We kind of tried Zendesk maybe 8 years ago and even integrated the chat into our Electron app. What put me off though is that support articles didn\u2019t work off markdown, there was no way I wanted us hav"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48311946",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": ">And sometimes, especially now with AI, coding your own solution exactly tailored to your needs can be simpler than configuring a complex product designed to match as many use case as possible. Coding a solution was never a problem. Supporting and maintaining it was. I can guarantee you an in-house "
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48311187",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "From my understanding, they vibe coded a solution and for now it is working for them. I've worked with zendesk and several other platforms. I worked in customer service automation, so we had to deal with so many incompatibility with different platforms. This looks like a win for now, but the part we"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48311156",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "Isn't this a perfect case for why SAAS stocks have been puking all year? I certainly don't think Zendesk's core business is threatened here, and I have no desire to replace Zendesk with a custom solution. But Zendesk's ability to upcharge, sell adjacent products, and pass on cost increases is hugely"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48311097",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "Sure, in the case of private equity rollups in HVAC and electric and plumbing you often get higher rates but professionalized systems including real contracts, phone answering, emailed invoices, real quotes, real terms, enforceable warranties. Many who have trusted vendors may view this as degradati"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48310965",
+    "date": "2026-05-28",
+    "points": 0,
+    "quote": "Hahaha totally relatable. Love Zendesk but they kept charging and adding more features I don't need. I built https://pointanswer.com/ for myself to host 3 of my own SaaS instead of paying more than $100/mo for simple helpcenter. I'm the only one using it with no customers but it's still way better t"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50479411",
+    "date": "2026-11-13",
+    "points": 3,
+    "quote": "Hi HN, I\u2019m Vera, co-founder of Wonderchat. We started as an AI website agent that answers customer questions from a company\u2019s website and docs. Over time, customers kept asking for the rest of the support stack around it, so we built a helpdesk: live chat, a unified inbox for email and SMS, and a he"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49688290",
+    "date": "2026-09-13",
+    "points": 1,
+    "quote": "Hi HN. We built a QA platform for AI agents. My cofounder spent 6 years at Veeva Systems building QA frameworks for regulated software. I spent 5 years in sales helping AI-native startups with their growth. We've both seen the issues companies face when deploying agents without a structured way of t"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49559724",
+    "date": "2026-09-04",
+    "points": 5,
+    "quote": "We are planning to move our software from closed to open source, and we are looking on how we can market this product to reach our target market. Btw: Its an alternative to Zendesk, Jira, and linear."
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49078625",
+    "date": "2026-07-28",
+    "points": 7,
+    "quote": "https://seaticket.ai/ After maintaining Seafile, open-source file-sync software, since 2012. Somewhere across those fourteen years, \"go check if someone already reported this\" turned into one of the most common lines in our team chat. Because the same bug tended to show up multiple times. Nothing co"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48995507",
+    "date": "2026-07-21",
+    "points": 8,
+    "quote": "Hello HN! We were finding it too much work to keep our Zendesk help center up to date as our product kept changing, so I built DocCharm \u2014 it keeps a help center up to date automatically by watching PRs as they land in your GitHub repository. It suggests updates (with AI) to existing articles, or dra"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48649329",
+    "date": "2026-06-23",
+    "points": 3,
+    "quote": "I have 11 apps in the Apple App store and 3 in Google Play store. Every time I submit a new app, I have to provide a privacy policy, a support URL, and some sort of product description page. Even more challenging, I had to keep track or customer reviews and submitted feedback because in the very ear"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48243325",
+    "date": "2026-05-23",
+    "points": 4,
+    "quote": "Letterbook ( https://letterbook.ai ) helps growing companies manage and solve customer support tickets across email, app, Discord, and website forms. Our AI integrates with your inbox, database, Stripe, Shopify, you name it. Every ticket that comes in gets a draft resolution that you can approve in "
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48023496",
+    "date": "2026-05-05",
+    "points": 156,
+    "quote": "I\u2019m Michel, co-founder and CEO of Airbyte ( https://airbyte.com/ ). We\u2019ve spent the last six years building data connectors. Today we're launching Airbyte Agents ( https://docs.airbyte.com/ai-agents/ ), a unified data layer for agents to discover information and take action across operational system"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47833870",
+    "date": "2026-04-20",
+    "points": 7,
+    "quote": "Libredesk is a 100% free and open-source helpdesk, a Zendesk/Intercom alternative. Backend in Go, frontend in Vue + shadcn/ui. Unlike many \"open-core\" alternatives that lock essential features behind enterprise plans, Libredesk is fully open-source and will always stay that way. Last year I posted v"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47824044",
+    "date": "2026-04-19",
+    "points": 5,
+    "quote": "Libredesk is a 100% free and open-source helpdesk, a Zendesk/Intercom alternative. Backend in Go, frontend in Vue + shadcn/ui. Unlike many \"open-core\" alternatives that lock essential features behind enterprise plans, Libredesk is fully open-source and will always stay that way. Last year I posted v"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47092914",
+    "date": "2026-02-20",
+    "points": 18,
+    "quote": "I have been dealing with a Reddit Ads account issue over the last week, and it has quickly escalated into a severe privacy and security red flag. It appears their customer support tools (or the agents themselves) are actively bleeding PII and crossing user sessions entirely. Over the last week, I ha"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47060956",
+    "date": "2026-02-18",
+    "points": 1,
+    "quote": "I'm a solo developer who's been writing code for 26 years, mostly consulting work in computational geometry and CAD software these days. A month or two ago I watched a YouTube video about using an AI agent as a resume assistant, and thought it sounded like a fun idea. More importantly, it sounded li"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46697929",
+    "date": "2026-01-20",
+    "points": 3,
+    "quote": "I run a few apps (AI Singer App, Pawtograph, TravelFeed). Support emails were eating 3+ hours of my day. Tried Zendesk. Spent 2 hours configuring triggers before I could reply to a single email. The $25/month turned into $298/month for my setup. Closed the tab. So I built something for myself: - Tic"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46518448",
+    "date": "2026-01-06",
+    "points": 2,
+    "quote": "Zammad \u2013 an open-source Zendesk alternative"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46105176",
+    "date": "2025-12-01",
+    "points": 4,
+    "quote": "I\u2019m doing early research for a customer support product, and I\u2019m trying to understand how people actually use chatbots inside CRM systems (Intercom, Zendesk, Freshdesk, HubSpot, etc.). For anyone who deals with customer support, operations, or engineering: What are the biggest pain points you\u2019ve exp"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46005335",
+    "date": "2025-11-21",
+    "points": 6,
+    "quote": "I built Cossistant as a lightweight, open-source alternative to Intercom/Zendesk for NextJS/React devs. You can embed it with a simple NPM command and under 10 lines of code. The goal was so far to be a very very good human to human support platform, the next goal is to enable AI agents to auto-hand"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=45741442",
+    "date": "2025-10-29",
+    "points": 1,
+    "quote": "Hi HN people! I created an AI grammar checker for Chrome/Edge. It works on Zendesk, Gmail, X, or any other pages. Something like Grammarly for Japanese. It includes generative AI, but it will only highlight areas for improvement, similar to Grammarly. If you have some feedback or comments, please le"
+  },
+  {
+    "label": "Zendesk Copilot",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=45641188",
+    "date": "2025-10-20",
+    "points": 5,
+    "quote": "Hey HN! I got tired of AI agents being a pain to set up, impossible to customize without a PhD, and only viable if you're some Fortune 500 company. So I built something different, a chatbot you can literally drop onto your website with a single script tag. Create an account, add your domain, customi"
+  },
+  {
+    "label": "Webflow bandwidth",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50835518",
+    "date": "2026-12-10",
+    "points": 0,
+    "quote": "Location: Turkey (UTC+3, overlaps full UK day, US East mornings) Remote: Yes Willing to relocate: No Technologies: Figma, UI/UX, brand identity, Next.js, React, TypeScript, Webflow, Shopify 2.0, WordPress/WooCommerce R\u00e9sum\u00e9/CV: https://www.behance.net/tugrulfirat/ Email: tugrulfirat@gmail.com 15+ ye"
+  },
+  {
+    "label": "Webflow bandwidth",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50582936",
+    "date": "2026-11-20",
+    "points": 0,
+    "quote": ">An open-source alternative to Figma, V0, Replit Agent, Base 44, Webflow, etc. An absolutely great idea!!! (We've needed open-source alternatives to those for quite a while!)"
+  },
+  {
+    "label": "Webflow bandwidth",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50364038",
+    "date": "2026-11-04",
+    "points": 2,
+    "quote": "Webflow wanted $2,500 for one language. AI rebuilt our whole site in a weekend"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50978146",
+    "date": "2026-12-20",
+    "points": 0,
+    "quote": "I\u2019m not sure this will help since I do live events and catering types of things now, but for instance, I was using a software called Dubsado as a CRM with my private event clients, and I replaced that with something better just built directly into my website. (A whole lot of people in the wedding/ev"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50828951",
+    "date": "2026-12-09",
+    "points": 0,
+    "quote": "You mean the Bending Spoons-owned Airtable? Shudder."
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50805429",
+    "date": "2026-12-08",
+    "points": 0,
+    "quote": "Freebase.fun is a backend-in-a-box: point it at your PG database and get an instant REST API, MCP config so AI tools can talk to it, an Airtable-style admin UI, webhooks, filters, permissions, and beyond! I think the World need a better AI first Baas. - Convex is great for AI dev! But it's NoSQL. - "
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50802803",
+    "date": "2026-12-08",
+    "points": 0,
+    "quote": "You know what\u2019s cheaper than airtable? A Claude subscription."
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50800311",
+    "date": "2026-12-07",
+    "points": 0,
+    "quote": "As much as it's overpriced for what you get out of it, Airtable is a pretty good option for this. I've been meaning to investigate selfhosted options and am not sure what the good offerings are."
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50799762",
+    "date": "2026-12-07",
+    "points": 0,
+    "quote": "Sarah from HR is not \u201cusing Airtable as a database\u201d for a vibe coded app. To do that she would need to sign up for an Airtable account, and grant her LLM access to it. Expensive and complicated! What the Sarah\u2019s from HR actually do is upload their spreadsheet into ChatGPT, which makes a nice looking"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50751344",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "Location: Mumbai, India Remote: Yes (already working US hours) Willing to relocate: No Technologies: Python, TypeScript, Go, Postgres, Docker, Linux, LLM agents and evals, retrieval, Playwright, n8n, Make.com, voice agents (Vapi, Bolna) R\u00e9sum\u00e9/CV: https://github.com/rishi-sangare Email: sangarerishi"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50579010",
+    "date": "2026-11-20",
+    "points": 0,
+    "quote": "Bending Spoons: 2026: Airtable, Mailchimp 2025: Eventbrite, AOL, Vimeo, Brightcove, Komoot 2024: WeTransfer, Issuu, Hopin, Meetup, Mosaic Group 2023: Evernote 2022: Filmic Pro 2021: Remini 2018: Splice"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50569169",
+    "date": "2026-11-20",
+    "points": 0,
+    "quote": "> Bending Spoons\u2019 main businesses include Airtable, AOL, Brightcove, Eventbrite, Evernote, Miro, Tractive, Vimeo, and WeTransfer. A veritable who's who of \"Huh, that still exists...?\""
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50334994",
+    "date": "2026-11-02",
+    "points": 0,
+    "quote": "The technical infrastructure of Bending Spoons is interesting. For people who don't know Bending Spoons, their strategy works as follows: 1. Buy SaaS company 2. Set up new product team of 15 people in Europe 3. Re-implement backend on Bending Spoons technical platform 4. Make the original company (1"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50317105",
+    "date": "2026-10-31",
+    "points": 0,
+    "quote": "Connected Apps Find connected apps and plugins to get more done To unlock your connection with Google Workspace, turn on \u2018Smart features in other Google products\u2019. To unlock your connection with Google Photos, update your settings in Photos. To unlock your connection with Search services, turn on We"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50067444",
+    "date": "2026-10-13",
+    "points": 0,
+    "quote": "Nothing Bending Spoons has purchased and gone through this process with has since ceased operations, afaik, so it bodes well for Airtable that their usual playbook is being applicable."
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50432130",
+    "date": "2026-11-09",
+    "points": 4,
+    "quote": "Hi HN, I\u2019m a reverse engineer, and I\u2019ve seen the same problem repeatedly: people need data, but the path from \u201cI need this\u201d to \u201cmy app, agent, or workflow can use it\u201d is messy. Vibe coders want a working endpoint in minutes. Developers want clean docs, predictable JSON, and no surprise integration w"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50179374",
+    "date": "2026-10-21",
+    "points": 1,
+    "quote": "Airtable Was Acquired by Bending Spoons: What to Do First"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50061987",
+    "date": "2026-10-12",
+    "points": 3,
+    "quote": "NocoDB: Free and Self-Hostable Airtable Alternative"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50029201",
+    "date": "2026-10-10",
+    "points": 2,
+    "quote": "Complexity score for migrating an Airtable base off Airtable"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49649896",
+    "date": "2026-09-10",
+    "points": 6,
+    "quote": "Bending Spoons agrees to buy Miro for $1.355B, weeks after Airtable"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49204962",
+    "date": "2026-08-07",
+    "points": 1,
+    "quote": "Bending Spoons to buy Airtable for $1.28B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49177162",
+    "date": "2026-08-05",
+    "points": 11,
+    "quote": "Bending Spoons to buy Airtable for $1.28B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49176236",
+    "date": "2026-08-04",
+    "points": 3,
+    "quote": "Bending Spoons Is Buying Airtable for $1.3B. It Was Valued at $11B in 2021"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49175110",
+    "date": "2026-08-04",
+    "points": 3,
+    "quote": "Bending Spoons has entered into agreement to acquire Airtable for $1.285B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49173831",
+    "date": "2026-08-04",
+    "points": 5,
+    "quote": "Bending Spoons makes first post-IPO acquisition with $1.3B Airtable deal"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49172905",
+    "date": "2026-08-04",
+    "points": 15,
+    "quote": "Bending Spoons acquires Airtable for $1.25B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49171627",
+    "date": "2026-08-04",
+    "points": 2,
+    "quote": "Bending Spoons to Buy Software Firm Airtable for $2.3B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49168838",
+    "date": "2026-08-04",
+    "points": 18,
+    "quote": "Bending Spoons buying Airtable for $2.2B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49167977",
+    "date": "2026-08-04",
+    "points": 4,
+    "quote": "Bending Spoons to acquire Airtable for $1.285B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49167389",
+    "date": "2026-08-04",
+    "points": 1,
+    "quote": "Bending Spoons strikes $2.25B Airtable deal in first acquisition since IPO"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49166340",
+    "date": "2026-08-04",
+    "points": 11,
+    "quote": "Bending Spoons is acquiring Airtable for $1.285B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49166182",
+    "date": "2026-08-04",
+    "points": 118,
+    "quote": "Bending Spoons makes first post-IPO acquisition with $1.3B Airtable deal"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49165879",
+    "date": "2026-08-04",
+    "points": 2,
+    "quote": "Bending Spoons acquires Airtable for 1.285B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49165798",
+    "date": "2026-08-04",
+    "points": 29,
+    "quote": "Bending Spoons entered definitive agreement to acquire Airtable for $1.28B"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48206058",
+    "date": "2026-05-20",
+    "points": 3,
+    "quote": "This is a proposal creation and analytics software for small agencies. Who is it for: a five person web design studio sending a $15K-ish project proposal after a discovery call I've been long wanting to start building my own businesses, and this is my first true attempt to do so. I've built systems "
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48017838",
+    "date": "2026-05-05",
+    "points": 4,
+    "quote": "Hi all, I'm an AI automation engineer who builds systems that replace manual work, scale outreach, and turn workflows into revenue. I have sent out working systems for managing leads to CRM, finding real estate deals, sorting emails with AI, chatbot integration, AI voice integration, and agentic RAG"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47827928",
+    "date": "2026-04-19",
+    "points": 3,
+    "quote": "Hey HN! Markus here. I have been building a Customer Support CRM for the last 12 months to help my dad's business. He was drowning in support messages (dealing with returns, product questions, sales, etc) and didn\u2019t have a good way to organize and attack them, often forgetting to respond. We tried a"
+  },
+  {
+    "label": "Airtable Bending Spoons",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47316687",
+    "date": "2026-03-09",
+    "points": 4,
+    "quote": "I currently track expenses monthly by downloading credit card/checking account statements as CSVs and importing into excel. It's a bit annoying as I have to 1. wait for statements to post so I can't track the current month and 2. statements don't line up exactly with calendar months. I'm looking for"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50904948",
+    "date": "2026-12-15",
+    "points": 0,
+    "quote": "Location: UK (GMT) Remote: Yes Willing to relocate: No Technologies: Python, JavaScript, Google Apps Script, Make, n8n, Zapier, Google Sheets, Excel, WordPress, WooCommerce, PDF forms R\u00e9sum\u00e9/CV: on request Email: amc130773@gmail.com Small UK freelancer taking short, fixed-price jobs: - Automation: P"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50835518",
+    "date": "2026-12-10",
+    "points": 0,
+    "quote": "Location: Turkey (UTC+3, overlaps full UK day, US East mornings) Remote: Yes Willing to relocate: No Technologies: Figma, UI/UX, brand identity, Next.js, React, TypeScript, Webflow, Shopify 2.0, WordPress/WooCommerce R\u00e9sum\u00e9/CV: https://www.behance.net/tugrulfirat/ Email: tugrulfirat@gmail.com 15+ ye"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50828919",
+    "date": "2026-12-09",
+    "points": 0,
+    "quote": "Location: Edmonton, Canada Remote: Yes, remote only Willing to relocate: No Technologies: HTML, CSS, JavaScript, static sites, Shopify and WooCommerce fixes, page speed, basic SEO R\u00e9sum\u00e9/CV: sample one-page site: https://kestrel-lane-sample.surge.sh Email: kestrellanestudio@outlook.com Freelance, sm"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50809246",
+    "date": "2026-12-08",
+    "points": 0,
+    "quote": "> We built it over the course of 3 months and all 3D art and music is completely original and hand made. Good to hear. I'm currently looking for a platform to sell my woodworking products. Shopify is my front runner (Woocommerce is #2), but the singular focus on AI slop on Shopify's front page is a "
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50806225",
+    "date": "2026-12-08",
+    "points": 0,
+    "quote": "Location: India (IST, flexible overlap with US/EU) Remote: Yes Willing to relocate: No Technologies: PHP, Laravel, WordPress (plugins, WooCommerce, wp-admin), TypeScript, Node.js, Python, Cloudflare Workers/Pages, SQLite/MySQL, Remote MCP (JSON-RPC 2.0), Playwright automation Resume/Portfolio: https"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50780912",
+    "date": "2026-12-06",
+    "points": 0,
+    "quote": "Location: Miami, FL, USA Remote: Yes Willing to relocate: No Technologies: TypeScript, React, Next.js, React Native (Expo), Node.js, Shopify (Liquid), WooCommerce, Stripe, RevenueCat, n8n, Claude API, OpenAI API, MCP, Cloudflare Workers, PostgreSQL, Pinecone R\u00e9sum\u00e9/CV: https://www.linkedin.com/in/da"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50750879",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "Location: Maribor, Slovenia (CET), EU citizen Remote: Yes, remote preferred Willing to relocate: Yes, for the right role Technologies: PHP (Laravel), Kotlin/Spring Boot, Python (FastAPI, Django), TypeScript, Vue, React, SvelteKit, PostgreSQL, MySQL, Redis, Elasticsearch, Docker, GitHub Actions. Inte"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50746639",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "Location: South Korea (KST, UTC+9) Remote: Yes (remote only) Willing to relocate: No Technologies: PHP/Laravel, Java/Spring Boot, TypeScript/Node, React, Vue, Flutter, Python (FastAPI), SQL, Cloudflare Workers, AWS, Docker, Ansible, Playwright, MCP servers R\u00e9sum\u00e9/CV: https://cv.namubase.com Email: g"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50742343",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "> WordPress is in free fall, especially on the e-commerce side. Agreed. I provide services in this space and frequently hear that some site owner is migrating from Woocommerce to Shopify. Never heard of anyone doing the opposite."
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50742035",
+    "date": "2026-12-03",
+    "points": 0,
+    "quote": "Location: Kashmir, India (UTC+5:30), work US and UK hours Remote: Yes Willing to relocate: Yes, Dubai or Qatar Technologies: Shopify (Liquid, custom apps, Storefront API, Shopify Plus), Laravel/PHP, WordPress/WooCommerce, Magento, React, JavaScript, MySQL, PostgreSQL, Docker, GitLab CI/CD, Cloudflar"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50722721",
+    "date": "2026-12-01",
+    "points": 0,
+    "quote": "Location: Tirunelveli, Tamil Nadu, India (IST) Remote: Yes Willing to relocate: No Technologies: WordPress/WooCommerce, PHP/Laravel, JavaScript/TypeScript, React, Next.js, Node.js, Python, MySQL/Postgres, Stripe and payment webhooks, Cloudflare, AI agent and LLM integration R\u00e9sum\u00e9/CV: https://sazm.i"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50716660",
+    "date": "2026-12-01",
+    "points": 0,
+    "quote": "Location: Cotonou, Benin (UTC+1, full overlap with Europe, mornings with US East) Remote: Yes Willing to relocate: No Technologies: TypeScript, Three.js / WebGL, React, Node.js, PHP, WordPress / WooCommerce, Shopify, Flutter, PostgreSQL / MySQL R\u00e9sum\u00e9/CV: https://www.upwork.com/freelancers/~01575628"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50441567",
+    "date": "2026-11-10",
+    "points": 0,
+    "quote": "Location: Poltava, Ukraine (UTC+2) Remote: Yes Willing to relocate: No Technologies: PHP, Laravel, Filament, Livewire, Next.js, React, TypeScript, PostgreSQL, MySQL, Redis, WordPress, WooCommerce, Stripe R\u00e9sum\u00e9/CV: https://vitaliihura.com Email: hello@vitaliihura.com I`m a full-stack developer, 8+ y"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50428500",
+    "date": "2026-11-09",
+    "points": 0,
+    "quote": "Location: Mendoza, Argentina (UTC-3) Remote: Yes Willing to relocate: No Technologies: Claude (Claude Code, skills, subagents, MCP servers), Python, Node.js, Playwright, Apify, n8n, REST APIs, WooCommerce, Tiendanube, Mercado Pago R\u00e9sum\u00e9/CV: https://apify.com/bibian (80 public scrapers used by payin"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50347232",
+    "date": "2026-11-03",
+    "points": 0,
+    "quote": "Location: South Korea (KST, UTC+9) Remote: Yes (remote only) Willing to relocate: No Technologies: TypeScript, React, Node.js, Python (FastAPI), PHP/Laravel, Java/Spring Boot, SQL, Cloudflare Workers, Ansible, Docker, AWS, Playwright/test automation, web scraping, MCP servers Resume/CV: https://cv.n"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50341886",
+    "date": "2026-11-02",
+    "points": 0,
+    "quote": "Location: Tirunelveli, India (IST) Remote: Yes Willing to relocate: No Technologies: PHP/Laravel, WordPress/WooCommerce, JavaScript/TypeScript, React, Next.js, Node.js, Python/Flask, MySQL, Postgres, Supabase, Stripe, Docker, Linux Resume: https://sazm.in/resume.pdf Email: sabajobs@gmail.com I've be"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49954197",
+    "date": "2026-10-04",
+    "points": 0,
+    "quote": "Location: Istanbul, T\u00fcrkiye (UTC+3) Remote: Yes, remote only Willing to relocate: No Technologies: Node.js, PHP, JavaScript, SQL, Python; LLM tool calling, MCP servers, SSE streaming, RAG; Stripe subscriptions & webhooks; WooCommerce performance; Linux, Apache, Cloudflare R\u00e9sum\u00e9/CV: https://www.link"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49924983",
+    "date": "2026-10-01",
+    "points": 0,
+    "quote": "Location: UK company (MicroCity Solutions Ltd, reg. 17103353); I work remotely from the Middle East (UTC+3) Remote: Yes, B2B \u2014 you contract the UK company, no payroll or employment friction Willing to relocate: No Technologies: Python, PHP, SQL (MySQL/PostgreSQL), FastAPI, LLM integration, RAG, OCR "
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49922765",
+    "date": "2026-10-01",
+    "points": 0,
+    "quote": "Location: South Korea (KST, UTC+9) Remote: Yes (remote only) Willing to relocate: No Technologies: TypeScript, React, Node.js, Python (FastAPI), PHP/Laravel, Java/Spring Boot, SQL, Cloudflare Workers, Ansible, Docker, AWS, Playwright/test automation, web scraping, MCP servers Resume/CV: https://cv.n"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49858380",
+    "date": "2026-09-26",
+    "points": 0,
+    "quote": "WooCommerce. Unless you want and can go with Shopify and go all in on their platform, WooCommerce is what you need to host an online store on hosting of your own choosing. Alternatives seem to lack the numbers to tackle issues when something goes wrong without too much downtime. (WooCommerce being a"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49852161",
+    "date": "2026-09-26",
+    "points": 0,
+    "quote": "Good. Matt brought the internet forward in a huge way. Wordpress is awesome - bringing many people and businesses online in a way that didn't completely rely on subscriptions at inflated value. Anyone saying it's too complicated a CMS and isn't the right technical fit is so wrapped up in their own w"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49695733",
+    "date": "2026-09-14",
+    "points": 0,
+    "quote": "I see WooCommerce stores all the time . (e.g. just this afternoon: Godin guitars. One of the longer-established multi-brand companies in the guitar world.) And embedded in really odd stuff, like behind member walls \u2014 companies selling spare parts for washing machines and hoovers, all of that stuff. "
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49695181",
+    "date": "2026-09-14",
+    "points": 0,
+    "quote": "I am not from the \u201cMatt school\u201d of anything. I did write a mangled sentence late at night and you are correct to object to it. But you seem kind of angry and have decided something about me, and are now cherrypicking things off the woocommerce site to try to make me look foolish (as if that site\u2019s g"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49693369",
+    "date": "2026-09-14",
+    "points": 0,
+    "quote": "You\u2019re from the Matt \u201cWordPress is 45% of websites\u201d school of statistics. WooCommerce is nothing compared to Shopify, barely a blip, inconsequential. WooCommerce is \u201cinstalled\u201d on millions of websites but it processes perhaps 1% of the volume of Shopify. WooCommerce isn\u2019t bad, acquiring it was a goo"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49691755",
+    "date": "2026-09-14",
+    "points": 0,
+    "quote": "Woocommerce is everywhere. Absolutely everywhere. Over four million stores. About a third of all non-big-box/amazon online shopping runs through Woocommerce installations. Much more than Shopify, which is the next biggest. Because it\u2019s a plugin for WP you might not ever notice a store is Woocommerce"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49663061",
+    "date": "2026-09-11",
+    "points": 0,
+    "quote": "Ironically, the antiquated model of a bunch of source code and a database sitting on a computer is something coding agents really like. WordPress and a nice page builder with MCP is actually a joy to use, and the absolutely enormous catalog of plugins that are easily extensible and endlessly modifia"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49641676",
+    "date": "2026-09-10",
+    "points": 0,
+    "quote": "Indeed. I'm very grateful for Woocommerce, but since I use a tiny subset of its features, I'm \"vibe coding\" my own alternative with way less surface area and less bloat."
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=51000262",
+    "date": "2026-12-22",
+    "points": 3,
+    "quote": "How to monitor competitor prices on WooCommerce with a short Node script"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50808851",
+    "date": "2026-12-08",
+    "points": 1,
+    "quote": "Is Weglot Worth It? I Tested It Against an AI Plugin on a WooCommerce Shop [video]"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50675747",
+    "date": "2026-11-28",
+    "points": 1,
+    "quote": "Is WPML Worth It? I Tested It Against an AI Plugin on a WooCommerce Shop [video]"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49207156",
+    "date": "2026-08-07",
+    "points": 2,
+    "quote": "Hi HN, I'm a solo dev with 13 years of WordPress / WooCommerce experience, with a strong focus on performance (Core Web Vitals). Since early 2025, I've been implementing almost everything with AI but the vision and decisions are mine. Also, I always review the code, not only to ensure its logic is c"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49200345",
+    "date": "2026-08-06",
+    "points": 1,
+    "quote": "Hi HN, I am building https://kifly.ai/ , to make ecommerce stores discoverable and purchasable by AI agents. Enabling payments using traditional methods and stablecoins for physical goods. With Kifly a seller can easily sync their inventory and we create a vectorized database of their products/goods"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48678731",
+    "date": "2026-06-25",
+    "points": 2,
+    "quote": "RetainFlow \u2013 Subscription Retention for WooCommerce"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47854695",
+    "date": "2026-04-21",
+    "points": 1,
+    "quote": "Why WooCommerce Needs an AI Store Manager, Not Another Chatbot?"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47701861",
+    "date": "2026-04-09",
+    "points": 1,
+    "quote": "BrikPanel 2.0 \u2013 Free WooCommerce Admin Dashboard (Metorik Alternative)"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47630760",
+    "date": "2026-04-03",
+    "points": 2,
+    "quote": "Hey HN, I built XC Scribe, a tool that generates product descriptions for e-commerce stores and pushes them live without copy-pasting. I was doing freelance work for a shop with 10,000 SKUs. Writing descriptions manually was not realistic. Existing tools would spit out text but you still had to get "
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47531277",
+    "date": "2026-03-26",
+    "points": 2,
+    "quote": "What breaks in AI agent commerce (300 sessions, WooCommerce)"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47326306",
+    "date": "2026-03-10",
+    "points": 1,
+    "quote": "Over the past few years I\u2019ve been working with e-commerce businesses through my small agency, Zenpexal. Most of the projects involve building or optimizing online stores using platforms like Shopify or custom stacks. While Shopify has made it incredibly easy for people to start online stores, workin"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47140608",
+    "date": "2026-02-24",
+    "points": 1,
+    "quote": "An AI agent bought from our WooCommerce store. Here's what we learned"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47122710",
+    "date": "2026-02-23",
+    "points": 2,
+    "quote": "I\u2019m Michael, and my team at BasaltHQ has been building BasaltSurge. We originally started this under the name PortalPay, but recently rebranded as the scope expanded. It\u2019s a payment engine designed to bypass legacy card rails at the physical point of sale and provide a standardized checkout layer fo"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47100739",
+    "date": "2026-02-21",
+    "points": 1,
+    "quote": "Hi HN, We manage monitoring for a bunch of client websites, mostly Magento and WordPress stores, and got frustrated juggling UptimeRobot, Google PageSpeed, SSL checkers, and custom Playwright scripts. Everything lived in different tabs with different logins. So we built one tool that does all of it."
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46845565",
+    "date": "2026-02-01",
+    "points": 2,
+    "quote": "AI shopping agents are coming. ChatGPT, Gemini, and Perplexity are learning to browse and buy from online stores. But most stores aren't set up to be discovered. UCP (Universal Commerce Protocol) is the new open standard by Google & Shopify that makes stores readable by AI agents - like robots.txt f"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46801971",
+    "date": "2026-01-28",
+    "points": 5,
+    "quote": "Last year my co-founder and I were talking about ecommerce store owners hitting small conversion issues that could easily be fixed\u2014but nobody had the time or expertise to actually identify what was broken and validate fixes. So we built Spar to handle that loop automatically. It analyzes any ecommer"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46255827",
+    "date": "2025-12-13",
+    "points": 16,
+    "quote": "Hey all! Long time lurker, thought I would contribute back something to the community (at least the meat eaters in the UK). One thing that's been a pain for me to get a good understanding of is what the best price is for online butchers based around the UK. I like high quality meat (including some o"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46216771",
+    "date": "2025-12-10",
+    "points": 1,
+    "quote": "Hi HN, I built steem.dev, a new AI vibe-coding tool that generates fully functional WordPress plugins from natural language prompts. Instead of searching for the right plugin, hiring a developer, or fighting with overbuilt tools like Elementor add-ons, Yoast extensions, WooCommerce tweaks, image com"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46142648",
+    "date": "2025-12-04",
+    "points": 2,
+    "quote": "I built Copyly to solve a problem every e-commerce team faces: writing product descriptions that actually convert. Instead of hiring expensive copywriters ($2,400+/month) or spending hours writing copy, you paste a competitor URL and get superior descriptions in 30 seconds. What it does: Analyzes co"
+  },
+  {
+    "label": "WooCommerce Bookings",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=45900711",
+    "date": "2025-11-12",
+    "points": 1,
+    "quote": "Hey HN, I\u2019ve been working on Shopscan.io \u2014 a Shopify store audit tool that helps freelancers, developers, and agencies turn cold leads into paying clients. If you\u2019ve ever tried winning a Shopify project, you probably offered a \u201cfree audit.\u201d But manual audits take hours \u2014 Lighthouse tests, screenshot"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50961927",
+    "date": "2026-12-19",
+    "points": 0,
+    "quote": "This is much more egregious than what MS and goog were investigated for, and were close to being split / forced to sell parts of their business (MS didn't forbid other browsers from being installed they just made theirs the default and had dark patterns in promoting theirs, and goog didn't prohibit "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50673094",
+    "date": "2026-11-28",
+    "points": 0,
+    "quote": "Joined a company in 2004. They used Sourcegear Vault, which was like SourceSafe but without the bugs. I never worried it would lose anything but for whatever reason we still ran it with the exclusive checkout mode which I hated because it just encourages people to checkout whole folders\u2026 which can b"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50645199",
+    "date": "2026-11-25",
+    "points": 0,
+    "quote": "To be fair, I have used gitea much more than forgejo, though most apply to both. - Security Platform such as Aikido, Socket, Wiz, Synk - SemGrep, Sentry - CodeRabbit, Greptile and the likes - Jira, Linear, ClickUp and the likes - ClaudeCode, Codex and so many more - Issue filtering is very unintuiti"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50597428",
+    "date": "2026-11-22",
+    "points": 0,
+    "quote": "I'm most certainly working for a less happy company where managers insist on a lot of reporting where already understaffed teams spend their time filling and updating jira instead of doing the work to get a project done. Not sure if it has anything to do with managers, but no matter the amount betwe"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50465013",
+    "date": "2026-11-12",
+    "points": 0,
+    "quote": "We've done similar thing as the OP, I think it will be 2 months now. Our processes were pretty focused on spotting defects beforehands already: we have standardised tasks defined with ACs following given/when/then format that we can write behaviour tests for, we have automated linting, static analys"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50363844",
+    "date": "2026-11-04",
+    "points": 0,
+    "quote": "Forges are great for OpenSource software but for closed source/commercial groups in an agentic world I think (ultimately) all you'll need is a git remote with: - access control (gitolite or similar) + key management (small webapp or api) - branch protections, there's no prior art that I am aware of "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50310848",
+    "date": "2026-10-30",
+    "points": 0,
+    "quote": "GitHub CI is a very weird product. My team pays a decent bit of money for it, and we are nowhere near hitting the minutes limit, but at the same time we easily run into the storage limits, and the runner is incredibly slow? On top of that the tooling is just... not good. The more I use it, the more "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50261175",
+    "date": "2026-10-27",
+    "points": 0,
+    "quote": "These are people's livelihoods and affects their ability to live decently. So before we get into a discussion of it, we must at least accept that as the common ground. The issue with most enterprise size workplaces is that the core teams that are actually working on revenue producing stuff is very s"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50176399",
+    "date": "2026-10-21",
+    "points": 0,
+    "quote": "> The Product person wants to deliver the right product properties so they model their process around identifying the ones they want and then creating the right framework to get them. You can try model all you like, but eventually you have to go argue with finance because you work at Snowflake and y"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=50161361",
+    "date": "2026-10-20",
+    "points": 0,
+    "quote": "Let's not forget that it was mostly a manual process for most of us. Someone would obtain a cert, and email it to you, along with the private key. I'm sure old JIRA tickets would have so many \"encrypted\" zip files containing RSA 2048 keys and leaf certificates valid from 2008 to 2011."
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49988534",
+    "date": "2026-10-07",
+    "points": 0,
+    "quote": "At the start of the year when AI started being useful I really did experience a productivity gain. Having just started a new job, Claude was instrumental into quickly getting me going on an unfamiliar code base. Now? I\u2019m swamped with the dumbest jira tickets in history created by lazy AF project man"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49978952",
+    "date": "2026-10-06",
+    "points": 0,
+    "quote": "> Are you paid to press enter at anything that Claude present to you? I mean, sometimes work falls exactly at the tool's strongest suit/match. I am trying to think of what a comparison here could be but, for example, I remember early days in my career where pretty much 80% of the work was writing bo"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49928266",
+    "date": "2026-10-01",
+    "points": 0,
+    "quote": "Location: San Francisco Bay Area Remote: Yes, also hybrid / on-site in the Bay Willing to relocate: No, but open to periodic traveling (to customers, hq) Technologies: SQL, Python, AWS Cloud, Figma, Jira, Salesforce, Looker, GitHub, Xray, Transifex R\u00e9sum\u00e9/CV: https://drive.google.com/file/d/1RV-rNCy"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49670379",
+    "date": "2026-09-12",
+    "points": 0,
+    "quote": "I think you never worked with \u2018plenty\u2019; most people I worked with in the past 40 years in IT I am suprised when they actually can walk in on their own. I would say most can be replaced by deepseek flash now, let alone Astra or Fable. I never know in what heaven HN people work, but my company is doin"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49574636",
+    "date": "2026-09-05",
+    "points": 0,
+    "quote": "Your welcome to use the wonderful BMC Helix remedyforce platform we are forced to use at work... I'll take jira any day over this pile of expensive, Gartner recommended garbage of a product."
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49527497",
+    "date": "2026-09-01",
+    "points": 0,
+    "quote": "I'm a big fan of forgetting. I throw out the phrase \"forgetting is the point\" a lot, loosely paraphrased from some musician (I forget who!) that said if you couldn't remember the lyrics they must not have been very good. Somewhere in the original spirit of Agile there was no Jira board, because the "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49525312",
+    "date": "2026-09-01",
+    "points": 0,
+    "quote": "The joke about software developers refusing to enter an airplane running their own code dates back at least 30 years. Software engineering is unique in STEM in that it has nearly zero regulations. Nobody keeps anybody accountable for quality and there are never any legal consequences. No other STEM "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49485239",
+    "date": "2026-08-28",
+    "points": 0,
+    "quote": "It really is not so much about keyboard vs. mouse - power users vs. average Joes. That all is just a discombobulation that distracts from the main issue and the issue is the accessibility of plain text. Majority of computer professionals (programmers included) come to appreciate a single fundamental"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49427370",
+    "date": "2026-08-24",
+    "points": 0,
+    "quote": "Scaling means something different in this context IMO. It's not whether your DB can go from serving 100 to 10000 users, it's whether your B2B app can serve 100 to 10000 different real world customers without starting to fall apart. While it becomes an unintelligible 40000 line \"if else\" tree that br"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49333996",
+    "date": "2026-08-17",
+    "points": 0,
+    "quote": "It depends on what you are after? 1. Do you want something that works and feels like GitHub? -- Forgejo and Gitea are good for this. 2. Do you want a place to host git repositories with minimal hassle? -- GitLab, CodeBerg, and others are available. 3. Do you have your own hosting infrastructure? You"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49273483",
+    "date": "2026-08-12",
+    "points": 0,
+    "quote": "> This is the theory, but I\u2019ve never worked anywhere (and I\u2019ve worked at a lot of places over 20 years) that actually did it like that in practice. I would have said the same thing for the first 15 years of my career across several jobs and acquisitions. Then I took a job at a company that fit this "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49200209",
+    "date": "2026-08-06",
+    "points": 0,
+    "quote": "No. I was adjusting a classic quote about something that is decried as awful and no one wants to do... except all the other alternatives are worse. It's not so much that people want to use Jira... or that they're forced to use it... but rather that people try using some other system and despite how "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49136644",
+    "date": "2026-08-01",
+    "points": 0,
+    "quote": "GitHub is really two separate products: a code forge for teams and a social coding platform to collaborate on open source. When I use the social platform, it is mostly as a read-only website. I am occasionally commenting, opening issues, PRs etc. The slowness and annoyances do not matter that much. "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49134168",
+    "date": "2026-08-01",
+    "points": 0,
+    "quote": "I have 3+ years of experience working on projects that integrate LLMs into the \"old\" approach to building software. Overall, whenever clients used LLM to analyse inputs without expecting them to be accurate, we were getting decent results. Not so much on the generative side, where LLMs are still pro"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49112561",
+    "date": "2026-07-30",
+    "points": 0,
+    "quote": "No, I think there is. Too many people building AI tools. I see it in my org. Tons of low value work but the ai sycophant is telling everyone \"you're a genius, this is great\" so they continue. We built a \"fire and forget\" agent that's supposed to complete whole jira tasks or that we're supposed to be"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=49057937",
+    "date": "2026-07-26",
+    "points": 0,
+    "quote": "I never met anyone who likes Oracle ($331bn mkt cap), SAP (\u20ac187bn) or Salesforce ($134bn) either. However as businesses they sell, they know how to sell and know what they customers need. They need a lot of compliance and IT maturity for sure. Enterprise (and even SME) customers don't want to fuck a"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48875695",
+    "date": "2026-07-11",
+    "points": 0,
+    "quote": "I realized that I was typing the comment above in the middle of the night; finally, brain fatigue hit and I wrapped it too soon (thus some typos, sorry). That all was some \"poetry.\" Now let me give you some concrete example cases. 1. You're typing a message to your colleague, and you're doing it in "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48869558",
+    "date": "2026-07-11",
+    "points": 0,
+    "quote": "Most programmers come to appreciate a single fundamental truth about their field way too late into their careers. That the most basic foundational unit, the substrate they need to conquer is text. Everything stems from it. We have to deal with text our entire lives. It doesn't matter where that text"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "comment",
+    "url": "https://news.ycombinator.com/item?id=48622345",
+    "date": "2026-06-21",
+    "points": 0,
+    "quote": "I am forced to use jira soon as I was using BB issues and that is expiring soon. So I'll build something simple for us, that integrates with our systems and how we like to do things. It won't cost us much since our meagre requirements are nothing comparted to a full fledged Jira replacement. Without"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50933468",
+    "date": "2026-12-17",
+    "points": 2,
+    "quote": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management. Each"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50802246",
+    "date": "2026-12-07",
+    "points": 58,
+    "quote": "Hi HN! I'm Thomas. I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50704614",
+    "date": "2026-11-30",
+    "points": 3,
+    "quote": "Hi HN. I've been building Cubebot for the past few months and wanted to share it here. It's open source (Apache-2.0) and self-hosted. The idea is simple: instead of an AI chat that forgets everything when you close the tab, you get a team of agents that live on your own infrastructure, remember what"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=50547381",
+    "date": "2026-11-18",
+    "points": 2,
+    "quote": "Hi HN, I've worked with Jira Server and Data Center for years, and I'm still somewhat fond of what you could do in terms of customization. So I built Windshift as the closest open source match to how Jira works: a single AGPL-3.0 binary, with a documented Jira Cloud and Data Center importer covering"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49965575",
+    "date": "2026-10-05",
+    "points": 5,
+    "quote": "After being 'forced' to use popular solutions like Jira, Linear, ClickUp and Trello for years I had enough. I wanted to build a simple, clutter free, bloat free, fast tool to help you get your shit organised. I built this using Flutter (native on macOS, iOS and Android, Windows and Linux coming) and"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49389408",
+    "date": "2026-08-21",
+    "points": 33,
+    "quote": "I always was a nerdy, deeply technical programmer. Contributing-to-open-source-and-reading-papers-in-my-spare-time type of programmer. Programming is like a game of chess for me: winning (i.e. delivering a product) is important, but only if I played this game myself. I don't enjoy winning if my oppo"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=49343198",
+    "date": "2026-08-18",
+    "points": 2,
+    "quote": "Here is a demo board link: https://yourroadmark.com/board/roadmark-demo The data are mostly made up. On the board you can find all pivots, description of \u201cwhy\u201d it happened, target/completed dates, decisions log, on some milestones confidence rate or how many times date has been moved. I built a road"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=48978431",
+    "date": "2026-07-20",
+    "points": 3,
+    "quote": "Focus just doesn't cut it. I don't want Jira, Teams, Outlook, Slack, etc. sending me notifications after I've signed off of work, or if its the weekend. I find myself turning of Teams notifications on my iPhone over the weekend, and forgetting to turn it on during work hours. Apple should introduce "
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47999589",
+    "date": "2026-05-03",
+    "points": 2,
+    "quote": "Hi HN, I wrote a small open source project to orchestrate dockerized Claude Code sessions from Jira, GitLab, and Forgejo. It runs Claude in a container, with a branch per issue. Then automatically opens a PR, responds to CI status, and incorporates your PR feedback. Before this, I was using Claude i"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47501731",
+    "date": "2026-03-24",
+    "points": 3,
+    "quote": "I originally built SheepCat ( https://github.com/Chadders13/SheepCat-TrackingMyWork ) to solve a massive personal pain point. When you are holding a complex mental model of a C# backend or trying to optimize a heavy SQL query, the absolute worst thing for your working memory is having a PM come to y"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47249468",
+    "date": "2026-03-04",
+    "points": 1,
+    "quote": "Hi HN, I am the founder of SprintPulse. Like many of you, I used to dread retrospective meetings. They often turned into a repetitive cycle where we wrote down the same issues every sprint but never actually fixed them. \"Better communication\" was on our action item list for months. I built SprintPul"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47164583",
+    "date": "2026-02-26",
+    "points": 3,
+    "quote": "We took a vague 2-sentence client request for a \"Team Productivity Dashboard\" and ran it through two different discovery processes: a traditional human analyst approach vs an AI-driven interrogation workflow. The results were uncomfortable. The human produced a polite paragraph summarizing the \"happ"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=47135683",
+    "date": "2026-02-24",
+    "points": 7,
+    "quote": "We took a vague 2-sentence client request for a \"Team Productivity Dashboard\" and ran it through two different discovery processes: a traditional human analyst approach vs an AI-driven interrogation workflow. The results were uncomfortable. The human produced a polite paragraph summarizing the \"happ"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46959655",
+    "date": "2026-02-10",
+    "points": 9,
+    "quote": "Recently I was trying to use an MCP server to pull data from a service, but hit a limitation: the MCP didn't expose the data I needed, even though the service's REST API supported it. So I wrote a quick CLI wrapper around the API. Worked great, except Claude Code had no structured way to know what m"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46557465",
+    "date": "2026-01-09",
+    "points": 1,
+    "quote": "I have been experimenting with Forge development and have had the notion to bring a wasm port of Doom into a Forge app for deployment in Atlassian tools as a way to push my skills and explore new capabilities on the platform. I am pleased to share that it is done. https://developer.atlassian.com/con"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=46436922",
+    "date": "2025-12-30",
+    "points": 2,
+    "quote": "Hi HN, I'm building AuthForge - authentication infrastructure for AI agents. Early preview at https://auth-forge-web-two.vercel.app : When AI agents need to access your tools (Slack, GitHub, Jira), how do you handle auth? Current options are expensive proprietary platforms or DIY OAuth with security"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=45880296",
+    "date": "2025-11-10",
+    "points": 2,
+    "quote": "I see a lot of this sentiment online, that LLMs write garbage code or that they're a net negative for devs/engineers. In my experience, it's been the opposite. I've personally had huge productivity gains. Code quality is decent, it typically aligns with whatever stage of the project I'm on (for inst"
+  },
+  {
+    "label": "Jira Forge",
+    "tag": "story",
+    "url": "https://news.ycombinator.com/item?id=44235026",
+    "date": "2025-06-10",
+    "points": 1,
+    "quote": "Hey everyone! I\u2019m a swe at an automotive company, and am working on an internal app, with one other developer. Our boss is at the same time the product owner / manager, and I\u2019m struggling to understand how I feel about the team dynamics, given that we don\u2019t really have any set processes, but essenti"
+  }
+]

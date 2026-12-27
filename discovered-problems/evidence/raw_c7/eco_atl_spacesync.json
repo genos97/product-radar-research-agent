@@ -1,0 +1,62 @@
+{
+  "query": "space sync",
+  "count": 5,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "space sync",
+      "target_product": "Space Sync for Confluence (Copy & Publish Pages over Sites)",
+      "url": "https://marketplace.atlassian.com/apps/1225377/com.ricksoft-inc.plugins.space-sync-for-confluence?tab=reviews",
+      "date": "2026-12-20",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "App seems broken. Added the app to help with migrating thousands of pages between spaces since Confluence's copy feature is terrible. The placement is really odd with bulk sync (in the settings), but that's fine if it worked. The app states to create a new sync under the manual tab, but there's no o"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "space sync",
+      "target_product": "Space Sync for Confluence (Copy & Publish Pages over Sites)",
+      "url": "https://marketplace.atlassian.com/apps/1225377/com.ricksoft-inc.plugins.space-sync-for-confluence?tab=reviews",
+      "date": "2025-08-07",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "We\u2019ve been testing the latest version of Space Sync and have encountered several significant limitations when trying to synchronize a large number of pages: The page selection for synchronization no longer allows adding pages to the destination space \u2014 only the individual page duplication feature cu"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "space sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-10-08",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Synchronisation throws up many problems that have to be resolved manually. Main issue is synchronising versions over projects. Often Synchronisation stops and we have to resync manually. Contacting the support on this issue resulted in \"please schedule an appointment\", where no one showed up. Now wa"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "space sync",
+      "target_product": "Backbone Work Sync for Jira (Two Way Issue Sync)",
+      "url": "https://marketplace.atlassian.com/apps/1215199/com.k15t.backbone.backbone-issue-sync?tab=reviews",
+      "date": "2025-08-21",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "not working for jira product discovery"
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "space sync",
+      "target_product": "Spacecraft Theme for Confluence Cloud \u2013 color your space",
+      "url": "https://marketplace.atlassian.com/apps/1230544/spacecraft?tab=reviews",
+      "date": "2025-08-29",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "After installation, the message \"A problem has occurred that resolves itself\" appeared constantly after any action. The app was therefore unusable. Confluence support couldn\u2019t help, and there was no response from the provider."
+    }
+  ]
+}

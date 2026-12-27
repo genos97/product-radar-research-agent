@@ -1,0 +1,32 @@
+{
+  "query": "vendor risk",
+  "count": 2,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 2 distinct platforms (atlassian_marketplace_paid,wordpress_reviews_rss); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "vendor risk",
+      "target_product": "Dependency Mapper (Tracking, Planning & Risk Mapping)",
+      "url": "https://marketplace.atlassian.com/apps/1221796/dependency-ring?tab=reviews",
+      "date": "2026-07-22",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "Running on outdated Node.js This app shows up as a security risk because its running on outdated version of Node.js. See below the error I'm getting App running on an unsupported Node.js runtime This app is using a Node.js version that has reached end of life and no longer receives security..."
+    },
+    {
+      "source_platform": "wordpress_reviews_rss",
+      "query": "vendor risk",
+      "target_product": "Password Protected (300,000+ installs)",
+      "url": "https://wordpress.org/support/topic/useless-for-me-11/",
+      "date": "2025-11-21",
+      "installs_or_engagement": "300,000+ installs",
+      "rating": "1-2\u2605 review",
+      "spend_signal": "wp_plugin_paid_tier_complaint",
+      "verbatim_quote": "[Password Protected] Useless for me (2 stars): Replies: 1 Rating: 2 stars I need a homepage public. I want to lock out everything else. This was the top result for this feature, but it is locked behind a paywall. Exclusion of a few pages should be included or at least the homepage. I am sure this is"
+    }
+  ]
+}

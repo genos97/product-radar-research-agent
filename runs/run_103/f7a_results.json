@@ -1,0 +1,33 @@
+{
+  "CAND-103-06": {
+    "cand_id": "CAND-103-06",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v4\\redteam\\CAND-103-06_r1.md",
+    "rt_evs": [
+      "EV-RT-run_103-CAND-103-06-HN-001",
+      "EV-RT-run_103-CAND-103-06-HN-002",
+      "EV-RT-run_103-CAND-103-06-HN-003"
+    ],
+    "upheld_p0": 0
+  },
+  "CAND-103-07": {
+    "cand_id": "CAND-103-07",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v4\\redteam\\CAND-103-07_r1.md",
+    "rt_evs": [
+      "EV-RT-run_103-CAND-103-07-HN-001",
+      "EV-RT-run_103-CAND-103-07-HN-002",
+      "EV-RT-run_103-CAND-103-07-HN-003"
+    ],
+    "upheld_p0": 0
+  },
+  "CAND-103-09": {
+    "cand_id": "CAND-103-09",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v4\\redteam\\CAND-103-09_r1.md",
+    "rt_evs": [
+      "EV-RT-run_103-CAND-103-09-HN-001",
+      "EV-RT-run_103-CAND-103-09-HN-002",
+      "EV-RT-run_103-CAND-103-09-GH-001",
+      "EV-RT-run_103-CAND-103-09-GH-003"
+    ],
+    "upheld_p0": 0
+  }
+}

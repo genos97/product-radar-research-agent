@@ -1,0 +1,841 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Paytm Payment Gateway] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/paytm-payments/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/paytm-payments/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 17:00:26 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/php-8-3-compatibility-check-report-4/</guid>
+					<title>[Paytm Payment Gateway] PHP 8.3 Compatibility Check Report</title>
+					<link>https://wordpress.org/support/topic/php-8-3-compatibility-check-report-4/</link>
+					<pubDate>Thu, 18 Jul 2024 04:40:28 +0000</pubDate>
+					<dc:creator>Vishal Lohar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I wanted to update my site PHP to PHP 8.3 and found some errors in the Compatibility Check Report.</p>
+
+
+
+<p class="wp-block-paragraph">Please take a look at the CSV code and fix them ASAP.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+
+<pre class="wp-block-code"><code>File,Message,Column Number,Line<br />wp-content/plugins/paytm-payments/includes/PaytmChecksum.php,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,12,13<br />,Function mcrypt_get_block_size() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,12,13<br />,"The constant ""MCRYPT_RIJNDAEL_128"" is deprecated since PHP 7.1 and removed since PHP 7.2",34,13<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,10,15<br />,Function mcrypt_module_open() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,10,15<br />,"The constant ""MCRYPT_RIJNDAEL_128"" is deprecated since PHP 7.1 and removed since PHP 7.2",29,15<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,4,16<br />,Function mcrypt_generic_init() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,16<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,12,17<br />,Function mcrypt_generic() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,12,17<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,4,18<br />,Function mcrypt_generic_deinit() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,18<br />,Function mcrypt_generic_deinit() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,19<br />,Function mcrypt_module_close() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,19<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,10,32<br />,Function mcrypt_module_open() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,10,32<br />,"The constant ""MCRYPT_RIJNDAEL_128"" is deprecated since PHP 7.1 and removed since PHP 7.2",29,32<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,4,33<br />,Function mcrypt_generic_init() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,33<br />,Function mdecrypt_generic() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,12,34<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,4,35<br />,Function mcrypt_generic_deinit() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,35<br />,Extension 'mcrypt' is deprecated since PHP 7.1 and removed since PHP 7.2; Use openssl (preferred) or pecl/mcrypt once available instead,4,36<br />,Function mcrypt_module_close() is deprecated since PHP 7.1 and removed since PHP 7.2; Use OpenSSL instead,4,36</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-not-working-1245/</guid>
+					<title>[Paytm Payment Gateway] Plugin not working</title>
+					<link>https://wordpress.org/support/topic/plugin-not-working-1245/</link>
+					<pubDate>Sat, 18 May 2024 11:31:55 +0000</pubDate>
+					<dc:creator>kailashaddanki</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi the Paytm plugin is not working on my site. After checkout while trying to make payment the page is getting stuck in &#8220;Loading Paytm&#8221; and not taking to payment gateway page. I am using latest version of plugin, wordpress &amp; woocommerce. It was working fine until June 1st 2024, after that mysteriously it stopped working. Attaching screenshot and inspector console errors for reference. Kindly help as my store is going without payment since the 1st of June. </p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://postimg.cc/68qsj2dX" rel="ugc">https://postimg.cc/68qsj2dX</a></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://postimg.cc/sBGkzk6H" rel="ugc">https://postimg.cc/sBGkzk6H</a></p>
+
+
+
+<p class="wp-block-paragraph">Thanks !</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/support-woo-subscriptions-3/</guid>
+					<title>[Paytm Payment Gateway] Support Woo Subscriptions?</title>
+					<link>https://wordpress.org/support/topic/support-woo-subscriptions-3/</link>
+					<pubDate>Sun, 17 Mar 2024 11:20:40 +0000</pubDate>
+					<dc:creator>backpackingseries</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi PayTM</p>
+
+
+
+<p class="wp-block-paragraph">Could you please confirm whether your plugin can support <a href="https://woo.com/products/woocommerce-subscriptions/" rel="ugc">Woo Subscriptions plugin</a> in the near future? Thanks</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards,</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/errors-from-plugin-3/</guid>
+					<title>[Paytm Payment Gateway] Errors from Plugin</title>
+					<link>https://wordpress.org/support/topic/errors-from-plugin-3/</link>
+					<pubDate>Tue, 13 Feb 2024 17:18:53 +0000</pubDate>
+					<dc:creator>thakercosmetics</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hello, PayTM plugin has been having problems recently. </p>
+
+
+
+<ul>
+<li>When Active, Order Details page is broken. For Example, &#8220;Screen Options&#8221; doesn&#8217;t display, and other things just don&#8217;t work properly.</li>
+
+
+
+<li>When Deactivating/Reactivating plugin, ALL Settings/Keys, etc&#8230;they all disappear, and the plugin settings are empty.</li>
+</ul>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/request-for-paytm-plugin-support-jquery-error-affecting-order-details-page/</guid>
+					<title>[Paytm Payment Gateway] Request for Paytm Plugin Support &#8211; jQuery Error Affecting Order Details Page</title>
+					<link>https://wordpress.org/support/topic/request-for-paytm-plugin-support-jquery-error-affecting-order-details-page/</link>
+					<pubDate>Thu, 19 Oct 2023 05:51:44 +0000</pubDate>
+					<dc:creator>jigu1232</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Dear Paytm Plugin Support Team,<br /><br />I hope this message finds you well. We are writing to request your assistance with a technical issue that we have encountered while using the Paytm payment gateway plugin.<br /><br />Upon inspecting the Paytm payment gateway plugin, we have identified a critical jQuery error on our order details page. This error is currently affecting the functionality of our &#8220;Add Tracking&#8221; widget by Advance Shipment Tracking Plugin, causing disruptions in our workflow and hindering our ability to provide timely and efficient services to our customers.<br /><br />To provide you with more information, the error seems to be specific to the integration of the Paytm plugin and its interaction with jQuery. We believe it may be related to the handling of order details and payment information. This issue has a direct impact on our operations, and we are eager to resolve it as quickly as possible.<br /><br />To help you pinpoint this issue, we kindly request that you examine the error in your browser&#8217;s console while navigating to the order details page in our system. This will allow you to observe the specific error messages and diagnose the problem more effectively.<br /><br />In light of the above, we kindly recommend reaching out to your technical support team to address and rectify this issue. We understand the importance of a swift resolution and are eager to collaborate with you to resolve this matter promptly.<br /><br />Your support in this regard is greatly appreciated, as we rely on the Paytm payment gateway plugin for seamless transaction processing. Timely assistance will ensure that we can continue providing high-quality service to our customers without any disruptions.<br /><br />If you require any additional information or access to our system for troubleshooting, please let us know, and we will be more than willing to assist you in any way possible.<br /><br />We eagerly await your response and assistance in resolving this matter. Please feel free to contact us or reply to this support request at your earliest convenience.<br /><br />Thank you for your prompt attention to this issue, and we look forward to a quick resolution.</p>
+
+
+<ul id="bbp-topic-revision-log-17134805" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-17134805-item-17134817" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/multi-currency-support-31/</guid>
+					<title>[Paytm Payment Gateway] multi-currency support</title>
+					<link>https://wordpress.org/support/topic/multi-currency-support-31/</link>
+					<pubDate>Wed, 27 Sep 2023 04:53:43 +0000</pubDate>
+					<dc:creator>pratiklodha</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi &#8211; Does this plugin provide multi-currency support? i.e. on the checkout page does this plugin allow customers to pay in local currency?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-incompatibility-with-high-performance-order-storage-cot/</guid>
+					<title>[Paytm Payment Gateway] PayTM incompatibility with High-Performance order storage (COT)</title>
+					<link>https://wordpress.org/support/topic/paytm-incompatibility-with-high-performance-order-storage-cot/</link>
+					<pubDate>Tue, 02 May 2023 17:16:53 +0000</pubDate>
+					<dc:creator>Saket Jajodia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 9						</p>
+						<p class="wp-block-paragraph">I’m unable to enable High-Performance Order Storage (COT) in WooCommerce due to incompatibility with your plugin. Can you suggest a workaround or solution to resolve this issue so that I can continue using your plugin in conjunction with WooCommerce?<br /><a href="https://woocommerce.com/document/high-performance-order-storage/" rel="ugc">https://woocommerce.com/document/high-performance-order-storage/</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/feature-request-980/</guid>
+					<title>[Paytm Payment Gateway] Feature Request</title>
+					<link>https://wordpress.org/support/topic/feature-request-980/</link>
+					<pubDate>Sat, 22 Apr 2023 13:08:21 +0000</pubDate>
+					<dc:creator>industrialtex</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">Feature Request &#8211; </p>
+
+
+
+<p class="wp-block-paragraph">If the Paytm app is installed and logged in, could we make a feature to access PayTM app on an intent basis for Wallet, saved cards, and UPI to skip the Login process? It will make the checkout flow more seamless.</p>
+
+
+
+<p class="wp-block-paragraph">Hope you consider this.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/continuously-loading-at-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] Continuously loading at checkout page</title>
+					<link>https://wordpress.org/support/topic/continuously-loading-at-checkout-page/</link>
+					<pubDate>Wed, 12 Apr 2023 09:52:15 +0000</pubDate>
+					<dc:creator>charuanand</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">When I am trying to pay, I am not proceeding anywhere and this loader is continuously loading at checkout page –&nbsp;<a href="https://prnt.sc/1lpkbya" rel="ugc">https://prnt.sc/1lpkbya</a></p>
+
+
+
+<p class="wp-block-paragraph">In console I notice this error –&nbsp;<a href="https://prnt.sc/1lpm9ha" rel="ugc">https://prnt.sc/1lpm9ha</a></p>
+
+
+
+<p class="wp-block-paragraph">FYI API details are saved correctly in the backend. Please suggest !! Also if I change the environment to staging it&#8217;s working</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/is-this-plugin-compatible-with-woocommerce-subscription/</guid>
+					<title>[Paytm Payment Gateway] Is this plugin compatible with WooCommerce Subscription ?</title>
+					<link>https://wordpress.org/support/topic/is-this-plugin-compatible-with-woocommerce-subscription/</link>
+					<pubDate>Mon, 03 Apr 2023 12:29:37 +0000</pubDate>
+					<dc:creator>Anshu (WP Swings)</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">I&#8217;m selling subscription products in USD currency. I also want to sell subscription products in India as well. Can I use your Payment Gateway to sell the subscription products in India ?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/remove-paytm-files-from-all-pages-except-checkout-process/</guid>
+					<title>[Paytm Payment Gateway] Remove PayTM files from all pages except checkout process</title>
+					<link>https://wordpress.org/support/topic/remove-paytm-files-from-all-pages-except-checkout-process/</link>
+					<pubDate>Tue, 28 Mar 2023 16:57:36 +0000</pubDate>
+					<dc:creator>Saket Jajodia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 9						</p>
+						<p class="wp-block-paragraph">I noticed PayTM add certain CSS/JS files in entire website, I want them to load only in checkout pages and not entire website</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-logo-missing-on-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] Paytm logo missing on checkout page</title>
+					<link>https://wordpress.org/support/topic/paytm-logo-missing-on-checkout-page/</link>
+					<pubDate>Tue, 13 Dec 2022 21:26:23 +0000</pubDate>
+					<dc:creator>Rishi Malve</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi, at first we se paytm logo on checkout page, but when we start filling information the paytm logo vanishes and broken image holder is shown.</p>
+<p>(Paytm Payments gateway)</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-icon-is-showing-up-in-the-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] Paytm icon is showing up in the checkout page.</title>
+					<link>https://wordpress.org/support/topic/paytm-icon-is-showing-up-in-the-checkout-page/</link>
+					<pubDate>Fri, 09 Dec 2022 16:25:11 +0000</pubDate>
+					<dc:creator>GoTejus</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi, </p>
+<p>The paytm logo is not showing in the checkout page.<br />
+It shows the broken link of the paytm image over there.<br />
+the image link <a href="https://raw.githubusercontent.com/paytm/Paytm_Magento_Plugin/master/paytm_logo_paymodes.svg" rel="nofollow ugc">https://raw.githubusercontent.com/paytm/Paytm_Magento_Plugin/master/paytm_logo_paymodes.svg</a> doesn&#8217;t show anything in it.<br />
+Please fix it.</p>
+<p>screesnhot link: <a href="https://ctrlv.link/SLMX" rel="nofollow ugc">https://ctrlv.link/SLMX</a></p>
+<p>Regards,<br />
+Ravi</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/critical-error-409/</guid>
+					<title>[Paytm Payment Gateway] Critical Error</title>
+					<link>https://wordpress.org/support/topic/critical-error-409/</link>
+					<pubDate>Fri, 30 Sep 2022 02:14:23 +0000</pubDate>
+					<dc:creator>sreejiths72003</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>When we try to activate the plugin, we get this error &#8220;There has been a critical error on this website&#8221;. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/how-to-add-an-online-form-before-accepting-payment/</guid>
+					<title>[Paytm Payment Gateway] How to add an online form before accepting payment</title>
+					<link>https://wordpress.org/support/topic/how-to-add-an-online-form-before-accepting-payment/</link>
+					<pubDate>Wed, 14 Sep 2022 06:12:55 +0000</pubDate>
+					<dc:creator>Digital Splendid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Is it possible to add an online form that collects details of the order before accepting payment. I have WPForms activated but that supports only PayPal and Stripe. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/dark-logo-in-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] Dark logo in checkout page</title>
+					<link>https://wordpress.org/support/topic/dark-logo-in-checkout-page/</link>
+					<pubDate>Tue, 13 Sep 2022 11:57:11 +0000</pubDate>
+					<dc:creator>Digital Splendid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p>Is it possible to change the color of PayTm logo. Right now, it is appearing in light version in the checkout page here: <a href="https://www.digitalsplendid.agency/checkout/" rel="nofollow ugc">https://www.digitalsplendid.agency/checkout/</a> (screenshot: <a href="https://www.canva.com/design/DAFMG_DXy38/RQqtWDfoWxM2j7neREf1yQ/view?utm_content=DAFMG_DXy38&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" target="_blank" rel="noopener nofollow ugc">https://www.canva.com/design/DAFMG_DXy38/RQqtWDfoWxM2j7neREf1yQ/view?utm_content=DAFMG_DXy38&#038;utm_campaign=designshare&#038;utm_medium=link2&#038;utm_source=sharebutton</a>)</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/webhook-issue-and-cart-page-appearing-blank/</guid>
+					<title>[Paytm Payment Gateway] Webhook issue and cart page appearing blank</title>
+					<link>https://wordpress.org/support/topic/webhook-issue-and-cart-page-appearing-blank/</link>
+					<pubDate>Fri, 09 Sep 2022 11:42:07 +0000</pubDate>
+					<dc:creator>Digital Splendid</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Facing hurdle with integrating (perhaps with webhook)<br />
+<a href="https://www.canva.com/design/DAFLuw60fEQ/j6s2MdAzaBQAX06JjfCPaA/view?utm_content=DAFLuw60fEQ&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" rel="nofollow ugc">https://www.canva.com/design/DAFLuw60fEQ/j6s2MdAzaBQAX06JjfCPaA/view?utm_content=DAFLuw60fEQ&#038;utm_campaign=designshare&#038;utm_medium=link2&#038;utm_source=sharebutton</a>.</p>
+<p>Cart page appearing blank (<a href="https://www.digitalsplendid.agency/cart/" rel="nofollow ugc">https://www.digitalsplendid.agency/cart/</a>). Under Advanced Settings, selected Cart page for Cart field. Do I need to add anything inside Cart page? </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-8-0-deprecated-error/</guid>
+					<title>[Paytm Payment Gateway] PHP 8.0 Deprecated Error</title>
+					<link>https://wordpress.org/support/topic/php-8-0-deprecated-error/</link>
+					<pubDate>Fri, 19 Aug 2022 16:00:46 +0000</pubDate>
+					<dc:creator>agamashish</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>On PHP 8.0, the plugin shows the following error</p>
+<p>&#8220;Required parameter $order_id follows optional parameter $data&#8221;</p>
+<p>LOCATION<br />
+&#8220;wp-content/plugins/paytm-payments/woo-paytm.php:299&#8221;</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-title-is-not-shown-on-the-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] Payment title is not shown on the checkout Page</title>
+					<link>https://wordpress.org/support/topic/payment-title-is-not-shown-on-the-checkout-page/</link>
+					<pubDate>Thu, 30 Jun 2022 09:30:43 +0000</pubDate>
+					<dc:creator>amnnagar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>I have added a custom title for the Paytm plugin on the checkout page. Before an update, everything was working fine.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/array-to-string-conversion-in-woo-paytm-php-on-line-190/</guid>
+					<title>[Paytm Payment Gateway] Array to string conversion in woo-paytm.php on line 190</title>
+					<link>https://wordpress.org/support/topic/array-to-string-conversion-in-woo-paytm-php-on-line-190/</link>
+					<pubDate>Wed, 29 Jun 2022 07:03:26 +0000</pubDate>
+					<dc:creator>shibili123</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>[29-Jun-2022 06:50:06 UTC] PHP Notice:  Array to string conversion in /home/u223067561/domains/hakcollections.com/public_html/wp-content/plugins/paytm-payments/woo-paytm.php on line 190</p>
+<pre><code>[29-Jun-2022 06:18:43 UTC] PHP Notice:  Undefined index: otherWebsiteName in /home/u223067561/domains/hakcollections.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[29-Jun-2022 06:18:43 UTC] PHP Notice:  Undefined index: bankOffer in /home/u223067561/domains/hakcollections.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[29-Jun-2022 06:18:43 UTC] PHP Notice:  Undefined index: emiSubvention in /home/u223067561/domains/hakcollections.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56  
+[29-Jun-2022 06:18:43 UTC] PHP Notice:  Undefined index: dcEmi in /home/u223067561/domains/hakcollections.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56</code></pre>
+<p><code>status was called &lt;strong&gt;incorrectly&lt;/strong&gt;. Order properties should not be accessed directly. Backtrace: require(&#039;wp-blog-header.php&#039;), wp, WP-&gt;main, WP-&gt;parse_request, do_action_ref_array(&#039;parse_request&#039;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_API-&gt;handle_api_requests, do_action(&#039;woocommerce_api_wc_paytm&#039;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_paytm-&gt;check_paytm_response, WC_Abstract_Legacy_Order-&gt;__get, wc_doing_it_wrong Please see &lt;a href=&quot;https://wordpress.org/support/article/debugging-in-wordpress/&quot;&gt;Debugging in WordPress&lt;/a&gt; for more information. (This message was added in version 3.0.) in /home/u223067561/domains/hakcollections.com/public_html/wp-includes/functions.php on line 5663</code></p>
+
+
+<ul id="bbp-topic-revision-log-15780286" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-15780286-item-15780381" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fatel-error-on-version-2-6-8/</guid>
+					<title>[Paytm Payment Gateway] Fatel error on Version 2.6.8</title>
+					<link>https://wordpress.org/support/topic/fatel-error-on-version-2-6-8/</link>
+					<pubDate>Wed, 15 Jun 2022 14:33:04 +0000</pubDate>
+					<dc:creator>aptayyavu</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 9						</p>
+						<p>the last update of Version 2.6.8 broken my website. am checking php errors file showing following<br />
+There has been a critical error on this website</p>
+<pre><code>Fatal error: Uncaught TypeError: Argument 1 passed to Automattic\WooCommerce\Internal\Utilities\HtmlSanitizer::sanitize() must be of the type string, null given, called in /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woocommerce/includes/abstracts/abstract-wc-payment-gateway.php on line 308 and defined in /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woocommerce/src/Internal/Utilities/HtmlSanitizer.php:51
+Stack trace:
+#0 /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woocommerce/includes/abstracts/abstract-wc-payment-gateway.php(308): Automattic\WooCommerce\Internal\Utilities\HtmlSanitizer-&gt;sanitize(NULL, Array)
+#1 /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woo-wallet/includes/class-woo-wallet-settings.php(313): WC_Payment_Gateway-&gt;get_title()
+#2 /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woo-wallet/includes/class-woo-wallet-settings.php(169): Woo_Wallet_Settings-&gt;get_wc_payment_allowed_gateways()
+in /home/u705666514/domains/aptsomart.com/public_html/wp-content/plugins/woocommerce/src/Internal/Utilities/HtmlSanitizer.php on line 51</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/session-expired-exception-by-paytm-callback_1654445072/</guid>
+					<title>[Paytm Payment Gateway] Session Expired Exception By: Paytm callback_1654445072</title>
+					<link>https://wordpress.org/support/topic/session-expired-exception-by-paytm-callback_1654445072/</link>
+					<pubDate>Wed, 08 Jun 2022 19:15:11 +0000</pubDate>
+					<dc:creator>Manjunathpmf</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p><a href="https://wordpress.org/support/topic/session-expired-11/" rel="ugc">https://wordpress.org/support/topic/session-expired-11/</a></p>
+<p>Session Expired Exception<br />
+By: Paytm callback_1654445072</p>
+<p>Switching to PayUMoney</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/session-expired-11/</guid>
+					<title>[Paytm Payment Gateway] Session expired</title>
+					<link>https://wordpress.org/support/topic/session-expired-11/</link>
+					<pubDate>Sun, 05 Jun 2022 16:13:54 +0000</pubDate>
+					<dc:creator>vikasgarg200820</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Whenever a customer tries to make the payment it gives an error <strong>Session Expired Exception<br />
+By: Paytm callback_1654445072</strong></p>
+<p>Kindly look into it and do the need at the earliest&#8230; Within a sec it says session expired</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-php-notice-undefined-index/</guid>
+					<title>[Paytm Payment Gateway] Paytm PHP Notice &#8211; Undefined Index</title>
+					<link>https://wordpress.org/support/topic/paytm-php-notice-undefined-index/</link>
+					<pubDate>Sat, 04 Jun 2022 02:39:41 +0000</pubDate>
+					<dc:creator>Vishal Lohar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi,<br />
+I am getting a few errors related to Paytm in my debug.log file. Can you please tell me how can I fix it?</p>
+<p>Note &#8211; I have replaced my domain with example.com</p>
+<pre><code>[04-Jun-2022 02:35:08 UTC] PHP Notice:  Undefined index: otherWebsiteName in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:35:08 UTC] PHP Notice:  Undefined index: bankOffer in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:35:08 UTC] PHP Notice:  Undefined index: emiSubvention in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:35:08 UTC] PHP Notice:  Undefined index: dcEmi in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:36:01 UTC] PHP Notice:  Undefined index: otherWebsiteName in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:36:01 UTC] PHP Notice:  Undefined index: bankOffer in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:36:01 UTC] PHP Notice:  Undefined index: emiSubvention in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56
+[04-Jun-2022 02:36:01 UTC] PHP Notice:  Undefined index: dcEmi in /home/example.com/public_html/wp-content/plugins/paytm-payments/class.paytm.php on line 56</code></pre>
+<p>There are some other errors related to Paytm in the debug.log file.</p>
+<pre><code>[04-Jun-2022 02:39:16 UTC] PHP Notice:  Function status was called &lt;strong&gt;incorrectly&lt;/strong&gt;. Order properties should not be accessed directly. Backtrace: require(&#039;wp-blog-header.php&#039;), wp, WP-&gt;main, WP-&gt;parse_request, do_action_ref_array(&#039;parse_request&#039;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_API-&gt;handle_api_requests, do_action(&#039;woocommerce_api_wc_paytm&#039;), WP_Hook-&gt;do_action, WP_Hook-&gt;apply_filters, WC_paytm-&gt;check_paytm_response, WC_Abstract_Legacy_Order-&gt;__get, wc_doing_it_wrong Please see &lt;a href=&quot;https://wordpress.org/support/article/debugging-in-wordpress/&quot;&gt;Debugging in WordPress&lt;/a&gt; for more information. (This message was added in version 3.0.) in /home/example.com/public_html/wp-includes/functions.php on line 5831
+</code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/session-expired-exception/</guid>
+					<title>[Paytm Payment Gateway] Session Expired Exception</title>
+					<link>https://wordpress.org/support/topic/session-expired-exception/</link>
+					<pubDate>Wed, 01 Jun 2022 17:06:39 +0000</pubDate>
+					<dc:creator>poojajosh</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>We started using the PayTM Payment Gateway since yesterday and 60% customers have complaint about the payment failure in the first attempt.</p>
+<p>Can you help us fix this issue QUICKLY?</p>
+<p>The users get the message : Session Expired Exception.</p>
+<p>Cheers, P</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/logo-missing-on-checkout-page/</guid>
+					<title>[Paytm Payment Gateway] LOGO MISSING ON CHECKOUT PAGE</title>
+					<link>https://wordpress.org/support/topic/logo-missing-on-checkout-page/</link>
+					<pubDate>Tue, 31 May 2022 18:04:15 +0000</pubDate>
+					<dc:creator>gameport</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hello there logo is missing on the checkout page </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-payment-page-not-loading-after-recent-update/</guid>
+					<title>[Paytm Payment Gateway] Paytm payment page not loading after recent update</title>
+					<link>https://wordpress.org/support/topic/paytm-payment-page-not-loading-after-recent-update/</link>
+					<pubDate>Tue, 31 May 2022 12:26:33 +0000</pubDate>
+					<dc:creator>arjunlajpal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hi,</p>
+<p>When I try to place order paytm dialog box is not opened. It keeps on loading. Video attached.<br />
+<a href="https://nimb.ws/1m2eMi" rel="nofollow ugc">https://nimb.ws/1m2eMi</a></p>
+<p>Please help.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-page-struck-after-payment-is-done-%e2%9c%85in-some-mobile-phones/</guid>
+					<title>[Paytm Payment Gateway] Payment page struck after payment is done ✅in some Mobile phones.</title>
+					<link>https://wordpress.org/support/topic/payment-page-struck-after-payment-is-done-%e2%9c%85in-some-mobile-phones/</link>
+					<pubDate>Fri, 25 Feb 2022 12:06:42 +0000</pubDate>
+					<dc:creator>CLIQMART</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Sir this issue is a serious issue that you must consider when we click pay with UPI Apps after the user done the payment in UPI app after successful payment also the payment page is not redirecting to order received page or thanks you Page and it is showing the user to repay but the payment is receiving on bank but in website it is showing as payment pending</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/paytm-installation/</guid>
+					<title>[Paytm Payment Gateway] Paytm installation</title>
+					<link>https://wordpress.org/support/topic/paytm-installation/</link>
+					<pubDate>Tue, 04 Jan 2022 05:50:34 +0000</pubDate>
+					<dc:creator>bitcloud7</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>hi,</p>
+<p>I have added Paytm as a payment gateway ( Paytm WooCommerce Payment Gateway<br />
+)  on my ecommerce portal bit-cloud.in, but its not working properly.<br />
+I tried all the settings but till no hope. The payment page keeps on loading and loading.</p>
+<p>pls do the needfull.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/wait-icon-stuck-on-processing-your-payment-forever/</guid>
+					<title>[Paytm Payment Gateway] Wait icon stuck on processing your payment forever</title>
+					<link>https://wordpress.org/support/topic/wait-icon-stuck-on-processing-your-payment-forever/</link>
+					<pubDate>Thu, 23 Dec 2021 13:24:27 +0000</pubDate>
+					<dc:creator>nits1404</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Hi,<br />
+It seems like it is an issue or i am not sure.<br />
+1) GO to the payment page&#8211;&gt; open paytm dialog , select bhim upi. Now go to your fav app for the payment.<br />
+2) Without doing anything just press back(This is a valid scenario as in, if I have pressed GPAy by mistake and i want to use other app like phonepay or paytm upi). on the payment page, it is always stuck at Processing your payment(Please do not close this window) infinitely.<br />
+The only option I have now is to press the back button but that will take me back to the checkout page, rather than the Paytm dialog.<br />
+It should allow us to change the mode of payment without going back to the checkout page again. </p>
+<p>Another point of the suggestion is rather than writing Bhim UPI, give us the default option like gpay/phonepe. Elderly people don&#8217;t know exactly what Bhim UPI is, but they relate and know about gpay/phonepe.<br />
+Thanks and regards</p>
+
+
+<ul id="bbp-topic-revision-log-15191112" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-15191112-item-15191121" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

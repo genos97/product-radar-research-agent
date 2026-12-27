@@ -1,0 +1,15 @@
+# Independent Meta-Self-Critique of Cycle 2 (`cycle_02_meta_critique.md`)
+
+**Reviewer Mindset:** Fresh-eyes audit treating Cycle 2 as an external contractor's submission. Zero attachment to prior effort.
+
+## Measured Scorecard of Cycle 2 Defects
+
+| # | Defect | Measured Evidence | Impact on Output Quality | Exact Fix for v3 |
+|---|---|---|---|---|
+| 1 | **Cliché Red-Ocean Queries** | Fed 6 saturated indie-hacker tropes (`typeform`, `calendly`, `zapier`, `loom`, `mailchimp`, `docusign`) and 1-word generics (`pdf`, `form`, `booking`). | 8 of 12 candidates died immediately in Phase 2 against `Tally.so`, `Cap.so`, `Clipchamp`, `Zoho Invoice`, `n8n`. | Rotate into untouched B2B/prosumer ecosystems via `ecosystem-shift-hunter` + `tested_topics_memory.json`. |
+| 2 | **Dirty Signal Pipeline (`cycle_02_signals.csv`)** | Out of 158 rows: **62 rows (39.2%)** were WordPress/VS Code marketing descriptions (zero complaints); **23 rows (14.6%)** were consumer giants (`Gmail`, `Booking.com`, `Airbnb`, `Expedia`, `TikTok`, `iMovie`); **7 of 16 HN rows (43.8%)** were low-engagement `Show HN` founder self-promos. | Polluted upstream signal density; Chrome Web Store had 2 rows and Shopify App Store had 0 direct mined rows. | Replace WP/VSCode blurbs with **WP 1–2★ Reviews RSS**, **Atlassian Paid Cloud Reviews API**, **Mozilla AMO 1–2★ Ratings API**, and **Google Play Prosumer Scraper**; ban `Show HN` & consumer giants. |
+| 3 | **Unused Cloned Reference Repos** | Cloned `last30days-skill` and `Agent-Reach` into `vendor-refs/` but never wired their transcript/recency/quality mechanisms. | Wasted disk setup without improving data coverage. | Integrate `youtube-transcript-api`, `google-play-scraper`, and `karpathy/autoresearch` + `greyhaven-ai/autocontext` ratchet loops. |
+| 4 | **Shallow Agent Specs (23–33 Lines)** | All 6 `product-radar` agents were 23–33 lines long; lacked `Ecosystem-Shift-Hunter` and `Meta-Self-Critic`. | Subagents lacked strict negative filters and self-improvement feedback. | Expand all 6 agents to 75–110 lines + add `ecosystem-shift-hunter` and `meta-self-critic` (8 agents total). |
+| 5 | **Missed High-WTP Paid Ecosystems** | Zero rows from Atlassian Marketplace Paid Cloud (`cost=paid`), WordPress 1–2★ Reviews RSS, Mozilla AMO 1–2★, or paid Gumroad/Notion templates. | Missed proven paying B2B teams already spending `$20–$500/mo` on clunky ecosystem add-ons. | Build `mine_b2b_ecosystems.py` hitting those exact unblocked JSON/RSS APIs. |
+| 6 | **No Cumulative Catalog or Dedup Memory** | No `master_product_catalog.csv/.md` and no `tested_topics_memory.json`. | Multi-cycle runs would re-mine the same dead topics (`loom`, `typeform`, `docusign`). | Create `master_product_catalog.md/.csv` + `tested_topics_memory.json` enforced by `--exclude-memory`. |
+| 7 | **No Locked Scalar Ratchet Metric** | No `autoresearch_results.tsv` comparing Cycle `N` vs Cycle `N+1`. | Cannot prove objectively whether system upgrades improved signal cleanliness or survivor quality. | Build `evaluate_cycle_metrics.py` logging `clean_buyer_complaint_pct`, `distinct_sources`, `critic_survivors`, and `ratchet_status`. |

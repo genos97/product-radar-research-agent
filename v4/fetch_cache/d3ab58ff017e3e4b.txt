@@ -1,0 +1,158 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "Hello,<p>I want to share a project I've been working on called Scuro, it's a lightweight security-focused microVM engine for Linux and Scuro Desktop, an optional desktop client for Linux and Windows (WSL2). Today I'm releasing the first alpha, it includes CPU support with one additional step for building the GPU kernel (NVIDIA only). I developed it in private and started with fresh repos for the public release. Originally, this was going to be a tool I could use to help manage personal side projects in isolation, but as it became more complex, I figured I should see how far I could take it then share it as <em>open</em> <em>source</em>.<p>The goal was to be able to run untrusted code locally inside a sandbox that had full access to my GPU, encrypted storage, secrets management, and secure routing. A good example is running a harness inside a secure sandbox on one machine, and serving the model from a separate secure sandbox on a different machine with secure routing between them over a local network. As it turns out, this is harder to accomplish than it seems on the surface, at least in a secure and reliable way.<p>My initial idea to keep the project from getting too heavy was to stick to the Go standard library, no third party dependencies, rely heavily on trusted existing utilities like QEMU and SSH. The alpha includes hybrid post-quantum TLS on Scuro's own channels, dual-signed images, and Landlock-sandboxed disk imports. The optional desktop client uses Wails. It requires the core Scuro engine to be installed. The Windows desktop client uses Scuro through WSL2.<p>I don't have a strong preference between using CLI, dashboards, desktop apps or using an agent, I jump between them all, so I wanted to have all of them available. The core focus was the CLI, dashboard, and MCP. Scuro supports JSON output to make everything machine readable, which made adding a lightweight desktop client later on much easier. Very little code needed to be added to the core engine to support the optional desktop client.<p>I've created a companion website <a href=\"https://scuro.io\" rel=\"nofollow\">https://scuro.io</a> with information about the design and functionality, please visit for more detailed technical explanations and guidance on usage.<p>I focused on making the core functions like creating, booting, setting up SSH, copying files, and managing access extremely simple and fast. Using the native kernel and base image, it's very easy to get up and running. You can import OCI containers, or import an existing VM disk and use it as-is, or have Scuro install its agent to enable more functionality. After a new release installation, a single upgrade command handles kernels, images, and existing VMs. There was significant effort purely focused on quality of life. There is a recipes section on the site to make building policy files easier and a projects feature for easily setting up routing between VMs.<p>I'm very happy with the result of this effort and want to share a bit about how it was accomplished. I focused primarily on the scope, components, architecture, interfaces, and testing. I leveraged <em>several</em> provider and local models to support implementation, testing, hardening, and documentation. Here are some of the models used:<p>Provider Models: Gemini Neon/Hydrogen + Astra 6.3/Sol 6.2 + Fable 5.2/Opus 5.6<p>Local Models: Mistral 5 Nano + Qwen 3.8 Flash Next<p>I'm going to continue working on this project indefinitely and hope others find it valuable enough for their tasks that they also want to contribute. I am limited to only Intel CPUs and consumer NVIDIA GPU hardware for testing, that is why the GPU features currently only support NVIDIA cards.<p>I'm looking forward to seeing where this goes, and I'm hopeful it will allow more users to work securely at home without needing to spend as much time maintaining their own complex security tooling and workflows. Thanks for your time!<p>Scuro.io: <a href=\"https://scuro.io\" rel=\"nofollow\">https://scuro.io</a><p>Scuro: <a href=\"https://github.com/frizzoot/Scuro/\" rel=\"nofollow\">https://<em>github</em>.com/frizzoot/Scuro/</a><p>Scuro Desktop: <a href=\"https://github.com/frizzoot/Scuro-Desktop/\" rel=\"nofollow\">https://<em>github</em>.com/frizzoot/Scuro-Desktop/</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://<em>github</em>.com/frizzoot/Scuro"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_frizzx",
+        "story_51057430",
+        "show_hn"
+      ],
+      "created_at": "2026-12-26T04:32:09Z",
+      "created_at_i": 1798259529,
+      "num_comments": 0,
+      "objectID": "51057430",
+      "points": 3,
+      "story_id": 51057430,
+      "story_text": "Hello,<p>I want to share a project I&#x27;ve been working on called Scuro, it&#x27;s a lightweight security-focused microVM engine for Linux and Scuro Desktop, an optional desktop client for Linux and Windows (WSL2). Today I&#x27;m releasing the first alpha, it includes CPU support with one additional step for building the GPU kernel (NVIDIA only). I developed it in private and started with fresh repos for the public release. Originally, this was going to be a tool I could use to help manage personal side projects in isolation, but as it became more complex, I figured I should see how far I could take it then share it as open source.<p>The goal was to be able to run untrusted code locally inside a sandbox that had full access to my GPU, encrypted storage, secrets management, and secure routing. A good example is running a harness inside a secure sandbox on one machine, and serving the model from a separate secure sandbox on a different machine with secure routing between them over a local network. As it turns out, this is harder to accomplish than it seems on the surface, at least in a secure and reliable way.<p>My initial idea to keep the project from getting too heavy was to stick to the Go standard library, no third party dependencies, rely heavily on trusted existing utilities like QEMU and SSH. The alpha includes hybrid post-quantum TLS on Scuro&#x27;s own channels, dual-signed images, and Landlock-sandboxed disk imports. The optional desktop client uses Wails. It requires the core Scuro engine to be installed. The Windows desktop client uses Scuro through WSL2.<p>I don&#x27;t have a strong preference between using CLI, dashboards, desktop apps or using an agent, I jump between them all, so I wanted to have all of them available. The core focus was the CLI, dashboard, and MCP. Scuro supports JSON output to make everything machine readable, which made adding a lightweight desktop client later on much easier. Very little code needed to be added to the core engine to support the optional desktop client.<p>I&#x27;ve created a companion website <a href=\"https:&#x2F;&#x2F;scuro.io\" rel=\"nofollow\">https:&#x2F;&#x2F;scuro.io</a> with information about the design and functionality, please visit for more detailed technical explanations and guidance on usage.<p>I focused on making the core functions like creating, booting, setting up SSH, copying files, and managing access extremely simple and fast. Using the native kernel and base image, it&#x27;s very easy to get up and running. You can import OCI containers, or import an existing VM disk and use it as-is, or have Scuro install its agent to enable more functionality. After a new release installation, a single upgrade command handles kernels, images, and existing VMs. There was significant effort purely focused on quality of life. There is a recipes section on the site to make building policy files easier and a projects feature for easily setting up routing between VMs.<p>I&#x27;m very happy with the result of this effort and want to share a bit about how it was accomplished. I focused primarily on the scope, components, architecture, interfaces, and testing. I leveraged several provider and local models to support implementation, testing, hardening, and documentation. Here are some of the models used:<p>Provider Models: Gemini Neon&#x2F;Hydrogen + Astra 6.3&#x2F;Sol 6.2 + Fable 5.2&#x2F;Opus 5.6<p>Local Models: Mistral 5 Nano + Qwen 3.8 Flash Next<p>I&#x27;m going to continue working on this project indefinitely and hope others find it valuable enough for their tasks that they also want to contribute. I am limited to only Intel CPUs and consumer NVIDIA GPU hardware for testing, that is why the GPU features currently only support NVIDIA cards.<p>I&#x27;m looking forward to seeing where this goes, and I&#x27;m hopeful it will allow more users to work securely at home without needing to spend as much time maintaining their own complex security tooling and workflows. Thanks for your time!<p>Scuro.io: <a href=\"https:&#x2F;&#x2F;scuro.io\" rel=\"nofollow\">https:&#x2F;&#x2F;scuro.io</a><p>Scuro: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;frizzoot&#x2F;Scuro&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;frizzoot&#x2F;Scuro&#x2F;</a><p>Scuro Desktop: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;frizzoot&#x2F;Scuro-Desktop&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;frizzoot&#x2F;Scuro-Desktop&#x2F;</a>",
+      "title": "Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux",
+      "updated_at": "2026-12-26T06:00:19Z",
+      "url": "https://github.com/frizzoot/Scuro"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "Mobaide is a free, <em>open</em> <em>source</em> app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had <em>several</em> computers in different places, and I needed to work with all of them. It was hard to <em>open</em> SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own git worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone/browser (built-in git management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a <em>GitHub</em> or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can <em>open</em> your localhost dev server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added git management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is <em>open</em> <em>source</em>, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents' reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on <em>GitHub</em> (Apache-2.0). The apps and demos are here: <a href=\"https://mobaide.com\" rel=\"nofollow\">https://mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions."
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Mobaide – Use coding agents on all your computers without SSH"
+        },
+        "url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "github"
+          ],
+          "value": "https://<em>github</em>.com/syrax90/mobaide"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_syrax90",
+        "story_51048820",
+        "show_hn"
+      ],
+      "children": [
+        51049725
+      ],
+      "created_at": "2026-12-25T12:30:32Z",
+      "created_at_i": 1798201832,
+      "num_comments": 0,
+      "objectID": "51048820",
+      "points": 4,
+      "story_id": 51048820,
+      "story_text": "Mobaide is a free, open source app for running ai coding agents (Claude Code, Codex and six more) on your own computers from your phone or a desktop browser. I am good at building features and I am bad at telling people about them so here is my attempt.<p>I started Mobaide in March 2026. At that time I worked with Antigravity and Claude in parallel, and sometimes I switched to Codex to compare the models.\nI did not want to use SSH. I was often away from my computer. In fact, I had several computers in different places, and I needed to work with all of them. It was hard to open SSH and set up a public IP address for each one. That is how I came to the idea of Mobaide. Here is what it does now:<p>- Each computer connects out to a relay so you need no port forwarding, VPN or SSH;<p>- Every AI agent (supported now: Claude Code, Codex, Antigravity, OpenCode, Copilot, Cursor, Junie, Pi) has a chat view or a real terminal. Any other CLI agents run in the terminal;<p>- You can run many sessions in parallel (each in its own git worktree if you want);<p>- We have possibility for users to read diffs, commit, push and resolve conflicts from your phone&#x2F;browser (built-in git management system);<p>- When an agent asks for permission users can allow or deny it from the notification;<p>- Put a label on a GitHub or Linear AI issue and your AI agents starts to work on it in a new worktree;\n - You can open your localhost dev server on your phone with hot reload;<p>Soon I had the first version. For a very long time it ran the AI agents as terminals only. Later I added ACP supporting.<p>I also added local voice recognition models that run on the CPU but they had very poor quality of voice recognition. I needed models that run on a GPU but I could not put them into the project. They need a lot of resources. Not every user has them and not everyone wants to run this at home. So I chose NVIDIA Nemotron 3.5 Transcribe and put it in the cloud. so everyone can use it.<p>I also added git management because I needed it myself.<p>I kept building features and did not think about marketing at all. Users came but very slowly and it is still like that. I am an engineer and I am bad at marketing. Sometimes I try to promote it but it does not go very well. That is why I decided to write here. I think the project is very strong and can make life easier for many developers. I just want to share it. I have many of these needs myself and I tried to make it as convenient as I could.<p>It is open source, you can read all the code.<p>I try to support as many AI agents as possible and to work on each one carefully. Sadly, this makes development slower. For now I cannot make one UI based only on ACP because every AI agent has its own details: sign-in, extra SDK and so on. Pi for example has no ACP at all, it has its own protocol. But I plan to let people add custom agents over ACP. For me ACP has many more advantages than a plain terminal (Forking, Processing and separating AI agents&#x27; reasoning, output, etc.), and it looks much better too.<p>I tried to make it secure, so I added end-to-end encryption for sessions. It uses the Noise protocol.<p>I would really like many people to try it and tell me what they think.<p>The code is on GitHub (Apache-2.0). The apps and demos are here: <a href=\"https:&#x2F;&#x2F;mobaide.com\" rel=\"nofollow\">https:&#x2F;&#x2F;mobaide.com</a>.<p>Which agent should I support next? And what would stop you from using this? I am here to answer questions.",
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "updated_at": "2026-12-25T16:02:46Z",
+      "url": "https://github.com/syrax90/mobaide"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "general",
+            "github",
+            "open",
+            "source"
+          ],
+          "value": "Phil is an <em>open</em> <em>source</em> AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across <em>several</em> apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread.\nhttps://<em>github</em>.com/davidaluu/Phil"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Phil, AI Agents for Android Phones"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_davidaluu2005",
+        "story_51023703",
+        "ask_hn"
+      ],
+      "children": [
+        51049093
+      ],
+      "created_at": "2026-12-23T14:42:08Z",
+      "created_at_i": 1798036928,
+      "num_comments": 0,
+      "objectID": "51023703",
+      "points": 5,
+      "story_id": 51023703,
+      "story_text": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread.\nhttps:&#x2F;&#x2F;github.com&#x2F;davidaluu&#x2F;Phil",
+      "title": "Phil, AI Agents for Android Phones",
+      "updated_at": "2026-12-25T13:02:31Z"
+    }
+  ],
+  "hitsPerPage": 3,
+  "nbHits": 374,
+  "nbPages": 125,
+  "page": 0,
+  "params": "query=General+Github+open+source&tags=story&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 43,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 11,
+      "scanning": 30,
+      "total": 42
+    },
+    "total": 43
+  },
+  "query": "General Github open source",
+  "serverTimeMS": 44
+}

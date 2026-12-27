@@ -1,0 +1,224 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "&gt; However, they copied it to their commercial Wordpress site and offered it as part of their &quot;business plan&quot; and also their paid premium plan.<p>That part is absolutely fine and is covered in the original article under &quot;Wait, aren’t WordPress <em>plugins</em> <em>open</em> <em>source</em> and <em>free</em> to modify&quot;: ( <a href=\"https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/#wait-arent-wordpress-plugins-open-source-and-free-to-modify\" rel=\"nofollow\">https://wpfusion.com/business/regarding-our-cease-and-desist...</a> ) You can copy, fork, and even &quot;sell&quot; <em>free</em> software if you like, as long as you comply with its license terms.<p>This is a trademark dispute, not a copyright dispute.<p>The <i>trademark dispute</i> here is the use of the phrase &quot;Advanced Custom Fields&quot; in Automatic's marketing and on their website, as illustrated in the picture just above that section of the article. Automatic's core response is probably correct in a technical detail: e.g. in marketing for &quot;<em>Open</em> Office Sheets&quot;, you <i>are</i> allowed to say &quot;<em>Open</em> Office Sheets is better than Microsoft Office Excel because...&quot; Even though &quot;Microsoft Office Excel&quot; is trademarked by Microsoft, you're using the name to draw clear distinctions, not to imply endorsement, nor to confuse people into thinking you're selling their product.<p>It would be an interesting legal case because even though Automatic may have been using the phrase in an allowable way, the result <i>did</i> create confusion in customers. Customers aren't reading the full sentences of the article, they're using Google to find something, clicking &quot;buy&quot;, and then later contacting <em>WP</em> Engine for support for something they bought from Automatic. That's proof of the confusion that Automatic created."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Regarding our Cease and Desist letter to Automattic"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_zugi",
+        "story_41891799"
+      ],
+      "children": [
+        41892242,
+        41892395,
+        41892628,
+        41900401
+      ],
+      "comment_text": "&gt; However, they copied it to their commercial Wordpress site and offered it as part of their &quot;business plan&quot; and also their paid premium plan.<p>That part is absolutely fine and is covered in the original article under &quot;Wait, aren’t WordPress plugins open source and free to modify&quot;: ( <a href=\"https:&#x2F;&#x2F;wpfusion.com&#x2F;business&#x2F;regarding-our-cease-and-desist-letter-to-automattic&#x2F;#wait-arent-wordpress-plugins-open-source-and-free-to-modify\" rel=\"nofollow\">https:&#x2F;&#x2F;wpfusion.com&#x2F;business&#x2F;regarding-our-cease-and-desist...</a> ) You can copy, fork, and even &quot;sell&quot; free software if you like, as long as you comply with its license terms.<p>This is a trademark dispute, not a copyright dispute.<p>The <i>trademark dispute</i> here is the use of the phrase &quot;Advanced Custom Fields&quot; in Automatic&#x27;s marketing and on their website, as illustrated in the picture just above that section of the article. Automatic&#x27;s core response is probably correct in a technical detail: e.g. in marketing for &quot;Open Office Sheets&quot;, you <i>are</i> allowed to say &quot;Open Office Sheets is better than Microsoft Office Excel because...&quot; Even though &quot;Microsoft Office Excel&quot; is trademarked by Microsoft, you&#x27;re using the name to draw clear distinctions, not to imply endorsement, nor to confuse people into thinking you&#x27;re selling their product.<p>It would be an interesting legal case because even though Automatic may have been using the phrase in an allowable way, the result <i>did</i> create confusion in customers. Customers aren&#x27;t reading the full sentences of the article, they&#x27;re using Google to find something, clicking &quot;buy&quot;, and then later contacting WP Engine for support for something they bought from Automatic. That&#x27;s proof of the confusion that Automatic created.",
+      "created_at": "2024-10-20T01:26:18Z",
+      "created_at_i": 1729387578,
+      "objectID": "41892168",
+      "parent_id": 41892072,
+      "story_id": 41891799,
+      "story_title": "Regarding our Cease and Desist letter to Automattic",
+      "story_url": "https://wpfusion.com/business/regarding-our-cease-and-desist-letter-to-automattic/",
+      "updated_at": "2024-10-28T21:31:56Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "That is really great context. I appreciate you taking the time to help me understand this all.<p>I'm going to bookmark your post so I have it now. This is all interesting and exciting to think about, and it makes me think of &quot;Should I perhaps set up another VPS?&quot; and &quot;Should I look into becoming a website builder using some of these tools?&quot; or maybe &quot;Should I learn about the <em>WP</em> <em>plugin</em> ecosystem and consider becoming a <em>plugin</em> developer?&quot; and many more. I do know from past experience though that going down any of these routes could turn into something that is quite time intensive and quite likely would not yield immediate results (and my time is, at the moment, mostly spoken for, and I have a full-time job). Still, it is definitely something I am thinking about, and I guess another thought that came about after reading your post was: &quot;Wouldn't it be cool if there was a low-or-no-cost (low-cost most likely) way for non-tech-people to self-host things?&quot; A sort of community anti-cloud VPS thing. Maybe run by some devops folks for very cheap, with the option of providing support and resiliency features at some cost. You just made me think: The idea of a small business or restaurant needing a low-touch website with the capability to self-update it is of course a very good one that makes total sense. And taking it a step further, wouldn't it be neat if stores could run their own online shopping sites without the need to pay someone like Shopify the large amount they do, and if restaurants could run their own delivery logistics without restoring to DoorDash, Uber Eats, or Skip the dishes? I guess I lean to the <em>free</em> <em>open</em>-<em>source</em> direction and envision a tech community that could keep wiki docs on how to self-host these things and the folks who ran them could update the docs as needed, and write code as needed, and so on. I don't know if what I'm saying is at all realistic; I just like a few things you have said, like Vanilla <em>WP</em> being one of the best things to happen to the web; I am guessing it just gives so many people the ability to have a nice website... I think it's a nice avenue of exploration and I am getting fed up with the centralization of all things web."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "The WordPress 100 Year Plan"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://wordpress.com/100-year/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_avg_dev",
+        "story_37271764"
+      ],
+      "comment_text": "That is really great context. I appreciate you taking the time to help me understand this all.<p>I&#x27;m going to bookmark your post so I have it now. This is all interesting and exciting to think about, and it makes me think of &quot;Should I perhaps set up another VPS?&quot; and &quot;Should I look into becoming a website builder using some of these tools?&quot; or maybe &quot;Should I learn about the WP plugin ecosystem and consider becoming a plugin developer?&quot; and many more. I do know from past experience though that going down any of these routes could turn into something that is quite time intensive and quite likely would not yield immediate results (and my time is, at the moment, mostly spoken for, and I have a full-time job). Still, it is definitely something I am thinking about, and I guess another thought that came about after reading your post was: &quot;Wouldn&#x27;t it be cool if there was a low-or-no-cost (low-cost most likely) way for non-tech-people to self-host things?&quot; A sort of community anti-cloud VPS thing. Maybe run by some devops folks for very cheap, with the option of providing support and resiliency features at some cost. You just made me think: The idea of a small business or restaurant needing a low-touch website with the capability to self-update it is of course a very good one that makes total sense. And taking it a step further, wouldn&#x27;t it be neat if stores could run their own online shopping sites without the need to pay someone like Shopify the large amount they do, and if restaurants could run their own delivery logistics without restoring to DoorDash, Uber Eats, or Skip the dishes? I guess I lean to the free open-source direction and envision a tech community that could keep wiki docs on how to self-host these things and the folks who ran them could update the docs as needed, and write code as needed, and so on. I don&#x27;t know if what I&#x27;m saying is at all realistic; I just like a few things you have said, like Vanilla WP being one of the best things to happen to the web; I am guessing it just gives so many people the ability to have a nice website... I think it&#x27;s a nice avenue of exploration and I am getting fed up with the centralization of all things web.",
+      "created_at": "2023-08-28T03:05:37Z",
+      "created_at_i": 1693191937,
+      "objectID": "37289237",
+      "parent_id": 37283910,
+      "story_id": 37271764,
+      "story_title": "The WordPress 100 Year Plan",
+      "story_url": "https://wordpress.com/100-year/",
+      "updated_at": "2024-09-20T15:04:25Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "As a JS/React dev, I had to do some <em>WP</em> work a few years back and the whole experience left a bad taste in my mouth. I found <em>WP</em> itself to be nice to work with but the ecosystem around it is just jarring.<p>In the JS ecosystem if you have an issue then you usually go look it up and someone either recommends a fix or a NPM package to get around the issue you are having. With <em>WP</em> when you tried to figure out an issue it was always endless blogspam with an upsell to a <em>plugin</em> or consulting services in the end.<p>I remember reading so many articles on really basic topics where the author would dance around the solution before finally going &quot;well if you want the real answer, please hire my <em>WP</em> consulting firm and we can take a look&quot;.<p>And with plugins I found it very hard to find anything <em>open</em> <em>source</em> or <em>free</em>. Every <em>plugin</em>, no matter how small, always seemed to have it's core features locked behind a &quot;premium&quot; version. Now I get it, plugins take time to develop and people want to be paid for their work but it was just really jarring to go from a community where folks contribute to developing the best solution for something together versus everyone hacking it on their own because they wanted to sell a <em>plugin</em>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "So long WordPress"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://chriswiegman.com/2024/10/so-long-wordpress/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author__fat_santa",
+        "story_41974637"
+      ],
+      "children": [
+        41975780,
+        41984056
+      ],
+      "comment_text": "As a JS&#x2F;React dev, I had to do some WP work a few years back and the whole experience left a bad taste in my mouth. I found WP itself to be nice to work with but the ecosystem around it is just jarring.<p>In the JS ecosystem if you have an issue then you usually go look it up and someone either recommends a fix or a NPM package to get around the issue you are having. With WP when you tried to figure out an issue it was always endless blogspam with an upsell to a plugin or consulting services in the end.<p>I remember reading so many articles on really basic topics where the author would dance around the solution before finally going &quot;well if you want the real answer, please hire my WP consulting firm and we can take a look&quot;.<p>And with plugins I found it very hard to find anything open source or free. Every plugin, no matter how small, always seemed to have it&#x27;s core features locked behind a &quot;premium&quot; version. Now I get it, plugins take time to develop and people want to be paid for their work but it was just really jarring to go from a community where folks contribute to developing the best solution for something together versus everyone hacking it on their own because they wanted to sell a plugin.",
+      "created_at": "2024-10-28T19:45:40Z",
+      "created_at_i": 1730144740,
+      "objectID": "41975317",
+      "parent_id": 41974637,
+      "story_id": 41974637,
+      "story_title": "So long WordPress",
+      "story_url": "https://chriswiegman.com/2024/10/so-long-wordpress/",
+      "updated_at": "2024-11-04T18:33:55Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "plugin",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "And Automattic's control over WordPress is part of <i>their</i> &quot;marketing&quot; budget. Let's not forget how valuable the exclusive commercial license for the WordPress trademark is to Automattic, their ability to use the WordPress.com domain has huge commercial value to them. I have no doubt that <em>WP</em> Engine would pay tens of millions of dollars per year for the exclusive commercial license to the WordPress trademark which is tens of millions that could be funnelled to the WordPress Foundation, which is tens of millions more than Automattic spend. Ask yourself how Matt justifies Automattic spending millions of dollars per year on hosting WordPress.org and millions of dollars on the 100+ staff Automattic have working on WordPress.org.<p>We can't pick and choose which contributions are valid and which aren't. <em>WP</em> Engine spend money on the development of WPGraphQL a <i><em>free</em> <em>plugin</em></i>, <em>WP</em> Engine spend money on the development of Advanced Custom Fields which they release for <em>free</em> for millions of WordPress sites to use... <i>of course</i> they're not doing that out of some altruistic moral crusade, of course it's a clear calculus about the benefit to their bottom line, but that doesn't change that they're contributing.<p>The &quot;Five for the Future&quot; contributions are specifically about contributing to WordPress Core, which is owned and controlled by Matt Mullenweg: you're playing into Matt's absurd narrative that the only valid contribution is one that is made to something under Matt's control.<p>I think <em>WP</em> Engine are Private Equity leeches, I have zero doubt about that, I wish that they were to contribute more <i>but that's the deal with <em>Open</em> <em>Source</em> software</i>, that's what we choose to allow by releasing <em>Open</em> <em>Source</em> software. The moral obligation we have when we use <em>Open</em> <em>Source</em> software is to respect the license, Matt had the choice about the license to release WordPress under, he made the choice for it to be GPL.<p>dhh is more eloquent and authoritative than I, read these if you need further convincing:<p><a href=\"https://world.hey.com/dhh/automattic-is-doing-open-source-dirty-b95cf128\" rel=\"nofollow\">https://world.hey.com/dhh/automattic-is-doing-<em>open</em>-<em>source</em>-di...</a><p><a href=\"https://world.hey.com/dhh/open-source-royalty-and-mad-kings-a8f79d16\" rel=\"nofollow\">https://world.hey.com/dhh/<em>open</em>-<em>source</em>-royalty-and-mad-kings-...</a>"
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "plugin"
+          ],
+          "value": "The ACF <em>plugin</em> on the WordPress directory has been taken over by WordPress.org"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wp"
+          ],
+          "value": "https://twitter.com/<em>wp</em>_acf/status/1845169499064107049"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author__fjg8",
+        "story_41821400"
+      ],
+      "children": [
+        41826051,
+        41829987
+      ],
+      "comment_text": "And Automattic&#x27;s control over WordPress is part of <i>their</i> &quot;marketing&quot; budget. Let&#x27;s not forget how valuable the exclusive commercial license for the WordPress trademark is to Automattic, their ability to use the WordPress.com domain has huge commercial value to them. I have no doubt that WP Engine would pay tens of millions of dollars per year for the exclusive commercial license to the WordPress trademark which is tens of millions that could be funnelled to the WordPress Foundation, which is tens of millions more than Automattic spend. Ask yourself how Matt justifies Automattic spending millions of dollars per year on hosting WordPress.org and millions of dollars on the 100+ staff Automattic have working on WordPress.org.<p>We can&#x27;t pick and choose which contributions are valid and which aren&#x27;t. WP Engine spend money on the development of WPGraphQL a <i>free plugin</i>, WP Engine spend money on the development of Advanced Custom Fields which they release for free for millions of WordPress sites to use... <i>of course</i> they&#x27;re not doing that out of some altruistic moral crusade, of course it&#x27;s a clear calculus about the benefit to their bottom line, but that doesn&#x27;t change that they&#x27;re contributing.<p>The &quot;Five for the Future&quot; contributions are specifically about contributing to WordPress Core, which is owned and controlled by Matt Mullenweg: you&#x27;re playing into Matt&#x27;s absurd narrative that the only valid contribution is one that is made to something under Matt&#x27;s control.<p>I think WP Engine are Private Equity leeches, I have zero doubt about that, I wish that they were to contribute more <i>but that&#x27;s the deal with Open Source software</i>, that&#x27;s what we choose to allow by releasing Open Source software. The moral obligation we have when we use Open Source software is to respect the license, Matt had the choice about the license to release WordPress under, he made the choice for it to be GPL.<p>dhh is more eloquent and authoritative than I, read these if you need further convincing:<p><a href=\"https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;automattic-is-doing-open-source-dirty-b95cf128\" rel=\"nofollow\">https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;automattic-is-doing-open-source-di...</a><p><a href=\"https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;open-source-royalty-and-mad-kings-a8f79d16\" rel=\"nofollow\">https:&#x2F;&#x2F;world.hey.com&#x2F;dhh&#x2F;open-source-royalty-and-mad-kings-...</a>",
+      "created_at": "2024-10-13T07:18:50Z",
+      "created_at_i": 1728803930,
+      "objectID": "41825884",
+      "parent_id": 41825831,
+      "story_id": 41821400,
+      "story_title": "The ACF plugin on the WordPress directory has been taken over by WordPress.org",
+      "story_url": "https://twitter.com/wp_acf/status/1845169499064107049",
+      "updated_at": "2025-08-14T22:30:58Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 29,
+  "nbPages": 8,
+  "page": 0,
+  "params": "query=Wp+Plugin+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 131,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 223,
+      "roundTrip": 16
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 58,
+          "total": 58
+        },
+        "total": 77
+      },
+      "total": 77
+    },
+    "fetch": {
+      "query": 20,
+      "scanning": 31,
+      "total": 52
+    },
+    "total": 131
+  },
+  "query": "Wp Plugin open source free",
+  "serverTimeMS": 356
+}

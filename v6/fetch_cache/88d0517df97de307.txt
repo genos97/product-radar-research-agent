@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-12-25T23:50:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14959790263"
+        },
+        "title": {
+          "label": "Ultimate"
+        },
+        "content": {
+          "label": "Ultimate service and so simple and easy software",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T23:49:40-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14959788354"
+        },
+        "title": {
+          "label": "Mobile app"
+        },
+        "content": {
+          "label": "User friendly and fast",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-25T04:13:50-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14956554969"
+        },
+        "title": {
+          "label": "UPADATE"
+        },
+        "content": {
+          "label": "Mobile user ke liey address likhen ka option dalao",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-24T01:13:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14952282476"
+        },
+        "title": {
+          "label": "Very good customer service"
+        },
+        "content": {
+          "label": "The best customer service",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T22:52:31-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14951965182"
+        },
+        "title": {
+          "label": "User friendly app"
+        },
+        "content": {
+          "label": "Easy to use for day to day activities",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-23T21:32:13-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14951790506"
+        },
+        "title": {
+          "label": "Awesome app"
+        },
+        "content": {
+          "label": "Very useful app for managing daily business accounting, GST billing, and inventory. The interface is simple and easy to understand, even for someone without an accounting background. Creating and sharing professional invoices on WhatsApp saves a lot of time. Definitely recommended for small business owners.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-22T21:52:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.1.0"
+        },
+        "id": {
+          "label": "14947815564"
+        },
+        "title": {
+          "label": "Good  app"
+        },
+        "content": {
+          "label": "Good aap",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-20T22:35:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.0.0"
+        },
+        "id": {
+          "label": "14939714979"
+        },
+        "title": {
+          "label": "Very Helpful app"
+        },
+        "content": {
+          "label": "It’s really a good app for my business. Reduced my work load a lot and it’s easy to track my business records",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T21:53:20-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "18.0.0"
+        },
+        "id": {
+          "label": "14931237181"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-18T21:10:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14931136938"
+        },
+        "title": {
+          "label": "Limitations in Automatic Bill Scanning and Multi-Device Subscription Pricing"
+        },
+        "content": {
+          "label": "Not fully satisfied with the app. While uploading purchase bills, most details are automatically extracted and updated, but MRP and expiry dates still have to be entered manually. This makes inventory management time-consuming, especially for businesses dealing with products that have expiry dates. Please introduce an update that automatically detects and captures MRP and expiry dates from uploaded purchase bills. This feature would make the app much more efficient and user-friendly.\n\nAnother major drawback is that if we hire a sales team and provide them with separate computers, we have to purchase an additional subscription for each PC. This increases the operating cost for businesses. Please consider offering a multi-user or multi-device subscription plan that allows businesses to manage their team across multiple computers without having to buy separate subscriptions for every device.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T21:52:08-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14927114335"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Super",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T02:06:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14923654963"
+        },
+        "title": {
+          "label": "Extremely Disappointing Experience – Poor Customer Support & Unresolved Printing Issues"
+        },
+        "content": {
+          "label": "I purchased Vyapar Software for my personal accounting and billing requirements, opting for a 3-year subscription after receiving several assurances from the sales representative.\n\nInitially, the software worked fine, but over time, technical issues started appearing frequently. The biggest and most frustrating issue is with DIRECT PRINTING.\n\nNo matter what bill or document I try to print directly through Vyapar, it simply does not print properly. However, if I first convert the same bill into a PDF, save it on my desktop, and then print it, everything works perfectly. This clearly makes the direct printing functionality unreliable.\n\nUnfortunately, this is not the first time I have faced this problem. Earlier complaints also took multiple calls and messages, followed by 1–2 weeks of waiting before the issue was finally resolved.\n\nThis time, however, it has been almost a month or even longer, and the problem is still unresolved.\n\nWhat makes the experience even worse is the customer support. Every time I contact them, I am asked to install AnyDesk, uninstall the software, reinstall it, and repeat the same basic troubleshooting steps multiple times. There seems to be no proper technical diagnosis or permanent solution.\n\nI was initially told that the issue would be resolved within a week. Then another 1–2 weeks were requested. After that, I was told it would be fixed in the first week of December, then by the middle of December. Despite all these assurances, the issue remains exactly the same.\n\nMeanwhile, new software updates keep appearing almost every day, but none of them have fixed the actual problem.\n\nThe biggest disappointment is that the sales team was very active before the purchase, making big promises and convincing me to buy a 3-year subscription. But after the purchase, the level of service and accountability has been extremely disappointing.\n\n**My concerns are simple:**\n- Why is such a basic feature as direct printing still not working?\n- Why does customer support keep repeating the same troubleshooting steps?\n- Why are repeated resolution deadlines being given without any actual solution?\n- Who is responsible for providing proper after-sales support?\n\nA paid software subscription should come with reliable functionality and responsible customer support, not endless follow-ups and false assurances.\n\nI would strongly advise potential customers to properly evaluate the after-sales service and technical support before purchasing a long-term subscription.\n\nI expect Vyapar's management team to take this complaint seriously and provide a permanent solution instead of another temporary workaround.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-17T01:02:43-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14923500673"
+        },
+        "title": {
+          "label": "UI"
+        },
+        "content": {
+          "label": "Best ui till date i have seen in billing app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T20:46:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14922915952"
+        },
+        "title": {
+          "label": "Working properly"
+        },
+        "content": {
+          "label": "Working process is simple and working excellent",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-16T08:37:15-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14920846126"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "User friendly app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T09:48:44-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14916890755"
+        },
+        "title": {
+          "label": "Service REMINDERS"
+        },
+        "content": {
+          "label": "* Please update service reminders\n* E-Way bill generation on iOS\n* In Dashboard you will get & you will give options should be enabled to access along with parties details",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T06:22:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14916164807"
+        },
+        "title": {
+          "label": "Excellent Work Guys"
+        },
+        "content": {
+          "label": "⭐⭐⭐⭐⭐\n\nI have been using the Vyapar application for my business, and my experience has been excellent. It is very easy to use and helps manage billing, inventory, expenses, and business accounts efficiently. The interface is user-friendly, and it saves a lot of time in daily business operations.\n\nA very useful application for small business owners and retailers. Highly recommended for anyone looking to manage their business professionally.\n\nKeep up the great work, Vyapar Team!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-15T04:11:45-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14915714646"
+        },
+        "title": {
+          "label": "Iphone back system"
+        },
+        "content": {
+          "label": "Please update the apple version so we can use this app in iPhone smoothly because there is no option to navigate to go back screen we have to compulsory go to the upper left side to the screen and press the button to go back thus is the one thing there is lot more things in iPhone that is not working like android im using this app in both my phones but it is way more suitable for android not for iphone",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-14T23:53:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14915044091"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good app easy to use for MSME",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-11T22:36:35-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14902492884"
+        },
+        "title": {
+          "label": "User friendly app"
+        },
+        "content": {
+          "label": "Easy to use for day to day activities",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-10T21:11:30-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "17.0.0"
+        },
+        "id": {
+          "label": "14898219311"
+        },
+        "title": {
+          "label": "Please update these features in future updates"
+        },
+        "content": {
+          "label": "Hi, I’ve been using Vyapar for the last 5 years. It’s good to see Vyapar growing with every update adding new features. Here are some features I suggest Vyapar must have in their application.\n\n1. Party/Purchase Options in Expense tab. \n(If i purchase some service/ goods in credit, which are expense in my company i cant keep tracking of balance if i add in my main party transaction will get doubled or it will be missing in expenses weather it is done though bank or cash! \nSo I highly recommend to add this feature.\n\n2. Desktop features - Please give muti-tab / multi window feature in desktop mode, i use two screens, i want to check my reports, daily transactions or party/stock, reports simultaneously using SALE tab in another window or tab! Right now we can use one thing at a time, which is irritating some time! \n\n3. iOS has limited features please make it same as Android. \n\n4. Mobile number update feature on sale tab, rather than adding going to party edit, i can also update it in new sale tab of party. \n\n5. Please bulk upi payment in bank statement for other bank apps sync like SBI merchant app. \n\nThese are some features, I accept from Vyapar for making my life better & easy👍🏻",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T21:49:32-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.1"
+        },
+        "id": {
+          "label": "14894217427"
+        },
+        "title": {
+          "label": "issu"
+        },
+        "content": {
+          "label": "i want delivery challan sr no wise record in month end.  so mention in  sale invoice month end when prepare.   also 2 copy print in A4 size",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T05:22:27-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.1"
+        },
+        "id": {
+          "label": "14891267428"
+        },
+        "title": {
+          "label": "Best Billing App for Business"
+        },
+        "content": {
+          "label": "Vyapar is an excellent app for managing business operations. Billing, GST invoices, inventory management and payment tracking are very easy to use. It saves time and makes daily business work more organized. Very useful for distributors and retailers. Highly recommended!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T05:22:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.1"
+        },
+        "id": {
+          "label": "14891267394"
+        },
+        "title": {
+          "label": "100% worth it"
+        },
+        "content": {
+          "label": "totally recommend",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T03:05:19-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "16.0.1"
+        },
+        "id": {
+          "label": "14890812392"
+        },
+        "title": {
+          "label": "Good Accounting App"
+        },
+        "content": {
+          "label": "Hello Vyapar Team,\nI am revising my earlier review to 4 star for efforts of Vyapar Team who has resolved my earlier issues espl.in IOS but still there are issues such as Eway generation from Both Android and IOS is awaiting. \n\nI am expecting the speedy effort to resolve the issues.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-09T00:30:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.1"
+        },
+        "id": {
+          "label": "14890411153"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good experience",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T09:04:00-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14887974222"
+        },
+        "title": {
+          "label": "please GSTR-3B Ka Json v start kar do"
+        },
+        "content": {
+          "label": "ok",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T02:56:22-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14886788251"
+        },
+        "title": {
+          "label": "Valuable"
+        },
+        "content": {
+          "label": "Easy to use!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T02:52:23-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14886777935"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T02:11:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14886675469"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Easy to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-08T01:07:05-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14886523033"
+        },
+        "title": {
+          "label": "Very Simple App"
+        },
+        "content": {
+          "label": "This app is very easy to use and have nice reports as well.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-07T22:30:19-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14886183800"
+        },
+        "title": {
+          "label": "Loan account features awaiting"
+        },
+        "content": {
+          "label": "Its been long time vyapar has not introduced loan accounts feature in its IOS versions waiting eagerly for this feature",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-06T21:11:17-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "16.0.0"
+        },
+        "id": {
+          "label": "14881965100"
+        },
+        "title": {
+          "label": "Best app for billing"
+        },
+        "content": {
+          "label": "Best app for billing easy to use easy to access",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-05T04:08:19-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14874568912"
+        },
+        "title": {
+          "label": "Good app"
+        },
+        "content": {
+          "label": "I’m using this app last 6 years",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T23:47:24-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14873862657"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "muze Android Jaisa features chahiye",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T23:17:04-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14873789946"
+        },
+        "title": {
+          "label": "Excellent App for Business"
+        },
+        "content": {
+          "label": "Vyapar Billing & Invoice App is very useful and Excellent app for My Business work 💯",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T21:59:03-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14873607878"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T07:38:44-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14871104117"
+        },
+        "title": {
+          "label": "Very improve in ios"
+        },
+        "content": {
+          "label": "It’s very improve after last so many update there is some improvement need but hope will get as soon as possible",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-04T00:54:05-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14869811780"
+        },
+        "title": {
+          "label": "Need item wise summery for days order"
+        },
+        "content": {
+          "label": "Suppose we create 6 bills for the day . Then i should get item wise summery of quantity of items so that i can procure those items from godown.  Suppose Bill 1 has item A quantity 6 Item B quantity 4\nBill 2 has item A quantity 4 Item C quantity 2\nThen if i click on bill 1,2 and so and generate summery then i should get a report stating Item A 10 pcs B 4 pcs C 2 pcs so that i can procure them from my shelves.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-03T02:31:12-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14865788168"
+        },
+        "title": {
+          "label": "Need Invoice furnishing facility IFF"
+        },
+        "content": {
+          "label": "Overall experience is good but I Need Invoice furnishing facility IFF",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-03T00:53:52-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14865536690"
+        },
+        "title": {
+          "label": "please bring multiple user access"
+        },
+        "content": {
+          "label": "please bring multiple user access",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-02T22:43:01-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14865217613"
+        },
+        "title": {
+          "label": "Review"
+        },
+        "content": {
+          "label": "Very easy-to-use billing and accounting app. Creating GST invoices, quotations, and tracking stock takes just a few clicks, and sharing bills directly on WhatsApp saves a lot of time. Great support and smooth sync between mobile and desktop. Highly recommended for small business owners.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T23:46:38-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.3"
+        },
+        "id": {
+          "label": "14861108288"
+        },
+        "title": {
+          "label": "Excellent"
+        },
+        "content": {
+          "label": "Very good software for\nBusiness",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T05:06:21-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.2"
+        },
+        "id": {
+          "label": "14857811834"
+        },
+        "title": {
+          "label": "V good"
+        },
+        "content": {
+          "label": "V good application",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-12-01T02:40:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.2"
+        },
+        "id": {
+          "label": "14857347989"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good experience",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T21:26:43-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.2"
+        },
+        "id": {
+          "label": "14856587474"
+        },
+        "title": {
+          "label": "Day book should be on front page in application"
+        },
+        "content": {
+          "label": "Day book should be on front page in application",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-30T00:55:34-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "15.3.2"
+        },
+        "id": {
+          "label": "14852825855"
+        },
+        "title": {
+          "label": "Best aap"
+        },
+        "content": {
+          "label": "Very useful aap for large & small Entrepreneur.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-29T19:56:04-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "15.3.2"
+        },
+        "id": {
+          "label": "14852142470"
+        },
+        "title": {
+          "label": "Online store - Hide product prices"
+        },
+        "content": {
+          "label": "In online store - give an option to hide the prices.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-29T08:34:37-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.1"
+        },
+        "id": {
+          "label": "14850091596"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-28T06:10:22-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "15.3.1"
+        },
+        "id": {
+          "label": "14845333990"
+        },
+        "title": {
+          "label": "Good"
+        },
+        "content": {
+          "label": "Good  ap",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": ""
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-27T08:52:31-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=in&id=134581"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": ""
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": ""
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": ""
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": ""
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": ""
+        }
+      }
+    ],
+    "id": {
+      "label": ""
+    }
+  }
+}

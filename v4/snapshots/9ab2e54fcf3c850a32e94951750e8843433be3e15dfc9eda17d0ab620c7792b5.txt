@@ -1,0 +1,441 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN,<p>We're building flexprice, a monetization platform that helps making usage-based, credit based and hybrid pricing easier and We recently added a managed-storage option to the S3 export system in Flexprice.<p>Originally, S3 exports required the usual setup:\nyour own bucket, IAM policy, access keys, region config, and ongoing credential management.<p>That works if you already have infra in place, but it adds a lot of overhead for teams that just want recurring exports for <em>invoices</em>, events, <em>or</em> credit reports.<p>Now there are two options:<p>- bring your own S3 bucket<p>- use a Flexprice-managed S3 connection<p>With the managed option, there’s no AWS account <em>or</em> bucket setup required. You can schedule exports, run them <em>manual</em>ly, and download files directly from the runs history.<p>The goal here was simple: make exports useful for finance and ops teams, not just infra teams.<p>Still supports:<p>- hourly / daily schedules<p>- <em>manual</em> export<p>- <em>invoices</em>, events, credit top-ups, credit usage<p>- execution history and downloadable files<p>Happy to answer questions on the design tradeoffs <em>or</em> why we kept both managed and BYO storage modes. Feel free to join our community <em>or</em> try our product at admin.flexprice.io"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "billing"
+          ],
+          "value": "Show HN: Managed S3 exports for <em>billing</em> data (no AWS setup required)"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://flexprice.io/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_manishfp",
+        "story_47283978",
+        "show_hn"
+      ],
+      "children": [
+        47283990
+      ],
+      "created_at": "2026-03-07T02:52:48Z",
+      "created_at_i": 1772851968,
+      "num_comments": 0,
+      "objectID": "47283978",
+      "points": 3,
+      "story_id": 47283978,
+      "story_text": "Hi HN,<p>We&#x27;re building flexprice, a monetization platform that helps making usage-based, credit based and hybrid pricing easier and We recently added a managed-storage option to the S3 export system in Flexprice.<p>Originally, S3 exports required the usual setup:\nyour own bucket, IAM policy, access keys, region config, and ongoing credential management.<p>That works if you already have infra in place, but it adds a lot of overhead for teams that just want recurring exports for invoices, events, or credit reports.<p>Now there are two options:<p>- bring your own S3 bucket<p>- use a Flexprice-managed S3 connection<p>With the managed option, there’s no AWS account or bucket setup required. You can schedule exports, run them manually, and download files directly from the runs history.<p>The goal here was simple: make exports useful for finance and ops teams, not just infra teams.<p>Still supports:<p>- hourly &#x2F; daily schedules<p>- manual export<p>- invoices, events, credit top-ups, credit usage<p>- execution history and downloadable files<p>Happy to answer questions on the design tradeoffs or why we kept both managed and BYO storage modes. Feel free to join our community or try our product at admin.flexprice.io",
+      "title": "Show HN: Managed S3 exports for billing data (no AWS setup required)",
+      "updated_at": "2026-03-11T13:05:32Z",
+      "url": "https://flexprice.io/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN,<p>We've been building Kelviq for the last couple of months and it's finally ready to share.<p>Kelviq is a Merchant of Record (MoR) and monetization platform that you can integrate without building a custom webhook-to-database syncing layer. Along with handling global taxes, checkout, and compliance, it acts as the real-time source of truth for your users feature access and usage credit balances.<p>Why we built this: Through our other project, ParityDeals, we saw firsthand how much founders struggle with <em>billing</em> infrastructure. Integrating a payment gateway is easy, but actually building &quot;monetization&quot; is a massive engineering timesink.<p>To gate features <em>or</em> charge for usage (like API requests <em>or</em> LLM tokens), you usually end up building:<p>- A fragile, stateful webhook listener to keep your local database synced with Stripe.<p>- Custom idempotency layers and retry queues for missed events.<p>- Hardcoded feature flags scattered across your codebase to gate access based on tiers.<p>- Custom scripts to handle edge cases like upgrades, prorations, and grandfathering legacy users.<p>Because of this tight coupling, every pricing change, whether it's moving a feature to a new plan <em>or</em> switching from flat-rate to usage-based, requires a database migration and a code deploy.<p>Our Approach: Entitlement-First Most <em>billing</em> setups require you to <em>manual</em>ly bridge the gap between a payment event and your product state. Kelviq simplifies this with an entitlement-first model. You can still use webhooks if you need them, but our SDK allows your app to simply ask Kelviq for a user's current access state at runtime. It eliminates the need to maintain a homegrown subscriptions table just to gate a feature.<p>How it works:<p>Zero Webhook Syncing: Stop maintaining a homegrown subscriptions table. Use Kelviq SDK to check if a user has access to a feature before serving the request.<p>Real-Time Metering: Push usage data to our API at the atomic level (e.g., 1,500 AI tokens). We instantly evaluate it against their tier, deduct from credit balances, <em>or</em> add it to their end-of-month <em>invoice</em>.<p>Decoupled Pricing: Product and growth teams can change pricing models <em>or</em> tweak overage caps directly in the dashboard without engineers touching the codebase.<p>We built this to compress weeks of custom <em>billing</em> logic into a few hours of integration. Kelviq also supports multi-currency, built-in PPP pricing (with VPN and proxy protection), and digital product delivery with licensing.<p>Any feedback is highly appreciated!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: We built a zero-webhook Merchant of Record for SaaS"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.kelviq.com/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_alokdubey007",
+        "story_47245821",
+        "show_hn"
+      ],
+      "children": [
+        47246234,
+        47245965,
+        47245997
+      ],
+      "created_at": "2026-03-04T11:01:19Z",
+      "created_at_i": 1772622079,
+      "num_comments": 4,
+      "objectID": "47245821",
+      "points": 3,
+      "story_id": 47245821,
+      "story_text": "Hi HN,<p>We&#x27;ve been building Kelviq for the last couple of months and it&#x27;s finally ready to share.<p>Kelviq is a Merchant of Record (MoR) and monetization platform that you can integrate without building a custom webhook-to-database syncing layer. Along with handling global taxes, checkout, and compliance, it acts as the real-time source of truth for your users feature access and usage credit balances.<p>Why we built this: Through our other project, ParityDeals, we saw firsthand how much founders struggle with billing infrastructure. Integrating a payment gateway is easy, but actually building &quot;monetization&quot; is a massive engineering timesink.<p>To gate features or charge for usage (like API requests or LLM tokens), you usually end up building:<p>- A fragile, stateful webhook listener to keep your local database synced with Stripe.<p>- Custom idempotency layers and retry queues for missed events.<p>- Hardcoded feature flags scattered across your codebase to gate access based on tiers.<p>- Custom scripts to handle edge cases like upgrades, prorations, and grandfathering legacy users.<p>Because of this tight coupling, every pricing change, whether it&#x27;s moving a feature to a new plan or switching from flat-rate to usage-based, requires a database migration and a code deploy.<p>Our Approach: Entitlement-First Most billing setups require you to manually bridge the gap between a payment event and your product state. Kelviq simplifies this with an entitlement-first model. You can still use webhooks if you need them, but our SDK allows your app to simply ask Kelviq for a user&#x27;s current access state at runtime. It eliminates the need to maintain a homegrown subscriptions table just to gate a feature.<p>How it works:<p>Zero Webhook Syncing: Stop maintaining a homegrown subscriptions table. Use Kelviq SDK to check if a user has access to a feature before serving the request.<p>Real-Time Metering: Push usage data to our API at the atomic level (e.g., 1,500 AI tokens). We instantly evaluate it against their tier, deduct from credit balances, or add it to their end-of-month invoice.<p>Decoupled Pricing: Product and growth teams can change pricing models or tweak overage caps directly in the dashboard without engineers touching the codebase.<p>We built this to compress weeks of custom billing logic into a few hours of integration. Kelviq also supports multi-currency, built-in PPP pricing (with VPN and proxy protection), and digital product delivery with licensing.<p>Any feedback is highly appreciated!",
+      "title": "Show HN: We built a zero-webhook Merchant of Record for SaaS",
+      "updated_at": "2026-03-05T23:41:19Z",
+      "url": "https://www.kelviq.com/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN,<p>For the past few months, we've been building Kelviq and it's finally ready to share.<p>Kelviq is a Merchant of Record (MoR) and monetization platform that you can integrate without building a custom webhook-to-database syncing layer. Along with handling global taxes, checkout, and compliance, it acts as the real-time source of truth for your users feature access and usage credit balances.<p>Why we built this:\nThrough our other project, ParityDeals, we saw firsthand how much founders struggle with <em>billing</em> infrastructure. Integrating a payment gateway is easy, but actually building &quot;monetization&quot; is a massive engineering timesink.<p>To gate features <em>or</em> charge for usage (like API requests <em>or</em> LLM tokens), you usually end up building:<p>- A fragile, stateful webhook listener to keep your local database synced with Stripe.<p>- Custom idempotency layers and retry queues for missed events.<p>- Hardcoded feature flags scattered across your codebase to gate access based on tiers.<p>- Custom scripts to handle edge cases like upgrades, prorations, and grandfathering legacy users.<p>Because of this tight coupling, every pricing change, whether it's moving a feature to a new plan <em>or</em> switching from flat-rate to usage-based, requires a database migration and a code deploy.<p>Our Approach: Entitlement-First\nMost <em>billing</em> setups require you to <em>manual</em>ly bridge the gap between a payment event and your product state. Kelviq simplifies this with an entitlement-first model. You can still use webhooks if you need them, but our SDK allows your app to simply ask Kelviq for a user's current access state at runtime. It eliminates the need to maintain a homegrown subscriptions table just to gate a feature.<p>How it works:<p>Zero Webhook Syncing: Stop maintaining a homegrown subscriptions table. Use Kelviq SDK to check if a user has access to a feature before serving the request.<p>Real-Time Metering: Push usage data to our API at the atomic level (e.g., 1,500 AI tokens). We instantly evaluate it against their tier, deduct from credit balances, <em>or</em> add it to their end-of-month <em>invoice</em>.<p>Decoupled Pricing: Product and growth teams can change pricing models <em>or</em> tweak overage caps directly in the dashboard without engineers touching the codebase.<p>We built this to compress weeks of custom <em>billing</em> logic into a few hours of integration. Kelviq also supports multi-currency, built-in PPP pricing (with VPN and proxy protection), and digital product delivery with licensing.<p>Any feedback is highly appreciated!"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: We built a zero-webhook Merchant of Record for SaaS"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.kelviq.com/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_sachinneravath",
+        "story_47233137",
+        "show_hn"
+      ],
+      "created_at": "2026-03-03T14:44:05Z",
+      "created_at_i": 1772549045,
+      "num_comments": 0,
+      "objectID": "47233137",
+      "points": 1,
+      "story_id": 47233137,
+      "story_text": "Hi HN,<p>For the past few months, we&#x27;ve been building Kelviq and it&#x27;s finally ready to share.<p>Kelviq is a Merchant of Record (MoR) and monetization platform that you can integrate without building a custom webhook-to-database syncing layer. Along with handling global taxes, checkout, and compliance, it acts as the real-time source of truth for your users feature access and usage credit balances.<p>Why we built this:\nThrough our other project, ParityDeals, we saw firsthand how much founders struggle with billing infrastructure. Integrating a payment gateway is easy, but actually building &quot;monetization&quot; is a massive engineering timesink.<p>To gate features or charge for usage (like API requests or LLM tokens), you usually end up building:<p>- A fragile, stateful webhook listener to keep your local database synced with Stripe.<p>- Custom idempotency layers and retry queues for missed events.<p>- Hardcoded feature flags scattered across your codebase to gate access based on tiers.<p>- Custom scripts to handle edge cases like upgrades, prorations, and grandfathering legacy users.<p>Because of this tight coupling, every pricing change, whether it&#x27;s moving a feature to a new plan or switching from flat-rate to usage-based, requires a database migration and a code deploy.<p>Our Approach: Entitlement-First\nMost billing setups require you to manually bridge the gap between a payment event and your product state. Kelviq simplifies this with an entitlement-first model. You can still use webhooks if you need them, but our SDK allows your app to simply ask Kelviq for a user&#x27;s current access state at runtime. It eliminates the need to maintain a homegrown subscriptions table just to gate a feature.<p>How it works:<p>Zero Webhook Syncing: Stop maintaining a homegrown subscriptions table. Use Kelviq SDK to check if a user has access to a feature before serving the request.<p>Real-Time Metering: Push usage data to our API at the atomic level (e.g., 1,500 AI tokens). We instantly evaluate it against their tier, deduct from credit balances, or add it to their end-of-month invoice.<p>Decoupled Pricing: Product and growth teams can change pricing models or tweak overage caps directly in the dashboard without engineers touching the codebase.<p>We built this to compress weeks of custom billing logic into a few hours of integration. Kelviq also supports multi-currency, built-in PPP pricing (with VPN and proxy protection), and digital product delivery with licensing.<p>Any feedback is highly appreciated!",
+      "title": "Show HN: We built a zero-webhook Merchant of Record for SaaS",
+      "updated_at": "2026-03-28T23:47:13Z",
+      "url": "https://www.kelviq.com/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe payments data to your own Postgres database:\n<a href=\"https://github.com/pretzelai/stripe-no-webhooks\" rel=\"nofollow\">https://github.com/pretzelai/stripe-no-webhooks</a>.<p>Here's a demo video: <a href=\"https://youtu.be/cyEgW7wElcs\" rel=\"nofollow\">https://youtu.be/cyEgW7wElcs</a><p>Why is this useful? (1) You don't have to figure out which webhooks you need <em>or</em> write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https://dj-stripe.dev/\" rel=\"nofollow\">https://dj-stripe.dev/</a>). (2) Stripe's API has a 100 rpm rate limit. If you're checking subscription status frequently <em>or</em> building internal tools, you'll hit it. Querying your own Postgres doesn't have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug payment issues—failed charges, refunds, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based <em>billing</em>. It also lets you generate a pricing table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  <em>billing</em>.subscriptions.get({ userId });\n  <em>billing</em>.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  <em>billing</em>.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don't have to deal with either the Stripe dashboard <em>or</em> the Stripe API/SDK any more if you don't want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription payment use-cases.<p>Let's see how it works with a quick example. Say you have a <em>billing</em> plan like Cursor (the IDE) used to have: $20/mo, you get 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              // 1 cent per unit\n        trackUsage: true,               // Enable usage <em>billing</em>\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and up/downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await <em>billing</em>.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow <em>manual</em> top-ups by the user:<p><pre><code>  await <em>billing</em>.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     // buy 500 credits, charges $5.00\n  });\n</code></pre>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/pretzelai/stripe-no-webhooks"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_prasoonds",
+        "story_46963177",
+        "show_hn"
+      ],
+      "children": [
+        46964282,
+        46966007,
+        46969288,
+        46964143,
+        46966247,
+        46976118,
+        46964375,
+        46965963,
+        46969502,
+        46979971,
+        46968698,
+        46966185,
+        46968640
+      ],
+      "created_at": "2026-02-10T17:14:48Z",
+      "created_at_i": 1770743688,
+      "num_comments": 30,
+      "objectID": "46963177",
+      "points": 66,
+      "story_id": 46963177,
+      "story_text": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe payments data to your own Postgres database:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks</a>.<p>Here&#x27;s a demo video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs</a><p>Why is this useful? (1) You don&#x27;t have to figure out which webhooks you need or write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https:&#x2F;&#x2F;dj-stripe.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;dj-stripe.dev&#x2F;</a>). (2) Stripe&#x27;s API has a 100 rpm rate limit. If you&#x27;re checking subscription status frequently or building internal tools, you&#x27;ll hit it. Querying your own Postgres doesn&#x27;t have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug payment issues—failed charges, refunds, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based billing. It also lets you generate a pricing table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  billing.subscriptions.get({ userId });\n  billing.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  billing.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don&#x27;t have to deal with either the Stripe dashboard or the Stripe API&#x2F;SDK any more if you don&#x27;t want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription payment use-cases.<p>Let&#x27;s see how it works with a quick example. Say you have a billing plan like Cursor (the IDE) used to have: $20&#x2F;mo, you get 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              &#x2F;&#x2F; 1 cent per unit\n        trackUsage: true,               &#x2F;&#x2F; Enable usage billing\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and up&#x2F;downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await billing.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow manual top-ups by the user:<p><pre><code>  await billing.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     &#x2F;&#x2F; buy 500 credits, charges $5.00\n  });\n</code></pre>",
+      "title": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB",
+      "updated_at": "2026-03-05T23:34:07Z",
+      "url": "https://github.com/pretzelai/stripe-no-webhooks"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN,<p>We’ve been working on credit-based <em>billing</em> systems, and one recurring issue we kept running into was how messy credit purchases become once real payments are involved.<p>Credits are easy when they’re <em>manual</em> <em>or</em> promotional. Things get complicated when customers need to: \n- buy credits through a proper checkout, \n- receive an <em>invoice</em>, \n- complete payment asynchronously,\nand only then have credits become usable.<p>Most teams end up stitching this together manually:\nInvoices in one system, payment links in another, wallet balances updated via scripts <em>or</em> cron jobs, and reconciliation handled later.<p>We built a checkout flow where credit top-ups, invoices, payment links, and wallet state transitions are part of a single workflow:\n- an <em>invoice</em> is generated,\n- a payment link is created automatically,\n- credits stay on hold until payment succeeds,\nand are applied immediately once the payment clears.<p>Docs here if you want to see how the flow works end-to-end: <a href=\"https://docs.flexprice.io/docs/wallet/top-up-wallet\" rel=\"nofollow\">https://docs.flexprice.io/docs/wallet/top-up-wallet</a><p>Would love feedback from folks who’ve built usage-based <em>or</em> credit-driven <em>billing</em>, <em>or</em> thoughts on edge cases we should be thinking about.<p>Happy to answer questions <em>or</em> feel free to join our community : <a href=\"http://bit.ly/4huvkDm\" rel=\"nofollow\">http://bit.ly/4huvkDm</a>"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "billing"
+          ],
+          "value": "Show HN: Checkout Flow for credit-based <em>billing</em>"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://flexprice.io/"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_ShreyaChaurasia",
+        "story_46723702",
+        "show_hn"
+      ],
+      "children": [
+        46723901
+      ],
+      "created_at": "2026-01-22T19:04:29Z",
+      "created_at_i": 1769108669,
+      "num_comments": 0,
+      "objectID": "46723702",
+      "points": 4,
+      "story_id": 46723702,
+      "story_text": "Hi HN,<p>We’ve been working on credit-based billing systems, and one recurring issue we kept running into was how messy credit purchases become once real payments are involved.<p>Credits are easy when they’re manual or promotional. Things get complicated when customers need to: \n- buy credits through a proper checkout, \n- receive an invoice, \n- complete payment asynchronously,\nand only then have credits become usable.<p>Most teams end up stitching this together manually:\nInvoices in one system, payment links in another, wallet balances updated via scripts or cron jobs, and reconciliation handled later.<p>We built a checkout flow where credit top-ups, invoices, payment links, and wallet state transitions are part of a single workflow:\n- an invoice is generated,\n- a payment link is created automatically,\n- credits stay on hold until payment succeeds,\nand are applied immediately once the payment clears.<p>Docs here if you want to see how the flow works end-to-end: <a href=\"https:&#x2F;&#x2F;docs.flexprice.io&#x2F;docs&#x2F;wallet&#x2F;top-up-wallet\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.flexprice.io&#x2F;docs&#x2F;wallet&#x2F;top-up-wallet</a><p>Would love feedback from folks who’ve built usage-based or credit-driven billing, or thoughts on edge cases we should be thinking about.<p>Happy to answer questions or feel free to join our community : <a href=\"http:&#x2F;&#x2F;bit.ly&#x2F;4huvkDm\" rel=\"nofollow\">http:&#x2F;&#x2F;bit.ly&#x2F;4huvkDm</a>",
+      "title": "Show HN: Checkout Flow for credit-based billing",
+      "updated_at": "2026-04-02T15:05:03Z",
+      "url": "https://flexprice.io/"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN,<p>One pattern we kept seeing while working on usage-based <em>billing</em> was commitment-style contracts.<p>Teams would sell deals with a minimum monthly spend, charge real usage against it, apply higher rates for overages, and then <em>manual</em>ly true-up shortfalls at invoicing. Most <em>billing</em> systems don’t model this cleanly, so it ends up as custom code <em>or</em> finance-side adjustments.<p>We added first-class support for commitments in Flexprice.io :<p>• Define a minimum spend per <em>billing</em> period\n• Apply an overage multiplier when usage exceeds it\n• Automatically true-up shortfalls if usage comes in below commitment<p>All of this is handled at the subscription and <em>invoice</em> level without <em>manual</em> reconciliation.<p>Curious how others here have implemented commitments <em>or</em> minimum guarantees in usage-based systems, and what edge cases we might be missing.<p>If you would like to jump in-depth, we also have a open-source community and would love to see you there: <a href=\"http://bit.ly/4huvkDm\" rel=\"nofollow\">http://bit.ly/4huvkDm</a><p>Happy to answer questions."
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "billing"
+          ],
+          "value": "Show HN: A commitment model for usage <em>billing</em>"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://twitter.com/tryflexprice/status/2009226683849773430"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_sudeepsd__",
+        "story_46549756",
+        "show_hn"
+      ],
+      "created_at": "2026-01-09T03:32:05Z",
+      "created_at_i": 1767929525,
+      "num_comments": 0,
+      "objectID": "46549756",
+      "points": 2,
+      "story_id": 46549756,
+      "story_text": "Hi HN,<p>One pattern we kept seeing while working on usage-based billing was commitment-style contracts.<p>Teams would sell deals with a minimum monthly spend, charge real usage against it, apply higher rates for overages, and then manually true-up shortfalls at invoicing. Most billing systems don’t model this cleanly, so it ends up as custom code or finance-side adjustments.<p>We added first-class support for commitments in Flexprice.io :<p>• Define a minimum spend per billing period\n• Apply an overage multiplier when usage exceeds it\n• Automatically true-up shortfalls if usage comes in below commitment<p>All of this is handled at the subscription and invoice level without manual reconciliation.<p>Curious how others here have implemented commitments or minimum guarantees in usage-based systems, and what edge cases we might be missing.<p>If you would like to jump in-depth, we also have a open-source community and would love to see you there: <a href=\"http:&#x2F;&#x2F;bit.ly&#x2F;4huvkDm\" rel=\"nofollow\">http:&#x2F;&#x2F;bit.ly&#x2F;4huvkDm</a><p>Happy to answer questions.",
+      "title": "Show HN: A commitment model for usage billing",
+      "updated_at": "2026-03-05T23:19:44Z",
+      "url": "https://twitter.com/tryflexprice/status/2009226683849773430"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Has anyone found a good solution for managing your software's <em>billing</em> process?<p>We currently use Netsuite and we have a variety of <em>billing</em> types including:<p>Setup fees for new customers<p>Usage based <em>billing</em> for one to many types depending on the customer (example is <em>billing</em> per location but also <em>billing</em> per device active)<p>Min/Max thresholds for usage based <em>billing</em><p>Pass through merchant of record credit card processing costs<p>To add additional complexity:<p><em>Invoices</em> are sent monthly <em>or</em> annually<p>We bill some people for future months and others for activity in the last month<p>Right now our dev team runs reports and our accounting team <em>manual</em>ly builds the <em>invoices</em> out of them based.<p>I'm not to kean on using Chargebee <em>or</em> similar solutions. Seems a bit bloated for what we need.<p>Has anyone tackled this problem before?"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Invoicing Process for SaaS"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_getwhalesoon",
+        "story_42591523",
+        "ask_hn"
+      ],
+      "created_at": "2025-01-04T01:45:30Z",
+      "created_at_i": 1735955130,
+      "num_comments": 0,
+      "objectID": "42591523",
+      "points": 2,
+      "story_id": 42591523,
+      "story_text": "Has anyone found a good solution for managing your software&#x27;s billing process?<p>We currently use Netsuite and we have a variety of billing types including:<p>Setup fees for new customers<p>Usage based billing for one to many types depending on the customer (example is billing per location but also billing per device active)<p>Min&#x2F;Max thresholds for usage based billing<p>Pass through merchant of record credit card processing costs<p>To add additional complexity:<p>Invoices are sent monthly or annually<p>We bill some people for future months and others for activity in the last month<p>Right now our dev team runs reports and our accounting team manually builds the invoices out of them based.<p>I&#x27;m not to kean on using Chargebee or similar solutions. Seems a bit bloated for what we need.<p>Has anyone tackled this problem before?",
+      "title": "Invoicing Process for SaaS",
+      "updated_at": "2025-01-04T07:58:29Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "invoice",
+            "or",
+            "billing",
+            "or",
+            "manual"
+          ],
+          "value": "Hi HN, we’re the cofounders of Lago: an open-source alternative to Stripe <em>Billing</em>, Chargebee, and Recurly. That is, we make software that helps businesses calculate how much their own customers should pay them—based on their subscription, consumption, discounts, taxes, credit notes, <em>or</em> negotiated terms—and then <em>invoice</em> them.<p>Our website is at <a href=\"https://www.getlago.com\">https://www.getlago.com</a> and our Github is here: <a href=\"https://github.com/getlago/lago\">https://github.com/getlago/lago</a>.<p>We’re focused on composability (use only the parts you need), metering (measuring how much of a software service end users use, so that the service can charge them based on that), code transparency (we’re open source, so no black box - you can have a full understanding of how we built our API)  auditable code, no lock-in into anyone’s ecosystem, and fair pricing (we don’t take a cut of your revenue).<p>We’ve been in Fintech for more than 7 years, and were the earliest employees at Qonto.com (SMB Neobank in EU), where we built and scaled the <em>billing</em> system and led the revenue team that took the company from pre-launch to $100M+ of ARR.<p>Back in the early days at Qonto, our pricing was very simple, a single “all-included” subscription. We budgeted 3 months of a single back-end to “get it done, once and for all”.  As we shipped new features (add-ons, new tiers, usage-based etc), improved the packaging, changed our reporting structure as we matured (<em>or</em> instance, we changed the <em>billing</em> cycles from anniversary dates to calendar dates which looked trivial until we had to migrate 100K+ companies), launched new countries (new prices, new taxes implications new reporting!), we iterated on pricing dozens of times.<p>We consistently underestimated the engineering nightmare <em>billing</em> would create, and learned the hard way about side effects: delayed launches at best, <em>billing</em> errors at worst, resulting in churning users. We wrote an article about this that had a large HN thread last year (<a href=\"https://news.ycombinator.com/item?id=31424450\" rel=\"nofollow\">https://news.ycombinator.com/item?id=31424450</a>).<p>We tried to get rid of our home-grown system many times but never found an alternative that was flexible enough. As a result, there were only two options: either stop iterating on pricing and leave revenue on the table, <em>or</em> grow a <em>billing</em> engineering team. We chose the second, but it was expensive. Finding pricing <em>or</em> monetization experts living in spreadsheets is easy, but finding technical professionals to build and maintain a <em>billing</em> system is a real bottleneck. Few engineers <em>or</em> product managers have experience in <em>billing</em>, and it’s rarely a career path they look forward to.<p>At some point, we realized we’d stopped being able to do pricing strategy based on what was best for the company and found ourselves driven by what was easiest to implement—not because we wanted to, but because it was all too complicated. We asked around and realized a lot of companies were in a similar situation. There are a lot of clunky internal <em>billing</em> systems out there! We spent a lot of time analyzing why no one had solved this problem, as we thought companies like Stripe <em>or</em> Chargebee had partially addressed it.  We came to the conclusion that a proper solution needed to be open source.<p>A lot of teams continue to build their <em>billing</em> system themselves because they have unique edge cases that closed-source solutions can’t address. They are part of the “long tail”, which a closed-source SaaS has no incentive to invest in solving. That’s how we arrived at the idea of open sourcing “core <em>billing</em>” foundations that other people could use and build on. We don’t solve 100% of use cases either, but what we don’t solve, others can build, without having to reinvent an entire system. We think of Lago’s features like “Legos” you can pick to build your own system, rather than a “one size fits all” <em>billing</em> platform.<p>Unlike closed source solutions, we aim at giving full transparency on how Lago works (auditable code), and enable our users to pick only the parts of our product that are relevant to their needs (e.g., if they are already handling subscription management but want to manage prepaid credits with Lago, they can). You can make your own design decisions, build anything custom that you need, and collaborate with other engineers in the community.<p>For instance, one of our users built a Javascript SDK that is now available to everyone. Others are developing additional “charge models”: for instance we don’t offer the ability to “cap a charge” yet: if you’re a fintech processing transactions, you’d like to bill for instance “2% of the transaction amount capped at $50”, to make your pricing attractive. We’re working with a team who are contributing this to Lago. Other contributions involve adding native integrations with local payment processors (in India, Northern Europe, Africa, Middle East), because they usually cater better to the needs of local players in these regions: better payment success rates, better conversions at checkout pages, and usually better prices.<p>We’re making Lago as open as possible to adjacent tools (e.g., payment processors, quoting software, CRMs, etc.)—both market leaders and niche solutions in smaller markets. We’ve built native integrations with GoCardless and Stripe Payments, but our API is usable with any payment processor from any region, and some community members are already doing so.<p>We’re also partnering with Osohq.com, open-source as well, that manages authorization and entitlements (granting access to a specific feature if a user had subscribed to a specific plan): <a href=\"https://doc.getlago.com/docs/integrations/entitlements/oso\">https://doc.getlago.com/docs/integrations/entitlements/oso</a>\nYou can also use Lago with automation tools like n8n.io to create workflows, for instance if you notice your end users have an unusually high consumption of your product, and you want to avoid “bill shock”, you might want to alert them <em>or</em> your customer success team to take proactive actions: <a href=\"https://doc.getlago.com/docs/integrations/alerting/n8n#overconsumption-alerting-example-with-n8n\">https://doc.getlago.com/docs/integrations/alerting/n8n#overc...</a><p>We’re actively working to build an ecosystem around Lago and address the long tail of edge cases that makes <em>billing</em> and monetization complex, with the help of the community.<p>How it works: Lago collects HTTP events sent by a backend application. These events are automatically aggregated to create “units to be charged”. Each unit can be priced using different pricing models (tiers, packages, percentages). At the end of each <em>billing</em> period (month, quarter, year), a worker gathers all the fees into an <em>invoice</em> (PDF <em>or</em> JSON webhook message). The issued <em>invoice</em> can be connected to various services (payment providers, accounting tools, CRMs) and edited with discounts <em>or</em> credit notes to adjust it.<p>Once the back-end events are sent to Lago, non-technical users can use our user interface and manage pricing without help from engineers. This is what our UI looks like: <a href=\"https://youtu.be/dXnoMRetsr4\" rel=\"nofollow\">https://youtu.be/dXnoMRetsr4</a><p>Lago is self-hostable and you can download a Docker image here: <a href=\"https://github.com/getlago/lago\">https://github.com/getlago/lago</a>. We also have a cloud product that is being used in production. For now we’re still granting access <em>manual</em>ly, but we’ll make it generally available in the near future. In terms of pricing: the self-hosted product, which contains the core <em>billing</em> features, is free. We’ve tried to make it featureful enough for a business to just use the free product and build what they need on top of it. Premium (i.e paid) features currently include <em>billing</em> on different time zones, credit notes, and will include Salesforce integration in the future. Beyond that, we’re still working out our approach to pricing and have written some of our thoughts about it here: <a href=\"https://www.getlago.com/blog/how-we-think-about-our-own-pricing\">https://www.getlago.com/blog/how-we-think-about-our-own-pric...</a>.<p>The <em>billing</em> / monetization is space is huge and we’re continuing to learn every day, so we would greatly appreciate and are (nervously) eager for your feedback! Thanks!"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "billing"
+          ],
+          "value": "Launch HN: Lago (YC S21) – Open-source usage-based <em>billing</em>"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_Rafsark",
+        "story_34773442",
+        "launch_hn"
+      ],
+      "children": [
+        34777336,
+        34774152,
+        34773821,
+        34773761,
+        34775094,
+        34774728,
+        34777384,
+        34776496,
+        34777732,
+        34782972,
+        34773950,
+        34775916,
+        34775113,
+        34774364,
+        34788095,
+        34777483,
+        34785732,
+        34786972,
+        34775074,
+        34775163,
+        34777115,
+        34775014,
+        34779043,
+        34777339,
+        34778717,
+        34774233,
+        34776198,
+        34779073,
+        34773698,
+        34775331,
+        34777701,
+        34811880,
+        34774065,
+        34773804,
+        34775562,
+        34775241,
+        34774554,
+        34773896,
+        34782515,
+        34773603,
+        34775775,
+        34778914,
+        34774246
+      ],
+      "created_at": "2023-02-13T14:01:29Z",
+      "created_at_i": 1676296889,
+      "num_comments": 141,
+      "objectID": "34773442",
+      "points": 442,
+      "story_id": 34773442,
+      "story_text": "Hi HN, we’re the cofounders of Lago: an open-source alternative to Stripe Billing, Chargebee, and Recurly. That is, we make software that helps businesses calculate how much their own customers should pay them—based on their subscription, consumption, discounts, taxes, credit notes, or negotiated terms—and then invoice them.<p>Our website is at <a href=\"https:&#x2F;&#x2F;www.getlago.com\">https:&#x2F;&#x2F;www.getlago.com</a> and our Github is here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago\">https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago</a>.<p>We’re focused on composability (use only the parts you need), metering (measuring how much of a software service end users use, so that the service can charge them based on that), code transparency (we’re open source, so no black box - you can have a full understanding of how we built our API)  auditable code, no lock-in into anyone’s ecosystem, and fair pricing (we don’t take a cut of your revenue).<p>We’ve been in Fintech for more than 7 years, and were the earliest employees at Qonto.com (SMB Neobank in EU), where we built and scaled the billing system and led the revenue team that took the company from pre-launch to $100M+ of ARR.<p>Back in the early days at Qonto, our pricing was very simple, a single “all-included” subscription. We budgeted 3 months of a single back-end to “get it done, once and for all”.  As we shipped new features (add-ons, new tiers, usage-based etc), improved the packaging, changed our reporting structure as we matured (or instance, we changed the billing cycles from anniversary dates to calendar dates which looked trivial until we had to migrate 100K+ companies), launched new countries (new prices, new taxes implications new reporting!), we iterated on pricing dozens of times.<p>We consistently underestimated the engineering nightmare billing would create, and learned the hard way about side effects: delayed launches at best, billing errors at worst, resulting in churning users. We wrote an article about this that had a large HN thread last year (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31424450\" rel=\"nofollow\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=31424450</a>).<p>We tried to get rid of our home-grown system many times but never found an alternative that was flexible enough. As a result, there were only two options: either stop iterating on pricing and leave revenue on the table, or grow a billing engineering team. We chose the second, but it was expensive. Finding pricing or monetization experts living in spreadsheets is easy, but finding technical professionals to build and maintain a billing system is a real bottleneck. Few engineers or product managers have experience in billing, and it’s rarely a career path they look forward to.<p>At some point, we realized we’d stopped being able to do pricing strategy based on what was best for the company and found ourselves driven by what was easiest to implement—not because we wanted to, but because it was all too complicated. We asked around and realized a lot of companies were in a similar situation. There are a lot of clunky internal billing systems out there! We spent a lot of time analyzing why no one had solved this problem, as we thought companies like Stripe or Chargebee had partially addressed it.  We came to the conclusion that a proper solution needed to be open source.<p>A lot of teams continue to build their billing system themselves because they have unique edge cases that closed-source solutions can’t address. They are part of the “long tail”, which a closed-source SaaS has no incentive to invest in solving. That’s how we arrived at the idea of open sourcing “core billing” foundations that other people could use and build on. We don’t solve 100% of use cases either, but what we don’t solve, others can build, without having to reinvent an entire system. We think of Lago’s features like “Legos” you can pick to build your own system, rather than a “one size fits all” billing platform.<p>Unlike closed source solutions, we aim at giving full transparency on how Lago works (auditable code), and enable our users to pick only the parts of our product that are relevant to their needs (e.g., if they are already handling subscription management but want to manage prepaid credits with Lago, they can). You can make your own design decisions, build anything custom that you need, and collaborate with other engineers in the community.<p>For instance, one of our users built a Javascript SDK that is now available to everyone. Others are developing additional “charge models”: for instance we don’t offer the ability to “cap a charge” yet: if you’re a fintech processing transactions, you’d like to bill for instance “2% of the transaction amount capped at $50”, to make your pricing attractive. We’re working with a team who are contributing this to Lago. Other contributions involve adding native integrations with local payment processors (in India, Northern Europe, Africa, Middle East), because they usually cater better to the needs of local players in these regions: better payment success rates, better conversions at checkout pages, and usually better prices.<p>We’re making Lago as open as possible to adjacent tools (e.g., payment processors, quoting software, CRMs, etc.)—both market leaders and niche solutions in smaller markets. We’ve built native integrations with GoCardless and Stripe Payments, but our API is usable with any payment processor from any region, and some community members are already doing so.<p>We’re also partnering with Osohq.com, open-source as well, that manages authorization and entitlements (granting access to a specific feature if a user had subscribed to a specific plan): <a href=\"https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;entitlements&#x2F;oso\">https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;entitlements&#x2F;oso</a>\nYou can also use Lago with automation tools like n8n.io to create workflows, for instance if you notice your end users have an unusually high consumption of your product, and you want to avoid “bill shock”, you might want to alert them or your customer success team to take proactive actions: <a href=\"https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;alerting&#x2F;n8n#overconsumption-alerting-example-with-n8n\">https:&#x2F;&#x2F;doc.getlago.com&#x2F;docs&#x2F;integrations&#x2F;alerting&#x2F;n8n#overc...</a><p>We’re actively working to build an ecosystem around Lago and address the long tail of edge cases that makes billing and monetization complex, with the help of the community.<p>How it works: Lago collects HTTP events sent by a backend application. These events are automatically aggregated to create “units to be charged”. Each unit can be priced using different pricing models (tiers, packages, percentages). At the end of each billing period (month, quarter, year), a worker gathers all the fees into an invoice (PDF or JSON webhook message). The issued invoice can be connected to various services (payment providers, accounting tools, CRMs) and edited with discounts or credit notes to adjust it.<p>Once the back-end events are sent to Lago, non-technical users can use our user interface and manage pricing without help from engineers. This is what our UI looks like: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;dXnoMRetsr4\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;dXnoMRetsr4</a><p>Lago is self-hostable and you can download a Docker image here: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago\">https:&#x2F;&#x2F;github.com&#x2F;getlago&#x2F;lago</a>. We also have a cloud product that is being used in production. For now we’re still granting access manually, but we’ll make it generally available in the near future. In terms of pricing: the self-hosted product, which contains the core billing features, is free. We’ve tried to make it featureful enough for a business to just use the free product and build what they need on top of it. Premium (i.e paid) features currently include billing on different time zones, credit notes, and will include Salesforce integration in the future. Beyond that, we’re still working out our approach to pricing and have written some of our thoughts about it here: <a href=\"https:&#x2F;&#x2F;www.getlago.com&#x2F;blog&#x2F;how-we-think-about-our-own-pricing\">https:&#x2F;&#x2F;www.getlago.com&#x2F;blog&#x2F;how-we-think-about-our-own-pric...</a>.<p>The billing &#x2F; monetization is space is huge and we’re continuing to learn every day, so we would greatly appreciate and are (nervously) eager for your feedback! Thanks!",
+      "title": "Launch HN: Lago (YC S21) – Open-source usage-based billing",
+      "updated_at": "2025-12-22T02:22:44Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 9,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=invoice+OR+billing+OR+manual&tags=story&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 66,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 15
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 2,
+        "total": 2
+      }
+    },
+    "fetch": {
+      "query": 18,
+      "scanning": 46,
+      "total": 65
+    },
+    "total": 66
+  },
+  "query": "invoice OR billing OR manual",
+  "serverTimeMS": 69
+}

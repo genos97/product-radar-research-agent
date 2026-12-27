@@ -1,0 +1,319 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "While this post is specifically about a manufacturing unit and usually will involve land, acquisition (if not already), NOCs (as shown in the post). This is standard and can / should / would be done digitally in near future, once all the units and officials have the awareness.<p>To offer an alternative, starting business in <em>India</em> is extremely easy (at least <em>Software</em> Business), People have been running a business, <em>filing</em> <em>GST</em>, owning trademarks without leaving their apartment - Thanks to online services which ease these things. But yes, things are still difficult for manufacturing and land related things (and I assume it would be similar in other parts of the world, granted not so difficult)."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "india"
+          ],
+          "value": "I tried starting a manufacturing unit in <em>India</em> (2020)"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "india"
+          ],
+          "value": "https://superr.in/economy/i-tried-starting-a-manufacturing-unit-in-<em>india</em>/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_iKevinShah",
+        "story_33368104"
+      ],
+      "comment_text": "While this post is specifically about a manufacturing unit and usually will involve land, acquisition (if not already), NOCs (as shown in the post). This is standard and can &#x2F; should &#x2F; would be done digitally in near future, once all the units and officials have the awareness.<p>To offer an alternative, starting business in India is extremely easy (at least Software Business), People have been running a business, filing GST, owning trademarks without leaving their apartment - Thanks to online services which ease these things. But yes, things are still difficult for manufacturing and land related things (and I assume it would be similar in other parts of the world, granted not so difficult).",
+      "created_at": "2022-10-28T07:20:58Z",
+      "created_at_i": 1666941658,
+      "objectID": "33368578",
+      "parent_id": 33368104,
+      "story_id": 33368104,
+      "story_title": "I tried starting a manufacturing unit in India (2020)",
+      "story_url": "https://superr.in/economy/i-tried-starting-a-manufacturing-unit-in-india/",
+      "updated_at": "2025-04-10T13:29:34Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "This implementation is a very hasty one. Go and talk to small-biz-people and you will see the fear and confusion <em>GST</em> instates. Frankly, its scary to me and I have studied quite a bit of tax. Compared to the previous complicated procedures, the new procedures are equally complicated. But these also deviate from previous definitions. And some terms on taxation have changed and have become ambiguous - like the definition of &quot;Supply&quot;<p>Its like &quot;My manager(Govt) is making us(small-biz) fill status spreadsheets for 2-3 hours out of 8 every day. Why? Just because they can&quot;<p>And I also worry about the IT infrastructure being implemented for <em>filing</em> these new invoices. The government has some very smart and efficient in house engineers - but we don't know if they made the backbone or if they outsourced it to  the likes of TCS/Infy. For one, I have known a TCS tax <em>filing</em> implementation that fails regularly on the last few days of <em>filing</em> - they do some very bad implementations.<p>I get to talk to some small biz owners here, and very few of them had any clarity on <em>GST</em> as on 30jun. Most of them registered for <em>GST</em> numbers, but know nothing about compliances beyond that. Many don't even use <em>software</em> to create invoices. I got panic calls on &quot;best/good/budget <em>software</em> for <em>GST</em>&quot;  on the last day. They didn't know what they needed. Nobody reads the rulebooks and even if they did, it would result into a throbbing headache with no output. So they rely on info from each other and the chartered-accountants who see their business booming.<p>Could it have been done with less haste? NO! But it could have been done with simpler procedures and a couple of months of education.<p>Infact, <em>GST</em> will not be a failure - Even if it is complicated, businesses are just used to adhering unnecessary complicated govt policies - they will adjust soon. But <em>GST</em> is hurting many small businesses right now. This will either lead to a bigger and newer black/gray money market - defeating the purpose do demonetization. Or it will make every Indian pro-tech. I'd assign equal probabilities to both outcomes, there is no middle ground now.<p>What we need to see if it becomes &quot;One nation one tax&quot; or &quot;One nation, 29 taxes&quot;<p>PS: For the record, I do believe that <em>India</em> has the best PM on this planet. I am a pro-BJP and anti-CONG (and anti-AAP). Please don't associate my criticism with political sides."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "india"
+          ],
+          "value": "Modi Takes a Leap With <em>India</em>’s Biggest-Ever Tax Overhaul"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "india"
+          ],
+          "value": "https://www.nytimes.com/2017/06/30/world/asia/<em>india</em>-tax-narendra-modi.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_smdz",
+        "story_14675493"
+      ],
+      "children": [
+        14682174,
+        14682229,
+        14682241,
+        14682306,
+        14682538
+      ],
+      "comment_text": "This implementation is a very hasty one. Go and talk to small-biz-people and you will see the fear and confusion GST instates. Frankly, its scary to me and I have studied quite a bit of tax. Compared to the previous complicated procedures, the new procedures are equally complicated. But these also deviate from previous definitions. And some terms on taxation have changed and have become ambiguous - like the definition of &quot;Supply&quot;<p>Its like &quot;My manager(Govt) is making us(small-biz) fill status spreadsheets for 2-3 hours out of 8 every day. Why? Just because they can&quot;<p>And I also worry about the IT infrastructure being implemented for filing these new invoices. The government has some very smart and efficient in house engineers - but we don&#x27;t know if they made the backbone or if they outsourced it to  the likes of TCS&#x2F;Infy. For one, I have known a TCS tax filing implementation that fails regularly on the last few days of filing - they do some very bad implementations.<p>I get to talk to some small biz owners here, and very few of them had any clarity on GST as on 30jun. Most of them registered for GST numbers, but know nothing about compliances beyond that. Many don&#x27;t even use software to create invoices. I got panic calls on &quot;best&#x2F;good&#x2F;budget software for GST&quot;  on the last day. They didn&#x27;t know what they needed. Nobody reads the rulebooks and even if they did, it would result into a throbbing headache with no output. So they rely on info from each other and the chartered-accountants who see their business booming.<p>Could it have been done with less haste? NO! But it could have been done with simpler procedures and a couple of months of education.<p>Infact, GST will not be a failure - Even if it is complicated, businesses are just used to adhering unnecessary complicated govt policies - they will adjust soon. But GST is hurting many small businesses right now. This will either lead to a bigger and newer black&#x2F;gray money market - defeating the purpose do demonetization. Or it will make every Indian pro-tech. I&#x27;d assign equal probabilities to both outcomes, there is no middle ground now.<p>What we need to see if it becomes &quot;One nation one tax&quot; or &quot;One nation, 29 taxes&quot;<p>PS: For the record, I do believe that India has the best PM on this planet. I am a pro-BJP and anti-CONG (and anti-AAP). Please don&#x27;t associate my criticism with political sides.",
+      "created_at": "2017-07-02T12:12:39Z",
+      "created_at_i": 1498997559,
+      "objectID": "14682147",
+      "parent_id": 14675493,
+      "story_id": 14675493,
+      "story_title": "Modi Takes a Leap With India’s Biggest-Ever Tax Overhaul",
+      "story_url": "https://www.nytimes.com/2017/06/30/world/asia/india-tax-narendra-modi.html",
+      "updated_at": "2024-09-20T01:02:46Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "As already mentioned, the writing style makes it hard to <em>get</em> to the heart of the matter.<p>For me, it reads like a cathartic post from a stressed out entrepreneur. Needs to be 'understood' rather than being taken literally.<p>The gist of the post can be summarized so:<p>Is it a good idea to start a <em>software</em> products company in <em>India</em>? No, it isn't, because VCs will never fund it and you will never make it by bootstrapping. Even if you do, \"fast-followers\" will clone your business and <em>get</em> the benefit. Heads you loose, tails they win.<p>Then we have all the obstacles one has to grapple with. Not least are the unreasonable, uncouth, undiscerning customers who want to free-ride as much as possible.<p>The future will be better but now it's so bleak... :(<p>----<p>Being a Bangalore based entrepreneur focused on Indian enterprises and small businesses (co-founder, Greytip), I can relate to the frustrations but also strongly disagree on many counts.<p>Yes, there may not be a market for Online Tax <em>Filing</em> due to all the factors Archit lists out, but, it could also be because there are already many players in the domain. Moreover, it is a once a year business opportunity so it's a tougher nut to crack.<p>As for customers willingness to pay for <em>software</em>, it is all about value for money. A $5 per user pricing, although reasonable in the developed world, will not cut ice in <em>India</em>. A 50 cents per user pricing may yet work.<p>Which brings us to the key challenges to doing business in <em>India</em>: how do you keep costs low and still make profits, break-even before you break out of runway, and not compromise on quality and service.<p>Some days you put your head down and <em>get</em> going, some days you silently scream in the dark, and on some days you just rant... ;)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Don't sell Technology to Indian Businesses"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://blog.architgupta.com/dont-sell-technology-to-indians-businesses-or"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_sayeed",
+        "story_3744226"
+      ],
+      "children": [
+        3745514,
+        3745932
+      ],
+      "comment_text": "As already mentioned, the writing style makes it hard to get to the heart of the matter.<p>For me, it reads like a cathartic post from a stressed out entrepreneur. Needs to be 'understood' rather than being taken literally.<p>The gist of the post can be summarized so:<p>Is it a good idea to start a software products company in India? No, it isn't, because VCs will never fund it and you will never make it by bootstrapping. Even if you do, \"fast-followers\" will clone your business and get the benefit. Heads you loose, tails they win.<p>Then we have all the obstacles one has to grapple with. Not least are the unreasonable, uncouth, undiscerning customers who want to free-ride as much as possible.<p>The future will be better but now it's so bleak... :(<p>----<p>Being a Bangalore based entrepreneur focused on Indian enterprises and small businesses (co-founder, Greytip), I can relate to the frustrations but also strongly disagree on many counts.<p>Yes, there may not be a market for Online Tax Filing due to all the factors Archit lists out, but, it could also be because there are already many players in the domain. Moreover, it is a once a year business opportunity so it's a tougher nut to crack.<p>As for customers willingness to pay for software, it is all about value for money. A $5 per user pricing, although reasonable in the developed world, will not cut ice in India. A 50 cents per user pricing may yet work.<p>Which brings us to the key challenges to doing business in India: how do you keep costs low and still make profits, break-even before you break out of runway, and not compromise on quality and service.<p>Some days you put your head down and get going, some days you silently scream in the dark, and on some days you just rant... ;)",
+      "created_at": "2012-03-23T15:00:05Z",
+      "created_at_i": 1332514805,
+      "objectID": "3745432",
+      "parent_id": 3744226,
+      "story_id": 3744226,
+      "story_title": "Don't sell Technology to Indian Businesses",
+      "story_url": "http://blog.architgupta.com/dont-sell-technology-to-indians-businesses-or",
+      "updated_at": "2024-09-19T18:24:47Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "The math of bringing an employee onsite on an H1B just to depress wages does not work unless it is below the 25th percentile of wages (which is $90k).<p>Once you are breaking the $100k mark and want to <i>only</i> save costs, you are better off opening a GCC in Eastern Europe, Israel, or <em>India</em>, which is what most companies started doing once remote work became normalized in the early 2020s.<p>All this did is make a free &quot;Thousand Talents&quot; program for <em>India</em>, especially in chemical, petroleum, biopharma, and biochemical engineering - industries where the delta between US and <em>India</em> salaries aren't significant but the talent gap in the US is real.<p>There are much smarter ways to crack down on H1B abuse by consultancies - this ain't it.<p>Edit: can't reply, but here's why this is dumb<p>Assuming I am in Dallas (a fairly prominent domestic IT services hub) and hiring an H1B employee.<p>In Dallas, a wage around $95k base is fairly standard based on JPMC, DXC, and C1's salaries in the area.<p>That $95k an employee is has an additional 18% in employer required taxes and withholdings. Add to that an additional 5-10% for retirement account and insurance plans. That $95k employee became around $115k-125k.<p>Once salaries start breaking into the 6 figure mark, that 23-35% in overhead starts adding up very fast. On top of that visa processing before this rule costed around $15-20k in additional legal fees on the employer's side.<p>If I'm at the point where I'm paying a low six figure salary, I'm better off opening an office in Warsaw or Praha or Hyderabad where I can safely pay $50k-60k in base to <em>get</em> top 10% talent while getting a $10k-20k per head tax credit over a 3-5 year period depending on the amount I invest building a GCC because my after tax cost at that point becomes $50-60k per employee. These credits tend to require a $1M investment, and with the proposed H1B fee, this made that kind of FDI much easier to justify than it was before.<p>At least with the current status quo, if I was hiring an ML Engineer at MS or an SRE at Google (a large number of whom are H1Bs as well), I could justify hiring within the US, but adding an additional $100K <em>filing</em> fee just gives me no incentive at all to expand headcount domestically.<p>You don't use the stick if you also don't have the carrot.<p>&gt; You are not taking into account section 174, It takes you 15 years to depreciate foreign salary vs first year<p>That's a rounding error now that it costs $100K to renew or apply for an H1B visa. And for larger organizations breaking the mid-8 figures in revenue mark, section 174 changes never had an impact one way or the other - it was mostly local dev shops and MSPs that faced the brunt of the\nsection 174 onslaught.<p>&gt; Honestly, even Germany is probably better bang-for-the-buck than Hyderabad<p>Germany needs to severely reduce employer contributions and taxes to become cost competitive against Warsaw, Praha, or Hyd for <em>software</em> and chip design jobs.<p>That said, this is a net positive for Germany's biotech, mechanical, biopharma, and other engineering industries that aren't <em>software</em> or chip design related."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Trump to impose $100k fee for H-1B worker visas, White House says"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.reuters.com/business/media-telecom/trump-mulls-adding-new-100000-fee-h-1b-visas-bloomberg-news-reports-2025-09-19/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_alephnerd",
+        "story_45305845"
+      ],
+      "children": [
+        45306688,
+        45306690,
+        45306711,
+        45307199,
+        45307235,
+        45307497,
+        45308283,
+        45311002
+      ],
+      "comment_text": "The math of bringing an employee onsite on an H1B just to depress wages does not work unless it is below the 25th percentile of wages (which is $90k).<p>Once you are breaking the $100k mark and want to <i>only</i> save costs, you are better off opening a GCC in Eastern Europe, Israel, or India, which is what most companies started doing once remote work became normalized in the early 2020s.<p>All this did is make a free &quot;Thousand Talents&quot; program for India, especially in chemical, petroleum, biopharma, and biochemical engineering - industries where the delta between US and India salaries aren&#x27;t significant but the talent gap in the US is real.<p>There are much smarter ways to crack down on H1B abuse by consultancies - this ain&#x27;t it.<p>Edit: can&#x27;t reply, but here&#x27;s why this is dumb<p>Assuming I am in Dallas (a fairly prominent domestic IT services hub) and hiring an H1B employee.<p>In Dallas, a wage around $95k base is fairly standard based on JPMC, DXC, and C1&#x27;s salaries in the area.<p>That $95k an employee is has an additional 18% in employer required taxes and withholdings. Add to that an additional 5-10% for retirement account and insurance plans. That $95k employee became around $115k-125k.<p>Once salaries start breaking into the 6 figure mark, that 23-35% in overhead starts adding up very fast. On top of that visa processing before this rule costed around $15-20k in additional legal fees on the employer&#x27;s side.<p>If I&#x27;m at the point where I&#x27;m paying a low six figure salary, I&#x27;m better off opening an office in Warsaw or Praha or Hyderabad where I can safely pay $50k-60k in base to get top 10% talent while getting a $10k-20k per head tax credit over a 3-5 year period depending on the amount I invest building a GCC because my after tax cost at that point becomes $50-60k per employee. These credits tend to require a $1M investment, and with the proposed H1B fee, this made that kind of FDI much easier to justify than it was before.<p>At least with the current status quo, if I was hiring an ML Engineer at MS or an SRE at Google (a large number of whom are H1Bs as well), I could justify hiring within the US, but adding an additional $100K filing fee just gives me no incentive at all to expand headcount domestically.<p>You don&#x27;t use the stick if you also don&#x27;t have the carrot.<p>&gt; You are not taking into account section 174, It takes you 15 years to depreciate foreign salary vs first year<p>That&#x27;s a rounding error now that it costs $100K to renew or apply for an H1B visa. And for larger organizations breaking the mid-8 figures in revenue mark, section 174 changes never had an impact one way or the other - it was mostly local dev shops and MSPs that faced the brunt of the\nsection 174 onslaught.<p>&gt; Honestly, even Germany is probably better bang-for-the-buck than Hyderabad<p>Germany needs to severely reduce employer contributions and taxes to become cost competitive against Warsaw, Praha, or Hyd for software and chip design jobs.<p>That said, this is a net positive for Germany&#x27;s biotech, mechanical, biopharma, and other engineering industries that aren&#x27;t software or chip design related.",
+      "created_at": "2025-09-19T21:07:44Z",
+      "created_at_i": 1758316064,
+      "objectID": "45306617",
+      "parent_id": 45306586,
+      "story_id": 45305845,
+      "story_title": "Trump to impose $100k fee for H-1B worker visas, White House says",
+      "story_url": "https://www.reuters.com/business/media-telecom/trump-mulls-adding-new-100000-fee-h-1b-visas-bloomberg-news-reports-2025-09-19/",
+      "updated_at": "2026-03-05T22:39:58Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "This is going to be a rant...<p>I am an Indian! Currently staying in Bangalore.<p>Indians don't buy Technology? This is BS, right?<p>Indians pay for technology all the time. From the poorest to richest. Just because they don't click on paypal and the money doesn't land in your start up's account it doesn't mean Indians don't pay up. The average levels of Piracy in <em>India</em> will more or less be the same as they are around the world.<p>Indians pay for things that bring them value. Not just because you built something. And it is you who built it.So first understand what value you bring common Indian masses.<p>I know of Auto drivers and cab drivers who <em>get</em> costly metering and taxi dispatch systems fitted to their vehicles. And they are really poor people. They are paying for technology, because it brings value to them. Do you know how many people use mobiles phones in <em>India</em>? Even the poorest people might be earning less than $1 a day(I know many beggars who carry mobile phones) use mobile phones in <em>India</em>, and they pay their bills.<p>I know Temples, Churches, Mosques use scrolling displays outside their compounds for various announcements. The displays survive in tough weather. And they sell. They bought it because it adds value to them.<p>I know ordinary middle class people, buy handy glucometers( for diabetes/blood sugar level testing) and Nebulizers and Sphygmomanometers(To check their blood pressure levels), Glucometers made by Accecheck. Why do they buy this technology? Because it brings value to them.<p>Millions of middle class Indians use solar technology and rain water harvesting systems. And they pay for it, you know why? Because it brings value to them.<p>I can go on and on... Citing examples.<p><em>India</em> is like every other country and Indians are like people from any other nation.<p>People pay up when they see some value in the product. So any time you accuse Indians of not paying up. Ask your self a simple question.<p><i>What value does my service/product bring to the people</i><p>If you can't come up with a good answer to this question. Really the problem is with your product strategy.<p>Not Indians. Or <em>India</em> as a whole.<p>PS:<p>In this case 'Tax <em>filing</em>' <em>software</em>/means is worth dime for a dozen in this country.<p>EDIT : To all people who are downvoting this, Truth is bitter. An MVC site which has a thousand clones or which doesn't bring any value is not bound to succeed.<p>Seriously ask your self what value you bring to the world or <i>why should people buy from you</i>."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Don't sell Technology to Indian Businesses"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://blog.architgupta.com/dont-sell-technology-to-indians-businesses-or"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_kamaal",
+        "story_3744226"
+      ],
+      "children": [
+        3744805,
+        3745002
+      ],
+      "comment_text": "This is going to be a rant...<p>I am an Indian! Currently staying in Bangalore.<p>Indians don't buy Technology? This is BS, right?<p>Indians pay for technology all the time. From the poorest to richest. Just because they don't click on paypal and the money doesn't land in your start up's account it doesn't mean Indians don't pay up. The average levels of Piracy in India will more or less be the same as they are around the world.<p>Indians pay for things that bring them value. Not just because you built something. And it is you who built it.So first understand what value you bring common Indian masses.<p>I know of Auto drivers and cab drivers who get costly metering and taxi dispatch systems fitted to their vehicles. And they are really poor people. They are paying for technology, because it brings value to them. Do you know how many people use mobiles phones in India? Even the poorest people might be earning less than $1 a day(I know many beggars who carry mobile phones) use mobile phones in India, and they pay their bills.<p>I know Temples, Churches, Mosques use scrolling displays outside their compounds for various announcements. The displays survive in tough weather. And they sell. They bought it because it adds value to them.<p>I know ordinary middle class people, buy handy glucometers( for diabetes/blood sugar level testing) and Nebulizers and Sphygmomanometers(To check their blood pressure levels), Glucometers made by Accecheck. Why do they buy this technology? Because it brings value to them.<p>Millions of middle class Indians use solar technology and rain water harvesting systems. And they pay for it, you know why? Because it brings value to them.<p>I can go on and on... Citing examples.<p>India is like every other country and Indians are like people from any other nation.<p>People pay up when they see some value in the product. So any time you accuse Indians of not paying up. Ask your self a simple question.<p><i>What value does my service/product bring to the people</i><p>If you can't come up with a good answer to this question. Really the problem is with your product strategy.<p>Not Indians. Or India as a whole.<p>PS:<p>In this case 'Tax filing' software/means is worth dime for a dozen in this country.<p>EDIT : To all people who are downvoting this, Truth is bitter. An MVC site which has a thousand clones or which doesn't bring any value is not bound to succeed.<p>Seriously ask your self what value you bring to the world or <i>why should people buy from you</i>.",
+      "created_at": "2012-03-23T12:13:11Z",
+      "created_at_i": 1332504791,
+      "objectID": "3744762",
+      "parent_id": 3744226,
+      "points": null,
+      "story_id": 3744226,
+      "story_title": "Don't sell Technology to Indian Businesses",
+      "story_url": "http://blog.architgupta.com/dont-sell-technology-to-indians-businesses-or",
+      "updated_at": "2023-09-06T21:20:56Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "gst",
+            "filing",
+            "india",
+            "software"
+          ],
+          "value": "Here's how it works right now: a staffing companies takes money from applicants for <em>filing</em> a petition and THEN finds them a job later based on whichever staffing agency gets picked. It's not even illegal for multiple companies to submit a petition for the same person.<p>Meanwhile there's a real position at FAANG for every petition they file (and if the petition doesn't <em>get</em> selected, there's a position at a subsidiary). Keep in mind that If I want to hire:<p>A smart graduate from EPFL, Polytechnique or ETH Zurich who interned at CERN and has contributed to the Linux kernel for a <em>software</em> engineering job at a unicorn startup OR<p>A grad from a second tier &quot;technical college&quot; in <em>India</em> with a visa refusal rate of ~90% for a job doing manual UI testing and QA for a body shop [0]<p>my only path forward is H1! They'll both be listed as &quot;computer related occupations&quot; and apply for the same visa in the same quota. Does that make any sense to anyone?<p>Of course, my odds of getting a lottery spot for the former are dramatically lower, since we all know body shops and consulting firms won't hesitate to file 4-5 applications per seat they plan to fill out (so one can hopefully <em>get</em> a spot in the lottery and not <em>get</em> any RFE).<p>[0] <a href=\"https://www.nbcbayarea.com/news/local/silicon-valleys-body-shop-secret/78781/\" rel=\"nofollow\">https://www.nbcbayarea.com/news/local/silicon-valleys-body-s...</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Uncle Sam sounds like it may to do something about rampant H-1B fraud"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.theregister.com/2023/05/01/uscis_h_1b_surge/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_908B64B197",
+        "story_35778508"
+      ],
+      "children": [
+        35780603
+      ],
+      "comment_text": "Here&#x27;s how it works right now: a staffing companies takes money from applicants for filing a petition and THEN finds them a job later based on whichever staffing agency gets picked. It&#x27;s not even illegal for multiple companies to submit a petition for the same person.<p>Meanwhile there&#x27;s a real position at FAANG for every petition they file (and if the petition doesn&#x27;t get selected, there&#x27;s a position at a subsidiary). Keep in mind that If I want to hire:<p>A smart graduate from EPFL, Polytechnique or ETH Zurich who interned at CERN and has contributed to the Linux kernel for a software engineering job at a unicorn startup OR<p>A grad from a second tier &quot;technical college&quot; in India with a visa refusal rate of ~90% for a job doing manual UI testing and QA for a body shop [0]<p>my only path forward is H1! They&#x27;ll both be listed as &quot;computer related occupations&quot; and apply for the same visa in the same quota. Does that make any sense to anyone?<p>Of course, my odds of getting a lottery spot for the former are dramatically lower, since we all know body shops and consulting firms won&#x27;t hesitate to file 4-5 applications per seat they plan to fill out (so one can hopefully get a spot in the lottery and not get any RFE).<p>[0] <a href=\"https:&#x2F;&#x2F;www.nbcbayarea.com&#x2F;news&#x2F;local&#x2F;silicon-valleys-body-shop-secret&#x2F;78781&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nbcbayarea.com&#x2F;news&#x2F;local&#x2F;silicon-valleys-body-s...</a>",
+      "created_at": "2023-05-01T20:47:01Z",
+      "created_at_i": 1682974021,
+      "objectID": "35778923",
+      "parent_id": 35778508,
+      "story_id": 35778508,
+      "story_title": "Uncle Sam sounds like it may to do something about rampant H-1B fraud",
+      "story_url": "https://www.theregister.com/2023/05/01/uscis_h_1b_surge/",
+      "updated_at": "2024-09-20T14:03:23Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 48,
+  "nbPages": 8,
+  "page": 0,
+  "params": "query=gst+filing+india+software&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 75,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 1,
+      "roundTrip": 19
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 3,
+          "total": 3
+        },
+        "total": 5
+      },
+      "total": 5
+    },
+    "fetch": {
+      "query": 23,
+      "scanning": 45,
+      "total": 69
+    },
+    "total": 75
+  },
+  "query": "gst filing india software",
+  "serverTimeMS": 77
+}

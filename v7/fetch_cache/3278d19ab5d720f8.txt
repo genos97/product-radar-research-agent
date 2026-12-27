@@ -1,0 +1,119 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "agency",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Matt seems to have jumped on <em>WP</em> Engine essentially because they were making a lot of money. So now, any other company that is making a lot of money (or hoping to make a lot money) with Wordpress may wonder whether Matt will target them too.<p>What's the criteria? Is there some exact revenue or profit number a company needs to stay under to avoid this sort of attack? Does Matt only get mad at hosting companies, or do other companies making a lot of money with <em>WP</em> (e.g. big creative <em>agencies</em>) need to be concerned?<p>Without clarity, it's hard to quantify the risk. And companies might decide to shift their CMS work elsewhere rather than deal with it. The drama undercuts one of the big advantages of <em>WP</em>: it was <em>free</em> and permissively licensed.<p>I agree it might not have much effect on random people using or contributing to <em>WP</em>. But <em>open</em> <em>source</em> projects actually need a lot of investment to grow and survive. And anything that depresses that investment can depress the overall project trajectory."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wp"
+          ],
+          "value": "Filed: <em>WP</em> Engine Inc. v Automattic Inc. and Matthew Charles Mullenweg [pdf]"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "wp"
+          ],
+          "value": "https://wpengine.com/<em>wp</em>-content/uploads/2024/10/Complaint-<em>WP</em>-Engine-v-Automattic-et-al-with-Exhibit.pdf"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_snowwrestler",
+        "story_41726197"
+      ],
+      "children": [
+        41764387
+      ],
+      "comment_text": "Matt seems to have jumped on WP Engine essentially because they were making a lot of money. So now, any other company that is making a lot of money (or hoping to make a lot money) with Wordpress may wonder whether Matt will target them too.<p>What&#x27;s the criteria? Is there some exact revenue or profit number a company needs to stay under to avoid this sort of attack? Does Matt only get mad at hosting companies, or do other companies making a lot of money with WP (e.g. big creative agencies) need to be concerned?<p>Without clarity, it&#x27;s hard to quantify the risk. And companies might decide to shift their CMS work elsewhere rather than deal with it. The drama undercuts one of the big advantages of WP: it was free and permissively licensed.<p>I agree it might not have much effect on random people using or contributing to WP. But open source projects actually need a lot of investment to grow and survive. And anything that depresses that investment can depress the overall project trajectory.",
+      "created_at": "2024-10-03T02:10:25Z",
+      "created_at_i": 1727921425,
+      "objectID": "41726672",
+      "parent_id": 41726427,
+      "story_id": 41726197,
+      "story_title": "Filed: WP Engine Inc. v Automattic Inc. and Matthew Charles Mullenweg [pdf]",
+      "story_url": "https://wpengine.com/wp-content/uploads/2024/10/Complaint-WP-Engine-v-Automattic-et-al-with-Exhibit.pdf",
+      "updated_at": "2024-10-07T09:52:48Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "wp",
+            "agency",
+            "open",
+            "source",
+            "free"
+          ],
+          "value": "Perverse incentives are one of the worst issues in modern law enforcement. They exist at nearly every step and they are causing a rot that will take decades lot of concentrated effort to remove.<p>if you build a system, patchwork, entirely reactive, from the deep roots of racism and anti-labor movements (<a href=\"https://time.com/4779112/police-history-origins/)(https://nleomf.org/slave-patrols-an-early-form-of-american-policing)\" rel=\"nofollow noreferrer\">https://time.com/4779112/police-history-origins/)(https://nl...</a> and then ignore the nearly 50% rate of decline in violent crime since 1993(<a href=\"https://www.statista.com/statistics/191129/reported-violent-crime-in-the-us-since-1990/\" rel=\"nofollow noreferrer\">https://www.statista.com/statistics/191129/reported-violent-...</a>), and in fact, have a population undergo a rapid INCREASE in PERCEIVED violent crime (<a href=\"https://content.gallup.com/origin/gallupinc/GallupSpaces/Production/Cms/POLL/ozgaysrcqku8igcmvkhtba.png\" rel=\"nofollow noreferrer\">https://content.gallup.com/origin/gallupinc/GallupSpaces/Pro...</a>).... well its hard to be surprised.<p>If we wanted to actually evolve our system, top to bottom, to focus on reduced recidivism and a reduced prison population without increasing violent crime, one of the first steps we should take is a deep pass over every perverse incentive in the system.<p>Revenue <em>sources</em> has to be the biggest category. Ignoring salary, there are so many fines and fees that directly fund the police. (<a href=\"https://www.brennancenter.org/series/how-perverse-financial-incentives-warp-criminal-justice-system\" rel=\"nofollow noreferrer\">https://www.brennancenter.org/series/how-perverse-financial-...</a>)<p>civil asset forfeiture is plain and <em>open</em> theft, and it directly incentivizes as many arrests as possible.<p>incarceration facilities of all kinds are funded based on bed space and occupancy for christs sake (<a href=\"https://www.brennancenter.org/series/how-perverse-financial-incentives-warp-criminal-justice-system\" rel=\"nofollow noreferrer\">https://www.brennancenter.org/series/how-perverse-financial-...</a>)<p>Military cooperation agreements give all sorts of <em>free</em> military tech to police <em>agencies</em> and swat teams, and they constantly take christmas morning style photos with them (<a href=\"https://wallpapercave.com/wp/wp9861590.jpg\" rel=\"nofollow noreferrer\">https://wallpapercave.com/<em>wp</em>/wp9861590.jpg</a>). a small town near my hometown had a population of 4500 when the 'police department' (police force was 30ish people) got a fucking APC from the military for <em>free</em>. This was in 2010ish so i cant find a direct <em>source</em>, but i did see it in person."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Bad science and bad statistics in the courtroom convict innocent people"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.scientificamerican.com/article/bad-science-and-bad-statistics-in-the-courtroom-convict-innocent-people/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Lord-Jobo",
+        "story_38601960"
+      ],
+      "comment_text": "Perverse incentives are one of the worst issues in modern law enforcement. They exist at nearly every step and they are causing a rot that will take decades lot of concentrated effort to remove.<p>if you build a system, patchwork, entirely reactive, from the deep roots of racism and anti-labor movements (<a href=\"https:&#x2F;&#x2F;time.com&#x2F;4779112&#x2F;police-history-origins&#x2F;)(https:&#x2F;&#x2F;nleomf.org&#x2F;slave-patrols-an-early-form-of-american-policing)\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;time.com&#x2F;4779112&#x2F;police-history-origins&#x2F;)(https:&#x2F;&#x2F;nl...</a> and then ignore the nearly 50% rate of decline in violent crime since 1993(<a href=\"https:&#x2F;&#x2F;www.statista.com&#x2F;statistics&#x2F;191129&#x2F;reported-violent-crime-in-the-us-since-1990&#x2F;\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;www.statista.com&#x2F;statistics&#x2F;191129&#x2F;reported-violent-...</a>), and in fact, have a population undergo a rapid INCREASE in PERCEIVED violent crime (<a href=\"https:&#x2F;&#x2F;content.gallup.com&#x2F;origin&#x2F;gallupinc&#x2F;GallupSpaces&#x2F;Production&#x2F;Cms&#x2F;POLL&#x2F;ozgaysrcqku8igcmvkhtba.png\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;content.gallup.com&#x2F;origin&#x2F;gallupinc&#x2F;GallupSpaces&#x2F;Pro...</a>).... well its hard to be surprised.<p>If we wanted to actually evolve our system, top to bottom, to focus on reduced recidivism and a reduced prison population without increasing violent crime, one of the first steps we should take is a deep pass over every perverse incentive in the system.<p>Revenue sources has to be the biggest category. Ignoring salary, there are so many fines and fees that directly fund the police. (<a href=\"https:&#x2F;&#x2F;www.brennancenter.org&#x2F;series&#x2F;how-perverse-financial-incentives-warp-criminal-justice-system\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;www.brennancenter.org&#x2F;series&#x2F;how-perverse-financial-...</a>)<p>civil asset forfeiture is plain and open theft, and it directly incentivizes as many arrests as possible.<p>incarceration facilities of all kinds are funded based on bed space and occupancy for christs sake (<a href=\"https:&#x2F;&#x2F;www.brennancenter.org&#x2F;series&#x2F;how-perverse-financial-incentives-warp-criminal-justice-system\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;www.brennancenter.org&#x2F;series&#x2F;how-perverse-financial-...</a>)<p>Military cooperation agreements give all sorts of free military tech to police agencies and swat teams, and they constantly take christmas morning style photos with them (<a href=\"https:&#x2F;&#x2F;wallpapercave.com&#x2F;wp&#x2F;wp9861590.jpg\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;wallpapercave.com&#x2F;wp&#x2F;wp9861590.jpg</a>). a small town near my hometown had a population of 4500 when the &#x27;police department&#x27; (police force was 30ish people) got a fucking APC from the military for free. This was in 2010ish so i cant find a direct source, but i did see it in person.",
+      "created_at": "2023-12-11T19:16:37Z",
+      "created_at_i": 1702322197,
+      "objectID": "38604140",
+      "parent_id": 38602456,
+      "story_id": 38601960,
+      "story_title": "Bad science and bad statistics in the courtroom convict innocent people",
+      "story_url": "https://www.scientificamerican.com/article/bad-science-and-bad-statistics-in-the-courtroom-convict-innocent-people/",
+      "updated_at": "2024-09-20T15:47:39Z"
+    }
+  ],
+  "hitsPerPage": 4,
+  "nbHits": 2,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Wp+Agency+open+source+free&tags=comment&hitsPerPage=4&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 15,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 2,
+      "roundTrip": 23
+    },
+    "fetch": {
+      "query": 10,
+      "scanning": 3,
+      "total": 14
+    },
+    "total": 15
+  },
+  "query": "Wp Agency open source free",
+  "serverTimeMS": 18
+}

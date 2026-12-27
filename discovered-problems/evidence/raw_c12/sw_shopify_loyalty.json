@@ -1,0 +1,61 @@
+{
+  "topic": "shopify loyalty",
+  "count": 6,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify loyalty",
+      "date": "2021-03-09",
+      "engagement": 3,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/66541525/how-to-add-redirect-page-in-shopify-plus",
+      "snippet": "how to add redirect page in shopify plus?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify loyalty",
+      "date": "2019-01-09",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/54105097/creating-webhooks-or-listening-events-from-shopify-pos",
+      "snippet": "Creating webhooks or listening events from shopify POS"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify loyalty",
+      "date": "2018-10-22",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/52934520/shoutem-react-native-error-jest-haste-map-providesmodule-naming-collision",
+      "snippet": "Shoutem/React-Native Error: &#39;jest-haste-map: @providesModule naming collision&#39;"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "shopify loyalty",
+      "date": "2012-10-29",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/13123107/can-shopify-scripttag-do-that",
+      "snippet": "Can shopify ScriptTag do that?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify loyalty switched from",
+      "date": "2026-05-27",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48289821",
+      "snippet": "> So I had to take a look around to remind myself what Ruby and Ruby on Rails are doing nowadays. They\u2019re doing quite well. Ah really? Well ... let's look at TIOBE. Now I am aware that TIOBE sucks, it makes little sense, but even with that in mind, the claim that ruby is doing that well is simply fa"
+    },
+    {
+      "source": "hacker_news",
+      "query": "shopify loyalty switched from",
+      "date": "2026-04-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47786706",
+      "snippet": ">I get Gabe's value prop with Valve. Make the service easy, cheap, convenient, good, and piracy begins to diminish. >But if there are cheap services and cheap avenues (that still underpay artists), why then switch to a mode that pays artists nothing at all? Spotify cancelled my package, and keeps se"
+    }
+  ]
+}

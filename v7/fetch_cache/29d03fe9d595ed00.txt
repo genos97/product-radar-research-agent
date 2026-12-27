@@ -1,0 +1,236 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "I heavily dislike the subscription model, but I don't feel like it impacts my life. I have only used two services so far: Netflix and Humble Bundle.<p>I picked Netflix because after hearing about it for years and having some people swear by it I decided to finally try it out. It wasn't worth it, most of the content I was interested in was on other services so I stopped and went back to TPB because every other streaming service has the same problem and I refuse to partake in such a broken system.<p>Humble Bundle was a quite good deal for a while. While there's a subscription it's not really a classic subscription model, as you get to keep the games. They even had a pause option so it was possible to skip months that did not interest you. Unfortunately at one point they lowered the price and started shifting the <em>billing</em> days in order to confuse the clients. They've billed me twice for the stuff I didn't really want and after that I've realized I have been pausing Humble Bundle for the past year or so, so I just unsubscribed. I don't miss it at all.<p>The rest? I don't really need <em>Spotify</em>, I'm building back a curated stash of MP3s like it's the early 2000s and for everything else YouTube is good enough for me. Each other piece of software I use is either <em>free</em> or <em>open</em> <em>source</em>. I can't recall any moment in the past 10 years where I would think something along the lines of &quot;a subscription to X would make my life so much easier&quot;.<p>The only software I feel like I might be interested in that is subscription-only might be Adobe products. The problem here is that the prices on their page are either in EUR or USD and none of this is a currency I earn money in. This means the pricing is very inadequate considering the average purchasing power of Western Europe or the USA, so it feels very overpriced. It doesn't help that this kind of pricing is bound to exchange rates, which means there's no real way to calculate the exact cost."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Anyone tired of everything being a subscription now?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_ManlyBread",
+        "story_34041962"
+      ],
+      "comment_text": "I heavily dislike the subscription model, but I don&#x27;t feel like it impacts my life. I have only used two services so far: Netflix and Humble Bundle.<p>I picked Netflix because after hearing about it for years and having some people swear by it I decided to finally try it out. It wasn&#x27;t worth it, most of the content I was interested in was on other services so I stopped and went back to TPB because every other streaming service has the same problem and I refuse to partake in such a broken system.<p>Humble Bundle was a quite good deal for a while. While there&#x27;s a subscription it&#x27;s not really a classic subscription model, as you get to keep the games. They even had a pause option so it was possible to skip months that did not interest you. Unfortunately at one point they lowered the price and started shifting the billing days in order to confuse the clients. They&#x27;ve billed me twice for the stuff I didn&#x27;t really want and after that I&#x27;ve realized I have been pausing Humble Bundle for the past year or so, so I just unsubscribed. I don&#x27;t miss it at all.<p>The rest? I don&#x27;t really need Spotify, I&#x27;m building back a curated stash of MP3s like it&#x27;s the early 2000s and for everything else YouTube is good enough for me. Each other piece of software I use is either free or open source. I can&#x27;t recall any moment in the past 10 years where I would think something along the lines of &quot;a subscription to X would make my life so much easier&quot;.<p>The only software I feel like I might be interested in that is subscription-only might be Adobe products. The problem here is that the prices on their page are either in EUR or USD and none of this is a currency I earn money in. This means the pricing is very inadequate considering the average purchasing power of Western Europe or the USA, so it feels very overpriced. It doesn&#x27;t help that this kind of pricing is bound to exchange rates, which means there&#x27;s no real way to calculate the exact cost.",
+      "created_at": "2022-12-19T10:59:57Z",
+      "created_at_i": 1671447597,
+      "objectID": "34050742",
+      "parent_id": 34041962,
+      "story_id": 34041962,
+      "story_title": "Ask HN: Anyone tired of everything being a subscription now?",
+      "updated_at": "2024-09-20T12:51:38Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\n<em>Willing</em> to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, <em>Shopify</em>, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé/CV: <a href=\"https://www.adrian-alvarez.com/en\" rel=\"nofollow\">https://www.adrian-alvarez.com/en</a>"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Who wants to be hired? (December 2026)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_n4n1t0",
+        "story_50716605"
+      ],
+      "children": [
+        50768856,
+        50831221
+      ],
+      "comment_text": "Location: Asturias, Spain\nRemote: Yes (Europe or US teams)\nWilling to relocate: Within Spain\nTechnologies: TypeScript, React, Next.js, React Native, Astro, Node.js, Hono, NestJS, Supabase, PostgreSQL, Shopify, AWS, Cloudflare, GitHub Actions, Claude API, Vercel AI SDK, MCP\nRésumé&#x2F;CV: <a href=\"https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en\" rel=\"nofollow\">https:&#x2F;&#x2F;www.adrian-alvarez.com&#x2F;en</a>",
+      "created_at": "2026-12-02T14:35:29Z",
+      "created_at_i": 1796222129,
+      "objectID": "50729526",
+      "parent_id": 50716605,
+      "story_id": 50716605,
+      "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+      "updated_at": "2026-12-10T00:00:11Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "To clarify above offer, I've been out of tech professionally for some years while I work on my own projects and earn money thru retail and temp gigs.<p>In that time I've built my own tools and learned how to use online marketplaces and ecommerce platforms like Gumroad, <em>Shopify</em> and Fiverr as well as social media platforms like YouTube, Twitter, Twitch and more as a 'creator.'<p>Historically I've built a low latency / high volume streaming SQL database and worked within a five-nines SLA environment. I am originally self-taught and have built a globally popular <em>open</em> <em>source</em> project, and put myself through a pretty good state university at 1.25-1.75x course load to master Computer Science algorithms, data structures, and communication. I've often become a natural tech lead and mentor on teams I worked on. In my personal time I build tech for good... I try to work for employers who are doing good work as well, but toward the end of my career I was going for large scale technical challenges without as much regard for the application.<p>To get back into professional tech work I'm offering my services for <em>free</em>. My payoff would be a testimonial and entry for my portfolio. For the price point obviously I need to continue doing non-tech work to feed myself, but if there's a good fit I'm also <em>willing</em> to work for an absurdly low rate. I'm currently knocking out walls and cleaning it up for $16/hr, so anything better than that is a good sale.<p>You can book a call with my Calendly. There's an 18 hour notice period on bookings because of how my job works with my schedule.<p><a href=\"https://calendly.com/harlanji/30min\" rel=\"nofollow noreferrer\">https://calendly.com/harlanji/30min</a><p>Thanks."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Freelancer? Seeking freelancer? (July 2023)"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_harlanji",
+        "story_36573870"
+      ],
+      "comment_text": "To clarify above offer, I&#x27;ve been out of tech professionally for some years while I work on my own projects and earn money thru retail and temp gigs.<p>In that time I&#x27;ve built my own tools and learned how to use online marketplaces and ecommerce platforms like Gumroad, Shopify and Fiverr as well as social media platforms like YouTube, Twitter, Twitch and more as a &#x27;creator.&#x27;<p>Historically I&#x27;ve built a low latency &#x2F; high volume streaming SQL database and worked within a five-nines SLA environment. I am originally self-taught and have built a globally popular open source project, and put myself through a pretty good state university at 1.25-1.75x course load to master Computer Science algorithms, data structures, and communication. I&#x27;ve often become a natural tech lead and mentor on teams I worked on. In my personal time I build tech for good... I try to work for employers who are doing good work as well, but toward the end of my career I was going for large scale technical challenges without as much regard for the application.<p>To get back into professional tech work I&#x27;m offering my services for free. My payoff would be a testimonial and entry for my portfolio. For the price point obviously I need to continue doing non-tech work to feed myself, but if there&#x27;s a good fit I&#x27;m also willing to work for an absurdly low rate. I&#x27;m currently knocking out walls and cleaning it up for $16&#x2F;hr, so anything better than that is a good sale.<p>You can book a call with my Calendly. There&#x27;s an 18 hour notice period on bookings because of how my job works with my schedule.<p><a href=\"https:&#x2F;&#x2F;calendly.com&#x2F;harlanji&#x2F;30min\" rel=\"nofollow noreferrer\">https:&#x2F;&#x2F;calendly.com&#x2F;harlanji&#x2F;30min</a><p>Thanks.",
+      "created_at": "2023-07-03T16:41:35Z",
+      "created_at_i": 1688402495,
+      "objectID": "36575431",
+      "parent_id": 36575422,
+      "story_id": 36573870,
+      "story_title": "Ask HN: Freelancer? Seeking freelancer? (July 2023)",
+      "updated_at": "2024-09-20T14:29:07Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "It's my personal opinion that one only gets complaining rights if one doesn't use Gmail, one doesn't subscribe to NetFlix, one doesn't use <em>Spotify</em>, ad nauseum.<p>JetBrains is making a business decision. That's what businesses do. Their current Community Edition is <em>open</em>-<em>source</em>. Anyone is <em>free</em> to pick up where they left off. That is an enormous contribution they've already made to the community. You make your consumer decision. They make their business decision. This is the implicit but very real relationship any customer of theirs has chosen to be in.<p>I personally don't agree with their decision. But, I'm not running their business or working their jobs. Before going all &quot;They're Google Reader'ing Us.&quot;, just ask yourself, do you use Gmail? Are you <em>willing</em> to continue their work on the Community Edition?<p>edit: to clarify my examples.<p>The services I referenced where chosen as examples of alternatives to options such as hosting one's own email or using existing perpetually or <em>open</em>-sourced licensed products (Gmail), a company that drastically revised it's product offering (NetFlix), and a company who's founder destroyed the business model of purchasing a c.d. for life by making mp3's user friendly and then went legit by moving to a SaaS model (<em>Spotify</em>).<p>As others have pointed out, one can still purchase a perpetual license through November, so JetBrains is not only not stealing back the product they sold you, they are also giving you time whether you'd like to make this transition with them. If not, simply do not purchase their product in the future. To expect JetBrains to do otherwise (maintain their business model) is to tell them how to make very basic decisions about how they run their business and live their lives. That, I think, is bad.<p>tl;dr: They didn't steal anything. Don't tell people how to live their lives."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How JetBrains Lost Years of Customer Loyalty in Just a Few Hours"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://bytecrafter.blogspot.com/2015/09/how-jetbrains-lost-years-of-customer.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_oneJob",
+        "story_10170089"
+      ],
+      "children": [
+        10170375,
+        10170383,
+        10170386,
+        10170438,
+        10170448,
+        10170480,
+        10170511,
+        10170579,
+        10170670,
+        10170759
+      ],
+      "comment_text": "It&#x27;s my personal opinion that one only gets complaining rights if one doesn&#x27;t use Gmail, one doesn&#x27;t subscribe to NetFlix, one doesn&#x27;t use Spotify, ad nauseum.<p>JetBrains is making a business decision. That&#x27;s what businesses do. Their current Community Edition is open-source. Anyone is free to pick up where they left off. That is an enormous contribution they&#x27;ve already made to the community. You make your consumer decision. They make their business decision. This is the implicit but very real relationship any customer of theirs has chosen to be in.<p>I personally don&#x27;t agree with their decision. But, I&#x27;m not running their business or working their jobs. Before going all &quot;They&#x27;re Google Reader&#x27;ing Us.&quot;, just ask yourself, do you use Gmail? Are you willing to continue their work on the Community Edition?<p>edit: to clarify my examples.<p>The services I referenced where chosen as examples of alternatives to options such as hosting one&#x27;s own email or using existing perpetually or open-sourced licensed products (Gmail), a company that drastically revised it&#x27;s product offering (NetFlix), and a company who&#x27;s founder destroyed the business model of purchasing a c.d. for life by making mp3&#x27;s user friendly and then went legit by moving to a SaaS model (Spotify).<p>As others have pointed out, one can still purchase a perpetual license through November, so JetBrains is not only not stealing back the product they sold you, they are also giving you time whether you&#x27;d like to make this transition with them. If not, simply do not purchase their product in the future. To expect JetBrains to do otherwise (maintain their business model) is to tell them how to make very basic decisions about how they run their business and live their lives. That, I think, is bad.<p>tl;dr: They didn&#x27;t steal anything. Don&#x27;t tell people how to live their lives.",
+      "created_at": "2015-09-04T13:46:53Z",
+      "created_at_i": 1441374413,
+      "objectID": "10170331",
+      "parent_id": 10170089,
+      "points": null,
+      "story_id": 10170089,
+      "story_title": "How JetBrains Lost Years of Customer Loyalty in Just a Few Hours",
+      "story_url": "http://bytecrafter.blogspot.com/2015/09/how-jetbrains-lost-years-of-customer.html",
+      "updated_at": "2023-09-06T23:32:31Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "shopify",
+            "billing",
+            "free",
+            "open",
+            "source"
+          ],
+          "value": "As a tech person, it is easy to wrongly think that ”anyone can build this” about a prototype you just built.<p>At the end of the day, it is about what the customer is <em>willing</em> to pay for.<p>Back when The Pirate Bay was huge, music was essentially <em>free</em>. But <em>Spotify</em> came along and proved people are ready to pay for something better.<p>ImageMagick is an <em>open</em> <em>source</em> tool for resizing images etc. But some people successfully build API services or SaaS-services on top of it.<p>It works because people AND businesses pay for convenience.<p>What space do you have knowledge of? What pains do people have in that domain that can be solved with tech?<p>Always start with the problem. And start with an industry you know by heart or customer profile you truly care for.<p>For me that was software developers. I was that customer myself. I programmed a certain kind of solutions, realized there should be an API for this and built that API."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Ask HN: Anyone making a living from a paid API?"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_jlundberg",
+        "story_44144473"
+      ],
+      "children": [
+        44147973
+      ],
+      "comment_text": "As a tech person, it is easy to wrongly think that ”anyone can build this” about a prototype you just built.<p>At the end of the day, it is about what the customer is willing to pay for.<p>Back when The Pirate Bay was huge, music was essentially free. But Spotify came along and proved people are ready to pay for something better.<p>ImageMagick is an open source tool for resizing images etc. But some people successfully build API services or SaaS-services on top of it.<p>It works because people AND businesses pay for convenience.<p>What space do you have knowledge of? What pains do people have in that domain that can be solved with tech?<p>Always start with the problem. And start with an industry you know by heart or customer profile you truly care for.<p>For me that was software developers. I was that customer myself. I programmed a certain kind of solutions, realized there should be an API for this and built that API.",
+      "created_at": "2025-05-31T20:17:35Z",
+      "created_at_i": 1748722655,
+      "objectID": "44146704",
+      "parent_id": 44144807,
+      "story_id": 44144473,
+      "story_title": "Ask HN: Anyone making a living from a paid API?",
+      "updated_at": "2025-06-02T14:00:27Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 9,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=Shopify+Billing+free+open+source&tags=comment&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 136,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 28,
+      "roundTrip": 23
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "total": 1
+      },
+      "total": 1
+    },
+    "fetch": {
+      "query": 70,
+      "scanning": 63,
+      "total": 134
+    },
+    "total": 136
+  },
+  "query": "Shopify Billing free open source",
+  "serverTimeMS": 166
+}

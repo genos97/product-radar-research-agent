@@ -1,0 +1,421 @@
+{
+  "topic": "wordpress",
+  "count": 46,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2010-02-20",
+      "engagement": 782,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2303372/create-a-folder-if-it-doesnt-already-exist",
+      "snippet": "Create a folder if it doesn&#39;t already exist"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2009-03-12",
+      "engagement": 660,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/640409/can-i-install-update-wordpress-plugins-without-providing-ftp-access",
+      "snippet": "Can I install/update WordPress plugins without providing FTP access?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2013-08-21",
+      "engagement": 399,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/18352682/correct-file-permissions-for-wordpress",
+      "snippet": "Correct file permissions for WordPress"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2017-02-22",
+      "engagement": 369,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/42385099/1273-unknown-collation-utf8mb4-unicode-520-ci",
+      "snippet": "#1273 \u2013 Unknown collation: \u2018utf8mb4_unicode_520_ci\u2019"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2014-05-24",
+      "engagement": 366,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/23844761/upstream-sent-too-big-header-while-reading-response-header-from-upstream",
+      "snippet": "upstream sent too big header while reading response header from upstream"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2012-07-30",
+      "engagement": 319,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/11719495/php-warning-post-content-length-of-8978294-bytes-exceeds-the-limit-of-8388608-b",
+      "snippet": "PHP Warning: POST Content-Length of 8978294 bytes exceeds the limit of 8388608 bytes in Unknown on line 0"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2010-05-11",
+      "engagement": 314,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2810124/how-can-i-add-a-php-page-to-wordpress",
+      "snippet": "How can I add a PHP page to WordPress?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2018-06-04",
+      "engagement": 280,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/50690076/phpmyadmin-error-incorrect-format-parameter",
+      "snippet": "phpMyAdmin - Error > Incorrect format parameter?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-12",
+      "engagement": 274,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50051530",
+      "snippet": "Will Linux phones become a viable alternative to the Android/iOS duopoly?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2010-12-05",
+      "engagement": 264,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/4357270/table-is-marked-as-crashed-and-should-be-repaired",
+      "snippet": "Table is marked as crashed and should be repaired"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2012-09-09",
+      "engagement": 261,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/12343714/wordpress-how-to-use-jquery-and-sign",
+      "snippet": "Wordpress how to use jquery and $ sign"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2019-10-03",
+      "engagement": 255,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/58215104/whats-the-neterr-http2-protocol-error-about",
+      "snippet": "What&#39;s the net::ERR_HTTP2_PROTOCOL_ERROR about?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2014-08-31",
+      "engagement": 221,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/25591040/nginx-serves-php-files-as-downloads-instead-of-executing-them",
+      "snippet": "Nginx serves .php files as downloads, instead of executing them"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2010-06-08",
+      "engagement": 218,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/2995054/access-denied-for-user-rootlocalhost-using-passwordno",
+      "snippet": "Access denied for user &#39;root@localhost&#39; (using password:NO)"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2013-07-29",
+      "engagement": 206,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/17922644/wordpress-asking-for-my-ftp-credentials-to-install-plugins",
+      "snippet": "WordPress asking for my FTP credentials to install plugins"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "wordpress",
+      "date": "2012-10-02",
+      "engagement": 201,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/12682952/proper-url-forming-with-a-query-string-and-an-anchor-hashtag",
+      "snippet": "Proper URL forming with a query string and an anchor hashtag"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-11",
+      "engagement": 7,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50039481",
+      "snippet": "People think better when reading & writing compared to when listening & speaking. It makes sense then to have interviews over chat software like Discord DMs, & then to copypaste these interviews into places like Medium, Substack, & Wordpress for people to read & enjoy."
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress price increase",
+      "date": "2026-12-14",
+      "engagement": 6,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=50897756",
+      "snippet": "I am on DreamHost's \"My Happy Hosting 2 Year Plan\". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic. The most busy site is a WordPress s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50916082",
+      "snippet": "I need normies to be able to post and update content, and they rely on a handful of plugins (tablepress, events) and honestly, I dedicate less than 1% of my time to this and just haven't investigated alternatives to Wordpress."
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-12-14",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50892247",
+      "snippet": "An alternative to WordPress based on and for a static site generator (astro.build) https:&#x2F;&#x2F;astraeuscms.build&#x2F;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-12-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50749733",
+      "snippet": "On the contrary, I didn't want to promote my product here. I only wanted to drop it here for the author, but since you asked: Tarvis is a private managed cloud for running apps and agents. It has a catalog of over 700 open-source apps that you can install and run with a single click, with installati"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-11-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50686724",
+      "snippet": "There are of course lots of well maintained alternatives to official releases. Security aside, in my opinion the commitment to back-compatibility from WordPress is a big negative to the developers who work on themes, plugins and core who can't use newer, faster, cleaner PHP features while supporting"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-11-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50594374",
+      "snippet": "I am sure you will get some more detailed answers; I am a bit lazy today; so I will give you the very high level &#x2F; informal version of the answer (Edit from the future: It grew longer than expected, whelp :D): G\u00f6del's two incompleteness theorems basically amount to \"As soon as your system can d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress switched from",
+      "date": "2026-11-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50339433",
+      "snippet": "Location: Europe (remote) Remote: Yes, remote only Willing to relocate: No Technologies: HTML&#x2F;CSS, WordPress, mobile layout fixes, page speed, broken link checks, Gmail &#x2F; Google Sheets &#x2F; Apps Script automation, AI agent setups with a human approval step R\u00e9sum\u00e9&#x2F;CV: https:&#x2F;&#x"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-10-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50286806",
+      "snippet": "I understand this is where WordPress originated and excels, but the time and cost to set it up are still high. If I were a business owner and I could pay someone 2500 to set up a good blog or news site, etc on WordPress. I would get a great result I would be happy with. The problem is I can pay some"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50272399",
+      "snippet": "> There's no shortage of alternatives. Webflow, Wix, Squarespace, Ghost, Craft, Statamic That I like about wordpress is that it is free and has no subscription costs. I run it on my cheap host and pay $0&#x2F;month (patching myself, etc etc). I don\u2019t think stuff like Wix and SquareSpace are valid co"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50268081",
+      "snippet": "The number one criticism against Wordpress seems to be the plugin architecture. But if you only use a small set of plugins, maybe Akismet, and Loginizer, you can do a lot of things already. Plenty of people don't need many plugins. So maybe this alternative CMS is good too, but I think for a basic b"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-10-28",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50270245",
+      "snippet": "Let me tell you a story. A friend of mine earns a living creating WordPress sites for other people. Whenever there is a bigger problem I will get hired as the cavalry to fix it. That guy literally installs a plugin for everything. By that I mean every aspect of the original Wordpress is replaced by "
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50225308",
+      "snippet": "The paper is not written in a very human-readable way, so he's trying to get at the ideas via alternative means instead. What do you see as the problem with it (let alone \"crisis\")? For one thing, this is a model that works; see for example Terry Tao's usage of ChatGPT ( https:&#x2F;&#x2F;chatgpt.co"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-10-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49999973",
+      "snippet": "The same JavaScript code compiles to different machine representations under different browser engines; yet webdevelopers don't need to learn assembly. There is an abstract javascript machine which can obviously be translated to hardware instructions. \"Obvious\" in the mathematical research sense, as"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-06",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49981088",
+      "snippet": "I'm curious...isn't the name `ghost` an infringement between ghost, the app &#x2F; CMS alternative to WordPress and this project? https:&#x2F;&#x2F;ghost.org&#x2F;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress alternative to",
+      "date": "2026-10-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49937615",
+      "snippet": "I prefer to write words not code. I use WordPress because it hides all the complexity and lets me just write instead of messing with Markdown (or an entire separate system), CI pipelines, custom markup hacks for page features, Emacs cruft, etc.. Yeah WordPress is a security nightmare, but Ghost's ed"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-09-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49662607",
+      "snippet": "I personally don't understand what's bad about AI being able to do much of the route, boring, crappy parts of programming. The same way SAP, salesforce, etc were never good products from the point of view of a company, other than enabling a corporate workflow and legal compliance, that was needlessl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress price increase",
+      "date": "2026-09-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49611324",
+      "snippet": "Jevons Paradox doesn't say more radiologist will have more work and will be paid at the same price , it says that there will be more work for radiologists because now they are paid less and because of that people is able to afford more radiologists. \"This statement is untrue. The people have the jud"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress we pay someone",
+      "date": "2026-09-07",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49595730",
+      "snippet": "I like and believe in this paradigm, because I'm an artist ... I'm a painter and a musician, fiction writer and coder. Each satisfy something different for me intellectually. I can sink my mind fully into whichever I'm absorbed in. And I'm a perfectionist at each. But I'm 46 and I was never able to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress too expensive",
+      "date": "2026-09-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49551887",
+      "snippet": "A handful of comments on an otherwise fairly reasonable article. > When we run into jank like this as developers, the usual reaction is to wonder \u201cis my code slow?\u201d and start picking apart algorithms or looking for wasted computation. In most cases, though, the speed of the code is not the problem. "
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress too expensive",
+      "date": "2026-09-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49545132",
+      "snippet": "Lovable's success is the perfect example. Lovable has a large number of users who do not pay for the platform who have been subsidized by investors while inference costs were high. Lovable know that long term, sending all their revenue to Anthropic and OpenAI and Google is very bad for business, esp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-09-02",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49542579",
+      "snippet": ">, and you can learn anything from words an images. A lot of info on Youtube is not available in alternative forms such as books or blogs with just words and images. E.g. A random person uploads a video on how he repaired my particular washing machine by isolating the relay that broke. It's not in b"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress we pay someone",
+      "date": "2026-08-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49307871",
+      "snippet": "Something like this happened to me and it has cost me $20k+ over time, https:&#x2F;&#x2F;areoform.wordpress.com&#x2F;2021&#x2F;08&#x2F;06&#x2F;on-apples-expanded... Mercury unblocked my accounts because their founder is a very kind man who bothered to verify what the document actually says rather th"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress would pay for",
+      "date": "2026-07-29",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49095244",
+      "snippet": "I used to pay Mailchimp $100+&#x2F;month and would write 3-4 articles per month. It seemed illogical to me how much mailchimp would charge. I now have a substack + a wordpress website. An article goes to both places, and substack acts as a subscriber growth + email distribution tool for me."
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress too expensive",
+      "date": "2026-06-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48417886",
+      "snippet": "For efficiently-hosted sites with little media it's not too bad. E.g. hosting a static site just doesn't cost much, even if you're hammered occasionally. That's extremely far from all sites though. It's probably safe to say it's a severe minority, particularly when you ignore personal &#x2F; non-pro"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress we pay someone",
+      "date": "2026-05-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48237029",
+      "snippet": "> Of the set of people who have the idea to do this, who think to ask an LLM for help, and who can pay for the hosting, how many do you think would have been stopped by googling wordpress tutorials? In the past six months I've organically come across at least a dozen instances of projects from peopl"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress too expensive",
+      "date": "2026-04-12",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47745665",
+      "snippet": "Right now Im working on so many thigs, but none of them as interesting as the things that other people here do. I manage a small store ( https:&#x2F;&#x2F;amigurumis.com.mx ) for my SO and im dropping Elementor (too expensive) to use only Gutenberg. Turns out that it is pretty good for simple sites."
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress switched from",
+      "date": "2026-02-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47038062",
+      "snippet": "If you package software or maintain automated builds, you know the drill. You need the latest stable version of some upstream project, and you'd think it's a simple API call. It isn't. Release tags are wildly inconsistent. Some projects tag `v1.2.3`, others do `release-1.2.3-final`. Quite a few forg"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress too expensive",
+      "date": "2026-01-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46552740",
+      "snippet": "MCP solves the wrong problem. The mechanics of calling tools, commands, apis, etc. isn't all that hard given some documentation. That's why agentic coding tools work so well. For security, some sandboxing can address enough concerns that many developers feel comfortable enough using these tools. Als"
+    },
+    {
+      "source": "hacker_news",
+      "query": "wordpress switched from",
+      "date": "2026-01-04",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46488977",
+      "snippet": "> Until you have enough visitors or evil AI bots scraping your site so that it crashes, or if you're using an auto-scaling provider, costs you real money. There's been multiple blog posts on HN from people who've received a hug of death and handled it fine with basically free or <$10 &#x2F;month VMs"
+    }
+  ]
+}

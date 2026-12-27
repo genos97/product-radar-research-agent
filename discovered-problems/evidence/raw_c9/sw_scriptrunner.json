@@ -1,0 +1,43 @@
+{
+  "topic": "ScriptRunner",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ScriptRunner",
+      "date": "2012-06-20",
+      "engagement": 45,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/11129401/debug-gradle-plugins-with-intellij",
+      "snippet": "Debug Gradle plugins with IntelliJ"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ScriptRunner",
+      "date": "2023-08-23",
+      "engagement": 29,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/76958817/streamlit-your-system-has-an-unsupported-version-of-sqlite3-chroma-requires-sq",
+      "snippet": "streamlit: Your system has an unsupported version of sqlite3. Chroma requires sqlite3 >= 3.35.0"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ScriptRunner",
+      "date": "2015-04-29",
+      "engagement": 13,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/29946580/cannot-invoke-filter-with-an-argument-list-of-type",
+      "snippet": "Cannot invoke &#39;filter&#39; with an argument list of type &#39;((_) -> _)&#39;"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "ScriptRunner",
+      "date": "2024-06-07",
+      "engagement": 12,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/78593700/langchain-community-langchain-packages-giving-error-missing-1-required-keywor",
+      "snippet": "langchain_community & langchain packages giving error: Missing 1 required keyword-only argument: &#39;recursive_guard&#39;"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "topic": "Drata",
+  "count": 31,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Drata",
+      "date": "2022-08-04",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/73237375/react-dynamically-render-data-into-accordion-after-api-call",
+      "snippet": "React - Dynamically render data into accordion after API call"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Drata",
+      "date": "2023-06-21",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/76527132/how-do-i-install-csvkit-on-mac-os-big-sur",
+      "snippet": "How do I install csvkit on Mac OS Big Sur?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata price increase",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51053250",
+      "snippet": "If nothing else, this reduces the incentive for the intermediary to do user-hostile things to increase its profit margin. (Hm, maybe we need a co-op that makes smart TVs.) That said, a big co-op can have user&#x2F;owner factions that disagree. I can easily imagine a set of users that want to reduce "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata price increase",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050795",
+      "snippet": "Data sovereignty and ownership is quite tricky these days with insane increase in cost of RAM, disk, and computing and hence computing devices. One option is to have more than one copy of data online (orginal \u2014> some mirror) and too many backups, again, online \u2013 and it will be yet another kind of lo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata price increase",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050498",
+      "snippet": "> The first cluster generated social media comments and images claiming that data center buildouts for AI were increasing electricity prices for average families. We named this cluster the \u201cData Center Bandwagon\u201d campaign. Nice try OpenAI! Too many lies in the past to take your words seriously thoug"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata price increase",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050442",
+      "snippet": "\u201cIn this report, we describe two clusters of ChatGPT accounts likely originating from China that we banned after they used our models in support of apparent covert influence operations that promoted narratives in an attempt to manipulate a legitimate debate about American AI and wider tech policies."
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052812",
+      "snippet": "Several companies are trying to allow people to sell inference time on their own hardware. It\u2019s a more difficult problem than it seems because there are so many incentives to behave badly. The most obvious problem would be people signing up to serve a large, expensive model but then serving requests"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050545",
+      "snippet": "The thing I\u2019m excited for this year is having a powerful local model that runs on not so expensive hardware at home. If you used to build a lot of personal productivity software in the pre-ai era, having an always on agent where you don\u2019t have to worry about data governance issues would make so many"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050362",
+      "snippet": "Is this by registration or km driven? Our experience from Norway is that you quickly see a much higher share of EVs on the road compared to what you\u2019d expect based on car registration. Nobody is buying an expensive EVs for an occasional weekend drive. The taxis transitioned to 100% EV very quickly. "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051805",
+      "snippet": "I am repeating myself here. But this interacts with other fine print; See, \"Retention regardless of arrangement\": https:&#x2F;&#x2F;platform.claude.com&#x2F;docs&#x2F;en&#x2F;manage-claude&#x2F;api-and-da... > Even with ZDR or HIPAA arrangements in place, Anthropic may retain data where required by "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51047328",
+      "snippet": "Binary blobs in drivers (and resources in games, another often given example) come from some source code (or other representation for game assets), that someone edits in source code format, and then compiles to a binary and publishes it. The key is that the preferred format of editing is not in its "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51054230",
+      "snippet": "i think that the answer is yes. being linked to AI docs, essays, posts is driving me more crazy day by day. like this landing page does not really give me any information. i don't know what the slide on the scale actually is. what is the point, i.e. by pooling our money we achieve an XX% price reduc"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051650",
+      "snippet": "My main point of exposure is essentially that almost everything everywhere wants full name &#x2F; address. As a result of this, the real name <-> address mapping of almost everyone is now public information whether we want that or not because real companies data security is equivalent to an open fro"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051193",
+      "snippet": "Not knowing anything about their specific costs, but having a lot of familiarity with a similar industry (cellular data), I would have assumed the market economics to be similar. With cellular data, if you look at the PAYG price of a given quantity of data - and compare that to maximum throughput on"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051009",
+      "snippet": "Merry Christmas HN community! Three years have passed since I found myself in a difficult situation during the war with no means of supporting myself. At Christmas 2023, a miracle happened and I got a job at a startup thanks to HN. That was when I began to see the first rays of God. I started thinki"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51040169",
+      "snippet": "OpTube, an open-source alternative to the likes of YouTube and Netflix offering animated videos, now uses a custom XML format for their animated content. As a language, this XML format is perfect for large language models like ChatGPT. The site's creators are rapidly releasing original animations, p"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata still doing this in Excel",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51043918",
+      "snippet": "For a while I've been exploring a model where I write the header files but let an AI implement and test the implementation files. I find this to be an excellent middle ground between totally vibe coding (letting an AI turn the codebase into soup), and reviewing ~every line of code (which means, for "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata alternative to",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51027931",
+      "snippet": "Look at the comments made by individuals in this thread. People are discussing doing fairly extreme life decisions because of the expected, fundamental, disruptions to society that RSI will entail. We should expect that pointy heads tasked with national security in other powers (which is not limited"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata alternative to",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51025311",
+      "snippet": "I think it can be recognized that different dystopias bug different people to different degrees :\\ Trying not to get too emotional in the process :) Well to take a longer-term view than most, remember when offices were run using typewriters, memos, filing cabinets, and multi-line telephones with sec"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata switched from",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51012044",
+      "snippet": "Yes. My company cancelled all our Claude subscriptions and switched to open-weight models through Fireworks AI. It's only been a couple days, but so far my work hasn't been any less productive. If anything it is more productive as I can read the thinking traces to see where a miscommunication occurr"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata still doing this in Excel",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51014186",
+      "snippet": "The cost of the vehicle is going to have to be amortized across the expected lifetime of the booster. They will still fail. At what rate, we do not know. Initial estimates will be necessarily high until it has a proven flight record. I believe 37 is the current Falcon 9 booster reuse record. Divide "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata switched from",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50994116",
+      "snippet": "I was a paying customer for many years, paid thousands of dollars during that time. Your communication has always been terrible, you have always hidden limits and modified them seemingly at random without notice. I was a customer because you were the only game in town, but I begrudged needing to be "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata switched from",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50990354",
+      "snippet": "For coders: setting a harness to a non-Anthropic model is trivial, and switching to a harness other than Claude Code is trivial. It's been made so easy that I can't fathom why anyone wouldn't do this. 1. Make an OpenRouter account. Set for US-based inference providers only. Put $10-$20 on it. 2. The"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata switched from",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50975236",
+      "snippet": "This! Enterprise companies need to get their data excluded from training, they need to control data retention etc. My company has a counter in the systray with daily API limits and it's indeed crazy expensive when I'm using Opus 5.5. One question literally costs several dollars and I switch back to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata still doing this in Excel",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50940907",
+      "snippet": "Every month for the last 11 years, usually just after payday, I sit down with a cup of tea and record the balances of all my accounts. I've been doing this in an excel spreadsheet and it has served me well. However, it's become quite bloated over the years since I keep adding tools and simulations t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata quickbooks sync",
+      "date": "2026-12-05",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50770162",
+      "snippet": "I would stay away from this with red flags all over this is a fork of a fork of a paid service (Maybe Finance) that failed then pivoted to open source just to gain hype then failed again to maintain that open source project then actually started some AI quickbooks tool that also is now non-existent "
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata quickbooks sync",
+      "date": "2026-09-03",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=49555992",
+      "snippet": "no, those tools sucked in comparison to what ai is doing. i just built a financial dashboard for my business. in realtime, i'm sucking in all the data from quickbooks, mercury, stripe, deel APIs and presenting it to myself, and my investors. it does all that sitting in cloudflare as a worker, for $5"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata csv export broken",
+      "date": "2026-07-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48889370",
+      "snippet": "Lots of things. - Got https:&#x2F;&#x2F;beachcomber.sh pretty much stable. Next stage is to propose to various upstreams its worth integrating. - Custom firmware for some ikea symfonisk dials because the oem firmware on them has some pretty bad bugs. Added features like hold and turn. Getting nice s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata csv export broken",
+      "date": "2026-07-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=48832141",
+      "snippet": "During COVID I was bored and wondered why nobody (I was ignorant at that time) used the MFT to read the NTFS in one swoop and not do this item by item sys-call flow. Then I started looking around and found a few tools actually which did this. One of them was a CPP implemented \u201cSwiftsearch\u201d( https:&#"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata csv export broken",
+      "date": "2026-03-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=47386520",
+      "snippet": "Stop wasting hours searching for broken Excel links. Excel Audit Tool scans entire folders of Excel files and instantly detects: \u2022 Hidden external links \u2022 Broken file references \u2022 Performance issues \u2022 Dependencies between Excel reports External Link Detection Automatically identifies all external li"
+    },
+    {
+      "source": "hacker_news",
+      "query": "Drata csv export broken",
+      "date": "2026-02-11",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=46970373",
+      "snippet": "Thanks! OpenInsider is absolutely the OG in this space. To answer your questions: Latency: We poll the SEC RSS feed continuously. The parsing logic (classifying the transaction types) takes a few seconds. So, while not 'HFT real-time' (microseconds), it is 'human real-time' (usually appearing on our"
+    }
+  ]
+}

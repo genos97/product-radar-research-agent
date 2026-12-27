@@ -1,0 +1,56 @@
+{
+  "run_id": "run_108",
+  "cold_start_mode": false,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "CAND-103-02",
+      "b": "CAND-103-03",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "CAND-103-02",
+      "b": "CAND-107-16",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    },
+    {
+      "a": "CAND-103-03",
+      "b": "CAND-107-16",
+      "winner_ab": "B",
+      "winner_ba": "B",
+      "consistent": true,
+      "final": "B"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "CAND-103-02",
+      "state": "RANKED",
+      "reason": "Passed all §6.4 bars (signals, groups, sources, money, audit, falsifier)",
+      "elo": 1500.73,
+      "missing": []
+    },
+    {
+      "cand_id": "CAND-103-03",
+      "state": "PARKED",
+      "reason": "Missing: confirmed_money:1<3",
+      "elo": 1498.45,
+      "missing": [
+        "confirmed_money:1<3"
+      ]
+    },
+    {
+      "cand_id": "CAND-107-16",
+      "state": "RANKED",
+      "reason": "Passed all §6.4 bars (signals, groups, sources, money, audit, falsifier)",
+      "elo": 1524.39,
+      "missing": []
+    }
+  ]
+}

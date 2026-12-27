@@ -1,0 +1,226 @@
+[
+  {
+    "q": "HubSpot expensive",
+    "date": "2025-07-11",
+    "url": "https://news.ycombinator.com/item?id=44530869",
+    "points": 0,
+    "text": "Depends entirely on your use case. Mailchimp is solid for marketing automation and small-medium businesses, but 'best' varies significantly: For developers/transactional: SendGrid or Postmark dominate with superior APIs and deliverability rates (99%+ inbox rates). For enterprise: Salesforce Marketin"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-06-30",
+    "url": "https://news.ycombinator.com/item?id=48731689",
+    "points": 0,
+    "text": "Hi everyone, Kjell here. This is a \"small\" side project that I have been working on for a couple of months. The reason I started it was because I had to do cold outreach on another project that I was working on earlier this year. HubSpot was too expensive, so I hacked a small outreach tool together "
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2025-06-24",
+    "url": "https://news.ycombinator.com/item?id=44367807",
+    "points": 0,
+    "text": "I\u2019m getting downvoted!? The author wants a low code system that\u2019s not that expensive and cites hubspot & salesforce. There\u2019s no mention to what he wants to do with it. Shopify lets you build sites to sell pretty much anything (physical or digital), with a variety of models including recurring subscr"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2025-04-30",
+    "url": "https://news.ycombinator.com/item?id=43846735",
+    "points": 0,
+    "text": "Hey HN, I run a mid-sized e-commerce business, and like many here, I\u2019ve struggled with clunky ERPs (NetSuite, SAP) and CRMs (HubSpot, Salesforce). They\u2019re expensive, inflexible, and require endless customization. Six months ago, I switched to Barawave, an AI-native ERP+CRM hybrid, and it\u2019s been tran"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-12-05",
+    "url": "https://news.ycombinator.com/item?id=50775721",
+    "points": 0,
+    "text": "Location: Poland (EU) \u2014 daily 3-4h overlap with US EST/PST afternoons, full UK/EU overlap Remote: Yes (EU B2B \u00b7 W-8BEN \u00b7 US ACH via Wise / Deel / Stripe) Willing to relocate: No Technologies: Python, TypeScript, Java, Playwright, curl_cffi / TLS Impersonation, Reverse-Engineering Public APIs, Reside"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-05-15",
+    "url": "https://news.ycombinator.com/item?id=48146070",
+    "points": 0,
+    "text": "I think it\u2018s kind of a common knowledge now that Salesforce is very expensive, so it is not a go-to choice for most startups/no-CRM-experience people. You are more likely to start with Hubspot today than with anything else, but those low-effort CRMs are also quite easy to migrate from. Google Analyt"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-05-14",
+    "url": "https://news.ycombinator.com/item?id=48134198",
+    "points": 0,
+    "text": "Accountants can be expensive, especially if your books are messy, or have poor accounting practices from the start. Systems like quickbooks, hubspot, payment processors all have tiers where yes on paper they make it easy to properly setup good accounting practices, but you\u2019ll spend an additional 500"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-04-24",
+    "url": "https://news.ycombinator.com/item?id=47894330",
+    "points": 0,
+    "text": "We built a tool to calculate exactly when renting SaaS becomes more expensive than building and owning custom software. Most platforms (like Salesforce, HubSpot, or Jira) charge per-seat. As your company grows, your software costs scale linearly. We call this the \"SaaS Tax\". At a certain scale, the "
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-04-07",
+    "url": "https://news.ycombinator.com/item?id=47678256",
+    "points": 0,
+    "text": "It's an experimental benchmark, I couldn't find any off-the-shelf benchmarks to use this with. There's Spider 2.0 but it's for text-to-SQL. I'm planning to run this [1] next but it's quite expensive. There's 75 questions, divided in 5 use case groups: revenue ops, e-commerce, knowledge bases, devops"
+  },
+  {
+    "q": "HubSpot expensive",
+    "date": "2026-03-30",
+    "url": "https://news.ycombinator.com/item?id=47573306",
+    "points": 0,
+    "text": "Hi HN! I built Customermates as an open-source, self-hostable CRM. I was frustrated with existing tools like Pipedrive and HubSpot \u2014 they often felt too complex, restrictive, or expensive as teams grow. The idea is to keep the CRM as a simple system of record, while integrations, automation tools (l"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2025-05-13",
+    "url": "https://news.ycombinator.com/item?id=43968763",
+    "points": 0,
+    "text": "1. Barawave CRM Why: Designed for growing businesses, it combines AI, workflow automation, and ERP features in one dashboard. Best For: Manufacturing, service-based startups, and AI-driven teams. 2. HubSpot CRM Why: Free tier, intuitive UI, and strong marketing automation tools. Best For: Marketing-"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2024-11-11",
+    "url": "https://news.ycombinator.com/item?id=42107362",
+    "points": 0,
+    "text": "AWS has quotas and limits too, just different than Google's and Microsoft's. https://docs.aws.amazon.com/ses/latest/dg/quotas.html As usual with AWS, trying to translate their quotas into a dollar amount you will spend takes some work. AWS also throttles API requests, like Google and Microsoft. I ha"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2024-12-12",
+    "url": "https://news.ycombinator.com/item?id=42398749",
+    "points": 0,
+    "text": "Hi everyone, As a fellow entrepreneur and tech enthusiast, I've been working on a project aimed at enhancing lead generation and qualification processes. Introducing MyBetterLead, a platform that converts email addresses into comprehensive business profiles, providing verified LinkedIn profiles, com"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2026-06-08",
+    "url": "https://news.ycombinator.com/item?id=48445540",
+    "points": 0,
+    "text": "A company spending 50k/m usually implies that this is a decent number of seats, on an enterprise contract. Sure - I can also get a CRM for 7.50/m as a single seat, solo user. That's not really the same product that these companies want. Ex - look at the price jump between starter and professional he"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2025-04-29",
+    "url": "https://news.ycombinator.com/item?id=43827695",
+    "points": 0,
+    "text": "Hey HN, I run a small SaaS business, and like many of you, I\u2019ve struggled with clunky ERPs and overpriced CRM tools. Then I found Barawave\u2014an AI-driven, all-in-one business management platform that\u2019s shockingly good (and affordable). Why Barawave Stands Out: AI That Actually Helps \u2013 Unlike other too"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2025-03-05",
+    "url": "https://news.ycombinator.com/item?id=43274120",
+    "points": 0,
+    "text": "You could go for a CRM that offers a unified solution and doesn't charge you for enterprise features.Seeing as you mentioned you would like a platform that has marketing support (but it also sales support) I often recommend UPilot for that. I was using Hubspot as well but made the switch, was gettin"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2024-07-23",
+    "url": "https://news.ycombinator.com/item?id=41043250",
+    "points": 0,
+    "text": "I think there could be, sort of. I am currently using Migadu, which works great and I don't plan on leaving. Their selling point is that the amount of domains you add is not limited. It's affordable and reasonable, and a great option as indie dev with multiple projects. No fictional per-seat pricing"
+  },
+  {
+    "q": "HubSpot CRM pricing",
+    "date": "2025-01-17",
+    "url": "https://news.ycombinator.com/item?id=42738817",
+    "points": 0,
+    "text": "This is true! And frankly, it's the most likely explanation. Even then, I'd appreciate a \"starting/maximum\" price (which is what car dealerships and home listings do). \"This is the price, unless you want to spend the time trying to negotiate it down...\" If the pricing is made up of a number of compl"
+  },
+  {
+    "q": "Xero accounting",
+    "date": "2025-07-21",
+    "url": "https://news.ycombinator.com/item?id=44641338",
+    "points": 0,
+    "text": "I built my own MCP server for Outlook precisely because I didn't understand all the hype: https://github.com/Norcim133/OutlookMCPServer With a few days coding, it was a better email assistant than any person or software I've worked with over the last decade. I've added it to Claude Desktop and use i"
+  },
+  {
+    "q": "Xero accounting",
+    "date": "2025-05-15",
+    "url": "https://news.ycombinator.com/item?id=43991503",
+    "points": 0,
+    "text": "I recently worked with a multi-location hospitality group that was drowning in tools: Xero for accounting, Trello for projects, spreadsheets for payroll, random CRMs \u2014 it was chaos. That\u2019s when I came across Barawave \u2014 an AI-powered, all-in-one Cloud ERP platform. At first, I was skeptical (ERP syst"
+  },
+  {
+    "q": "Shopify subscriptions",
+    "date": "2026-05-06",
+    "url": "https://news.ycombinator.com/item?id=48037363",
+    "points": 0,
+    "text": "Location: Winnipeg, Manitoba, Canada Remote: Yes Willing to relocate: Yes (open to North America) Technologies: Swift / SwiftUI / RealityKit / visionOS / ARKit / SpriteKit, Python / FastAPI / Anthropic Claude API, TypeScript / Next.js / Three.js / Chrome MV3 / Shopify Remix. Heavy Cursor + Claude Co"
+  },
+  {
+    "q": "Shopify subscriptions",
+    "date": "2025-02-11",
+    "url": "https://news.ycombinator.com/item?id=43012502",
+    "points": 0,
+    "text": "You're not wrong about the pricing but based on what you see here https://www.shopify.com/pricing?country=us&lang=en The $1000 plan covers a lot more than just an online store with a code. There's also a POS included, integrations with third party payment providers etc. Not everyone needs the most e"
+  },
+  {
+    "q": "Shopify subscriptions",
+    "date": "2024-06-16",
+    "url": "https://news.ycombinator.com/item?id=40694487",
+    "points": 0,
+    "text": "in my experience, payment processors charge $.30 - $.50 + 2.X% per transaction (for credit cards). No other monthly fees required, though they'll gladly sell you some. You definitely don't need an engineer dedicated to monetary transaction flows. We use Braintree and haven't had an engineer touch it"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2026-05-16",
+    "url": "https://news.ycombinator.com/item?id=48164405",
+    "points": 0,
+    "text": "Hey HN, I was tired of the hidden app fees on Shopify (upsells, reviews, sourcing tools, etc. all cost extra). I built Nivroo as an all-in-one alternative that uses AI to build the store in 60 seconds and automates the fulfillment lifecycle with zero app fees. We integrated 19 sales channels and 16+"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2026-09-17",
+    "url": "https://news.ycombinator.com/item?id=49735190",
+    "points": 0,
+    "text": "Here's the list of domains this page is trying to pull content from, all for displaying a lousy article: truegrittexturesupply.com www.truegrittexturesupply.com affiliatly.com amplifiedcdn.com blocky-app.com cart-bot.net chimpstatic.com config-security.com d3hw6dc1ow8pp2.cloudfront.net dov7r31oq5dkj"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2026-08-14",
+    "url": "https://news.ycombinator.com/item?id=49295363",
+    "points": 0,
+    "text": "Help Shopify customers easily identify products they have purchased with purchase badges and purchase history. Show purchased product badges on collection pages and purchase history on product pages to improve customer experience and encourage cross-selling and upselling."
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2026-07-10",
+    "url": "https://news.ycombinator.com/item?id=48856711",
+    "points": 0,
+    "text": "What To Expect: - Lead, coach, and develop a team of Account Managers supporting enterprise customers - Foster a customer-centric, commercially minded, and high-performance culture - Define clear goals, KPIs, and development paths for your team - Drive hiring, onboarding, and enablement initiatives "
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2026-02-23",
+    "url": "https://news.ycombinator.com/item?id=47124945",
+    "points": 0,
+    "text": "Really sorry you\u2019re dealing with this \u2014 what Stripe is doing here isn\u2019t unusual, and unfortunately it\u2019s a pattern that affects a lot of legitimate businesses. Stripe\u2019s risk engines (Radar + rules around \u201cunauthorized payments\u201d) will often treat multi-charge post-purchase upsells as suspicious when t"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2025-12-16",
+    "url": "https://news.ycombinator.com/item?id=46291363",
+    "points": 0,
+    "text": "> The moment Mozilla failed to stop being dependent on Google's money whilst being true to their own mission in being a 'privacy first browser' it already was the end and the damage in trust was done. I understand your position but what is the alternative funding source that could keep a company mak"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2025-11-11",
+    "url": "https://news.ycombinator.com/item?id=45883675",
+    "points": 0,
+    "text": "Order Editing (SHOPIFY APP) is hiring our second full-time engineer to work alongside our Technical Co-founder! Paying up to USD$120K + 0.5% equity. REMOTE. This is your opportunity to join a company in its earliest stages and win. Orderediting.com is 24 months old, bootstrapped, and doing $2.5M ARR"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2025-01-04",
+    "url": "https://news.ycombinator.com/item?id=42598247",
+    "points": 0,
+    "text": "1. Up to $200k + Up to 1% equity. REMOTE. We are hiring our first full-time engineer to work alongside our Technical Co-founder! This is your opportunity to join a company in its earliest stages and win. Orderediting.com is 12 months old, bootstrapped, and doing $850K ARR, profitably! 2. About us: O"
+  },
+  {
+    "q": "Shopify upsell",
+    "date": "2024-10-17",
+    "url": "https://news.ycombinator.com/item?id=41866270",
+    "points": 0,
+    "text": "Sell more in BFCM with multiple strategies: BOGO, free gift, buy X get Y, volume discounts & more BOGO+ helps maximize your AOV & checkout rate. We offer multiple BFCM promos strategies like pop-up or auto add-to-cart free gift based on cart value, collection value and quantity purchases. Upsell on "
+  }
+]

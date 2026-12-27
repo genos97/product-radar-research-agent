@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "beliefs": {
+    "V7-CAND-401-03-B1": {
+      "belief_id": "V7-CAND-401-03-B1",
+      "cand_id": "V7-CAND-401-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps repeatedly lose time/money on shopify billing tier shock",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-USIOS2-003",
+        "EV-v7_run_401-SHOP1-004",
+        "EV-v7_run_401-SHOP1-005",
+        "EV-v7_run_401-SHOP2-001",
+        "EV-v7_run_401-SHOP2-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:20:19.904555+00:00",
+      "history": []
+    },
+    "V7-CAND-401-03-B2": {
+      "belief_id": "V7-CAND-401-03-B2",
+      "cand_id": "V7-CAND-401-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps already pay or lose money over shopify billing tier shock",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-SHOP1-004",
+        "EV-v7_run_401-SHOP1-005",
+        "EV-v7_run_401-SHOP3-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:20:19.904555+00:00",
+      "history": []
+    },
+    "V7-CAND-401-03-B3": {
+      "belief_id": "V7-CAND-401-03-B3",
+      "cand_id": "V7-CAND-401-03",
+      "statement": "Shopify & D2C merchants paying $100-$2,000/mo apps can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:20:19.904555+00:00",
+      "history": []
+    },
+    "V7-CAND-401-04-B1": {
+      "belief_id": "V7-CAND-401-04-B1",
+      "cand_id": "V7-CAND-401-04",
+      "statement": "WordPress agencies & WooCommerce store owners repeatedly lose time/money on wp agency plugin renewal trap",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-WP1S1-001",
+        "EV-v7_run_401-WP1S1-003",
+        "EV-v7_run_401-WP1S1-006",
+        "EV-v7_run_401-WP1S2-003",
+        "EV-v7_run_401-WP1S2-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:22:09.012795+00:00",
+      "history": []
+    },
+    "V7-CAND-401-04-B2": {
+      "belief_id": "V7-CAND-401-04-B2",
+      "cand_id": "V7-CAND-401-04",
+      "statement": "WordPress agencies & WooCommerce store owners already pay or lose money over wp agency plugin renewal trap",
+      "p": 0.45,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:22:09.012795+00:00",
+      "history": []
+    },
+    "V7-CAND-401-04-B3": {
+      "belief_id": "V7-CAND-401-04-B3",
+      "cand_id": "V7-CAND-401-04",
+      "statement": "WordPress agencies & WooCommerce store owners can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:22:09.012795+00:00",
+      "history": []
+    },
+    "V7-CAND-401-05-B1": {
+      "belief_id": "V7-CAND-401-05-B1",
+      "cand_id": "V7-CAND-401-05",
+      "statement": "Indian travelers & corporate travel bookers repeatedly lose time/money on india high ticket ota dispute",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-GPIN1-004",
+        "EV-v7_run_401-GPIN1-005",
+        "EV-v7_run_401-GPIN2-003",
+        "EV-v7_run_401-GPIN2-004",
+        "EV-v7_run_401-GPIN2-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:42.273431+00:00",
+      "history": []
+    },
+    "V7-CAND-401-05-B2": {
+      "belief_id": "V7-CAND-401-05-B2",
+      "cand_id": "V7-CAND-401-05",
+      "statement": "Indian travelers & corporate travel bookers already pay or lose money over india high ticket ota dispute",
+      "p": 0.85,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-GPIN2-004",
+        "EV-v7_run_401-GPIN3-004",
+        "EV-v7_run_401-GPIN4-005",
+        "EV-v7_run_401-IOS2-004",
+        "EV-v7_run_401-IOS3-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:42.273431+00:00",
+      "history": []
+    },
+    "V7-CAND-401-05-B3": {
+      "belief_id": "V7-CAND-401-05-B3",
+      "cand_id": "V7-CAND-401-05",
+      "statement": "Indian travelers & corporate travel bookers can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:42.273431+00:00",
+      "history": []
+    },
+    "V7-CAND-402-02-B1": {
+      "belief_id": "V7-CAND-402-02-B1",
+      "cand_id": "V7-CAND-402-02",
+      "statement": "Email marketers, D2C brands & CRM agencies repeatedly lose time/money on email marketing tier shock",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-V7-CAND-401-03-SH1-001",
+        "EV-v7_run_401-V7-CAND-401-03-SH1-002",
+        "EV-v7_run_401-V7-CAND-401-03-SH1-003",
+        "EV-v7_run_402-USIOS1-001",
+        "EV-v7_run_402-SHOP1-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:56.159405+00:00",
+      "history": []
+    },
+    "V7-CAND-402-02-B2": {
+      "belief_id": "V7-CAND-402-02-B2",
+      "cand_id": "V7-CAND-402-02",
+      "statement": "Email marketers, D2C brands & CRM agencies already pay or lose money over email marketing tier shock",
+      "p": 0.85,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-SHOP1-001",
+        "EV-v7_run_402-SHOP2-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:56.159405+00:00",
+      "history": []
+    },
+    "V7-CAND-402-02-B3": {
+      "belief_id": "V7-CAND-402-02-B3",
+      "cand_id": "V7-CAND-402-02",
+      "statement": "Email marketers, D2C brands & CRM agencies can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:26:56.159405+00:00",
+      "history": []
+    },
+    "V7-CAND-402-08-B1": {
+      "belief_id": "V7-CAND-402-08-B1",
+      "cand_id": "V7-CAND-402-08",
+      "statement": "Indian D2C brands & marketplace merchants repeatedly lose time/money on india d2c cod rto shipping",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-GPIN1-002",
+        "EV-v7_run_402-GPIN1-003",
+        "EV-v7_run_402-GPIN1-004",
+        "EV-v7_run_402-GPIN2-002",
+        "EV-v7_run_402-GPIN3-002"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:21:59.487902+00:00",
+      "history": []
+    },
+    "V7-CAND-402-08-B2": {
+      "belief_id": "V7-CAND-402-08-B2",
+      "cand_id": "V7-CAND-402-08",
+      "statement": "Indian D2C brands & marketplace merchants already pay or lose money over india d2c cod rto shipping",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-GPIN3-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:21:59.487902+00:00",
+      "history": []
+    },
+    "V7-CAND-402-08-B3": {
+      "belief_id": "V7-CAND-402-08-B3",
+      "cand_id": "V7-CAND-402-08",
+      "statement": "Indian D2C brands & marketplace merchants can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:21:59.487902+00:00",
+      "history": []
+    },
+    "V7-CAND-403-13-B1": {
+      "belief_id": "V7-CAND-403-13-B1",
+      "cand_id": "V7-CAND-403-13",
+      "statement": "Indian consumers & small merchants repeatedly lose time/money on india upi mandate bank leak",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_401-IOS4-001",
+        "EV-v7_run_402-IOS3-004",
+        "EV-v7_run_402-V7-CAND-402-08-GP3-010",
+        "EV-v7_run_402-V7-CAND-402-08-IOS3-009",
+        "EV-v7_run_403-GPIN4-001"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:23.142358+00:00",
+      "history": []
+    },
+    "V7-CAND-403-13-B2": {
+      "belief_id": "V7-CAND-403-13-B2",
+      "cand_id": "V7-CAND-403-13",
+      "statement": "Indian consumers & small merchants already pay or lose money over india upi mandate bank leak",
+      "p": 0.85,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-V7-CAND-402-08-GP3-010",
+        "EV-v7_run_402-V7-CAND-402-08-IOS3-009"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:23.142358+00:00",
+      "history": []
+    },
+    "V7-CAND-403-13-B3": {
+      "belief_id": "V7-CAND-403-13-B3",
+      "cand_id": "V7-CAND-403-13",
+      "statement": "Indian consumers & small merchants can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:23.142358+00:00",
+      "history": []
+    },
+    "V7-CAND-404-08-B1": {
+      "belief_id": "V7-CAND-404-08-B1",
+      "cand_id": "V7-CAND-404-08",
+      "statement": "Indian B2B suppliers & local SMBs buying leads repeatedly lose time/money on india b2b lead spam roi",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-GPIN4-004",
+        "EV-v7_run_404-GPIN1-001",
+        "EV-v7_run_404-GPIN1-002",
+        "EV-v7_run_404-GPIN1-003",
+        "EV-v7_run_404-GPIN2-005"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:06.005290+00:00",
+      "history": []
+    },
+    "V7-CAND-404-08-B2": {
+      "belief_id": "V7-CAND-404-08-B2",
+      "cand_id": "V7-CAND-404-08",
+      "statement": "Indian B2B suppliers & local SMBs buying leads already pay or lose money over india b2b lead spam roi",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-GPIN4-004",
+        "EV-v7_run_404-GPIN1-003"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:06.005290+00:00",
+      "history": []
+    },
+    "V7-CAND-404-08-B3": {
+      "belief_id": "V7-CAND-404-08-B3",
+      "cand_id": "V7-CAND-404-08",
+      "statement": "Indian B2B suppliers & local SMBs buying leads can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:06.005290+00:00",
+      "history": []
+    },
+    "V7-CAND-404-12-B1": {
+      "belief_id": "V7-CAND-404-12-B1",
+      "cand_id": "V7-CAND-404-12",
+      "statement": "Indian SMBs, kiranas & CAs repeatedly lose time/money on india smb gst tally billing",
+      "p": 0.55,
+      "falsifiers": [
+        "Built-in platform feature solves it natively"
+      ],
+      "support_ids": [
+        "EV-v7_run_402-GPIN4-001",
+        "EV-v7_run_402-GPIN4-006",
+        "EV-v7_run_404-GPIN3-001",
+        "EV-v7_run_404-GPIN3-003",
+        "EV-v7_run_404-GPIN3-004"
+      ],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:16.523491+00:00",
+      "history": []
+    },
+    "V7-CAND-404-12-B2": {
+      "belief_id": "V7-CAND-404-12-B2",
+      "cand_id": "V7-CAND-404-12",
+      "statement": "Indian SMBs, kiranas & CAs already pay or lose money over india smb gst tally billing",
+      "p": 0.7,
+      "falsifiers": [
+        "Nobody pays; only free bug reports exist"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:16.523491+00:00",
+      "history": []
+    },
+    "V7-CAND-404-12-B3": {
+      "belief_id": "V7-CAND-404-12-B3",
+      "cand_id": "V7-CAND-404-12",
+      "statement": "Indian SMBs, kiranas & CAs can be reached cheaply via app marketplaces/communities",
+      "p": 0.5,
+      "falsifiers": [
+        "Requires enterprise outbound sales"
+      ],
+      "support_ids": [],
+      "against_ids": [],
+      "test_status": "tested",
+      "last_tested_at": "2026-12-27T17:28:16.523491+00:00",
+      "history": []
+    }
+  }
+}

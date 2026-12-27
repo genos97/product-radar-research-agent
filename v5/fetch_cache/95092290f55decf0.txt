@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "tags": [
+        "c#",
+        "rest",
+        "jira"
+      ],
+      "question_score": 15,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 6,
+      "is_answered": true,
+      "question_id": 11869780,
+      "item_type": "question",
+      "score": 15,
+      "last_activity_date": 1564741683,
+      "creation_date": 1344446256,
+      "body": "I&#39;ve written below C# code to login to JIRA Rest API:\n\n\n\nWhen I execute this, application just goes on running without returning any response. Please suggest if this is the right way of calling JIRA Login using REST API ",
+      "excerpt": "I&#39;ve written below C# code to login to <span class=\"highlight\">JIRA</span> <span class=\"highlight\">Rest</span> <span class=\"highlight\">API</span>:\n\nvar url = new Uri(&quot;http://localhost:8090/<span class=\"highlight\">rest</span>/auth/latest/session? &hellip; Please suggest if this is the right way of calling <span class=\"highlight\">JIRA</span> Login using <span class=\"highlight\">REST</span> <span class=\"highlight\">API</span> &hellip; ",
+      "title": "JIRA Rest API Login using C#"
+    },
+    {
+      "tags": [
+        "java",
+        "jira"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 39519919,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1489971890,
+      "creation_date": 1473971665,
+      "body": "Problem with using Jira rest API.\nI want to hit the jira and has to get the issues,scenarios from jira through java standalone.\n\nMy company using Jira with SAML and SSO. If I directly pass jira url https://jira.mycompany.com and with the basic credentials to the jira rest api it throws &quot;peer not authenticated&quot; exception.Caused by: javax.net.ssl.SSLPeerUnverifiedException: peer not authenticated. when I mouse hover on the JIRA link in my company website it shows the following url.\n\nhttps://mycompany.com/M2/saml20/logininitial?RequestBinding=HTTPPost&amp;PartnerId=https://jira.mycompany.com/plugins/servlet/samlsso&amp;NameIdFormat=email.\n\nCan some one help me on this how to use jira rest api for this problem?\nThanks in advance",
+      "excerpt": "Problem with using <span class=\"highlight\">Jira</span> <span class=\"highlight\">rest</span> <span class=\"highlight\">API</span>.\nI want to hit the <span class=\"highlight\">jira</span> and has to get the issues,scenarios from <span class=\"highlight\">jira</span> through java standalone.\n\nMy company using <span class=\"highlight\">Jira</span> with SAML and SSO. &hellip; Can some one help me on this how to use <span class=\"highlight\">jira</span> <span class=\"highlight\">rest</span> <span class=\"highlight\">api</span> for this problem?\nThanks in advance &hellip; ",
+      "title": "Issue with Jira Rest Api"
+    },
+    {
+      "tags": [
+        "java",
+        "spring",
+        "resttemplate",
+        "jira-rest-api"
+      ],
+      "question_score": 130,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 12,
+      "is_answered": true,
+      "question_id": 21920268,
+      "item_type": "question",
+      "score": 130,
+      "last_activity_date": 1735806319,
+      "creation_date": 1392932649,
+      "body": "I am completely new in RestTemplate and basically in the REST APIs also. I want to retrieve some data in my application via Jira REST API, but getting back 401 Unauthorised. Found and article on jira rest api documentation but don&#39;t really know how to rewrite this into java as the example uses the command line way with curl. I would appreciate any suggestion or advice how to rewrite:\n\n\n\ninto java using spring rest template. Where the ZnJlZDpmcmVk is a base64 encoded string of username:password. Thank you very much.",
+      "excerpt": "I am completely new in RestTemplate and basically in the <span class=\"highlight\">REST</span> APIs also. I want to retrieve some data in my application via <span class=\"highlight\">Jira</span> <span class=\"highlight\">REST</span> <span class=\"highlight\">API</span>, but getting back 401 Unauthorised. &hellip; Found and article on <span class=\"highlight\">jira</span> <span class=\"highlight\">rest</span> <span class=\"highlight\">api</span> documentation but don&#39;t really know how to rewrite this into java as the example uses the command line way with curl. &hellip; ",
+      "title": "Basic authentication for REST API using spring restTemplate"
+    },
+    {
+      "tags": [
+        "rest",
+        "cors",
+        "jira"
+      ],
+      "question_score": 7,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 40201482,
+      "item_type": "question",
+      "score": 7,
+      "last_activity_date": 1585643050,
+      "creation_date": 1477215233,
+      "body": "I keep getting the following CORS error when trying to consume the JIRA ReST API:\n\n\n  Fetch API cannot load\n  https://jira.our-domain-name.com/jira/rest/api/2/search?jql=project=tcc%20and%20cf[10809]~8423362.\n  Response to preflight request doesn&#39;t pass access control check: No\n  &#39;Access-Control-Allow-Origin&#39; header is present on the requested\n  resource. Origin &#39;https://application-url.our-domain-name.com&#39; is therefore not allowed\n  access. If an opaque response serves your needs, set the request&#39;s\n  mode to &#39;no-cors&#39; to fetch the resource with CORS disabled.\n\n\nHowever, this search URL works 100% when I paste it directly into the browser, or running it through Postman, or using CURL from command line.\n\nMy app is calling the API, using the javascript  API. I set the following headers when making the GET request:\n\n\n\nI have ensured that the requesting host has been whitelised in JIRA admin - I have tested the host using the test feature on the whitelist page.\n\nWhen I change the whitelist from wildcard to Domain Name, I suddenly get this:\n\n\n  Fetch API cannot load\n  https://jira.our-domain-name.com/jira/rest/api/2/search?jql=project=tcc%20and%20cf[10809]~8423362.\n  Request header field authorization is not allowed by\n  Access-Control-Allow-Headers in preflight response.\n\n\nAny ideas?",
+      "excerpt": "I keep getting the following CORS error when trying to consume the <span class=\"highlight\">JIRA</span> <span class=\"highlight\">ReST</span> <span class=\"highlight\">API</span>:\n\n\n  Fetch <span class=\"highlight\">API</span> cannot load\n  https://jira.our-domain-name.com/<span class=\"highlight\">jira</span>/<span class=\"highlight\">rest</span>/<span class=\"highlight\">api</span>/2/search? &hellip; When I change the whitelist from wildcard to Domain Name, I suddenly get this:\n\n\n  Fetch <span class=\"highlight\">API</span> cannot load\n  https://jira.our-domain-name.com/<span class=\"highlight\">jira</span>/<span class=\"highlight\">rest</span>/<span class=\"highlight\">api</span>/2/search? &hellip; ",
+      "title": "JIRA REST API cors"
+    },
+    {
+      "tags": [
+        "rest",
+        "jira",
+        "jira-rest-api"
+      ],
+      "question_score": 21,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 8,
+      "is_answered": true,
+      "question_id": 26315877,
+      "item_type": "question",
+      "score": 21,
+      "last_activity_date": 1635510447,
+      "creation_date": 1413038836,
+      "body": "I&#39;m trying to get all users from JIRA REST API. I need to save all users to my Database from my own java client.  Is it possible to do that ?\n\nIf so how we going to do that?",
+      "excerpt": "I&#39;m trying to get all users from <span class=\"highlight\">JIRA</span> <span class=\"highlight\">REST</span> <span class=\"highlight\">API</span>. I need to save all users to my Database from my own java client.  Is it possible to do that ?\n\nIf so how we going to do that? &hellip; ",
+      "title": "JIRA REST API get all users"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 296
+}

@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 5,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=Jira+Active-Tracker+Timesheets+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 61,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 7,
+      "roundTrip": 15
+    },
+    "fetch": {
+      "query": 60,
+      "total": 60
+    },
+    "total": 61
+  },
+  "query": "Jira Active-Tracker Timesheets pricing OR manual",
+  "serverTimeMS": 69
+}

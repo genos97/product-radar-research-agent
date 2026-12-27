@@ -1,0 +1,218 @@
+{
+  "schema_version": "4.0",
+  "packs": [
+    {
+      "name": "v7_pack_0_us_accounting_shopify_india_b2b_leads",
+      "us_b2b_ios_apps": [
+        "quickbooks",
+        "xero",
+        "freshbooks",
+        "gusto"
+      ],
+      "shopify_apps": [
+        "klaviyo-email-marketing",
+        "aftership",
+        "bold-subscriptions"
+      ],
+      "wp_1star_plugins": [
+        "elementor",
+        "wpforms-lite",
+        "wp-mail-smtp"
+      ],
+      "remoteok_tags": [
+        "bookkeep",
+        "billing",
+        "payroll"
+      ],
+      "india_gplay_b2b": [
+        "indiamart",
+        "justdial",
+        "zohobooks",
+        "khatabook"
+      ],
+      "india_ios_b2b": [
+        "indiamart",
+        "justdial",
+        "zohobooks",
+        "phonepe"
+      ],
+      "hn_comments": [
+        "\"per month\" quickbooks OR xero OR gusto",
+        "\"price hike\" OR \"overpaying\" saas OR klaviyo",
+        "upi autopay mandate OR razorpay india"
+      ],
+      "devto_tags": [
+        "saas",
+        "fintech"
+      ],
+      "amo": [
+        "ublock-origin"
+      ]
+    },
+    {
+      "name": "v7_pack_1_pos_payouts_wp_agency_india_ota",
+      "us_b2b_ios_apps": [
+        "square",
+        "shopify",
+        "jira",
+        "hubspot"
+      ],
+      "shopify_apps": [
+        "loox",
+        "printful",
+        "loop-returns"
+      ],
+      "wp_1star_plugins": [
+        "updraftplus",
+        "wordfence",
+        "all-in-one-wp-migration"
+      ],
+      "remoteok_tags": [
+        "stripe",
+        "reconcil",
+        "invoice"
+      ],
+      "india_gplay_b2b": [
+        "makemytrip",
+        "goibibo",
+        "cleartrip",
+        "ixigo"
+      ],
+      "india_ios_b2b": [
+        "makemytrip",
+        "goibibo",
+        "cleartrip",
+        "paytm"
+      ],
+      "hn_comments": [
+        "\"payout\" OR \"frozen\" stripe OR square",
+        "\"per seat\" jira OR hubspot pricing",
+        "makemytrip OR goibibo refund india"
+      ],
+      "devto_tags": [
+        "shopify",
+        "ecommerce"
+      ],
+      "amo": [
+        "darkreader"
+      ]
+    },
+    {
+      "name": "v7_pack_2_email_crm_india_d2c_cod_upi",
+      "us_b2b_ios_apps": [
+        "mailchimp",
+        "calendly",
+        "quickbooks",
+        "hubspot"
+      ],
+      "shopify_apps": [
+        "omnisend",
+        "privy",
+        "smile-io"
+      ],
+      "wp_1star_plugins": [
+        "woocommerce-gateway-stripe",
+        "elementor",
+        "wpforms-lite"
+      ],
+      "remoteok_tags": [
+        "compliance",
+        "shopify",
+        "accounts"
+      ],
+      "india_gplay_b2b": [
+        "shiprocket",
+        "razorpay",
+        "bharatpe",
+        "okcredit"
+      ],
+      "india_ios_b2b": [
+        "shiprocket",
+        "razorpay",
+        "bharatpe",
+        "cred"
+      ],
+      "hn_comments": [
+        "mailchimp OR klaviyo pricing active profiles",
+        "llm api cost per month",
+        "shiprocket OR razorpay india settlement"
+      ],
+      "devto_tags": [
+        "stripe",
+        "devops"
+      ],
+      "amo": [
+        "bitwarden-password-manager"
+      ]
+    },
+    {
+      "name": "v7_pack_3_rwa_treasurer_india_ota_saas_exit",
+      "us_b2b_ios_apps": [
+        "xero",
+        "square",
+        "freshbooks",
+        "mailchimp"
+      ],
+      "shopify_apps": [
+        "recharge-subscriptions",
+        "shipstation",
+        "tidio-chat",
+        "bold-subscriptions",
+        "loop-returns",
+        "aftership",
+        "omnisend",
+        "privy",
+        "klaviyo-email-marketing"
+      ],
+      "wp_1star_plugins": [
+        "woo-razorpay",
+        "shiprocket",
+        "wordfence"
+      ],
+      "remoteok_tags": [
+        "billing",
+        "payroll",
+        "invoice"
+      ],
+      "india_gplay_b2b": [
+        "easemytrip",
+        "mygate",
+        "nobroker",
+        "phonepe"
+      ],
+      "india_ios_b2b": [
+        "nobroker",
+        "mygate",
+        "groww",
+        "zerodha"
+      ],
+      "hn_comments": [
+        "\"chargeback\" OR \"dispute\" stripe OR shopify",
+        "\"switched from\" quickbooks OR freshbooks OR mailchimp",
+        "gst filing india software",
+        "\"per month\" klaviyo OR recharge OR shipstation",
+        "\"price hike\" OR \"overpaying\" saas",
+        "\"per month\" llm OR openai cost",
+        "\"billing error\" OR \"double charged\" quickbooks OR xero OR gusto",
+        "\"refund stuck\" OR \"payout frozen\" razorpay OR shiprocket OR paytm"
+      ],
+      "devto_tags": [
+        "webdev",
+        "api"
+      ],
+      "amo": [
+        "ublock-origin"
+      ],
+      "google_play_in": [
+        "com.dreamplug.androidapp",
+        "com.vaibhavkalpe.android.khatabook",
+        "com.indiamart.m",
+        "com.justdial.search",
+        "com.zoho.books",
+        "com.shiprocket.shiprocket",
+        "com.makemytrip",
+        "com.goibibo"
+      ]
+    }
+  ]
+}

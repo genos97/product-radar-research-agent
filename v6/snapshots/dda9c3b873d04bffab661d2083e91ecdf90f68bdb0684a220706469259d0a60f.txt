@@ -1,0 +1,1 @@
+Webhooks for events (e.g. for n8n). Idea for a later milestone: the admin configures webhooks that WaveMP calls on events: scan finished, new songs, song played, song added to a playlist, errors. JSON payload with IDs and a signature (HMAC) for verification, retries with backoff, a log of deliveries in the admin view.

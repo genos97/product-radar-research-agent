@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [Cashfree for WooCommerce] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/cashfree/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/cashfree/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:48:41 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/why-its-not-tested-with-latest-wordpress/</guid>
+					<title>[Cashfree for WooCommerce] Why It&#8217;s not Tested with Latest WordPress</title>
+					<link>https://wordpress.org/support/topic/why-its-not-tested-with-latest-wordpress/</link>
+					<pubDate>Fri, 19 Jun 2026 10:26:32 +0000</pubDate>
+					<dc:creator>PRABIN M</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi</p>
+
+
+
+<p class="wp-block-paragraph">I need to know why the plugin is not tested with the latest WordPress. We are using this plugin on one of our biggest client&#8217;s educational website. It&#8217;s a top priority website, which needs to be maintained properly. </p>
+
+
+
+<p class="wp-block-paragraph">I need to know if we updated our website to the latest, is there any issue with the payment system.</p>
+
+
+
+<p class="wp-block-paragraph">If possible please release an latest tested version of this plugin as soon as possible.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/cashfree-capture-error-on-checkout-after-payment-cancel/</guid>
+					<title>[Cashfree for WooCommerce] Cashfree capture error on checkout after payment cancel</title>
+					<link>https://wordpress.org/support/topic/cashfree-capture-error-on-checkout-after-payment-cancel/</link>
+					<pubDate>Mon, 05 Jan 2026 17:20:58 +0000</pubDate>
+					<dc:creator>Shubham Verma</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello Support Team,</p>
+
+
+
+<p class="wp-block-paragraph">We are facing an issue with the Cashfree payment gateway on our website.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Issue details:</strong><br />The error <strong>&#8220;Cashfree capture error.&#8221;</strong> occurs in the following scenario:</p>
+
+
+
+<ol>
+<li>Customer clicks on <strong>Place Order</strong>.</li>
+
+
+
+<li>The Cashfree payment page opens.</li>
+
+
+
+<li>The customer cancels the payment and comes back to the checkout page.</li>
+
+
+
+<li>After returning to checkout, even if we refresh the page multiple times and click <strong>Place Order</strong>, the same error appears:<strong>&#8220;Cashfree capture error.&#8221;</strong></li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Screenshot: <a href="https://monosnap.ai/file/fOBQZKT6T072hlErNPxMSGQOC24aCQ" rel="ugc">https://monosnap.ai/file/fOBQZKT6T072hlErNPxMSGQOC24aCQ</a></p>
+
+
+
+<p class="wp-block-paragraph">Because of this error, the customer is unable to place the order again without reloading or restarting the checkout flow completely.</p>
+
+
+
+<p class="wp-block-paragraph">Please help us understand:</p>
+
+
+
+<ul>
+<li>Why this error occurs after payment cancellation</li>
+
+
+
+<li>How we can fix or prevent this issue</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Let us know if you need any logs, screenshots, or test details from our side.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your support.</p>
+
+
+
+<p class="wp-block-paragraph">Best regards,<br />Shubham</p>
+
+
+<ul id="bbp-topic-revision-log-18775332" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18775332-item-18775334" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/payment-fails-after-redirect/</guid>
+					<title>[Cashfree for WooCommerce] Payment fails after redirect</title>
+					<link>https://wordpress.org/support/topic/payment-fails-after-redirect/</link>
+					<pubDate>Wed, 22 Jan 2025 11:14:23 +0000</pubDate>
+					<dc:creator>PI Web Solution</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">We have developer of the plugin <a href="https://wordpress.org/plugins/disable-payment-method-for-woocommerce/" rel="ugc">Disable payment method and partial payment, </a>this plugin allows you to collect partial payment for the order but recently one of our user who uses your plugin for collecting payment faced an issue when it is partial payment order order goes through correctly but on returning to website it gives error &#8220;Cashfree capture error&#8221;</p>
+
+
+
+<p class="wp-block-paragraph">Can you please let us know what can be the cause of this error</p>
+
+
+
+<p class="wp-block-paragraph">we wanted to setup a test environment on our end to test with your plugin but we are not able to get the sandbox details needed to using your plugin can you please provide sandbox detail so we can find the issue by our self </p>
+
+
+<ul id="bbp-topic-revision-log-18258428" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-18258428-item-18258430" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woocommerce-sending-multiple-e-mails/</guid>
+					<title>[Cashfree for WooCommerce] WooCommerce Sending Multiple E-mails.</title>
+					<link>https://wordpress.org/support/topic/woocommerce-sending-multiple-e-mails/</link>
+					<pubDate>Thu, 16 Jan 2025 10:55:54 +0000</pubDate>
+					<dc:creator>originalhemantraj</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">I&#8217;m using latest version of WooCommerce and Cashfree for WooCommerce plugin together. It is sending 3 emails to both user and admin for new order notification like, new order received and account created and others. I&#8217;ve Tried disabling and enabling other plugins, it has no effect, but when i changed the payment gateway to COD the the multiple emails stopped. <br /><br />I finally concluded its the payment gateway of &#8220;Cashfree for WooCommerce&#8221;, causing this issue. For SMTP I&#8217;m using Wp SMTP, no issues from that side. I&#8217;ve tried to tweak some other email setting, but i think, its due to some glitch in latest update of WooCommerce/cashfree. </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/errors-showing-after-first-transaction/</guid>
+					<title>[Cashfree for WooCommerce] errors showing after first transaction</title>
+					<link>https://wordpress.org/support/topic/errors-showing-after-first-transaction/</link>
+					<pubDate>Tue, 24 Dec 2024 11:05:28 +0000</pubDate>
+					<dc:creator>hashimsamnan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">After first transaction it showing &#8220;500 Failed to fetch dynamically imported module&#8221;(This error was on PC).Then on gpay Payment section to customer showing &#8220;woocommerce&#8221; as remark.We need to change to Order ID.Then after checkout it is not redirecting to our website. Please check.Thankyou </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/display-options-for-offeres-pay-later/</guid>
+					<title>[Cashfree for WooCommerce] Display options for Offeres &#038; Pay Later</title>
+					<link>https://wordpress.org/support/topic/display-options-for-offeres-pay-later/</link>
+					<pubDate>Tue, 01 Oct 2024 07:47:50 +0000</pubDate>
+					<dc:creator>wowsathish</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Please provide options to display offers and pay later widgets abobe add to cart button or below the button, refere attached SS</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://tinyurl.com/27q5bd3j" rel="nofollow ugc">https://tinyurl.com/27q5bd3j</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/plugin-compatibility-89/</guid>
+					<title>[Cashfree for WooCommerce] Plugin compatibility</title>
+					<link>https://wordpress.org/support/topic/plugin-compatibility-89/</link>
+					<pubDate>Wed, 12 Jun 2024 15:41:12 +0000</pubDate>
+					<dc:creator>Aravind</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Does this work with this plugin? <a href="https://woocommerce.com/products/woocommerce-subscriptions/" rel="ugc">https://woocommerce.com/products/woocommerce-subscriptions/</a> </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/yith-subscription-compatibility/</guid>
+					<title>[Cashfree for WooCommerce] YITH subscription compatibility</title>
+					<link>https://wordpress.org/support/topic/yith-subscription-compatibility/</link>
+					<pubDate>Thu, 09 May 2024 06:24:55 +0000</pubDate>
+					<dc:creator>asoutiyal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">Can you make this plugin compatible with YITH subscriptions so that subscriptions are created and are charged automatically in cashfree &#8211; <a href="https://yithemes.com/themes/plugins/yith-woocommerce-subscription/" rel="ugc">https://yithemes.com/themes/plugins/yith-woocommerce-subscription/</a></p>
+
+
+
+<p class="wp-block-paragraph">Lack of subscription compatibility is making us loose our recurring customers.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/support-woo-subscriptions-2/</guid>
+					<title>[Cashfree for WooCommerce] Support Woo Subscriptions?</title>
+					<link>https://wordpress.org/support/topic/support-woo-subscriptions-2/</link>
+					<pubDate>Sun, 17 Mar 2024 10:16:07 +0000</pubDate>
+					<dc:creator>backpackingseries</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi Cashfree,</p>
+
+
+
+<p class="wp-block-paragraph">Could you please confirm whether your plugin can support <a href="https://woo.com/products/woocommerce-subscriptions/" rel="ugc">Woo Subscriptions plugin</a> in the near future? Thanks</p>
+
+
+
+<p class="wp-block-paragraph">Kind regards,</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/integration-communication-issue/</guid>
+					<title>[Cashfree for WooCommerce] Integration Communication issue</title>
+					<link>https://wordpress.org/support/topic/integration-communication-issue/</link>
+					<pubDate>Mon, 09 Oct 2023 12:32:02 +0000</pubDate>
+					<dc:creator>kunalkansil</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">There was a successful transaction showing on the cashfree payments portal at 9:59PM. The order on woocommerce was timed out at 11:08PM. I talked to the cashfree payment gateway support and they told me that they sent the logs showing that the gateway sent confirmation message, but it was not acknowledged by the plugin.</p>
+
+
+
+<p class="wp-block-paragraph">I also talked to the woocommerce support team, and they said that it is an error in the communication between the payment gateway and the plugin.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/hpos-6/</guid>
+					<title>[Cashfree for WooCommerce] HPOS</title>
+					<link>https://wordpress.org/support/topic/hpos-6/</link>
+					<pubDate>Mon, 14 Aug 2023 06:27:52 +0000</pubDate>
+					<dc:creator>Creative Sparks</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">The only plugin in my WooCommerce store that is not compatible with the latest HPOS feature is yours. Please make it compatible with this feature, as it provides a considerable performance boost. Otherwise, customers like me will have no choice but to move to Razorpay due to the lack of this feature. Please ensure that it is compatible in the new release.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/issue-with-payment-gateway-3/</guid>
+					<title>[Cashfree for WooCommerce] issue with payment gateway</title>
+					<link>https://wordpress.org/support/topic/issue-with-payment-gateway-3/</link>
+					<pubDate>Tue, 04 Jul 2023 04:40:03 +0000</pubDate>
+					<dc:creator>zervy</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">My customers are not able to make payment in my website. there&#8217;s an api error. can you look into it please</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/hide-paylater-option-in-cashfree-payment-gateway/</guid>
+					<title>[Cashfree for WooCommerce] hide paylater option in cashfree payment gateway</title>
+					<link>https://wordpress.org/support/topic/hide-paylater-option-in-cashfree-payment-gateway/</link>
+					<pubDate>Thu, 18 May 2023 10:24:54 +0000</pubDate>
+					<dc:creator>rushitastar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">hide paylater option in cashfree payment gateway when checkout. Please refer my screenshot.</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" src="https://i0.wp.com/woundcaremart.com/wp-content/uploads/2023/05/image_2023_05_18T09_40_57_370Z.png?ssl=1" alt="" /></figure>
+
+
+<ul id="bbp-topic-revision-log-16748062" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-16748062-item-16748073" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/recurring-notice/</guid>
+					<title>[Cashfree for WooCommerce] Recurring Notice</title>
+					<link>https://wordpress.org/support/topic/recurring-notice/</link>
+					<pubDate>Wed, 29 Mar 2023 07:02:40 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">Cashfree for WooCommerce &#8211; Version 4.4.2</p>
+
+
+
+<p class="wp-block-paragraph">WooCommerce version: 7.5.1</p>
+
+
+
+<p class="wp-block-paragraph">WordPress version: 6.1.1</p>
+
+
+
+<p class="wp-block-paragraph">Fresh local install </p>
+
+
+
+<p class="wp-block-paragraph">I am seeing a recurring notice in debug.log</p>
+
+
+
+<pre class="wp-block-code"><code>&#091;29-Mar-2023 06:33:36 UTC] PHP Notice:  Trying to access array offset on value of type bool in &#091;path]\wp-content\plugins\cashfree\cashfree.php on line 66</code></pre>
+
+
+
+<p class="wp-block-paragraph">Please review and guide / fix.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/about-invoice-2/</guid>
+					<title>[Cashfree for WooCommerce] About Invoice</title>
+					<link>https://wordpress.org/support/topic/about-invoice-2/</link>
+					<pubDate>Fri, 20 Jan 2023 06:24:32 +0000</pubDate>
+					<dc:creator>bharti18</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m using the cashfree plugin for Woocommerce store. will cashfree send automatic invoice for the payment of the purchase? </p>
+
+
+
+<p class="wp-block-paragraph">Thank you</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/product-page-widget-style-issue/</guid>
+					<title>[Cashfree for WooCommerce] Product page widget style issue</title>
+					<link>https://wordpress.org/support/topic/product-page-widget-style-issue/</link>
+					<pubDate>Thu, 19 Jan 2023 16:59:52 +0000</pubDate>
+					<dc:creator>Krishnendu Sarkar</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p class="wp-block-paragraph">Hi, I enabled the new product page widget as well as paylater, EMI and offer but it overwriting the PDP style including fonts. And only paylater option is visible, no EMI and offer.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/authentication-failed-30/</guid>
+					<title>[Cashfree for WooCommerce] Authentication Failed</title>
+					<link>https://wordpress.org/support/topic/authentication-failed-30/</link>
+					<pubDate>Mon, 27 Jun 2022 15:27:08 +0000</pubDate>
+					<dc:creator>rajarjit</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>I am facing &#8220;Authentication Failed&#8221; error upon clicking &#8220;Pay via Cashfree&#8221;</p>
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/IHWhz0u"><p><a href="https://imgur.com/a/IHWhz0u" rel="nofollow ugc">View post on imgur.com</a></p></blockquote>
+<p><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script></p>
+<p>I have tried:</p>
+<p>1. Deactivating and activating plugin<br />
+2. Deactivate, delete, install, activate the plugin<br />
+3. Resetting the API keys and using new keys</p>
+<p>Nothing worked. Please help.</p>
+<p>Regards,<br />
+Arjit</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/accept-payment-without-leaving-the-domain/</guid>
+					<title>[Cashfree for WooCommerce] Accept payment without leaving the domain</title>
+					<link>https://wordpress.org/support/topic/accept-payment-without-leaving-the-domain/</link>
+					<pubDate>Wed, 02 Jun 2021 20:05:14 +0000</pubDate>
+					<dc:creator>Fzn.shaikh</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>I would like to integrate the plugin in a way such that the person doesn&#8217;t have to leave my website to complete the payment. Is that possible with Cashfree? Thanks.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/changelog-180/</guid>
+					<title>[Cashfree for WooCommerce] Changelog??</title>
+					<link>https://wordpress.org/support/topic/changelog-180/</link>
+					<pubDate>Fri, 28 May 2021 07:16:05 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>Hi,</p>
+<p>I can see that you have suddenly updated the plugin from version 1.3 to version 4.2.1</p>
+<p>Please update the changelog so that all can know what has changed!</p>
+<p>Thanks</p>
+<p>Take care, stay safe!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/support-for-woocommerce-multisite/</guid>
+					<title>[Cashfree for WooCommerce] Support for Woocommerce Multisite?</title>
+					<link>https://wordpress.org/support/topic/support-for-woocommerce-multisite/</link>
+					<pubDate>Fri, 05 Mar 2021 04:10:12 +0000</pubDate>
+					<dc:creator>elankathir</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 0						</p>
+						<p>Is “Cashfree for WooCommerce” Supports for Woocommerce Multisite?</p>
+<p>Means, Woocommerce is used on WordPress Multisite Configuration, So shall we use “Cashfree for WooCommerce” for collecting payments on this setup?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/woo-4-4-1-test-orders-stuck-at-pending-payment/</guid>
+					<title>[Cashfree for WooCommerce] Woo 4.4.1 &#8211; Test Orders stuck at Pending payment</title>
+					<link>https://wordpress.org/support/topic/woo-4-4-1-test-orders-stuck-at-pending-payment/</link>
+					<pubDate>Sat, 22 Aug 2020 15:46:48 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi,</p>
+<p>I am using<br />
+WooCommerce version: 		4.4.1<br />
+WordPress version: 		5.4.2<br />
+Cashfree 	  	by Cashfree Dev – 1.2 – Installed version not tested with active version of WooCommerce 4.4.1</p>
+<p>When I am using the Test API and making test orders from my local instance<br />
+1. Frontend Checkout shows success<br />
+2. CashFree Dashboard shows successful transaction<br />
+3. Woocommerce Admin shows the order with status = Pending payment</p>
+<p>Please guide / fix.</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/proceed-to-cashfree/</guid>
+					<title>[Cashfree for WooCommerce] Proceed to cashfree</title>
+					<link>https://wordpress.org/support/topic/proceed-to-cashfree/</link>
+					<pubDate>Sun, 16 Aug 2020 17:07:23 +0000</pubDate>
+					<dc:creator>Dazzle Alias Dinil</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p>I want to change the text on the checkout section. It is now proceed to cash free.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/installed-version-not-tested-with-active-version-of-woocommerce-4-3-1/</guid>
+					<title>[Cashfree for WooCommerce] Installed version not tested with active version of WooCommerce 4.3.1</title>
+					<link>https://wordpress.org/support/topic/installed-version-not-tested-with-active-version-of-woocommerce-4-3-1/</link>
+					<pubDate>Sun, 02 Aug 2020 03:46:03 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi,</p>
+<p>Please declare support for Woocommerce to avoid display of this error in Woocommerce -&gt; Status &#8211; Active plugins section<br />
+<a href="https://imgur.com/eNHzFE0" rel="nofollow ugc"><img data-recalc-dims="1" decoding="async" src="https://i0.wp.com/i.imgur.com/eNHzFE0.png?ssl=1" /></a></p>
+<p>All you need to do is add 2 lines in the header of woocommerce-cashfree.php<br />
+ * WC requires at least: 3.0<br />
+ * WC tested up to: 4.3</p>
+<p>You should be updating this whenever Woocommerce updates.</p>
+<p>In case you know of some alternative to avoid showing this warning, please do share.</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/delay-in-image-loading-on-checkout/</guid>
+					<title>[Cashfree for WooCommerce] Delay in image loading on checkout</title>
+					<link>https://wordpress.org/support/topic/delay-in-image-loading-on-checkout/</link>
+					<pubDate>Sat, 01 Aug 2020 10:28:56 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p>Hi,</p>
+<p>Currently during checkout, you are loading your image from this link:<br />
+<code>icon = &#039;https://s3-ap-southeast-1.amazonaws.com/cfreeimages/cf-mailer-logo.png&#039;</code></p>
+<p>Please review this process and explore hosting the image along with the plugin.</p>
+<p>Often a delay is observed while loading this image and this surprises the customer.</p>
+<p>During checkout there should be absolutely NO distraction for the customer.</p>
+<p>Please review and fix.</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/request-reverse-changelog-2/</guid>
+					<title>[Cashfree for WooCommerce] Request: Reverse changelog</title>
+					<link>https://wordpress.org/support/topic/request-reverse-changelog-2/</link>
+					<pubDate>Thu, 11 Jun 2020 04:53:18 +0000</pubDate>
+					<dc:creator>KoolPal</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>Hi,</p>
+<p>This is a request for you to change your changelog order.</p>
+<p>Almost all plugins list the latest changes on top whereas you are listing it at the bottom.</p>
+<p>This creates a confusion when trying to read the latest changes.</p>
+<p>Please change it so that it is standardized.</p>
+<p>Thanks</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/this-plugin-doesnt-work-for-woocommerce-4-0/</guid>
+					<title>[Cashfree for WooCommerce] This plugin doesn&#8217;t work for woocommerce 4.0</title>
+					<link>https://wordpress.org/support/topic/this-plugin-doesnt-work-for-woocommerce-4-0/</link>
+					<pubDate>Mon, 16 Mar 2020 11:39:38 +0000</pubDate>
+					<dc:creator>itsgauravjain22</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p>My customers complained your payment gateway doesn&#8217;t appear after clicking place orders.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

@@ -1,0 +1,172 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "payment",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "Hey HN,<p>I'm a solo developer based in Zeeland, The Netherlands.  I've been building Odeva, a property management system for holiday parks, vacation rentals, and campgrounds. It's a headless-first tool that's built specifically for the small-to-mid independent operators that legacy PMS vendors ignore. Still deciding on open-sourcing the project.<p>The problem: Most park management software was built 10+ years ago, designed for enterprise procurement, not for the receptionist <em>or</em> park manager who might not need all the bells and whistles. A 50-unit holiday park ends <em>up</em> paying €15K-70K/year across their PMS, channel manager, <em>payment</em> processing, owner portal, guest app, accounting integrations, and the <em>manual</em> labor of making it all work together. Small parks just eat the cost <em>or</em> cobble together spreadsheets. The result is that no PMS wants to help the little guys, and you end <em>up</em> with a package that is too expensive for them.<p>What I've built so far (alpha since May 2026, in production with early users):<p>- Planning board with drag-and-drop, visual availability, group reservations<p>- Mollie + Stripe payments with automatic <em>refunds</em><p>- Guest portal for self-service check-in/out<p>- Owner settlements and revenue reporting<p>- Night register export for Dutch municipality compliance<p>- App marketplace with public/authorized API keys, webhooks, and a public GraphQL API<p>- MCP endpoint so AI agents can discover and interact with the API<p>- Sales channels management (Booking.com, Airbnb sync groundwork is done, but no organizations are currently testing this)<p>- Stay rules, <em>pricing</em> overrides, option/reservation lifecycle<p>The API is public and documented. There's a WordPress plugin for parks that run on WP, and a drop-in JS widget for anything else. The admin is multilingual (EN/NL/DE). There's a basic web editor to get you started quickly as well.<p>One nerdy thing I'm particularly proud of: I open-sourced a Tax Conformance Kit (<a href=\"https://codeberg.org/odeva/tax-conformance-kit\" rel=\"nofollow\">https://codeberg.org/odeva/tax-conformance-kit</a>) for Dutch tourist tax. Tourist tax rules are municipality-level, change frequently, and nobody can explain them consistently.<p>The stack is Ruby/Rails API, Astro website on Cloudflare Workers, deployed via Kamal to a Tailscale network. So far I had no issues with feature creep, and I think this was the right choice. I might migrate to Bunny.net soon.<p>If it weren't obvious, I was kind of inspired by Shopify's stack. I have worked on platinum-level Shopify apps before, and got to learn about the internals at Shopify while doing so. I think they do a pretty good job there! Shopify handles similar issues well by letting you start small, and having you choose Apps, details etc. on the go. That way you can go vertical for any niche feature you need. Similarly, they provide metafields that you can design yourself, so I do not need to setup ~200 amenities.<p>My main motivator was that me building something I think this industry needs. It was a challenge to see when I would hit a wall. Currently that wall is a lack of testers :)<p>I'd love feedback from anyone who's built booking/reservation systems, dealt with hospitality software, <em>or</em> has opinions on headless PMS architecture. Also happy to talk about the tax conformance approach. I think the &quot;legal rules as testable data&quot; pattern has applications beyond tourist tax, but I might be biased.<p>Regarding features, there's a <i>long long</i> TODO.md, but my ears are always open for voices!<p>Site: <a href=\"https://www.odeva.app\" rel=\"nofollow\">https://www.odeva.app</a><p>API docs: <a href=\"https://www.odeva.app/docs/api/\" rel=\"nofollow\">https://www.odeva.app/docs/api/</a><p>Tax Conformance Kit: <a href=\"https://codeberg.org/odeva/tax-conformance-kit\" rel=\"nofollow\">https://codeberg.org/odeva/tax-conformance-kit</a>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Odeva Booking – A unified PMS for holiday parks and campgrounds"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_ramon156",
+        "story_48376362",
+        "show_hn"
+      ],
+      "children": [
+        48385627
+      ],
+      "created_at": "2026-06-02T21:11:42Z",
+      "created_at_i": 1780434702,
+      "num_comments": 0,
+      "objectID": "48376362",
+      "points": 2,
+      "story_id": 48376362,
+      "story_text": "Hey HN,<p>I&#x27;m a solo developer based in Zeeland, The Netherlands.  I&#x27;ve been building Odeva, a property management system for holiday parks, vacation rentals, and campgrounds. It&#x27;s a headless-first tool that&#x27;s built specifically for the small-to-mid independent operators that legacy PMS vendors ignore. Still deciding on open-sourcing the project.<p>The problem: Most park management software was built 10+ years ago, designed for enterprise procurement, not for the receptionist or park manager who might not need all the bells and whistles. A 50-unit holiday park ends up paying €15K-70K&#x2F;year across their PMS, channel manager, payment processing, owner portal, guest app, accounting integrations, and the manual labor of making it all work together. Small parks just eat the cost or cobble together spreadsheets. The result is that no PMS wants to help the little guys, and you end up with a package that is too expensive for them.<p>What I&#x27;ve built so far (alpha since May 2026, in production with early users):<p>- Planning board with drag-and-drop, visual availability, group reservations<p>- Mollie + Stripe payments with automatic refunds<p>- Guest portal for self-service check-in&#x2F;out<p>- Owner settlements and revenue reporting<p>- Night register export for Dutch municipality compliance<p>- App marketplace with public&#x2F;authorized API keys, webhooks, and a public GraphQL API<p>- MCP endpoint so AI agents can discover and interact with the API<p>- Sales channels management (Booking.com, Airbnb sync groundwork is done, but no organizations are currently testing this)<p>- Stay rules, pricing overrides, option&#x2F;reservation lifecycle<p>The API is public and documented. There&#x27;s a WordPress plugin for parks that run on WP, and a drop-in JS widget for anything else. The admin is multilingual (EN&#x2F;NL&#x2F;DE). There&#x27;s a basic web editor to get you started quickly as well.<p>One nerdy thing I&#x27;m particularly proud of: I open-sourced a Tax Conformance Kit (<a href=\"https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit\" rel=\"nofollow\">https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit</a>) for Dutch tourist tax. Tourist tax rules are municipality-level, change frequently, and nobody can explain them consistently.<p>The stack is Ruby&#x2F;Rails API, Astro website on Cloudflare Workers, deployed via Kamal to a Tailscale network. So far I had no issues with feature creep, and I think this was the right choice. I might migrate to Bunny.net soon.<p>If it weren&#x27;t obvious, I was kind of inspired by Shopify&#x27;s stack. I have worked on platinum-level Shopify apps before, and got to learn about the internals at Shopify while doing so. I think they do a pretty good job there! Shopify handles similar issues well by letting you start small, and having you choose Apps, details etc. on the go. That way you can go vertical for any niche feature you need. Similarly, they provide metafields that you can design yourself, so I do not need to setup ~200 amenities.<p>My main motivator was that me building something I think this industry needs. It was a challenge to see when I would hit a wall. Currently that wall is a lack of testers :)<p>I&#x27;d love feedback from anyone who&#x27;s built booking&#x2F;reservation systems, dealt with hospitality software, or has opinions on headless PMS architecture. Also happy to talk about the tax conformance approach. I think the &quot;legal rules as testable data&quot; pattern has applications beyond tourist tax, but I might be biased.<p>Regarding features, there&#x27;s a <i>long long</i> TODO.md, but my ears are always open for voices!<p>Site: <a href=\"https:&#x2F;&#x2F;www.odeva.app\" rel=\"nofollow\">https:&#x2F;&#x2F;www.odeva.app</a><p>API docs: <a href=\"https:&#x2F;&#x2F;www.odeva.app&#x2F;docs&#x2F;api&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.odeva.app&#x2F;docs&#x2F;api&#x2F;</a><p>Tax Conformance Kit: <a href=\"https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit\" rel=\"nofollow\">https:&#x2F;&#x2F;codeberg.org&#x2F;odeva&#x2F;tax-conformance-kit</a>",
+      "title": "Show HN: Odeva Booking – A unified PMS for holiday parks and campgrounds",
+      "updated_at": "2026-06-05T14:16:48Z"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "payment",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe <em>payments</em> data to your own Postgres database:\n<a href=\"https://github.com/pretzelai/stripe-no-webhooks\" rel=\"nofollow\">https://github.com/pretzelai/stripe-no-webhooks</a>.<p>Here's a demo video: <a href=\"https://youtu.be/cyEgW7wElcs\" rel=\"nofollow\">https://youtu.be/cyEgW7wElcs</a><p>Why is this useful? (1) You don't have to figure out which webhooks you need <em>or</em> write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https://dj-stripe.dev/\" rel=\"nofollow\">https://dj-stripe.dev/</a>). (2) Stripe's API has a 100 rpm rate limit. If you're checking subscription status frequently <em>or</em> building internal tools, you'll hit it. Querying your own Postgres doesn't have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug <em>payment</em> issues—failed charges, <em>refunds</em>, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based billing. It also lets you generate a <em>pricing</em> table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  billing.subscriptions.get({ userId });\n  billing.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  billing.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don't have to deal with either the Stripe dashboard <em>or</em> the Stripe API/SDK any more if you don't want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription <em>payment</em> use-cases.<p>Let's see how it works with a quick example. Say you have a billing plan like Cursor (the IDE) used to have: $20/mo, you get 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              // 1 cent per unit\n        trackUsage: true,               // Enable usage billing\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and <em>up</em>/downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await billing.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow <em>manual</em> top-ups by the user:<p><pre><code>  await billing.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     // buy 500 credits, charges $5.00\n  });\n</code></pre>"
+        },
+        "title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB"
+        },
+        "url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://github.com/pretzelai/stripe-no-webhooks"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_prasoonds",
+        "story_46963177",
+        "show_hn"
+      ],
+      "children": [
+        46964282,
+        46966007,
+        46969288,
+        46964143,
+        46966247,
+        46976118,
+        46964375,
+        46965963,
+        46969502,
+        46979971,
+        46968698,
+        46966185,
+        46968640
+      ],
+      "created_at": "2026-02-10T17:14:48Z",
+      "created_at_i": 1770743688,
+      "num_comments": 30,
+      "objectID": "46963177",
+      "points": 66,
+      "story_id": 46963177,
+      "story_text": "Hey HN, stripe-no-webhooks is an open-source library that syncs your Stripe payments data to your own Postgres database:\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;pretzelai&#x2F;stripe-no-webhooks</a>.<p>Here&#x27;s a demo video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;cyEgW7wElcs</a><p>Why is this useful? (1) You don&#x27;t have to figure out which webhooks you need or write listeners for each one. The library handles all of that. This follows the approach of libraries like dj-stripe in the Django world (<a href=\"https:&#x2F;&#x2F;dj-stripe.dev&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;dj-stripe.dev&#x2F;</a>). (2) Stripe&#x27;s API has a 100 rpm rate limit. If you&#x27;re checking subscription status frequently or building internal tools, you&#x27;ll hit it. Querying your own Postgres doesn&#x27;t have this problem. (3) You can give an AI agent read access to the stripe.* schema to debug payment issues—failed charges, refunds, whatever—without handing over Stripe dashboard access. (4) You can join Stripe data with your own tables for custom analytics, LTV calculations, etc.<p>It creates a webhook endpoint in your Stripe account to forward webhooks to your backend where a webhook listener stores all the data into a new <i>stripe.*</i> schema. You define your plans in TypeScript, run a sync command, and the library takes care of creating Stripe products and prices, handling webhooks, and keeping your database in sync. We also let you backfill your Stripe data for existing accounts.<p>It supports pre-paid usage credits, account wallets and usage-based billing. It also lets you generate a pricing table component that you can customize. You can access the user information using the simple API the library provides:<p><pre><code>  billing.subscriptions.get({ userId });\n  billing.credits.consume({ userId, key: &quot;api_calls&quot;, amount: 1 });\n  billing.usage.record({ userId, key: &quot;ai_model_tokens_input&quot;, amount: 4726 });\n</code></pre>\nEffectively, you don&#x27;t have to deal with either the Stripe dashboard or the Stripe API&#x2F;SDK any more if you don&#x27;t want to. The library gives you a nice abstraction on top of Stripe that should cover ~most subscription payment use-cases.<p>Let&#x27;s see how it works with a quick example. Say you have a billing plan like Cursor (the IDE) used to have: $20&#x2F;mo, you get 500 API completions + 2000 tab completions, you can buy additional API credits, and any additional usage is billed as overage.<p>You define your plan in TypeScript:<p><pre><code>  {\n    name: &quot;Pro&quot;,\n    description: &quot;Cursor Pro plan&quot;,\n    price: [{ amount: 2000, currency: &quot;usd&quot;, interval: &quot;month&quot; }],\n    features: {\n      api_completion: {\n        pricePerCredit: 1,              &#x2F;&#x2F; 1 cent per unit\n        trackUsage: true,               &#x2F;&#x2F; Enable usage billing\n        credits: { allocation: 500 },\n        displayName: &quot;API Completions&quot;,\n      },\n      tab_completion: {\n        credits: { allocation: 2000 },\n        displayName: &quot;Tab Completions&quot;,\n      },\n    },\n  }\n</code></pre>\nThen on the CLI, you run the `init` command which creates the DB tables + some API handlers. Run `sync` to sync the plans to your Stripe account and create a webhook endpoint. When a subscription is created, the library automatically grants the 500 API completion credits and 2000 tab completion credits to the user. Renewals and up&#x2F;downgrades are handled sanely.<p>Consume code would look like this:<p><pre><code>  await billing.credits.consume({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 1,\n  });\n</code></pre>\nAnd if they want to allow manual top-ups by the user:<p><pre><code>  await billing.credits.topUp({\n    userId: user.id,\n    key: &quot;api_completion&quot;,\n    amount: 500,     &#x2F;&#x2F; buy 500 credits, charges $5.00\n  });\n</code></pre>",
+      "title": "Show HN: Stripe-no-webhooks – Sync your Stripe data to your Postgres DB",
+      "updated_at": "2026-03-05T23:34:07Z",
+      "url": "https://github.com/pretzelai/stripe-no-webhooks"
+    },
+    {
+      "_highlightResult": {
+        "story_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "upi",
+            "refund",
+            "payment",
+            "pricing",
+            "or",
+            "manual"
+          ],
+          "value": "Hey HN!<p>I'm exploring an idea for a developer-focused SaaS:\nA unified UAT environment for <em>payment</em> gateways — essentially a sandbox simulator that lets developers integrate payments without creating multiple sandbox accounts <em>or</em> dealing with inconsistent/mock behaviors across gateways.<p>The Problem<p>If you’ve ever integrated payments, you know:<p>Stripe has excellent test tooling<p>Razorpay is decent<p>Paytm/PayU/etc vary a lot<p>Many banks don’t have predictable UAT behavior<p>Webhooks arrive differently, some delayed, some flaky<p>Testing disputes/<em>refunds</em>/settlements is nearly impossible<p>For dev teams building complex flows, they end up writing internal mocks, maintaining them, and still missing edge cases.<p>The Idea (SaaS)<p>A unified <em>Payment</em> Sandbox Simulator that:<p>Mock APIs for multiple gateways<p>Stripe<p>Razorpay<p>Paytm<p>PayU<p>Cashfree<p>Worldline<p>Visa/Mastercard tokenization mock<p><em>UPI</em> PSP simulators<p>Simulate real-world scenarios<p>Captures<p><em>Refunds</em><p>Partial <em>refunds</em><p>Chargebacks<p>Disputes<p>Settlement delays<p>Failed payouts<p>KYC verification<p>Randomized webhook delays/skips<p>Network downtime simulation<p>3-D Secure / OTP mock pages<p><em>UPI</em> timeouts / pending states<p>Hosted dashboards<p>View mock transactions<p>Trigger lifecycle events (<em>manual</em>ly <em>or</em> timed)<p>Trigger webhooks again<p>Create custom gateway profiles<p>Define “rules” to simulate: failure %, latency, webhook disorder, retries<p>For engineering teams<p>Private UAT environment in one URL<p>No more creating 10 sandbox accounts<p>CI-friendly “headless <em>payment</em>” flows<p>Add Mock PG in local → swap to real PG in staging<p>Automatic contract testing<p><em>Pricing</em> thought<p>Free Tier → 100 test transactions/mo\n$29/mo → small teams\n$99/mo → startups\n$499/mo → enterprise / white-label<p>Ask to HN<p>Would you use this?\nWhat’s missing?\nWould payments teams trust a 3rd-party simulator?\nWhich gateways <em>or</em> scenarios matter most?<p>Happy to answer questions"
+        },
+        "title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "payment"
+          ],
+          "value": "Show HN: Unified <em>Payment</em> Sandbox – A UAT Env for Stripe/Razorpay Integrations"
+        }
+      },
+      "_tags": [
+        "story",
+        "author_g-sudarshan",
+        "story_45930570",
+        "show_hn"
+      ],
+      "created_at": "2025-11-14T19:02:40Z",
+      "created_at_i": 1763146960,
+      "num_comments": 0,
+      "objectID": "45930570",
+      "points": 2,
+      "story_id": 45930570,
+      "story_text": "Hey HN!<p>I&#x27;m exploring an idea for a developer-focused SaaS:\nA unified UAT environment for payment gateways — essentially a sandbox simulator that lets developers integrate payments without creating multiple sandbox accounts or dealing with inconsistent&#x2F;mock behaviors across gateways.<p>The Problem<p>If you’ve ever integrated payments, you know:<p>Stripe has excellent test tooling<p>Razorpay is decent<p>Paytm&#x2F;PayU&#x2F;etc vary a lot<p>Many banks don’t have predictable UAT behavior<p>Webhooks arrive differently, some delayed, some flaky<p>Testing disputes&#x2F;refunds&#x2F;settlements is nearly impossible<p>For dev teams building complex flows, they end up writing internal mocks, maintaining them, and still missing edge cases.<p>The Idea (SaaS)<p>A unified Payment Sandbox Simulator that:<p>Mock APIs for multiple gateways<p>Stripe<p>Razorpay<p>Paytm<p>PayU<p>Cashfree<p>Worldline<p>Visa&#x2F;Mastercard tokenization mock<p>UPI PSP simulators<p>Simulate real-world scenarios<p>Captures<p>Refunds<p>Partial refunds<p>Chargebacks<p>Disputes<p>Settlement delays<p>Failed payouts<p>KYC verification<p>Randomized webhook delays&#x2F;skips<p>Network downtime simulation<p>3-D Secure &#x2F; OTP mock pages<p>UPI timeouts &#x2F; pending states<p>Hosted dashboards<p>View mock transactions<p>Trigger lifecycle events (manually or timed)<p>Trigger webhooks again<p>Create custom gateway profiles<p>Define “rules” to simulate: failure %, latency, webhook disorder, retries<p>For engineering teams<p>Private UAT environment in one URL<p>No more creating 10 sandbox accounts<p>CI-friendly “headless payment” flows<p>Add Mock PG in local → swap to real PG in staging<p>Automatic contract testing<p>Pricing thought<p>Free Tier → 100 test transactions&#x2F;mo\n$29&#x2F;mo → small teams\n$99&#x2F;mo → startups\n$499&#x2F;mo → enterprise &#x2F; white-label<p>Ask to HN<p>Would you use this?\nWhat’s missing?\nWould payments teams trust a 3rd-party simulator?\nWhich gateways or scenarios matter most?<p>Happy to answer questions",
+      "title": "Show HN: Unified Payment Sandbox – A UAT Env for Stripe/Razorpay Integrations",
+      "updated_at": "2026-03-05T22:59:31Z"
+    }
+  ],
+  "hitsPerPage": 5,
+  "nbHits": 3,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=Upi+Refund+Payment+pricing+OR+manual&tags=story&hitsPerPage=5&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 274,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 14
+    },
+    "afterFetch": {
+      "format": {
+        "total": 1
+      }
+    },
+    "fetch": {
+      "query": 83,
+      "scanning": 189,
+      "total": 273
+    },
+    "total": 274
+  },
+  "query": "Upi Refund Payment pricing OR manual",
+  "serverTimeMS": 275
+}

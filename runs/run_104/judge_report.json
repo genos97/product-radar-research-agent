@@ -1,0 +1,64 @@
+{
+  "run_id": "run_104",
+  "cold_start_mode": true,
+  "order_swap_consistency": 1.0,
+  "comparisons": [
+    {
+      "a": "CAND-101-04",
+      "b": "CAND-104-01",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "CAND-101-04",
+      "b": "CAND-104-07",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    },
+    {
+      "a": "CAND-104-01",
+      "b": "CAND-104-07",
+      "winner_ab": "A",
+      "winner_ba": "A",
+      "consistent": true,
+      "final": "A"
+    }
+  ],
+  "decisions": [
+    {
+      "cand_id": "CAND-101-04",
+      "state": "PARKED",
+      "reason": "Missing: confirmed_money:0<3",
+      "elo": 1523.59,
+      "missing": [
+        "confirmed_money:0<3"
+      ]
+    },
+    {
+      "cand_id": "CAND-104-01",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:12<15, confirmed_money:0<3",
+      "elo": 1500.01,
+      "missing": [
+        "independent_signals:12<15",
+        "confirmed_money:0<3"
+      ]
+    },
+    {
+      "cand_id": "CAND-104-07",
+      "state": "PARKED",
+      "reason": "Missing: independent_signals:10<15, distinct_groups:3<5, distinct_sources:1<3, confirmed_money:0<3",
+      "elo": 1476.4,
+      "missing": [
+        "independent_signals:10<15",
+        "distinct_groups:3<5",
+        "distinct_sources:1<3",
+        "confirmed_money:0<3"
+      ]
+    }
+  ]
+}

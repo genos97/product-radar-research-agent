@@ -1,0 +1,40 @@
+{
+  "query": "scriptrunner",
+  "count": 3,
+  "errors": [],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "scriptrunner",
+      "target_product": "ScriptRunner for Jira",
+      "url": "https://marketplace.atlassian.com/apps/6820/com.onresolve.jira.groovy.groovyrunner?tab=reviews",
+      "date": "2026-09-10",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "I'd really love to use scriptrunner again, but the EULA has some of the biggest red flags I've ever seen, especially regarding liability, unitlaterally changing terms and conditions, security and indemnity. Our legal team could never agree to these..."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "scriptrunner",
+      "target_product": "ScriptRunner for Confluence",
+      "url": "https://marketplace.atlassian.com/apps/1215215/com.onresolve.confluence.groovy.groovyrunner?tab=reviews",
+      "date": "2026-10-26",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "With their botched migration of ScriptRunner Custom Macros to Forge, my rating has gone from 4 (out of 5) stars to 1. What was a great (but not quite perfect) and unique tool has become a critical failure for us. I don't believe in throwing around 1-star reviews just because a few small things that "
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "scriptrunner",
+      "target_product": "Issue Templates Pro - Description Templates for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1228993/net.bitwelt.IssueTemplate?tab=reviews",
+      "date": "2025-02-13",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "3\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The extension does not trigger if you create a task/bug/story from within an epic. This is the way that 50% of all issues are created for us which makes this app only half decent EDIT: Got support here with a solution to my problem. Now the only annoying thing (that keeps this from a 4 star) is that"
+    }
+  ]
+}

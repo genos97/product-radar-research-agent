@@ -1,0 +1,1 @@
+[Cashfree for WooCommerce] errors showing after first transaction: Replies: 0 After first transaction it showing “500 Failed to fetch dynamically imported module”(This error was on PC).Then on gpay Payment section to customer showing “woocommerce” as remark.We need to change to Order ID.Then after checkout it is not redirecting to our website. Please check.Thankyou

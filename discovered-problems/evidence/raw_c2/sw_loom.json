@@ -1,0 +1,592 @@
+{
+  "topic": "loom",
+  "count": 65,
+  "errors": [],
+  "results": [
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-25",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=51052999",
+      "snippet": "The alternating green and red green entry numbers, while festive, make it much more difficult for me to view HN."
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-24",
+      "engagement": 3,
+      "scope": "story",
+      "url": "https://news.ycombinator.com/item?id=51031674",
+      "snippet": "Yes I am old. Wrote my first code on a Timex Sinclair in the 80's on a black and white tv for a monitor with the software ran off of a cassette tape with RCA cables on a boom box. Wrote my first \"hello world\" program in college in 1998 or maybe 1999, I don't really remember now but I know it was in "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050404",
+      "snippet": "This is adorable. I've been meaning to make a friend a 'how to get engaged in NYC and have a destination wedding in Greece' game. I think I could achieve just the look I want with this tool. I'm trying it out, it didn't quite work to do it solely from my phone. I'll switch to a computer and give it "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51049256",
+      "snippet": "Nice article. In this fast moving field, here's how I keep up with open-weight models. TL&#x2F;DR: Daily news curation into Raindrop -> MCP -> frontier agent -> local model serving config Details: I have a local RTX 3090 rig (24 GB VRAM, 64 GB RAM), built entirely with ChatGPT Codex's help (I share "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052899",
+      "snippet": "> It\u2019s this increasingly pervasive feeling that most of what you spend your time and energy on will eventually be one-shotted by a superior intelligence. > When you\u2019ve built so much of your identity around your intellectual abilities, there\u2019s something profoundly dehumanizing about this experience. "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052812",
+      "snippet": "Several companies are trying to allow people to sell inference time on their own hardware. It\u2019s a more difficult problem than it seems because there are so many incentives to behave badly. The most obvious problem would be people signing up to serve a large, expensive model but then serving requests"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050545",
+      "snippet": "The thing I\u2019m excited for this year is having a powerful local model that runs on not so expensive hardware at home. If you used to build a lot of personal productivity software in the pre-ai era, having an always on agent where you don\u2019t have to worry about data governance issues would make so many"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050064",
+      "snippet": "Wiki has a page listing various alleged assassinations from Russia. [1] The overwhelming majority, if not all, seem to be against Russian traitors and war enemies. Your post makes it sound like they're killing Europeans. Similarly, the one reason I have any (though it's increasingly low) doubt about"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51046857",
+      "snippet": "Props to the people who keep this alive. I don't mean this to sound condescending, but a part of me feels like this is being kept alive as a hobby instead of in a professional sense&#x2F;need. To be clear, there is 100% room and need for continued language development and enhancement. I don't agree "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052254",
+      "snippet": "it's only surprising to you because you're alluding to something else. this is perfectly normal to see yet another headline like this and finally pull the plug, there really isn't anything wrong with that. i don't enjoy seeing disingenuous discussion trying to corner someone, not everyone is immedia"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051988",
+      "snippet": "I think you definitely should look at an alternative name so as to not be confused with this Kiri: https:&#x2F;&#x2F;runkiri.com&#x2F;"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51045667",
+      "snippet": "- it would be amazing if someone on HN would make a series of posts on \"how to think\" about making a web browser - what are the questions you need to ask yourself? - what are the technical limitations and how to reason about them - what does the software architecture look like? possible alternatives"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51047954",
+      "snippet": "> Qwen3.8-27B is simply outdated. Qwen4 35B A3B blows it out of the water easily. Not my experience at all (though Qwen4 35B-A3B can run on a moldy potato which is a big plus). They're similar, especially if you don't ask much out of them but Qwen3.8 27B is a better \"thinker\" IMO. I wrote a lengthy "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51050296",
+      "snippet": "Too little abstraction can certainly get you. The other evil is picking the wrong abstraction. Talend is a \"low-code\" development tool. What it is is a way to \"write\" ETL programs in Java by stringing together components with one or more sources, a few transformers with minimal internal state, and o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51048423",
+      "snippet": "Using an LLM as a tool should be encouraged in cases like this. A user might not be able to understand the LLM output, but they can also look for help in that regard. If a user had found this, it wouldn't look too well on distributions. At the end of the day, this was an LPE, it doesn't have to be m"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51047827",
+      "snippet": ">As a thought experiment, you can imagine any number of pocket universes where nobody experiences anything and they could all be happening right now as far as any conscious being knows, but if they are causally disconnected from any experiencers, how do they exist aside from the imagination of someo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51045979",
+      "snippet": "If the end product is great and I enjoy reading it, I don't honestly care that much. The problem with AI slop is that it's usually not interesting, well-written, novel content. Most AI slop is a small idea that has been inflated into a lot of text and dressed up to pretend like it's quality content."
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51045112",
+      "snippet": "General anesthesia, blunt trauma, deep sleep, etc, affect the entire brain, not just sensory parts. The \"first point of view\" is not there during those periods, and people report it as a time skip or film cut. We can look at what happens in the brain in those periods and compare with regular brain s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51044765",
+      "snippet": "Bravo for such an ambitious project. First comment: To build trust it is generally useful to know who is behind a project in some detail. I would be highly suspect of such an all-encompassing tool which stands in the path of my private data from an organization that had no clear existence from a per"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51053058",
+      "snippet": "Its hard witgout releasing the entire meta harness but basically I have a git shim so I know when theres commits when a harness ends a loop the counterloop command start a separate harness gives it the commit and say list what this does. then picks the commit description the user message and say to "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51053020",
+      "snippet": "Inherited a rails 6.1&#x2F;jQuery app recently. Had pretty thin test coverage and no CI, on Heroku, etc. Getting it patched to 8.1 while ensuring I didn't break anything was a little painful, but it's done now, so probably not gonna port it any time soon. That said, I struggle to imagine a scenario "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052896",
+      "snippet": "You're doing it right, but the level of attention for reviewing it can be reduced. Know the typical errors the model makes. Identify the most slop-sensitive parts of your architecture and look there first, typically these are parts that require judgement&#x2F;taste&#x2F;foresight and don't have veri"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052597",
+      "snippet": "I don't consider it superior in any way, it's just that it's the native look & feel on macOS today. I use a MacBook Pro M1 today, which is now 5 years old and still runs the latest macOS. I feel like the number of users who can't update to macOS 26 and who would install this editor are very few. How"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51052031",
+      "snippet": "I don't mean to say they're \"not intelligent\", it's more like: I'd like the word to actually have some properly delineated meaning, for practical reasons. LLMs are clearly not intelligent in the same way as humans are, and even extremely deficient in some areas, like learning (a human doesn't need t"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051626",
+      "snippet": "> our freedom to pass off computer generated text or images as human generated is no longer a debate in the EU, it\u2019s literally not allowed. This should just be, like, a basic ethical expectation, whatever your opinion on AI. Don't deceive people about how something was made. This doesn't mean you ne"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051499",
+      "snippet": "This is just one example of what the industry has come to accept as \"reasonable software practices\". Question the security of your distro's package manager sure, but at least you can use rpm&#x2F;etc to lookup up the source package of a given file, its build, and the source code provenance, as well "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom would pay for",
+      "date": "2026-12-25",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51051193",
+      "snippet": "Not knowing anything about their specific costs, but having a lot of familiarity with a similar industry (cellular data), I would have assumed the market economics to be similar. With cellular data, if you look at the PAYG price of a given quantity of data - and compare that to maximum throughput on"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041701",
+      "snippet": "> Wow - he's using the new market & regulatory demand of tracking chips to justify a switch to subscription model ie hardware as a service. They don't have a choice, all of the big labs are making their own AI chips and openly bragging about stuffing Nvidia. It's a win for all of us too, there will "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51042900",
+      "snippet": "yes, if you consider \u2018coding\u2019 to be some technical gruntwork that gets you from point A ( \u201ci want this software\u201d) to point B ( \u201cthe software\u201d) no, if you consider \u2018coding\u2019 to be a multi disciplinary artform through which the thing you wanted in the first place is transformed based on an internal exp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51032557",
+      "snippet": "This is based on what company executives are telling us, which is inaccurate. We are in a bad economy. Layoffs look bad. Companies are laying people off and then using the excuse that it's AI-related, which makes them look forward thinking and boosts the stock price. Token spend was out of control i"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51042757",
+      "snippet": ">Most of what you\u2019re saying is based on false equivalences. What you call a self-evident truth is actually an obvious logical fallacy, and we also have evidence to prove it. OK, you're welcome to that viewpoint, but I should explain to you that if someone has an inability to distinguish cause from e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041077",
+      "snippet": "I know what you mean, haha. But yes, a few years ago, I was able to break free of one of the biggest false binaries that held me hostage for most of my 20s -- the false binary of 'science vs God.' I converted to Christianity (Catholicism) last year. I have many issues and disagreements with the Chur"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51040734",
+      "snippet": "Back in those days there were hardly anyone that cared about Apple in Iberian Penisula. Expensive hardware that one needed to drive into Lisbon or Madrid, to buy from resellers whose total could be counted up to five. Other than a couple of university departments they could hardly be found live. The"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51040484",
+      "snippet": "SQL is still the same. The dashboard still has the same number. So why is it slower to load? One place to look is in the Iceberg table below. The CDC can create a large number of small files to write to extensively, which must be opened. Keyed upserts can leave equality delete files too. When the or"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom too expensive",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51038268",
+      "snippet": "In the first place, the bitter lesson was never about \"more compute to generalist program = the program is better at all things ever\". It was an observation about ML vs. hand-crafted decision trees on specific tasks. To apply it to one kind of ML against another kind of ML is already misunderstandin"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041995",
+      "snippet": "Maybe the only ones who actually know how bad macOS is, because they know more alternatives. But to be honest, even a ThinkPad with Windows 11 can feel more responsive and user-friendly than macOS. When I look at the Apple hardware, I am always confused about how such a thing can exist in the same d"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51038609",
+      "snippet": "No customer wants this but markets absolutely work like this. Look at all the software that has moved from perpetual licenses to yearly subscriptions so that you have to keep paying for your software forever because there are no viable alternatives. Nvidia believes they have enough control of the ma"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51038194",
+      "snippet": "Employers generally do not allow their employees to speak with the press without prior approval. Such interactions must be cleared in advance by their public relations department, and that often comes with guidelines about how to steer the conversation to avoid corporate embarrassment. The question "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51035664",
+      "snippet": "Much of the article is correct, but there are also a few obvious mistakes (presumably caused by AI). For example: > \"Matrix multiplication is behind most of machine learning, and the dot product is a reasonable place to start when dealing with it.\" This is an extremely wrong sentence, which demonstr"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom alternative to",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51032494",
+      "snippet": "> importing Chinese deflation until they have nothing? there is no alternative. the choice is simple here - import Chinese deflation or pay excessive amount for everything and fuel inflation. just look at Chinese EVs, consumers can pay $50k USD for a kick ass Chinese EV with tons of features and SOT"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51033969",
+      "snippet": "An ethologist too eh! I did look at the paper, and had my models do it with the specific slants I\u2019ve trained into them. It\u2019s funny you mention \u201cbuying time\u201d, because that\u2019s the big way I know these models aren\u2019t alive. Working on formalizing what follows, so some feedback would be appreciated: One o"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51044228",
+      "snippet": "Every generation grows up with the internet now, but my generation grew up with the internet. Older Millennials \u2014 the people born in the early 80s \u2014 spent our early childhoods in a world where if you wanted to know the capital of Zambia, or what Niagara Falls looks like, or how to bake a souffle, yo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51042136",
+      "snippet": "I built goin after a year-long process of discovering local AI. I started with Mudler's LocalAI project, then kronk, Arden Labs' project, then goinfer, Francis Townsend-Merino's project. Huge thanks to goinfer for letting me contribute, and then I got this one going. I just decided to see exactly ho"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom we pay someone",
+      "date": "2026-12-24",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51041479",
+      "snippet": "This happened plenty, but the main targets were usually public figures because of people's limited capacity to care about something. Well, now we have a technology that can churn through these data points all day long, so eventually all it will take is someone caring enough to want to casually look "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51024447",
+      "snippet": "This is why is so important that people understand what they are risking when depending so heavily on 3rd parties, especially when developing software. Look for options, test and try them, compare and valuate them and make the switch! Today OSS is the de-facto standard when it comes to digital freed"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-23",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51017837",
+      "snippet": "Are you serious? You look at the last 3 years of progress, 3 millennium prize problems since last year, an exponential increase in the number of CVEs, and the seismic qualitative increase in model calculations, and you take that away from it?"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51006592",
+      "snippet": "> Even in 70 years how many people you see people using CLI? Lots. Under the hood there's still lots and lots of CLI, it's just hidden behind fancy GUIs these days, but it's there. Fun fact, Windows is moving more and more towards CLI (new commands all the time, PowerShell instead of cmd, etc.) simp"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51003660",
+      "snippet": "Why do people keep trying to separate model training and R&D from inference costs to make it seem like Anthropic is very profitable because they could just.. stop R&D and get the profit from inference??? I mean no they can't!!! you can't dissociate the costs here. If Anthropic stops training better "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-22",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=51014186",
+      "snippet": "The cost of the vehicle is going to have to be amortized across the expected lifetime of the booster. They will still fail. At what rate, we do not know. Initial estimates will be necessarily high until it has a proven flight record. I believe 37 is the current Falcon 9 booster reuse record. Divide "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50996577",
+      "snippet": "Last time I switched from Anthropic to OpenAI when Astra came out. It wasn't the main reason. I just wanted to be able to use a different harness and see for myself how easy or difficult it would really be to switch to a different model, provider, software. It was very easy. Then Opus 5.5 came out s"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-21",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50990354",
+      "snippet": "For coders: setting a harness to a non-Anthropic model is trivial, and switching to a harness other than Claude Code is trivial. It's been made so easy that I can't fathom why anyone wouldn't do this. 1. Make an OpenRouter account. Set for US-based inference providers only. Put $10-$20 on it. 2. The"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom switched from",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50977607",
+      "snippet": "It is the bare minimum as deemed by a group of people in power who will incentivize their well being, not the people. This is the same reason people have a problem with socialism, look how it\u2019s played out in practice. You can\u2019t trust that you\u2019ll have a benevolent leader with your best interests fore"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50981157",
+      "snippet": "* Vast numbers of AI apps flood the market, making it hard to get traction and driving consumer software prices lower. * Smaller software companies start to collapse en-masse. B2B companies suffer because there\u2019s no real reason to hire them when you can develop in-house software cheaper. Consultanci"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-20",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50978233",
+      "snippet": "I think now we can look to history to get an idea of the future. \"All\" we're seeing right now is that the value of cognitive labor is going to go to $0. In many ways this is very much like the Industrial Revolution which greatly devalued the skilled physical labor which had, to then, been the comple"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-19",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50968125",
+      "snippet": "As a technologist, I don't see upgrading my personal tech as wasteful if the increase in utility or effectiveness is enough to offset the cost, time and effort. Yet increasingly, I find myself keeping older products because the newer models are both worse in some way I care about while not being eno"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50938889",
+      "snippet": "One great thing of this AI boom and causing memory to increase in price significantly is a resurgence of developers caring about memory usage. RAM has become so cheap that I think the tradeoffs of including a full browser engine in your desktop application was worth it for the convenience. There is "
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-17",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50930228",
+      "snippet": "Whoa! 16. Lasers were new, and what I learned in high school prepared me to do just about anything. I had an interest in math, physics, chemistry and languages, and those set me up for college. Now that even colleges are under stress, you can still learn the basics. In my case, physics set me up, as"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50926399",
+      "snippet": "We're already starting to see the predictable arguments here over perceived individual \"productivity,\" but we'd always do well to remember what is being measured here. Take a look at the total factor productivity chart for all of the Fed's recorded history: https:&#x2F;&#x2F;fred.stlouisfed.org&#x2F"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50921478",
+      "snippet": "Ya that's what concerns me. Every tech revolution I've witnessed from my earliest memories in the 1980s of seeing Adventure on the Atari 2600 and one of the first Macintoshes at a computer store, through the internet going mainstream around 1995, the iPhone arriving in 2007 and so on, have just expo"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-16",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50913126",
+      "snippet": "Welcome to the exciting world of prompt engineering &#x2F; vibe coding. You must treat LLMs as tools - if you can't validate the work that they're doing, this is exactly the result that you're going to get: LLMs do minimum work requested, they misinterpret the instructions given, they cater for extr"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50908282",
+      "snippet": "Thank you for giving me the list, let me see if we can agree on some or all of them. 1 Env impact, yes, this is bad, in the USA there are twice as many data centres than there are malls... - Data centres: 2,442 - Shopping malls: 1,114 This has an impact on so many resources and real-estate that migh"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-15",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50907829",
+      "snippet": "> But here we are, in 2026, with a tech industry and many of its leaders propagating the abandonment of the core values that once made this industry a beacon of intellectual excellence Those are some very rose tinted glasses, to put it mildly! Well before agents took of, the tech industry was alread"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom price increase",
+      "date": "2026-12-13",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50876680",
+      "snippet": "In past 8 - 10 years I would have said the future isn't exactly looking great. I mean I wrote them down annually in the HN yearly predictions. I think 2026 is the first year where I would put the future is quite bright and optimistic. There is a clear path forward. AI has provided enough Capex for e"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-09",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50825059",
+      "snippet": "I\u2019m not just making an argument, I\u2019m expressing my opinion. But more concretely: - an incomplete type API is not a safe API because, while you can \u201cforce\u201d construction, you can\u2019t force destruction It is still trivial to free() the pointer and break the abstraction. This isn\u2019t an escape hatch, this i"
+    },
+    {
+      "source": "hacker_news",
+      "query": "loom still doing this in Excel",
+      "date": "2026-12-08",
+      "engagement": 0,
+      "scope": "comment",
+      "url": "https://news.ycombinator.com/item?id=50812327",
+      "snippet": "> In the past I felt pressure to learn Javascript frameworks and other BS to stay up-to-date professionally. Nowadays I feel no such pressure, since such implementation details are largely handled by AI. I just learn on the job whatever I need, nothing on my free time except if I'm genuinely interes"
+    }
+  ]
+}

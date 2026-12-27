@@ -1,0 +1,299 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "a) These articles and discussions of them routinely talk about homeless people in very negative terms that are akin to racism, sexism, <em>or</em> similar. I find that personally frustrating because my status <em>as</em> a homeless person gets used <em>as</em> an excuse to be dismissive of me personally. I feel that is one of my biggest issues <em>as</em> a person on the street. I can manage to keep myself safe, fed, etc. But the stigma when people realize I am homeless causes me problems. I get looked upon with suspicion, etc. This is true both online and off. (Yes, I realize I could in theory keep my big mouth shut about my housing situation online. I have my reasons why I don't.)<p>b) There is no similarity between me ripping out carpets and her threats to burn the building down. The similarity in my mind is that the housing itself was problematic for reasons that are largely out of the hands of both tenant and landlord. In her case, she was in an illegal rental, without proper <em>egress</em>, it's own electric <em>bill</em>, etc. According to the article, such places may account for 10% of the rental <em>stock</em> in SF. To me, that indicates a systemic problem, not specifically about this woman <em>or</em> her landlord.<p>I was training at one time to be an urban planner. I think this is an issue of local laws and policies <em>as</em> well <em>as</em> federal laws and policies."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Evicted in San Francisco"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "http://priceonomics.com/evicted-in-san-francisco/"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_Mz",
+        "story_7381777"
+      ],
+      "comment_text": "a) These articles and discussions of them routinely talk about homeless people in very negative terms that are akin to racism, sexism, or similar. I find that personally frustrating because my status as a homeless person gets used as an excuse to be dismissive of me personally. I feel that is one of my biggest issues as a person on the street. I can manage to keep myself safe, fed, etc. But the stigma when people realize I am homeless causes me problems. I get looked upon with suspicion, etc. This is true both online and off. (Yes, I realize I could in theory keep my big mouth shut about my housing situation online. I have my reasons why I don&#x27;t.)<p>b) There is no similarity between me ripping out carpets and her threats to burn the building down. The similarity in my mind is that the housing itself was problematic for reasons that are largely out of the hands of both tenant and landlord. In her case, she was in an illegal rental, without proper egress, it&#x27;s own electric bill, etc. According to the article, such places may account for 10% of the rental stock in SF. To me, that indicates a systemic problem, not specifically about this woman or her landlord.<p>I was training at one time to be an urban planner. I think this is an issue of local laws and policies as well as federal laws and policies.",
+      "created_at": "2014-03-12T00:43:32Z",
+      "created_at_i": 1394585012,
+      "objectID": "7383236",
+      "parent_id": 7383021,
+      "points": null,
+      "story_id": 7381777,
+      "story_title": "Evicted in San Francisco",
+      "story_url": "http://priceonomics.com/evicted-in-san-francisco/",
+      "updated_at": "2023-09-06T22:23:33Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "Overall I think we just fundamentally disagree about government's role <em>as</em> well <em>as</em> for what to optimize: individual <em>or</em> society.<p>&gt; I like this idea because I like liberty, and a rich person loses almost no agency by having some portion of their income <em>or</em> wealth taxed while a small stipend can make a huge difference in the choices available to a poor person.<p>I also like liberty, but to me the opposite of liberty is achieved when you redistribute for non public goods. Although you may have elevated the poorest, you've dampened the richests' purchasing power, however marginal. It is not pareto optimal, and to me the atomic unit is the individual and not the collective society.<p>&gt; Do you have any evidentiary basis for the counter? Why would the system of voluntary charity suddenly improve its outcomes <em>or</em> have more money to spend?<p>&quot;Crowd-out was small <em>as</em> a share of total New Deal spending (3%), but large <em>as</em> a share of church spending: our estimates suggest that church spending fell by 30% in response to the New Deal, and that government relief spending can explain virtually all of the decline in charitable church activity observed between 1933 and 1939.&quot;<p><a href=\"https://www.nber.org/papers/w11332\" rel=\"nofollow\">https://www.nber.org/papers/w11332</a><p>This is an interesting problem due to its nature: good evidence can really only be collected once policies are in effect. <em>Regress</em>ion discontinuities around the New Deal are likely good candidates to study. The above paper estimates a 30% drop in religious charitable giving. I didn't look to see if they are able to discern whether this is due to the perception that the poor now get money from the gov so don't need extra <em>or</em> whether the income tax cut disposable income and thusly the charitable contribution budget.<p>Another instance is the Texas Seed <em>Bill</em>, where Grover Cleveland vetoed the disaster relief <em>bill</em> after finding no power enumerated to the federal government to provide aid. Private donations exceeded the Congressionally approved sum (<em>or</em> so I've heard but cannot find a source atm).<p><a href=\"https://en.m.wikipedia.org/wiki/Texas_Seed_Bill\" rel=\"nofollow\">https://en.m.wikipedia.org/wiki/Texas_Seed_<em>Bill</em></a><p>The logical basis is the following: by taxing someone you remove their purchasing power and thus naturally cut their ability to provide charitable contributions. Keep in mind the level of welfare we are already providing far exceeds what the wealthiest provide in their 50%+ tax rates. A lot of burden comes from &quot;well to do but vunerable to economic <em>shocks</em>&quot; folk, for which taxation rates have material impacts.<p>&gt; If social welfare causes a significant change in the average person's risk tolerance, a claim that definitely requires substantiation, then I still might argue this isn't a net negative for the economy <em>or</em> society at large.<p>This is exactly why I mention moral hazard. We have to ask ourselves what the unintended consequences <em>or</em> the policies are, and how they may be abused.<p>Risk tolerance shifts due to free money will broadly impact the economy: you will necessarily increase demand <em>as</em> those with jobs suddenly find the opportunity cost of not working preferable. So you either end up with more unemployment <em>or</em> needing to tax at higher rates to meet the new demand for welfare. This might lead to increased economic output from the poorest but also may lead to less output from the richest. One thing is certain: risk is adjusted due to government subsidiaries/theft.<p>&gt; Perhaps a person who gets the aid of charity benefits more than one who gets welfare, but does the average person?<p>How will you measure this? Are you quantifying strictly by the total dollars received by the needy? What if you flipped the script and asked whether the outcome is congruent to the expectations of the givers? E.g., are those dollars given charitably providing a better outcome for the givers than through dollars given by the charitable via taxation?<p>The benefit of the charitable approach is that there can be conditionals. &quot;Do drugs and the money stops&quot; kind of stuff. Society tends to think that is immoral for the government to do, but arguably the outcomes for the needy would be better if conditions were allowed. Charity also has the added benefit of being able to flow to local needs vs flow from the top down.<p>&gt; If we see unprecedented unemployment due to AI, how exactly do we expect voluntary charity to expand to meet demand?<p>What is AI doing that will completely eridicate humans? I struggle to understand. Let's say you're displaced from programming. Could you become a farmer? Would machines undercut your price? Probably. But what if you're good at metal work and Joe is good at farming, and both of you have lost your jobs to AI? Maybe you decide to consume from only human, non AI based businesses. Suddenly, costs aside, people create an underlying economic network of non AI businesses and start to thrive again. This is essentially what we see with people trying to buy only from [insert preferences here] businesses.<p>I don't think AI is the scare people make it out to be. Ultimately, it will be a fun thing to play out so long <em>as</em> regulation is minimized."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Devin: AI Software Engineer"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.cognition-labs.com/blog"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_hellojesus",
+        "story_39679787"
+      ],
+      "comment_text": "Overall I think we just fundamentally disagree about government&#x27;s role as well as for what to optimize: individual or society.<p>&gt; I like this idea because I like liberty, and a rich person loses almost no agency by having some portion of their income or wealth taxed while a small stipend can make a huge difference in the choices available to a poor person.<p>I also like liberty, but to me the opposite of liberty is achieved when you redistribute for non public goods. Although you may have elevated the poorest, you&#x27;ve dampened the richests&#x27; purchasing power, however marginal. It is not pareto optimal, and to me the atomic unit is the individual and not the collective society.<p>&gt; Do you have any evidentiary basis for the counter? Why would the system of voluntary charity suddenly improve its outcomes or have more money to spend?<p>&quot;Crowd-out was small as a share of total New Deal spending (3%), but large as a share of church spending: our estimates suggest that church spending fell by 30% in response to the New Deal, and that government relief spending can explain virtually all of the decline in charitable church activity observed between 1933 and 1939.&quot;<p><a href=\"https:&#x2F;&#x2F;www.nber.org&#x2F;papers&#x2F;w11332\" rel=\"nofollow\">https:&#x2F;&#x2F;www.nber.org&#x2F;papers&#x2F;w11332</a><p>This is an interesting problem due to its nature: good evidence can really only be collected once policies are in effect. Regression discontinuities around the New Deal are likely good candidates to study. The above paper estimates a 30% drop in religious charitable giving. I didn&#x27;t look to see if they are able to discern whether this is due to the perception that the poor now get money from the gov so don&#x27;t need extra or whether the income tax cut disposable income and thusly the charitable contribution budget.<p>Another instance is the Texas Seed Bill, where Grover Cleveland vetoed the disaster relief bill after finding no power enumerated to the federal government to provide aid. Private donations exceeded the Congressionally approved sum (or so I&#x27;ve heard but cannot find a source atm).<p><a href=\"https:&#x2F;&#x2F;en.m.wikipedia.org&#x2F;wiki&#x2F;Texas_Seed_Bill\" rel=\"nofollow\">https:&#x2F;&#x2F;en.m.wikipedia.org&#x2F;wiki&#x2F;Texas_Seed_Bill</a><p>The logical basis is the following: by taxing someone you remove their purchasing power and thus naturally cut their ability to provide charitable contributions. Keep in mind the level of welfare we are already providing far exceeds what the wealthiest provide in their 50%+ tax rates. A lot of burden comes from &quot;well to do but vunerable to economic shocks&quot; folk, for which taxation rates have material impacts.<p>&gt; If social welfare causes a significant change in the average person&#x27;s risk tolerance, a claim that definitely requires substantiation, then I still might argue this isn&#x27;t a net negative for the economy or society at large.<p>This is exactly why I mention moral hazard. We have to ask ourselves what the unintended consequences or the policies are, and how they may be abused.<p>Risk tolerance shifts due to free money will broadly impact the economy: you will necessarily increase demand as those with jobs suddenly find the opportunity cost of not working preferable. So you either end up with more unemployment or needing to tax at higher rates to meet the new demand for welfare. This might lead to increased economic output from the poorest but also may lead to less output from the richest. One thing is certain: risk is adjusted due to government subsidiaries&#x2F;theft.<p>&gt; Perhaps a person who gets the aid of charity benefits more than one who gets welfare, but does the average person?<p>How will you measure this? Are you quantifying strictly by the total dollars received by the needy? What if you flipped the script and asked whether the outcome is congruent to the expectations of the givers? E.g., are those dollars given charitably providing a better outcome for the givers than through dollars given by the charitable via taxation?<p>The benefit of the charitable approach is that there can be conditionals. &quot;Do drugs and the money stops&quot; kind of stuff. Society tends to think that is immoral for the government to do, but arguably the outcomes for the needy would be better if conditions were allowed. Charity also has the added benefit of being able to flow to local needs vs flow from the top down.<p>&gt; If we see unprecedented unemployment due to AI, how exactly do we expect voluntary charity to expand to meet demand?<p>What is AI doing that will completely eridicate humans? I struggle to understand. Let&#x27;s say you&#x27;re displaced from programming. Could you become a farmer? Would machines undercut your price? Probably. But what if you&#x27;re good at metal work and Joe is good at farming, and both of you have lost your jobs to AI? Maybe you decide to consume from only human, non AI based businesses. Suddenly, costs aside, people create an underlying economic network of non AI businesses and start to thrive again. This is essentially what we see with people trying to buy only from [insert preferences here] businesses.<p>I don&#x27;t think AI is the scare people make it out to be. Ultimately, it will be a fun thing to play out so long as regulation is minimized.",
+      "created_at": "2024-03-13T19:51:41Z",
+      "created_at_i": 1710359501,
+      "objectID": "39696532",
+      "parent_id": 39693302,
+      "story_id": 39679787,
+      "story_title": "Devin: AI Software Engineer",
+      "story_url": "https://www.cognition-labs.com/blog",
+      "updated_at": "2024-09-20T16:42:21Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "&gt; Correct, corporate tax rates are generally <em>regress</em>ive in their effect.<p>Corporations can be shell companies. Whatever rate <em>or</em> tax you want to be applied to &quot;the rich&quot; has to be at least that high on corporations <em>or</em> &quot;the rich&quot; would just put their money inside a corporation and pay the lower tax. So it turns out all taxes are &quot;<em>regress</em>ive&quot; at which point you might <em>as</em> well use the the simple, uniform, less distortionary ones (e.g. VAT) and then achieve different effective rates via transfer payments, the most efficient of which is a UBI.<p>&gt; Building jets and houses creates jobs though.<p>That's assuming they're <i>building</i> houses instead of buying up the existing <em>stock</em> while restrictive zoning prevents more from being built. Moreover, jobs building private jets <em>or</em> satisfying other hedonistic consumption are less helpful than jobs building battery factories <em>or</em> growing food, even if they did employ the same number of people.<p>&gt; A more likely outcome of a consumption tax is that wealthy people simply spend less.<p>The reason wealthy people don't spend most of their income is that they already buy whatever they want and then still have money left over. <em>Bill</em> Gates isn't going to buy an economy car instead of a luxury car over a sales tax."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How to convert between wealth and income tax"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://paulgraham.com/winc.html"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_AnthonyMouse",
+        "story_48237422"
+      ],
+      "comment_text": "&gt; Correct, corporate tax rates are generally regressive in their effect.<p>Corporations can be shell companies. Whatever rate or tax you want to be applied to &quot;the rich&quot; has to be at least that high on corporations or &quot;the rich&quot; would just put their money inside a corporation and pay the lower tax. So it turns out all taxes are &quot;regressive&quot; at which point you might as well use the the simple, uniform, less distortionary ones (e.g. VAT) and then achieve different effective rates via transfer payments, the most efficient of which is a UBI.<p>&gt; Building jets and houses creates jobs though.<p>That&#x27;s assuming they&#x27;re <i>building</i> houses instead of buying up the existing stock while restrictive zoning prevents more from being built. Moreover, jobs building private jets or satisfying other hedonistic consumption are less helpful than jobs building battery factories or growing food, even if they did employ the same number of people.<p>&gt; A more likely outcome of a consumption tax is that wealthy people simply spend less.<p>The reason wealthy people don&#x27;t spend most of their income is that they already buy whatever they want and then still have money left over. Bill Gates isn&#x27;t going to buy an economy car instead of a luxury car over a sales tax.",
+      "created_at": "2026-05-24T11:21:44Z",
+      "created_at_i": 1779621704,
+      "objectID": "48256388",
+      "parent_id": 48249482,
+      "story_id": 48237422,
+      "story_title": "How to convert between wealth and income tax",
+      "story_url": "https://paulgraham.com/winc.html",
+      "updated_at": "2026-05-24T11:23:16Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "No, the problem you're having here is that you're thinking of a house <em>as</em> being an asset in a way that stocks are not, and that's not correct it's just a 'things that matter to me in the &quot;real world&quot;' kind of bias (I'm sure there's a word for it).<p>I think the issue here is how these issues are presented in the &quot;general reader&quot; media (and to be clear this is not a &quot;omg the media lies&quot; dig, more a matter of these issues are more complex than an article can likely address).<p>So I'm going to try and describe at a high level what is happening, but remaining sufficiently low level that we can convert that to a scenario that us normal folk would experience, so we can see how it's difficult to make legislation that would only catch {m,b,tr}illionaires.<p>First off, the article starts off by saying &quot;X, Y, and Z have become billions of dollars richer but haven't paid taxes on those billions&quot;. This is 100% accurate, but it carries an incorrect implication that they were <i>paid</i> billions of dollars. What has actually happened is <em>stock</em>/assets they already owned became much more valuable, and therefore their net worth sky rocketed. During this period they have also been paid (in money, <em>stock</em> grants, dividends, etc) and those <i>incomes</i> are taxed - presumably at an absurdly low rate due to real tax loophole abuse, the <em>regress</em>ive us tax system, etc - but the bulk of their increased value comes from <em>stock</em> they already owned.<p>In steps this is what happens:<p>Step 1. Born! Assets = &lt;statistically: vastly higher than average inherited wealth, but let's pretend nothing!&gt;<p>Step 2. They Do/Start something that gives you stocks/equity/some asset class of some kind<p><pre><code>  a) get $X of <em>stock</em>\n\n  b) sell Y% of that <em>stock</em> to cover taxes (this is the standard American corp RSU model, but founders, billionaires, etc do this differently in a way that is technically more profitable but comes with higher risk profiles and other things that mean this is probably the best way for general folk)\n\n  c) keep the remain 100-Y% \n</code></pre>\nStep 3. The economy has its turn, and the value of the assert (shares) goes up, potentially by a large amount.<p>Step 4. Repeat for say 5 years<p>Step 5. Assume the company is being successful, the <em>stock</em> price has gone up say 20x<p><pre><code>  a) Every year you've received $X of <em>stock</em>\n\n  b) Every year you've paid your Y% taxes on that <em>stock</em>\n\n  c) An article about your finances correctly reports that over the last 5 years your value has gone up by *more* than 20x but you've only paid taxes of a few percent. To put in perspective, if we assumed a 20% tax rate, the above scenario would mean your net worth would have increased by more than 20x and calculating your tax rate by saying &quot;taxes paid/gain in net worth&quot; would say you paid less than 5% I think?\n</code></pre>\nOk, so that's essentially how we get into the scenario that makes the start of this article on low taxes for the wealthy. This is a shame, <em>as</em> there are plenty of much grosser ways that billionaires do actually skip on taxation they pay to support the society that makes their billions possible, but let's continue addressing this.<p>The problem that these billionaires have is that while they have all of this net worth, it's not usable for anything. They could just sell <em>stock</em>, and there is an honest &quot;morally justified&quot; reason for not selling <em>stock</em>: if you started a business that was successful, then having to sell it/stocks (losing control of your own business&quot; in order to realize that value would suck. Obviously however in many/most of the cases where discussing, it's super clear the only reason the <em>stock</em> is not being sold is to avoid the taxes, which is part of why everyone hates that billionaires do this.<p>To keep everything in line in this comment, the entire model being presented in the article <em>as</em> tax avoiding income is just this:<p>1) Person increases their net worth <em>as</em> their <em>stock</em>/investment/assets have increased in value<p>2) Person wants to actually buy something - converting their current &quot;value&quot; into cash<p>3) Selling their <em>stock</em>/investment/assets comes with significant costs - mostly taxes, but also the assets might be useful to own - so instead of selling the assets, they go to a bank and say &quot;I have these assets, can I please have a low interest loan that is secured by my giant pile of other assets&quot; and the bank goes &quot;ok, because it's safe we'll give you a low interest rate, but if the value of your assets drops significantly we may call in your loan immediately before your assets drop below the value of your loan&quot;.<p>Now I think most people are on board with the &quot;we don't like that billionaires do this&quot; but I think it's clear that there's a lot of difference of opinion about whether it should be allowed. My view is that you can't disallow it without having a much more adverse impact on non-billionaires, because the above model covers large swathes of normal financing.<p>There are many problems, but the most obvious ones are:<p>* You can't ban borrowing against assets <em>as</em> that's what almost all long term loans are: mortgages, car loans, etc anything where the outcome of failing to repay the loan is the lender being able to seize the asset<p>* Banning loans against the increased book value of an asset - that just means that a home owner is not able to refinance, let alone home equity lines, unless they pay taxes on the increased value on their home. e.g say you've owned your home for a decade an it has doubled in value, but now to get a home equity loan <em>or</em> refinance you have to pay taxes on the increase in value on your home, that tax <em>bill</em> might be more than your entire home equity line.<p>It's very difficult to design a law that would not cover these for &quot;normal people&quot;, in a way that can't be trivially circumvented by expensive accountants, <em>or</em> alternatively cause &quot;normal people&quot; to suddenly have massive tax bills (any X% <em>or</em> $Absolute limit runs the risk of impacting people who have owned a single property for many years), <em>or</em> restricting access to financing to people who already have huge amounts of money.<p>Those problems aside, we can make an even more direct equivalence: say you have a non-retirement investment account for savings, one day you need emergency money. Selling the <em>stock</em> from your savings fund means taking a taxation penalty on the current value of the <em>stock</em>, so you have to sell more <em>stock</em> than you needed cash originally - because you need money aside for taxes - and then you have to rebuild your savings fund while losing out on basic market gains on the <em>stock</em> you sold. That is why taking a loan out against your (non-retirement) investment accounts is a standard thing that most banks with investment branches offer. I think this last part is actually important - the kind of loan this article is calling &quot;tax free billionaire income&quot; is not rare, they're not expensive (think home equity line), they're not restricted to the extremely wealthy. It's just they're only discussed in the media in the context of billionaires.<p>I really think when discussing ideas like this that we recognize that the actual question may not be &quot;is this fair?&quot;, &quot;is this legal?&quot;, <em>or</em> &quot;should this be legal?&quot;, but rather &quot;is it possible to construct a law that describes these actions in a way that only applies to the extremely wealthy&quot;. In this case I don't believe that it's possible - it's not a matter of forbidding specific asset classes, because (1) normal folk use these, and (2) billionaires use these asset classes because they work for the purpose, if you restrict one asset class they can easily afford to move to a different one.<p>The same happens in reverse - one of the many arguments proponents put forward for CA's prop13 (which restricted changes in valuation for property taxes essentially to just property sales) was to prevent elderly home owners from getting astronomical increases in property taxes for houses they'd lived in for decades. What that actually did was mean that commercially owned properties essentially never have their property taxes raised because they never sell property - if a &quot;property&quot; is sold, what is actually sold is a business that owns the building. Which to my understanding was a large part of the actual goal for prop13.<p>We're much better off just fixing the existing loop holes and gaping gifts to the rich in the basic tax code before trying to deal with things that are actually hard (e.g commuting to work is not a tax deductible expense, a private jet across the country for an executive to get to the office is, etc)"
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "No More Tax-Free Lunch for Billionaires: Closing the Borrowing Loophole"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.taxnotes.com/special-reports/individual-income-taxation/no-more-tax-free-lunch-billionaires-closing-borrowing-loophole/2024/01/19/7j3bg"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_olliej",
+        "story_41987536"
+      ],
+      "children": [
+        42000873
+      ],
+      "comment_text": "No, the problem you&#x27;re having here is that you&#x27;re thinking of a house as being an asset in a way that stocks are not, and that&#x27;s not correct it&#x27;s just a &#x27;things that matter to me in the &quot;real world&quot;&#x27; kind of bias (I&#x27;m sure there&#x27;s a word for it).<p>I think the issue here is how these issues are presented in the &quot;general reader&quot; media (and to be clear this is not a &quot;omg the media lies&quot; dig, more a matter of these issues are more complex than an article can likely address).<p>So I&#x27;m going to try and describe at a high level what is happening, but remaining sufficiently low level that we can convert that to a scenario that us normal folk would experience, so we can see how it&#x27;s difficult to make legislation that would only catch {m,b,tr}illionaires.<p>First off, the article starts off by saying &quot;X, Y, and Z have become billions of dollars richer but haven&#x27;t paid taxes on those billions&quot;. This is 100% accurate, but it carries an incorrect implication that they were <i>paid</i> billions of dollars. What has actually happened is stock&#x2F;assets they already owned became much more valuable, and therefore their net worth sky rocketed. During this period they have also been paid (in money, stock grants, dividends, etc) and those <i>incomes</i> are taxed - presumably at an absurdly low rate due to real tax loophole abuse, the regressive us tax system, etc - but the bulk of their increased value comes from stock they already owned.<p>In steps this is what happens:<p>Step 1. Born! Assets = &lt;statistically: vastly higher than average inherited wealth, but let&#x27;s pretend nothing!&gt;<p>Step 2. They Do&#x2F;Start something that gives you stocks&#x2F;equity&#x2F;some asset class of some kind<p><pre><code>  a) get $X of stock\n\n  b) sell Y% of that stock to cover taxes (this is the standard American corp RSU model, but founders, billionaires, etc do this differently in a way that is technically more profitable but comes with higher risk profiles and other things that mean this is probably the best way for general folk)\n\n  c) keep the remain 100-Y% \n</code></pre>\nStep 3. The economy has its turn, and the value of the assert (shares) goes up, potentially by a large amount.<p>Step 4. Repeat for say 5 years<p>Step 5. Assume the company is being successful, the stock price has gone up say 20x<p><pre><code>  a) Every year you&#x27;ve received $X of stock\n\n  b) Every year you&#x27;ve paid your Y% taxes on that stock\n\n  c) An article about your finances correctly reports that over the last 5 years your value has gone up by *more* than 20x but you&#x27;ve only paid taxes of a few percent. To put in perspective, if we assumed a 20% tax rate, the above scenario would mean your net worth would have increased by more than 20x and calculating your tax rate by saying &quot;taxes paid&#x2F;gain in net worth&quot; would say you paid less than 5% I think?\n</code></pre>\nOk, so that&#x27;s essentially how we get into the scenario that makes the start of this article on low taxes for the wealthy. This is a shame, as there are plenty of much grosser ways that billionaires do actually skip on taxation they pay to support the society that makes their billions possible, but let&#x27;s continue addressing this.<p>The problem that these billionaires have is that while they have all of this net worth, it&#x27;s not usable for anything. They could just sell stock, and there is an honest &quot;morally justified&quot; reason for not selling stock: if you started a business that was successful, then having to sell it&#x2F;stocks (losing control of your own business&quot; in order to realize that value would suck. Obviously however in many&#x2F;most of the cases where discussing, it&#x27;s super clear the only reason the stock is not being sold is to avoid the taxes, which is part of why everyone hates that billionaires do this.<p>To keep everything in line in this comment, the entire model being presented in the article as tax avoiding income is just this:<p>1) Person increases their net worth as their stock&#x2F;investment&#x2F;assets have increased in value<p>2) Person wants to actually buy something - converting their current &quot;value&quot; into cash<p>3) Selling their stock&#x2F;investment&#x2F;assets comes with significant costs - mostly taxes, but also the assets might be useful to own - so instead of selling the assets, they go to a bank and say &quot;I have these assets, can I please have a low interest loan that is secured by my giant pile of other assets&quot; and the bank goes &quot;ok, because it&#x27;s safe we&#x27;ll give you a low interest rate, but if the value of your assets drops significantly we may call in your loan immediately before your assets drop below the value of your loan&quot;.<p>Now I think most people are on board with the &quot;we don&#x27;t like that billionaires do this&quot; but I think it&#x27;s clear that there&#x27;s a lot of difference of opinion about whether it should be allowed. My view is that you can&#x27;t disallow it without having a much more adverse impact on non-billionaires, because the above model covers large swathes of normal financing.<p>There are many problems, but the most obvious ones are:<p>* You can&#x27;t ban borrowing against assets as that&#x27;s what almost all long term loans are: mortgages, car loans, etc anything where the outcome of failing to repay the loan is the lender being able to seize the asset<p>* Banning loans against the increased book value of an asset - that just means that a home owner is not able to refinance, let alone home equity lines, unless they pay taxes on the increased value on their home. e.g say you&#x27;ve owned your home for a decade an it has doubled in value, but now to get a home equity loan or refinance you have to pay taxes on the increase in value on your home, that tax bill might be more than your entire home equity line.<p>It&#x27;s very difficult to design a law that would not cover these for &quot;normal people&quot;, in a way that can&#x27;t be trivially circumvented by expensive accountants, or alternatively cause &quot;normal people&quot; to suddenly have massive tax bills (any X% or $Absolute limit runs the risk of impacting people who have owned a single property for many years), or restricting access to financing to people who already have huge amounts of money.<p>Those problems aside, we can make an even more direct equivalence: say you have a non-retirement investment account for savings, one day you need emergency money. Selling the stock from your savings fund means taking a taxation penalty on the current value of the stock, so you have to sell more stock than you needed cash originally - because you need money aside for taxes - and then you have to rebuild your savings fund while losing out on basic market gains on the stock you sold. That is why taking a loan out against your (non-retirement) investment accounts is a standard thing that most banks with investment branches offer. I think this last part is actually important - the kind of loan this article is calling &quot;tax free billionaire income&quot; is not rare, they&#x27;re not expensive (think home equity line), they&#x27;re not restricted to the extremely wealthy. It&#x27;s just they&#x27;re only discussed in the media in the context of billionaires.<p>I really think when discussing ideas like this that we recognize that the actual question may not be &quot;is this fair?&quot;, &quot;is this legal?&quot;, or &quot;should this be legal?&quot;, but rather &quot;is it possible to construct a law that describes these actions in a way that only applies to the extremely wealthy&quot;. In this case I don&#x27;t believe that it&#x27;s possible - it&#x27;s not a matter of forbidding specific asset classes, because (1) normal folk use these, and (2) billionaires use these asset classes because they work for the purpose, if you restrict one asset class they can easily afford to move to a different one.<p>The same happens in reverse - one of the many arguments proponents put forward for CA&#x27;s prop13 (which restricted changes in valuation for property taxes essentially to just property sales) was to prevent elderly home owners from getting astronomical increases in property taxes for houses they&#x27;d lived in for decades. What that actually did was mean that commercially owned properties essentially never have their property taxes raised because they never sell property - if a &quot;property&quot; is sold, what is actually sold is a business that owns the building. Which to my understanding was a large part of the actual goal for prop13.<p>We&#x27;re much better off just fixing the existing loop holes and gaping gifts to the rich in the basic tax code before trying to deal with things that are actually hard (e.g commuting to work is not a tax deductible expense, a private jet across the country for an executive to get to the office is, etc)",
+      "created_at": "2024-10-30T09:09:09Z",
+      "created_at_i": 1730279349,
+      "objectID": "41993100",
+      "parent_id": 41991145,
+      "story_id": 41987536,
+      "story_title": "No More Tax-Free Lunch for Billionaires: Closing the Borrowing Loophole",
+      "story_url": "https://www.taxnotes.com/special-reports/individual-income-taxation/no-more-tax-free-lunch-billionaires-closing-borrowing-loophole/2024/01/19/7j3bg",
+      "updated_at": "2024-10-31T20:53:43Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "Government only retains sovereign <i>ownership</i> for land in fee simple.  Some property in the US is actually allodial--although enforcement generally treats it like fee simple anyway, and any attempt to assert the rights inherent in that form of title requires a lawyer, so only the rich can really take advantage of it.<p>Allodial title is a good thing.  But the city still has to pay the <em>bills</em>.<p>The rule is that prudent management of the commons has a cost, and that cost must be paid.  It is reasonable to divvy up the <em>bill</em> by the extent to which someone is likely to benefit from the commons.  <em>As</em> it turns out, assessing local taxes based on the value of land property owned in the jurisdiction is a reasonable approximation, it turns the tax rolls into an easy correspondence with the plat maps and ownership records, and it is not very difficult to assess.  It's fine to <i>assess</i> the tax based on value of owned property.  My point is that the taxes should attach to the owner of record, and not the property itself.  Indeed, the article details several unintended consequences from various <i>methods</i> of assessment.<p>It would also be reasonable to pay by a flat capitation, but that is a <em>regress</em>ive tax in practice, despite being neutral in theory.  Sales tax is more progressive, <em>as</em> the tax scales with the amount of money you can afford to spend.  Income tax can also scale progressively, such that the people who can afford to pay more by virtue of higher incomes must do so.  Those are all the responsibility of people.  If they fail to pay, the punishment lands on them.  And I think it is not proper to seize real property for debts that were unilaterally imposed on people without their explicit individual consent.  Seize cash.  Seize bank accounts.  Seize <em>stock</em> certificates.  Do not evict a family from their home.  Do not take the vehicle they use to drive to work.  And yet, those latter two are often the only asset classes subjected to property taxes.<p>I am already a bit hostile to eminent domain thanks to the <i>Kelo v. New London</i> case, which stretched the concept of &quot;public use&quot; beyond the point of reason.  I vote my one vote <em>as</em> hard <em>as</em> I can, and yet society still remains unjust.  This is a failure of society's rules.  Those treated unfairly by them have always had the option to stop playing by that set of rules, and institute another that they find more suitable.  You have no inherent obligation to a society that does not respect your contributions to it.<p>You have one vote.  You also have one voice, that spreads based on the height of your soap box.  You also have a wallet, which you can open <em>or</em> close based on the societal values behind those things you might wish to buy.  And you have one clever ape brain, which has a built-in dislike of <i>unfairness</i>, and the ability to set goals and make plans.<p>It is reasonable that one might wish to protest the imprudent spending of municipal funds by refusing to pay tax?  <em>Or</em> is it preferable that one pays the tax, <em>as</em> assessed and on time, and then assassinates the mayor and city council, because all other reasonable and effective means of protest have been rendered unusable?  I would prefer that protest via withholding of material support remain a viable option."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "How Property Taxes Shape Our Cities"
+        },
+        "story_url": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "https://www.strongtowns.org/journal/2018/6/28/how-property-taxes-shape-our-cities"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_logfromblammo",
+        "story_17450033"
+      ],
+      "comment_text": "Government only retains sovereign <i>ownership</i> for land in fee simple.  Some property in the US is actually allodial--although enforcement generally treats it like fee simple anyway, and any attempt to assert the rights inherent in that form of title requires a lawyer, so only the rich can really take advantage of it.<p>Allodial title is a good thing.  But the city still has to pay the bills.<p>The rule is that prudent management of the commons has a cost, and that cost must be paid.  It is reasonable to divvy up the bill by the extent to which someone is likely to benefit from the commons.  As it turns out, assessing local taxes based on the value of land property owned in the jurisdiction is a reasonable approximation, it turns the tax rolls into an easy correspondence with the plat maps and ownership records, and it is not very difficult to assess.  It&#x27;s fine to <i>assess</i> the tax based on value of owned property.  My point is that the taxes should attach to the owner of record, and not the property itself.  Indeed, the article details several unintended consequences from various <i>methods</i> of assessment.<p>It would also be reasonable to pay by a flat capitation, but that is a regressive tax in practice, despite being neutral in theory.  Sales tax is more progressive, as the tax scales with the amount of money you can afford to spend.  Income tax can also scale progressively, such that the people who can afford to pay more by virtue of higher incomes must do so.  Those are all the responsibility of people.  If they fail to pay, the punishment lands on them.  And I think it is not proper to seize real property for debts that were unilaterally imposed on people without their explicit individual consent.  Seize cash.  Seize bank accounts.  Seize stock certificates.  Do not evict a family from their home.  Do not take the vehicle they use to drive to work.  And yet, those latter two are often the only asset classes subjected to property taxes.<p>I am already a bit hostile to eminent domain thanks to the <i>Kelo v. New London</i> case, which stretched the concept of &quot;public use&quot; beyond the point of reason.  I vote my one vote as hard as I can, and yet society still remains unjust.  This is a failure of society&#x27;s rules.  Those treated unfairly by them have always had the option to stop playing by that set of rules, and institute another that they find more suitable.  You have no inherent obligation to a society that does not respect your contributions to it.<p>You have one vote.  You also have one voice, that spreads based on the height of your soap box.  You also have a wallet, which you can open or close based on the societal values behind those things you might wish to buy.  And you have one clever ape brain, which has a built-in dislike of <i>unfairness</i>, and the ability to set goals and make plans.<p>It is reasonable that one might wish to protest the imprudent spending of municipal funds by refusing to pay tax?  Or is it preferable that one pays the tax, as assessed and on time, and then assassinates the mayor and city council, because all other reasonable and effective means of protest have been rendered unusable?  I would prefer that protest via withholding of material support remain a viable option.",
+      "created_at": "2018-07-05T15:37:37Z",
+      "created_at_i": 1530805057,
+      "objectID": "17464090",
+      "parent_id": 17452829,
+      "story_id": 17450033,
+      "story_title": "How Property Taxes Shape Our Cities",
+      "story_url": "https://www.strongtowns.org/journal/2018/6/28/how-property-taxes-shape-our-cities",
+      "updated_at": "2024-09-20T02:44:14Z"
+    },
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "aws",
+            "bill",
+            "shock",
+            "or",
+            "egress"
+          ],
+          "value": "<i>This means that the Senate has now made the tax reform <em>bill</em> a win for those who work in startups instead of a loss.</i><p>It is seriously gross that a tax reform <em>bill</em> that is by basically all accounts enormously, even proudly <em>regress</em>ive is being sold to tech nerds with a marginal improvement in <em>stock</em> options accounting.<p>Here's a fun detail of the GOP tax plan: it will, according to Senate leadership, include a repeal of the ACA's individual mandate, which is the foundation on which guaranteed-issue health insurance works.<p>Prior to the ACA, if you <em>or</em> anyone in your family had, in any previous doctor's visit, been assessed/documented <em>as</em> having <i>any symptom</i> of a very long list of disqualifying conditions, you couldn't buy individual-market insurance at any price. It was simply unavailable to you. There is no due process <em>or</em> meaningful appeal to these decisions, which were made mechanically and in bulk. How do I know? Because half my family --- none of whom suffers from any chronic conditions (<em>or</em>, really, any conditions whatsoever) turned out to be uninsurable when we started Matasano.<p>If you work for some gigantic startup like Github <em>or</em> Airbnb, and your equity turns liquid in 2 years, here's a newsflash: the GOP tax <em>bill</em> is going to include a windfall for you. That probably would have been the case regardless of whether it included a new perk specifically for startup employees.<p>But if you're <i>starting a company now</i>, <em>or</em> if you just in general care about the rationality of our public policy and the way we finance government, you should be extraordinarily wary of anyone --- especially an investment banker, even if they happen to be wearing khakis and a zip-front sweater --- trying to sell you this new <em>bill</em>. Their incentives are not the same <em>as</em> yours."
+        },
+        "story_title": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shock"
+          ],
+          "value": "Update on <em>Stock</em> Options/RSUs Vesting Issue"
+        },
+        "story_url": {
+          "fullyHighlighted": false,
+          "matchLevel": "partial",
+          "matchedWords": [
+            "shock"
+          ],
+          "value": "http://avc.com/2017/11/update-on-<em>stock</em>-optionsrsus-issue"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_tptacek",
+        "story_15702797"
+      ],
+      "children": [
+        15704068,
+        15704103,
+        15704369
+      ],
+      "comment_text": "<i>This means that the Senate has now made the tax reform bill a win for those who work in startups instead of a loss.</i><p>It is seriously gross that a tax reform bill that is by basically all accounts enormously, even proudly regressive is being sold to tech nerds with a marginal improvement in stock options accounting.<p>Here&#x27;s a fun detail of the GOP tax plan: it will, according to Senate leadership, include a repeal of the ACA&#x27;s individual mandate, which is the foundation on which guaranteed-issue health insurance works.<p>Prior to the ACA, if you or anyone in your family had, in any previous doctor&#x27;s visit, been assessed&#x2F;documented as having <i>any symptom</i> of a very long list of disqualifying conditions, you couldn&#x27;t buy individual-market insurance at any price. It was simply unavailable to you. There is no due process or meaningful appeal to these decisions, which were made mechanically and in bulk. How do I know? Because half my family --- none of whom suffers from any chronic conditions (or, really, any conditions whatsoever) turned out to be uninsurable when we started Matasano.<p>If you work for some gigantic startup like Github or Airbnb, and your equity turns liquid in 2 years, here&#x27;s a newsflash: the GOP tax bill is going to include a windfall for you. That probably would have been the case regardless of whether it included a new perk specifically for startup employees.<p>But if you&#x27;re <i>starting a company now</i>, or if you just in general care about the rationality of our public policy and the way we finance government, you should be extraordinarily wary of anyone --- especially an investment banker, even if they happen to be wearing khakis and a zip-front sweater --- trying to sell you this new bill. Their incentives are not the same as yours.",
+      "created_at": "2017-11-15T14:23:45Z",
+      "created_at_i": 1510755825,
+      "objectID": "15703880",
+      "parent_id": 15702797,
+      "story_id": 15702797,
+      "story_title": "Update on Stock Options/RSUs Vesting Issue",
+      "story_url": "http://avc.com/2017/11/update-on-stock-optionsrsus-issue",
+      "updated_at": "2024-09-20T01:35:48Z"
+    }
+  ],
+  "hitsPerPage": 6,
+  "nbHits": 7,
+  "nbPages": 2,
+  "page": 0,
+  "params": "query=aws+bill+shock+OR+egress&tags=comment&hitsPerPage=6&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 54,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 80,
+      "roundTrip": 18
+    },
+    "afterFetch": {
+      "format": {
+        "highlighting": 1,
+        "total": 1
+      },
+      "merge": {
+        "mergeLoop": {
+          "prepareNextHit": 7,
+          "total": 7
+        },
+        "total": 8
+      },
+      "total": 8
+    },
+    "fetch": {
+      "query": 24,
+      "scanning": 20,
+      "total": 45
+    },
+    "total": 54
+  },
+  "query": "aws bill shock OR egress",
+  "serverTimeMS": 137
+}

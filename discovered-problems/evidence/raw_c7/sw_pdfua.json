@@ -1,0 +1,43 @@
+{
+  "topic": "PDF/UA",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PDF/UA",
+      "date": "2013-03-24",
+      "engagement": 19,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/15598963/why-does-my-form-not-upload-files-in-internet-explorer-9",
+      "snippet": "Why does my form not upload files in Internet Explorer 9?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PDF/UA",
+      "date": "2018-04-05",
+      "engagement": 18,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/49682339/how-can-i-create-an-accessible-pdf-with-java-pdfbox-2-0-8-library-that-is-also-v",
+      "snippet": "How can I create an accessible PDF with Java PDFBox 2.0.8 library that is also verifiable with PAC 2 tool?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PDF/UA",
+      "date": "2021-01-10",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/65653117/typeerror-undefined-is-not-iterable-cannot-read-property-symbolsymbol-iterato",
+      "snippet": "TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator)) for effects, selectors, services [Angular 11]"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "PDF/UA",
+      "date": "2020-03-05",
+      "engagement": 14,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/60541577/puppeteer-npm-how-to-set-up-fonts-from-local-file",
+      "snippet": "Puppeteer npm how to set up fonts from local file"
+    }
+  ]
+}

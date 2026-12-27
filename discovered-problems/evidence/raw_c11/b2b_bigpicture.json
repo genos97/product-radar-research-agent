@@ -1,0 +1,43 @@
+{
+  "query": "bigpicture",
+  "count": 3,
+  "errors": [
+    "google_play_reviews disabled: consumer mobile reviews excluded by Cycle 7 meta-critique",
+    "source_diversity_warning: only 1 distinct platforms (atlassian_marketplace_paid); target >=4"
+  ],
+  "results": [
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "bigpicture",
+      "target_product": "BigPicture PPM & Strategic Portfolio Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1212259/eu.softwareplant.bigpicture?tab=reviews",
+      "date": "2026-03-16",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The AddOn is good but why it is not compatible with jira 11.x (since 13-Aug-2025). This prevents from upgrading the jira-core system :("
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "bigpicture",
+      "target_product": "BigPicture PPM & Strategic Portfolio Management for Jira",
+      "url": "https://marketplace.atlassian.com/apps/1212259/eu.softwareplant.bigpicture?tab=reviews",
+      "date": "2025-07-31",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "2\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "not a straightforward configuration, takes lots of time. The help materials are not helpful or clear."
+    },
+    {
+      "source_platform": "atlassian_marketplace_paid",
+      "query": "bigpicture",
+      "target_product": "Dashboard Hub Pro (Charts, Reports, Time in Status for Jira)",
+      "url": "https://marketplace.atlassian.com/apps/1223898/com.roninpixels.dashboards.jira?tab=reviews",
+      "date": "2026-05-05",
+      "installs_or_engagement": "Paid Cloud Addon",
+      "rating": "1\u2605",
+      "spend_signal": "paid_b2b_addon_complaint",
+      "verbatim_quote": "The app itself is fine, but ultimately pretty underwhelming in scope. The feature set feels basic and not particularly differentiated, and it doesn\u2019t really stand out from other tools in the same category. Where things really fall apart is support, especially for APAC customers. Response times..."
+    }
+  ]
+}

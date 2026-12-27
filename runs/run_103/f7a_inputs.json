@@ -1,0 +1,68 @@
+[
+  {
+    "cand_id": "CAND-103-06",
+    "problem_statement": "Show HN: Managed S3 exports for billing data (no AWS setup required)",
+    "who_pays": "Small businesses & accountants",
+    "evidence_ids": [
+      "EV-run_101-HN1-001",
+      "EV-run_101-HN1-005",
+      "EV-run_101-HN1-006",
+      "EV-run_101-HN1-008",
+      "EV-run_103-HN1-004",
+      "EV-run_103-CAND-103-06-HN-001",
+      "EV-run_103-CAND-103-06-HN-002",
+      "EV-run_103-CAND-103-06-WP-001",
+      "EV-run_103-CAND-103-06-WP-002",
+      "EV-run_103-CAND-103-06-WP-003",
+      "EV-run_103-CAND-103-06-WP-004",
+      "EV-run_103-CAND-103-06-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_103-CAND-103-06-01"
+    ]
+  },
+  {
+    "cand_id": "CAND-103-07",
+    "problem_statement": "JIRA Worklog API not working",
+    "who_pays": "Engineering & QA teams",
+    "evidence_ids": [
+      "EV-run_103-SE1-001",
+      "EV-run_103-SE1-002",
+      "EV-run_103-SE1-003",
+      "EV-run_103-SE1-004",
+      "EV-run_103-SE1-005",
+      "EV-run_103-SE1-006",
+      "EV-run_103-CAND-103-07-WP-001",
+      "EV-run_103-CAND-103-07-WP-002",
+      "EV-run_103-CAND-103-07-WP-003",
+      "EV-run_103-CAND-103-07-WP-004",
+      "EV-run_103-CAND-103-07-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_103-CAND-103-07-01"
+    ]
+  },
+  {
+    "cand_id": "CAND-103-09",
+    "problem_statement": "[WooCommerce] Plenty of Room to Grow (5 stars)",
+    "who_pays": "WooCommerce & WordPress store owners",
+    "evidence_ids": [
+      "EV-run_101-WPR1-001",
+      "EV-run_101-WPR1-002",
+      "EV-run_101-WPR1-003",
+      "EV-run_101-SE1-003",
+      "EV-RT-backfill_v3-V3-C4-CAND-09-GH-003",
+      "EV-RT-backfill_v3-V3-C9-CAND-07-GH-001",
+      "EV-RT-backfill_v3-V3-C9-CAND-07-GH-002",
+      "EV-RT-backfill_v3-V3-C9-CAND-07-GH-003",
+      "EV-run_103-CAND-103-09-WP-001",
+      "EV-run_103-CAND-103-09-WP-002",
+      "EV-run_103-CAND-103-09-WP-003",
+      "EV-run_103-CAND-103-09-WP-004",
+      "EV-run_103-CAND-103-09-WP-005"
+    ],
+    "claim_ids": [
+      "CL-run_103-CAND-103-09-01"
+    ]
+  }
+]

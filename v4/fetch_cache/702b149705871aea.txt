@@ -1,0 +1,105 @@
+{
+  "items": [
+    {
+      "tags": [
+        "aws-sdk-go"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 69991531,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1637083037,
+      "creation_date": 1637075120,
+      "body": "I see that the AWS Billing service was not included into the Golang SDK\nWe need to make a Lambda to connect with this service and collect the monthly billing to make a dashboard.\nHow can we do that ?\nRegards",
+      "excerpt": "I see that the <span class=\"highlight\">AWS</span> <span class=\"highlight\">Billing</span> service was not included into the Golang SDK\nWe need to make a Lambda to connect with this service and collect the monthly <span class=\"highlight\">billing</span> to make a dashboard.\nHow can we do that ? &hellip; ",
+      "title": "AWS Billing Service not included in Golang AWS SDK"
+    },
+    {
+      "tags": [
+        "amazon-web-services",
+        "amazon-ec2",
+        "aws-billing"
+      ],
+      "question_score": 344,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 56869952,
+      "item_type": "question",
+      "score": 344,
+      "last_activity_date": 1717146676,
+      "creation_date": 1562156156,
+      "body": "While investigating my AWS bill using the Cost Explorer tool, I selected the EC2-Other filter under services. This category showed an amount of approximately $5,000 monthly, but I&#39;m unsure what specific features or services contribute to this cost.\nCould someone explain what EC2-Other includes in the Cost Explorer dashboard? What capabilities, features, or services are aggregated under this category, and how can I break down and identify the individual components that are driving these costs?",
+      "excerpt": "While investigating my <span class=\"highlight\">AWS</span> <span class=\"highlight\">bill</span> using the Cost Explorer tool, I selected the EC2-Other filter under services. &hellip; ",
+      "title": "What does the &quot;EC2-Other&quot; filter in the AWS Cost Explorer dashboard mean?"
+    },
+    {
+      "tags": [
+        "amazon-s3",
+        "amazon-web-services"
+      ],
+      "question_score": 106,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 4,
+      "is_answered": true,
+      "question_id": 7021506,
+      "item_type": "question",
+      "score": 106,
+      "last_activity_date": 1417512479,
+      "creation_date": 1313042782,
+      "body": "I&#39;m building app on top of Amazon S3. How can I keep my S3 running under a set budget? Suppose I don&#39;t want unexpected traffic to over charge my AWS account. I&#39;d rather it remain unavailable.",
+      "excerpt": "Suppose I don&#39;t want unexpected traffic to over charge my <span class=\"highlight\">AWS</span> account. I&#39;d rather it remain unavailable. &hellip; ",
+      "title": "Is there a way to set Amazon AWS billing limit?"
+    },
+    {
+      "tags": [
+        "amazon-web-services",
+        "email",
+        "automation",
+        "reporting"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 2,
+      "is_answered": false,
+      "question_id": 57384259,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1691127125,
+      "creation_date": 1565127052,
+      "body": "I am trying to see if there is a not-so-horrible way to have some AWS Billing Reports from the Cost Explorer (not the monthly bill) generated and distributed via e-mail to certain people. Is this possible?",
+      "excerpt": "I am trying to see if there is a not-so-horrible way to have some <span class=\"highlight\">AWS</span> <span class=\"highlight\">Billing</span> Reports from the Cost Explorer (not the monthly <span class=\"highlight\">bill</span>) generated and distributed via e-mail to certain people. &hellip; ",
+      "title": "Automate AWS Billing Report Generation and Distribution"
+    },
+    {
+      "tags": [
+        "aws-billing",
+        "aws-organizations",
+        "azure-billing"
+      ],
+      "question_score": -1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": false,
+      "question_id": 67504236,
+      "item_type": "question",
+      "score": -1,
+      "last_activity_date": 1642154211,
+      "creation_date": 1620824556,
+      "body": "We have integrated AWS Billing invoices in Azure cost management such that in azure cost management, we can see the costs of all the AWS accounts we have in the root account along with Azure billing. Now we&#39;re removing our root account and every OU&#39;s we have in that root account is now associating with another root account. The new root account already has multiple OU inside which we have nothing to do with it.\nMy question is how can I set up the AWS Billing integration with Azure that takes AWS billing invoice of specific OU and send them over to Azure. as far as my understanding we can only set up integration with an AWS Root account or with an individual account, it doesn&#39;t operate on an OU level. I want this because I am only responsible to check billing invoices for my OU only or else it will show us the whole OU&#39;s billing we have in that root account and it will become much messier to track the cost down of my OU.\nI don&#39;t find any documentation on this. so any help would be greatly appreciated.\nThank you.",
+      "excerpt": "We have integrated <span class=\"highlight\">AWS</span> <span class=\"highlight\">Billing</span> invoices in Azure cost management such that in azure cost management, we can see the costs of all the <span class=\"highlight\">AWS</span> accounts we have in the root account along with Azure <span class=\"highlight\">billing</span>. &hellip; My question is how can I set up the <span class=\"highlight\">AWS</span> <span class=\"highlight\">Billing</span> integration with Azure that takes <span class=\"highlight\">AWS</span> <span class=\"highlight\">billing</span> invoice of specific OU and send them over to Azure. as far as my understanding we can only set up integration &hellip; ",
+      "title": "Integration of AWS billing invoices in Azure cost management"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 139
+}

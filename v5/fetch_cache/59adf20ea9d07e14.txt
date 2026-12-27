@@ -1,0 +1,1299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<rss version="2.0"
+		xmlns:content="http://purl.org/rss/1.0/modules/content/"
+		xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+		xmlns:dc="http://purl.org/dc/elements/1.1/"
+		xmlns:atom="http://www.w3.org/2005/Atom"
+
+			>
+
+	<channel>
+
+		<title>WordPress.org Forums &#187; [PDF Invoices &amp; Packing Slips for WooCommerce] Support</title>
+		<atom:link href="https://wordpress.org/support/plugin/woocommerce-pdf-invoices-packing-slips/feed/" rel="self" type="application/rss+xml" />
+		<link>https://wordpress.org/support/plugin/woocommerce-pdf-invoices-packing-slips/feed/</link>
+		<description></description>		<lastBuildDate>Sun, 27 Dec 2026 16:29:55 +0000</lastBuildDate>
+		<generator>https://bbpress.org/?v=2.7.0-alpha-4</generator>
+		<language>en-US</language>
+
+		
+		
+			
+				<item>
+					<guid>https://wordpress.org/support/topic/html-error-when-trying-to-print-invoice-packing-slips/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] HTML error when trying to print invoice &#038; packing slips</title>
+					<link>https://wordpress.org/support/topic/html-error-when-trying-to-print-invoice-packing-slips/</link>
+					<pubDate>Fri, 18 Dec 2026 20:54:13 +0000</pubDate>
+					<dc:creator>tsheridan</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">When trying to print an invoice or packing slip, the following html appears instead, along with a string of code (below). </p>
+
+
+
+<p class="wp-block-paragraph">Exception: attempt to perform an operation not authorized by the security policy `FILE&#8217; @ error/constitute.c/IsCoderAuthorized/477</p>
+
+
+
+<p class="wp-block-paragraph">Running Version 6.0.2 of the plugin, Avada theme 7.17.3 and WP 7.2. </p>
+
+
+
+<p class="wp-block-paragraph">I have no idea what is causing this or how to fix and need some direction on this please.</p>
+
+
+
+<pre class="wp-block-code"><code>/nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/lib/Cpdf.php (6107)<br /><br />#0 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/lib/Cpdf.php(6107): Imagick-&gt;readImage('file:///nas/con...')<br />#1 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/lib/Cpdf.php(6258): WPO\IPS\Vendor\Dompdf\Cpdf-&gt;addImagePngAlpha('file:///nas/con...', 57.4429133858, 727.754173228, 85.0393700787, 85.0393700787, 6)<br />#2 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Adapter/CPDF.php(672): WPO\IPS\Vendor\Dompdf\Cpdf-&gt;addPngFromFile('file:///nas/con...', 57.4429133858, 727.754173228, 85.0393700787, 85.0393700787)<br />#3 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer/Image.php(63): WPO\IPS\Vendor\Dompdf\Adapter\CPDF-&gt;image('file:///nas/con...', 57.4429133858, 29.0964566929, 85.0393700787, 85.0393700787, 'normal')<br />#4 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(305): WPO\IPS\Vendor\Dompdf\Renderer\Image-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\Image))<br />#5 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(140): WPO\IPS\Vendor\Dompdf\Renderer-&gt;_render_frame('image', Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\Image))<br />#6 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(207): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\Image))<br />#7 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(207): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\TableCell))<br />#8 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(207): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\TableRow))<br />#9 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(207): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\TableRowGroup))<br />#10 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Renderer.php(207): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\Table))<br />#11 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/FrameReflower/Page.php(148): WPO\IPS\Vendor\Dompdf\Renderer-&gt;render(Object(WPO\IPS\Vendor\Dompdf\FrameDecorator\Block))<br />#12 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/FrameDecorator/AbstractFrameDecorator.php(915): WPO\IPS\Vendor\Dompdf\FrameReflower\Page-&gt;reflow(NULL)<br />#13 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/src/Dompdf.php(817): WPO\IPS\Vendor\Dompdf\FrameDecorator\AbstractFrameDecorator-&gt;reflow()<br />#14 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Makers/PDFMaker.php(111): WPO\IPS\Vendor\Dompdf\Dompdf-&gt;render()<br />#15 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2053): WPO\IPS\Makers\PDFMaker-&gt;output()<br />#16 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2200): WPO\IPS\Documents\OrderDocument-&gt;get_pdf()<br />#17 /nas/content/live/bitterrootbota/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Main.php(668): WPO\IPS\Documents\OrderDocument-&gt;output_pdf('inline')<br />#18 /nas/content/live/bitterrootbota/wp-includes/class-wp-hook.php(353): WPO\IPS\Main-&gt;generate_document_ajax('')<br />#19 /nas/content/live/bitterrootbota/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters('', Array)<br />#20 /nas/content/live/bitterrootbota/wp-includes/plugin.php(523): WP_Hook-&gt;do_action(Array)<br />#21 /nas/content/live/bitterrootbota/wp-admin/admin-ajax.php(192): do_action('wp_ajax_generat...')<br />#22 {main}</code></pre>
+
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pdf-generation-failing-and-invoice-numbers-not-being-assigned/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] PDF generation failing and invoice numbers not being assigned</title>
+					<link>https://wordpress.org/support/topic/pdf-generation-failing-and-invoice-numbers-not-being-assigned/</link>
+					<pubDate>Fri, 18 Dec 2026 14:34:38 +0000</pubDate>
+					<dc:creator>pagan11460</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I maintain [a site] for my client at The Audubon Shop. We use WooCommerce PDF Invoices &amp; Packing Slips and need help with two issues affecting her order processing.</p>
+
+
+
+<ul>
+<li>PDF invoices cannot be generated or downloaded. Janet encountered the problem, and I reproduced it while trying to download an invoice from the WordPress administration area.</li>
+
+
+
+<li>Invoice numbers are not being assigned, which is disrupting her workflow.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The plugin is already running the current version available to our site.</p>
+
+
+
+<p class="wp-block-paragraph">The PDF request produces this error.</p>
+
+
+
+<pre class="wp-block-code"><code>Exception: attempt to perform an operation not authorized by the security policy `FILE' @ error/constitute.c/IsCoderAuthorized/477
+
+/nas/content/live/theaudubonshop/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/vendor/strauss/dompdf/dompdf/lib/Cpdf.php (6107)</code></pre>
+
+
+
+<p class="wp-block-paragraph">The stack trace shows <code>Imagick-&gt;readImage('file:///nas/con...')</code> being called through Dompdf’s <code>addImagePngAlpha()</code>, followed by <code>addPngFromFile()</code>. The failure occurs during PDF rendering.</p>
+
+
+
+<p class="wp-block-paragraph">I temporarily removed the logo from the PDF plugin’s settings, saved the settings, and retried the download. It still failed.</p>
+
+
+
+<p class="wp-block-paragraph">The site is hosted on WP Engine. They had an overnight infrastructure/security incident involving a Linux kernel vulnerability and temporarily disabled their SSH Gateway. I mention this as timing context. We have not established whether it is connected.</p>
+
+
+
+<p class="wp-block-paragraph">WP Engine reviewed the error and confirmed that ImageMagick’s security policy is blocking the <code>FILE</code> operation. They recommended checking the image, updating the plugin and its bundled Dompdf library, testing without the logo, and contacting you if the issue persisted. The plugin is current, and removing the logo did not resolve it.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please help determine the following?</p>
+
+
+
+<ol start="1">
+<li>What is triggering the blocked image-processing operation after the logo has been removed?</li>
+
+
+
+<li>Is there a supported workaround or plugin setting for this ImageMagick restriction?</li>
+
+
+
+<li>Could the failed PDF generation also explain why invoice numbers are not being assigned, or should we investigate numbering separately?</li>
+
+
+
+<li>Once the issue is corrected, how should we generate invoices for the affected orders while preserving the existing numbering sequence and avoiding duplicate numbers?</li>
+
+
+
+<li>If WP Engine needs to investigate or change something, what specific configuration should we ask them to check?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">Please let me know which logs, system information, version details, or settings screenshots you need. I can also provide the full stack trace.</p>
+
+
+
+<p class="wp-block-paragraph">Restoring PDF generation and invoice numbering is a priority because my client relies on them to process orders. Also, is there a way to assign the orders that are missing invoice numbers with invoice numbers???</p>
+
+
+
+<p class="wp-block-paragraph">Thank you.</p>
+
+
+<ul id="bbp-topic-revision-log-19100770" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19100770-item-19100798" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19100770-item-19100799" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/customized-reports-are-removed-after-update-of-plugin/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Customized reports are removed after update of plugin</title>
+					<link>https://wordpress.org/support/topic/customized-reports-are-removed-after-update-of-plugin/</link>
+					<pubDate>Thu, 17 Dec 2026 07:51:09 +0000</pubDate>
+					<dc:creator>justdenniz</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<pre class="wp-block-code"><code>Hi,<br /><br />We are experiencing an issue with customized reports being removed every time we update the plugin to a newer version.<br /><br />We are already using the dedicated folder specifically intended for customized reports. However, despite using this folder, our customized reports are still removed during every plugin update.<br /><br />This means that we have to manually restore our customized reports after each update, resulting in unnecessary additional work.<br /><br />As a result, we have disabled automatic updates for this plugin to prevent our customizations from being lost unexpectedly.<br /><br />Is this a known issue? Since we are already using the designated folder for customized reports, we would expect these files to remain untouched during plugin updates.<br /><br />Is there a permanent solution to prevent this from happening?<br /><br />Ideally, we would like to re-enable automatic updates without having to worry about losing our customized reports.<br /><br />Thank you in advance for your assistance!<br /><br /></code></pre>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/typeerror-with-jetpack-sync-in-version-6-0-1/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] TypeError with Jetpack sync in version 6.0.1</title>
+					<link>https://wordpress.org/support/topic/typeerror-with-jetpack-sync-in-version-6-0-1/</link>
+					<pubDate>Tue, 15 Dec 2026 12:38:45 +0000</pubDate>
+					<dc:creator>laja2178</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Hello,<br />Since updating to version 6.0.1 (PHP 8.1.35, WordPress 6.4.3), a fatal TypeError still occurs when Jetpack Sync triggers <code>plugin_action_links</code> with <code>null</code> as <code>$plugin_data</code>:<br /><code>Uncaught TypeError: WPO_WCPDF::filter_legacy_addon_action_links(): Argument #3 ($plugin_data) must be of type array, null given in woocommerce-pdf-invoices-packingslips.php:658</code><br />Called via <code>Automattic\Jetpack\Sync\Modules\Callables-&gt;set_plugin_action_links()</code>.<br />Could you make <code>$plugin_data</code> nullable (<code>?array $plugin_data = null</code>) in the next release? Thank you!</p>
+</blockquote>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/setup-issues-7/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Setup issues</title>
+					<link>https://wordpress.org/support/topic/setup-issues-7/</link>
+					<pubDate>Mon, 14 Dec 2026 18:25:15 +0000</pubDate>
+					<dc:creator>jianping cheng</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Is this plugin compatible with the TranslatePress multilingual plugin and the Multi Currency plugin? Can it display the appropriate language and currency based on the language in which the user placed their order and the currency used for checkout?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/invoice-img-showing-html-only/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Invoice img showing html only</title>
+					<link>https://wordpress.org/support/topic/invoice-img-showing-html-only/</link>
+					<pubDate>Thu, 10 Dec 2026 06:30:27 +0000</pubDate>
+					<dc:creator>Jason Houge</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">As per the online documentation:<br /></p>
+
+
+
+<p class="wp-block-paragraph">In a custom template<br />If you have created a custom template, you can achieve the same thing without having to figure out the server path. Simply add the image to your PDF template folder and use the following code snippet:</p>
+
+
+
+<pre class="wp-block-code"><code>&lt;img src="&lt;?php echo $this-&gt;get_template_path(); ?&gt;/image.jpg"/&gt;</code></pre>
+
+
+
+<p class="wp-block-paragraph">This USED to work flawlessly, but recently it switched to instead showing the raw HTML:</p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" alt="" src="https://i0.wp.com/i.gyazo.com/89b7b1cd01a7552db8a988ef3beb59e2.png?ssl=1"/></figure>
+
+
+<ul id="bbp-topic-revision-log-19094038" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19094038-item-19094040" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19094038-item-19094041" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/invoice-stopped-generating/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Invoice stopped generating</title>
+					<link>https://wordpress.org/support/topic/invoice-stopped-generating/</link>
+					<pubDate>Fri, 04 Dec 2026 14:15:39 +0000</pubDate>
+					<dc:creator>fatsteve</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph"> I use this plugin to generate invoices for woocommerce orders and subscriptions usually invoices appear in the users account without a problem, however occasionally they don’t appear and we cannot workout what’s causing this as they should appear for every order upon order completion. Any support on this would be much appreciated.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/rupee-symbol-not-loading/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Rupee Symbol Not Loading</title>
+					<link>https://wordpress.org/support/topic/rupee-symbol-not-loading/</link>
+					<pubDate>Thu, 03 Dec 2026 17:14:37 +0000</pubDate>
+					<dc:creator>Saket Jajodia</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">From past few months rupee symbol isn&#8217;t loading in pdf invoice (however in order page symbol is visible)<br /><a href="https://app.screencast.com/vB6Nd8RqHyXYJ" rel="nofollow ugc">https://app.screencast.com/vB6Nd8RqHyXYJ</a></p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/incorrect-font/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] incorrect font</title>
+					<link>https://wordpress.org/support/topic/incorrect-font/</link>
+					<pubDate>Sun, 29 Nov 2026 21:30:45 +0000</pubDate>
+					<dc:creator>gnfb</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">all of a sudden the print invoice and the print pack slip when ready to print are in some foreign font i have swapped to another plugin and the font is fine on that one any ideas</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/composite-product-component-prices-missing-in-version-6-0-1/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Composite Product Component Prices Missing in Version 6.0.1</title>
+					<link>https://wordpress.org/support/topic/composite-product-component-prices-missing-in-version-6-0-1/</link>
+					<pubDate>Fri, 27 Nov 2026 15:53:33 +0000</pubDate>
+					<dc:creator>DevanToast</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph"><strong>Topic Title:</strong> Composite Product Component Prices Missing in Version 6.0.1</p>
+
+
+
+<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;ve recently updated PDF Invoices &amp; Packing Slips for WooCommerce from version 5.16.6 to version 6.0.1, and have noticed an issue with how Composite Products are displayed on PDF invoices.</p>
+
+
+
+<p class="wp-block-paragraph">Previously, individual component prices were displayed correctly on the PDF invoice, alongside the composite product. However, since updating to version 6.0.1, only the overall composite product total is displayed, and the individual component prices are no longer shown.</p>
+
+
+
+<p class="wp-block-paragraph">The component names and individual prices are still present and displaying correctly within the WooCommerce order details, so the issue appears to be with how the PDF invoice plugin retrieves or outputs the component pricing.</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;ve tested this by rolling back to version 5.16.6, and can confirm that everything works as expected again. The issue is therefore isolated to the newer version.</p>
+
+
+
+<p class="wp-block-paragraph">Could you investigate whether there has been a regression in the Composite Products compatibility introduced in version 6.0.0 or 6.0.1?</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;re happy to provide further information or access to a staging environment if required.</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/nvoice-numbers-skipped-after-sending-woocommerce-test-emails/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] nvoice numbers skipped after sending WooCommerce test emails</title>
+					<link>https://wordpress.org/support/topic/nvoice-numbers-skipped-after-sending-woocommerce-test-emails/</link>
+					<pubDate>Tue, 24 Nov 2026 17:58:43 +0000</pubDate>
+					<dc:creator>David_</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;m using PDF Invoices &amp; Packing Slips 5.16.6 (free version) together with WooCommerce Subscriptions, and I&#8217;ve recently noticed an issue with invoice numbering.</p>
+
+
+
+<p class="wp-block-paragraph">On November 19, I sent three test emails to my own email address using the native WooCommerce test email feature while customizing the completed order and completed renewal order notifications. Both are configured to include PDF invoices.</p>
+
+
+
+<p class="wp-block-paragraph">Today, I noticed that my invoice numbering had jumped from 114 to 118.</p>
+
+
+
+<p class="wp-block-paragraph">After checking the invoice number tracking tool and WP Mail Logging, I found that numbers 115, 116 and 117 had been assigned at the exact times of the three test emails. All three entries are associated with order ID #0 and appear as unknown/deleted. No PDF attachments appear in the corresponding email logs.</p>
+
+
+
+<p class="wp-block-paragraph">It seems that sending these test emails may have consumed actual invoice numbers.</p>
+
+
+
+<p class="wp-block-paragraph">As sequential and chronological invoice numbering is a legal requirement in Spain, I&#8217;d like to understand what happened and avoid this in the future.</p>
+
+
+
+<p class="wp-block-paragraph">Are you aware of this behaviour? Has it perhaps been addressed in version 6.0.0, or is there a recommended way to prevent it?</p>
+
+
+
+<p class="wp-block-paragraph">I&#8217;d be happy to provide screenshots or any additional information if needed.</p>
+
+
+
+<p class="wp-block-paragraph">Many thanks for your help and for your work on the plugin.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fatal-error-generating-an-invoice/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Fatal Error generating an Invoice</title>
+					<link>https://wordpress.org/support/topic/fatal-error-generating-an-invoice/</link>
+					<pubDate>Tue, 24 Nov 2026 16:05:29 +0000</pubDate>
+					<dc:creator>Dillx</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Fatal error: Call to undefined method WPO\IPS\Documents\Invoice::wc_price()</p>
+
+
+
+<p class="wp-block-paragraph">Last order shows as 200: parsererror</p>
+
+
+
+<p class="wp-block-paragraph">Only happened since upgrading to latest versions of this plugin and premium template plugin</p>
+
+
+
+<p class="wp-block-paragraph">PHP 8.4</p>
+
+
+
+<p class="wp-block-paragraph">Am unable to produce any invoices of any template, packing slips are unaffected</p>
+
+
+
+<p class="wp-block-paragraph">&#8216;System&#8217; indicated that sites were ready for version 6</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/critical-error-when-completing-order/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Critical error when completing order</title>
+					<link>https://wordpress.org/support/topic/critical-error-when-completing-order/</link>
+					<pubDate>Tue, 24 Nov 2026 10:51:24 +0000</pubDate>
+					<dc:creator>ampersandmatt</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">Orders are showing an error to customers causing them to try and repeat the order.</p>
+
+
+
+<p class="wp-block-paragraph">The error in the log is:</p>
+
+
+
+<p class="wp-block-paragraph">Uncaught ArgumentCountError: Too few arguments to function WPO\IPS\Main::add_document_link_to_email(), 3 passed in /wp-includes/class-wp-hook.php on line 353 and exactly 4 expected in /wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Main.php:2463</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/php-fatal-error-uncaught-typeerror-21/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] PHP Fatal Error: Uncaught TypeError</title>
+					<link>https://wordpress.org/support/topic/php-fatal-error-uncaught-typeerror-21/</link>
+					<pubDate>Tue, 24 Nov 2026 09:48:51 +0000</pubDate>
+					<dc:creator>marketeeringroup</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">We are seeing the following fatal error on our site, after updating to version 6.0 of the plugin:</p>
+
+
+
+<p class="wp-block-paragraph">PHP Fatal error: Uncaught TypeError: WPO\IPS\Main::add_document_link_to_address_section(): Argument #3 ($sent_to_admin) must be of type bool, null given, called in /nas/content/live/orderhhcom/wp-includes/class-wp-hook.php on line 353 and defined in /nas/content/live/orderhhcom/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Main.php:2449</p>
+
+
+
+<p class="wp-block-paragraph">Can you please review this, and let us know if there is a fix available?</p>
+
+
+
+<p class="wp-block-paragraph">Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/packing-slip-thumb-photo/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] packing slip thumb photo</title>
+					<link>https://wordpress.org/support/topic/packing-slip-thumb-photo/</link>
+					<pubDate>Mon, 23 Nov 2026 22:00:03 +0000</pubDate>
+					<dc:creator>rainsey</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi, </p>
+
+
+
+<p class="wp-block-paragraph">Is it possible to include the photo of the image brought in the packing slip template?</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/bug-report-shop-name-html/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Bug report: shop name html&#8230;</title>
+					<link>https://wordpress.org/support/topic/bug-report-shop-name-html/</link>
+					<pubDate>Sat, 21 Nov 2026 17:13:01 +0000</pubDate>
+					<dc:creator>Glenn</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph">In my Shop Name, I&#8217;ve been using the <code>&lt;br&gt;</code> code to create a line break.</p>
+
+
+
+<p class="wp-block-paragraph">Until recently, this had worked great. However, since a recent update (6.0.0, I think), that <code>&lt;br&gt;</code> html is now displaying on the PDF.</p>
+
+
+
+<p class="wp-block-paragraph">Expected: it should create a line break, and not display <code>&lt;br&gt;</code>.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fatal-php-error-line-918/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Fatal PHP error &#8211; Line 918</title>
+					<link>https://wordpress.org/support/topic/fatal-php-error-line-918/</link>
+					<pubDate>Fri, 20 Nov 2026 02:28:52 +0000</pubDate>
+					<dc:creator>mcsalesllc</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Receiving this error with PHP 8.5 and plugin version 6.0.0. </p>
+
+
+
+<p class="wp-block-paragraph">Fatal error: WPO\IPS\Documents\OrderDocumentMethods::get_tax_rate_by_id(): Argument #1 ($rate_id) must be of type int, string given, called in /home/u411627857/domains/mc-salesllc.com/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php on line 918</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/critical-error-when-attempting-to-download-generate-invoice-pdf/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Critical error when attempting to download/generate invoice PDF</title>
+					<link>https://wordpress.org/support/topic/critical-error-when-attempting-to-download-generate-invoice-pdf/</link>
+					<pubDate>Thu, 19 Nov 2026 19:03:49 +0000</pubDate>
+					<dc:creator>adroofing08</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello! We updated the plugin to the latest version last night. We have some tax plugins on the site and it caused a conflict. </p>
+
+
+
+<p class="wp-block-paragraph">When our sales team tried to download the invoice they were met with the following error:</p>
+
+
+
+<pre class="wp-block-code"><code>Fatal error: WPO\IPS\Documents\OrderDocumentMethods::get_tax_rate_by_id(): Argument #1 ($rate_id) must be of type int, string given, called in /home/330789.cloudwaysapps.com/qcwnabagqp/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php on line 918</code></pre>
+
+
+
+<p class="wp-block-paragraph">Because there was no other plugin update available I updated the line to this and is is now working:</p>
+
+
+
+<p class="wp-block-paragraph">Before:</p>
+
+
+
+<pre class="wp-block-code"><code>$tax_rate = $this-&gt;get_tax_rate_by_id( $tax_id, $order );</code></pre>
+
+
+
+<p class="wp-block-paragraph">After:</p>
+
+
+
+<pre class="wp-block-code"><code>$tax_rate = $this-&gt;get_tax_rate_by_id( (int) $tax_id, $order );</code></pre>
+
+
+
+<p class="wp-block-paragraph">I just wanted to reach out about the error has I had to make a direct change and wasn&#8217;t sure if the team was aware. Thank you!</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/preview-not-updating-text-alignment-not-working/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Preview not updating &#8211; text alignment not working</title>
+					<link>https://wordpress.org/support/topic/preview-not-updating-text-alignment-not-working/</link>
+					<pubDate>Thu, 19 Nov 2026 01:32:37 +0000</pubDate>
+					<dc:creator>kds26</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hi,</p>
+
+
+
+<p class="wp-block-paragraph">I have my company information in the Shop Additional Info as follows.</p>
+
+
+
+<pre class="wp-block-code"><code>&lt;h3 align="right"&gt;Company&lt;/h3&gt;&lt;p align="right"&gt;Address<br />Phone<br />ABN<br />ACN&lt;/p&gt;</code></pre>
+
+
+
+<p class="wp-block-paragraph">With the lastest update is is aligning this text left.</p>
+
+
+
+<p class="wp-block-paragraph">The preview is also not changing when I edit it. I also tried inputting in the Shop Name, Shop Address Line 1 etc. but the preview also didn&#8217;t update even once saved.</p>
+
+
+
+<p class="wp-block-paragraph">Can you please advise how I can align this text right again please. Thank you.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/tax-rate-issue-2/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] tax rate issue</title>
+					<link>https://wordpress.org/support/topic/tax-rate-issue-2/</link>
+					<pubDate>Tue, 17 Nov 2026 20:58:44 +0000</pubDate>
+					<dc:creator>joebarrettaccess</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Bug Report: Fatal Error Generating WooCommerce PDF Invoice</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Plugin:</strong> WooCommerce PDF Invoices &amp; Packing Slips (WP Overnight)<br /><strong>Issue:</strong> PDF invoice generation fails with a PHP fatal error.Error Message</p>
+
+
+
+<pre class="wp-block-code"><code>Fatal error: WPO\IPS\Documents\OrderDocumentMethods::get_tax_rate_by_id(): Argument #1 ($rate_id) must be of type int, string given, called in /home/fds/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php on line 918</code></pre>
+
+
+
+<p class="wp-block-paragraph"><strong>Error location:</strong></p>
+
+
+
+<pre class="wp-block-code"><code>/home/fdsfds/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php (987)</code></pre>
+
+
+
+<p class="wp-block-paragraph">Full Stack Trace</p>
+
+
+
+<pre class="wp-block-code"><code>#0 /home/fdsds/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php(918): WPO\IPS\Documents\OrderDocumentMethods-&gt;get_tax_rate_by_id()<br /><br />#1 /home/fdfds/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php(824): WPO\IPS\Documents\OrderDocumentMethods-&gt;get_tax_rate()<br /><br />#2 /home/fdsfds/public_html/wp-content/themes/flatsome-child/woocommerce/pdf/ponumber/invoice.php(128): WPO\IPS\Documents\OrderDocumentMethods-&gt;order_items()<br /><br />#3 /home/fdas/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2441): include('/home/fdas/p...')<br /><br />#4 /home/fdsa/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2149): WPO\IPS\Documents\OrderDocument-&gt;render_template()<br /><br />#5 /home/fda/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2052): WPO\IPS\Documents\OrderDocument-&gt;get_html()<br /><br />#6 /home/fdsas/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocument.php(2200): WPO\IPS\Documents\OrderDocument-&gt;get_pdf()<br /><br />#7 /home/fdsa/public_html/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Main.php(642): WPO\IPS\Documents\OrderDocument-&gt;output_pdf()<br /><br />#8 /home/fdas/public_html/wp-includes/class-wp-hook.php(353): WPO\IPS\Main-&gt;generate_document_ajax()<br /><br />#9 /home/fdsa/public_html/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters()<br /><br />#10 /home/fds/public_html/wp-includes/plugin.php(523): WP_Hook-&gt;do_action()<br /><br />#11 /home/fdsa/public_html/wp-admin/admin-ajax.php(192): do_action()<br /><br />#12 {main}</code></pre>
+
+
+
+<p class="wp-block-paragraph">Suspected Cause</p>
+
+
+
+<p class="wp-block-paragraph">The <code>get_tax_rate_by_id()</code> method requires an integer tax rate ID but is receiving a string.</p>
+
+
+
+<p class="wp-block-paragraph">The failure occurs during invoice rendering when tax information is retrieved for order items.</p>
+
+
+
+<p class="wp-block-paragraph">Potential contributing factors:</p>
+
+
+
+<ul>
+<li>A regression introduced by stricter type handling in the PDF invoice plugin.</li>
+
+
+
+<li>An incompatible tax identifier supplied by WooCommerce or WooCommerce AvaTax.</li>
+
+
+
+<li>The custom invoice template at <code>flatsome-child/woocommerce/pdf/ponumber/invoice.php</code>, line 128, which invokes <code>order_items()</code>.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">The screenshot does not establish which component supplied the invalid tax rate ID.Requested Investigation / Fix</p>
+
+
+
+<ol start="1">
+<li>Inspect <code>OrderDocumentMethods.php</code>, lines 918 and 987, and determine the actual value and origin of <code>$rate_id</code>.</li>
+
+
+
+<li>Check whether the tax rate identifier is numeric or contains a nonnumeric value from AvaTax.</li>
+
+
+
+<li>Verify whether the issue was introduced by a recent PDF Invoices &amp; Packing Slips plugin update.</li>
+
+
+
+<li>Add type validation before calling <code>get_tax_rate_by_id()</code>, ensuring nonnumeric tax IDs are handled safely.</li>
+
+
+
+<li>Verify compatibility with the custom invoice template and test PDF generation on orders with different tax configurations.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Expected result:</strong> PDF invoices generate successfully without PHP fatal errors, while preserving accurate tax amounts and order information.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/crashes-on-some-admin-pages/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Crashes on some admin pages</title>
+					<link>https://wordpress.org/support/topic/crashes-on-some-admin-pages/</link>
+					<pubDate>Tue, 17 Nov 2026 09:22:21 +0000</pubDate>
+					<dc:creator>is0ph</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 4						</p>
+						<p class="wp-block-paragraph">Hello,<br />I’ve just received an email about an error on my site caused by PDF Invoices &amp; Packing Slips for WooCommerce. It affects some admin pages of the Booking Activities plugin suite but is attributed to PDF Invoices &amp; Packing Slips for WooCommerce.<br />Disabling PDF Invoices &amp; Packing Slips for WooCommerce solves the problem but is  not a long term solution.<br />(I will also contact the developer of Booking Activities).</p>
+
+
+
+<p class="wp-block-paragraph">Here are the details (sorry for their french):<br />Une erreur de type E_ERROR a été causée dans la ligne 434 du fichier /home/……/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Admin.php. Message d’erreur : Uncaught TypeError: WPO\IPS\Admin::add_meta_boxes(): Argument #2 ($post_or_order_object) must be of type object, null given, called in /home/……/wp-includes/class-wp-hook.php on line 353 and defined in /home/……/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Admin.php:434<br />Stack trace: 0 /home/……/wp-includes/class-wp-hook.php(353): WPO\IPS\Admin-&gt;add_meta_boxes(&#8216;booking-activit…&#8217;, NULL) 1 /home/……/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters(NULL, Array) 2 /home/……/wp-includes/plugin.php(523): WP_Hook-&gt;do_action(Array) 3 /home/……/wp-content/plugins/ba-prices-and-credits/controller/controller-booking-passes.php(37): do_action(&#8216;add_meta_boxes&#8217;, &#8216;booking-activit…&#8217;, NULL) 4 /home/……/wp-includes/class-wp-hook.php(353): bapap_allow_meta_boxes_in_booking_pass_editor(&#8221;) 5 /home/……/wp-includes/class-wp-hook.php(377): WP_Hook-&gt;apply_filters(NULL, Array) 6 /home/……/wp-includes/plugin.php(523): WP_Hook-&gt;do_action(Array) 7 /home/……/wp-admin/admin.php(242): do_action(&#8216;load-booking-ac…&#8217;) 8 {main}</p>
+
+
+
+<p class="wp-block-paragraph">thrown</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/problem-with-pdf-invoices-through-wp-lister-for-ebay/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Problem with PDF invoices through WP-Lister for ebay</title>
+					<link>https://wordpress.org/support/topic/problem-with-pdf-invoices-through-wp-lister-for-ebay/</link>
+					<pubDate>Tue, 17 Nov 2026 07:27:06 +0000</pubDate>
+					<dc:creator>dinobros1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 3						</p>
+						<p class="wp-block-paragraph"><strong>2026-11-17T06:53:48+00:00</strong> <strong>Critical</strong> Fatal error: WPO\IPS\Documents\OrderDocumentMethods::get_tax_rate_by_id(): Argument #1 ($rate_id) must be of type int, string given, called in /home/dh_4m8ihm/vinylgroovemusic.com.au/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php on line 918 (/home/dh_4m8ihm/vinylgroovemusic.com.au/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/includes/Documents/OrderDocumentMethods.php:987)</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/requiring-6-0-version-but-not-available/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Requiring 6.0 version but not available</title>
+					<link>https://wordpress.org/support/topic/requiring-6-0-version-but-not-available/</link>
+					<pubDate>Mon, 16 Nov 2026 17:02:47 +0000</pubDate>
+					<dc:creator>rvsg1</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<figure class="wp-block-image"><img alt="" src="https://wordpress.org/45df9458-236d-4520-b569-e0b751d47376"/></figure>
+
+
+
+<p class="wp-block-paragraph">the Premium and Professional components say that the base version has to be version 6.0 but that is not available.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/fail-during-payment-process/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Fail during payment process</title>
+					<link>https://wordpress.org/support/topic/fail-during-payment-process/</link>
+					<pubDate>Wed, 11 Nov 2026 13:01:37 +0000</pubDate>
+					<dc:creator>lilith2026</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">I built a campervan rental website, using WooCommerce, Elementor, and PDF Invoices &amp; Packing Slips for WooCommerce.</p>
+
+
+
+<p class="wp-block-paragraph">I need help investigating an invoice-numbering issue involving an unpaid, cancelled order.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What happened</strong></p>
+
+
+
+<p class="wp-block-paragraph">A customer attempted to make a booking, but the payment was not completed. The order remained in “Pending payment” status and was subsequently cancelled automatically by WooCommerce when the payment time limit was reached. No payment was collected.</p>
+
+
+
+<p class="wp-block-paragraph">The only relevant order note I can see confirms that the unpaid order was cancelled because the time limit had been reached.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>What the plugin shows</strong></p>
+
+
+
+<p class="wp-block-paragraph">Under <strong>Advanced → Numbers</strong>, the following entries appear for the same order:NumberDate and time displayedOrderType121 November 2026, 22:56:44#1702“gapped”1410 November 2026, 18:26:08#1702“invoice”</p>
+
+
+
+
+
+
+<p class="wp-block-paragraph">However, I have not been able to establish whether a PDF for invoice number 12 was successfully generated or emailed, or why the same order later received invoice number 14. The available order notes do not explain this.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Could you please help me clarify the following?</strong></p>
+
+
+
+<ol start="1">
+<li>What does “gapped” mean in this specific situation, and what could explain number 12 being recorded against an order that currently has invoice number 14?</li>
+
+
+
+<li>Which database records or existing logs should I check to determine whether invoice 12 was generated or emailed, and whether its data was subsequently changed or removed?</li>
+
+
+
+<li>What is the recommended procedure for handling this discrepancy and continuing the numbering sequence while preserving existing invoice numbers and a clear audit trail? We need to keep accurate records for accounting and tax purposes.</li>
+
+
+
+<li>Which settings control automatic invoice creation for unpaid, cancelled or failed orders, and do those settings also restrict manual invoice creation from the order screen?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">I would appreciate your guidance on identifying the cause before making any changes to the invoice data or numbering.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your help.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" alt="" src="https://i0.wp.com/cpages2.indoletools.com/northvantravel/wp-content/uploads/2026/11/facturas.png?ssl=1"/></figure>
+
+
+
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" alt="" src="https://i0.wp.com/cpages2.indoletools.com/northvantravel/wp-content/uploads/2026/11/facturas3.jpg?ssl=1"/></figure>
+
+
+<ul id="bbp-topic-revision-log-19070202" class="bbp-topic-revision-log">
+
+	<li id="bbp-topic-revision-log-19070202-item-19077023" class="bbp-topic-revision-log-item">
+	</li>
+	<li id="bbp-topic-revision-log-19070202-item-19077024" class="bbp-topic-revision-log-item">
+	</li>
+
+</ul>
+
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/bar-code-on-packing-slip/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Bar Code on packing slip</title>
+					<link>https://wordpress.org/support/topic/bar-code-on-packing-slip/</link>
+					<pubDate>Mon, 09 Nov 2026 20:57:18 +0000</pubDate>
+					<dc:creator>mdj101</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi all</p>
+
+
+
+<p class="wp-block-paragraph">Is it possible to print a barcode on the packing slip that relates to the order number? I can then scan the barcode in a UI to generate labels etc.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/display-the-checkout-field-on-the-invoice/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Display the checkout field on the invoice</title>
+					<link>https://wordpress.org/support/topic/display-the-checkout-field-on-the-invoice/</link>
+					<pubDate>Sun, 08 Nov 2026 14:06:55 +0000</pubDate>
+					<dc:creator>gilesytheking</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">hi,</p>
+
+
+
+<p class="wp-block-paragraph">I have enabled the checkout field in the options and have set this up to capture an option PO number for customer reference. How can I display this on the PDF invoice? </p>
+
+
+
+<figure class="wp-block-image"><img alt="" src="https://wordpress.org/23f3c6bb-0903-442f-ac3d-b355f58754d0"/></figure>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pdf-file-name-3/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] PDF file name</title>
+					<link>https://wordpress.org/support/topic/pdf-file-name-3/</link>
+					<pubDate>Fri, 06 Nov 2026 08:47:05 +0000</pubDate>
+					<dc:creator>Noople</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 1						</p>
+						<p class="wp-block-paragraph">Hi, </p>
+
+
+
+<p class="wp-block-paragraph">Is it possible to set up PDF file name without &#8220;Order-&#8221; to have only the order number as file name?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!<br />Thomas</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/pdf-file-name-4/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] PDF file name</title>
+					<link>https://wordpress.org/support/topic/pdf-file-name-4/</link>
+					<pubDate>Fri, 06 Nov 2026 08:43:44 +0000</pubDate>
+					<dc:creator>Noople</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 5						</p>
+						<p class="wp-block-paragraph">Hi</p>
+
+
+
+<p class="wp-block-paragraph">I can&#8217;t find any settings for the generated PDF file name. I would like to have it without &#8220;Order-&#8221; before the order number. Is it possible to set it up only the order number as file name?</p>
+
+
+
+<p class="wp-block-paragraph">Thanks!<br />Thomas </p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/503-error-55/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] 503 Error</title>
+					<link>https://wordpress.org/support/topic/503-error-55/</link>
+					<pubDate>Fri, 30 Oct 2026 05:32:49 +0000</pubDate>
+					<dc:creator>jonny001</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">We have 2 orders that when we open the invoice it just delivers an 503 error. When going into settings, we also see a 503 error under the tag PDF on the general settings page. The 2 orders were created within the space of an hour or so, along with other orders, that we can access the invoice.<br /><br />Error message when attempting to open invoice:</p>
+
+
+
+<p class="wp-block-paragraph">Service Unavailable</p>
+
+
+
+<p class="wp-block-paragraph">The server is temporarily unable to service your request due to maintenance downtime or capacity problems. Please try again later.</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+				
+				<item>
+					<guid>https://wordpress.org/support/topic/automatically-assign-invoice-numbers-on-completed-status-without-generating-pdfs/</guid>
+					<title>[PDF Invoices &#038; Packing Slips for WooCommerce] Automatically assign invoice numbers on Completed status without generating PDFs</title>
+					<link>https://wordpress.org/support/topic/automatically-assign-invoice-numbers-on-completed-status-without-generating-pdfs/</link>
+					<pubDate>Wed, 28 Oct 2026 19:38:51 +0000</pubDate>
+					<dc:creator>lucapers</dc:creator>
+
+					
+					<description>
+						<![CDATA[
+						<p>
+							Replies: 2						</p>
+						<p class="wp-block-paragraph">Hello,</p>
+
+
+
+<p class="wp-block-paragraph">We are considering using your free plugin, PDF Invoices &amp; Packing Slips for WooCommerce, exclusively for sequential invoice numbering.</p>
+
+
+
+<p class="wp-block-paragraph">Our official invoices are generated externally in Yuki, through a WooCommerce integration.</p>
+
+
+
+<p class="wp-block-paragraph">We would like to achieve the following workflow:</p>
+
+
+
+<ol start="1">
+<li>A WooCommerce order changes to <code>Completed</code>.</li>
+
+
+
+
+
+
+<li>The invoice number is stored in the WooCommerce order metadata.</li>
+
+
+
+<li>Our external integration reads this number and forwards it to Yuki, where the official invoice is generated.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We do not want WooCommerce to generate, email or offer downloadable PDF invoices to customers.</p>
+
+
+
+<p class="wp-block-paragraph">Could you please clarify:</p>
+
+
+
+<ol start="1">
+<li>Can your plugin automatically assign an invoice number when an order reaches <code>Completed</code>, without generating a PDF file?</li>
+
+
+
+<li>Is this possible using the free version and its standard settings, without custom PHP code?</li>
+
+
+
+<li>Which order metadata key contains the formatted invoice number in the current version? Is <code>_wcpdf_formatted_invoice_number</code> still supported?</li>
+
+
+
+<li>Is the invoice number available immediately after the order reaches <code>Completed</code>, so that another integration can retrieve it?</li>
+
+
+
+<li>Can we disable customer access to PDF invoices while retaining the automatic numbering functionality?</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">We are using WooCommerce with HPOS enabled.</p>
+
+
+
+<p class="wp-block-paragraph">Thank you for your assistance!</p>
+
+
+
+<p class="wp-block-paragraph">Best regards,<br />Luc</p>
+						]]>
+					</description>
+
+					
+					
+					
+				</item>
+
+							
+		
+	</channel>
+	</rss>

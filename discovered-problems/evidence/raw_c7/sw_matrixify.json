@@ -1,0 +1,43 @@
+{
+  "topic": "Matrixify",
+  "count": 4,
+  "errors": [],
+  "results": [
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Matrixify",
+      "date": "2018-09-21",
+      "engagement": 4,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/52440888/how-to-fix-or-work-around-apparent-bug-in-plotlys-event-dataplotly-hover-wh",
+      "snippet": "How to fix or work around apparent bug in plotly&#39;s event_data(\"plotly_hover\") when interrogating 3d surface plots"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Matrixify",
+      "date": "2017-04-21",
+      "engagement": 2,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/43550924/how-do-i-just-create-a-parse-tree-with-perl6-grammar",
+      "snippet": "How do I just create a parse tree with perl6 grammar?"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Matrixify",
+      "date": "2022-07-13",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/72961734/convert-map-to-raw-json-convertion-using-java",
+      "snippet": "Convert Map to Raw JSON convertion using java"
+    },
+    {
+      "source": "stackexchange_stackoverflow",
+      "query": "Matrixify",
+      "date": "2020-03-15",
+      "engagement": 1,
+      "scope": "question",
+      "url": "https://stackoverflow.com/questions/60697256/generating-all-possible-binary-matrices-such-that-each-row-and-column-adds-up-to",
+      "snippet": "Generating all possible binary matrices such that each row and column adds up to AT MOST 1 for each matrix"
+    }
+  ]
+}

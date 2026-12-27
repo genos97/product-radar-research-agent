@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "tags": [
+        "sap-cloud-platform",
+        "sap-cloud-sdk",
+        "sap-cloud-foundry",
+        "sap-business-technology-platform"
+      ],
+      "question_score": 2,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 66688518,
+      "item_type": "question",
+      "score": 2,
+      "last_activity_date": 1616367428,
+      "creation_date": 1616060839,
+      "body": "We are working on SaaS application development on SAP BTP ,facing very strange issue ,with new subaccounts  ,after publishing our application through SaaS registry service and implementation of all call backs and including dependency call back ,when we are creating a new Tenant Subaccount and doing a subscription facing issue in login steps below ---\n\nsubscription is working fine and able to generate tenant specific url.\nWhen user login to application unbale to call any backend service api via logged in User as XSUAA is unable to authenticate as JWT signature is not valid -\n\n&quot;&lt;error_description&gt;Cannot verify signature of access\ntoken&lt;/error_description&gt; invalid_token&quot;\n\nSame workflow works fine with old subaccounts created some time back for testing purposes.\nFacing issue with newly created Subaccounts for tenant.\n\nPlease help.\nThanks,\nSiddharth",
+      "excerpt": "We are working on <span class=\"highlight\">SaaS</span> application development on SAP BTP ,facing very strange issue ,with new subaccounts  ,after publishing our application through <span class=\"highlight\">SaaS</span> registry service and implementation of all call &hellip; service api via logged in User as XSUAA is unable to authenticate as JWT signature is not valid -\n\n&quot;&lt;error_description&gt;Cannot verify signature of access\ntoken&lt;/error_description&gt; invalid_token&quot;\n\nSame <span class=\"highlight\">workflow</span> &hellip; ",
+      "title": "Invalid JWT token for New subaccount in SaaS"
+    },
+    {
+      "tags": [
+        "continuous-integration",
+        "project-management",
+        "saas"
+      ],
+      "question_score": 0,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 25702133,
+      "item_type": "question",
+      "score": 0,
+      "last_activity_date": 1412358900,
+      "creation_date": 1410019697,
+      "body": "I am leading a SaaS application. Let&#39;s say it is a java data analysis system delivered over Rest API. I have several developers, and we use \n\n\na repository (e.g. git, hg, say on bitbucket or github), \nscrum agile workflow (using e.g.  jira agile, youtrack), \ncontinuous integration (e.g. jenkins, bamboo)\nmaven\n\n\nI am wondering what are the best practices (and pros/cons) in splitting the big project  into subprojects (if at all).\n\nGenerally, I can see the following logical modules:\n\n\nrest interface\nDataAnalytics API (no implementation) \nranking modules: Module1, Module2, ..\ncategorization modules: Module1, Module2\nvisualization\netc\n\n\nDo I want to make it one big repository with several subprojects? But then \n\n\nI need to keep track of versions, and \nmake sure that the CI server builds only the relevant subproject when something is committed (I probably do not want to build and retest the rest interface when a categorization module is updated)\n\n\nOr do I want to make one repository for each project?\n\nAny other possibilities/things I should consider?",
+      "excerpt": "I am leading a <span class=\"highlight\">SaaS</span> application. Let&#39;s say it is a java data analysis system delivered over Rest API. &hellip; I have several developers, and we use \n\n\na repository (e.g. git, hg, say on bitbucket or github), \nscrum agile <span class=\"highlight\">workflow</span> (using e.g. &hellip; ",
+      "title": "Organizing an saas project"
+    },
+    {
+      "tags": [
+        "gmail",
+        "gmail-api"
+      ],
+      "question_score": 26,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 2,
+      "is_answered": true,
+      "question_id": 37534548,
+      "item_type": "question",
+      "score": 26,
+      "last_activity_date": 1464717869,
+      "creation_date": 1464648881,
+      "body": "I want to run a node script as a cronjob which uses Gmail&#39;s API to poll a gmail account I own.\n\nI am following these quickstart instructions:\n\n\n\nI&#39;m stuck on the first step.  When requesting credentials for a cron script it tells me that &quot;User data cannot be accessed from a platform without a UI because it requires user interaction for sign-in&quot;:\n\n  \n\nThe docs are confusing in general, and mention &quot;service accounts,&quot; &quot;OAuth,&quot; and other things -- I cannot tell which apply to my use-case and which don&#39;t.  I&#39;ve used many SaaS APIs, and the typical workflow is to login to your account, get an API key and secret, and use those in your script to access the API.  It seems this is not the paradigm used by the Gmail API, so I&#39;d appreciate any guidance or links to clearer instructions.",
+      "excerpt": "requesting credentials for a cron script it tells me that &quot;User data cannot be accessed from a platform without a UI because it requires user interaction for sign-in&quot;:\n\n  \n\nThe docs are confusing in <span class=\"highlight\">general</span> &hellip; I&#39;ve used many <span class=\"highlight\">SaaS</span> APIs, and the typical <span class=\"highlight\">workflow</span> is to login to your account, get an API key and secret, and use those in your script to access the API. &hellip; ",
+      "title": "How to access a gmail account I own using Gmail API?"
+    },
+    {
+      "tags": [
+        "single-sign-on",
+        "saml",
+        "google-workspace",
+        "okta"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 0,
+      "is_answered": false,
+      "question_id": 77695202,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1703145139,
+      "creation_date": 1703119538,
+      "body": "Our customers integrate their SSO (okta/google) with our SaaS.\nNow inorder to authenticate them, we do a SAML login.\nThe crewjam library in golang has the following snippet which asks for metadataUrl :\n\nBut most of the IDP providers, say google, allows you to download an IdpMetadata XML file but do not provide an idpMetadataURL.\nWhere does one fetch this url from ?\nAnd what is the general accepted kosher architecture for allowing your users to go through saml and authenticate themselves?\nI have implemented most of the workflow. This is where I am stuck and have tried to look up and read multiple resources. I looked into the xml metadata and there is an &quot;entityId&quot; inside EntityDescriptor. Not sure if thats the one. It did not work for me when I tried.\nAny pointers?",
+      "excerpt": "Our customers integrate their SSO (okta/google) with our <span class=\"highlight\">SaaS</span>.\nNow inorder to authenticate them, we do a SAML login. &hellip; And what is the <span class=\"highlight\">general</span> accepted kosher architecture for allowing your users to go through saml and authenticate themselves?\nI have implemented most of the <span class=\"highlight\">workflow</span>. &hellip; ",
+      "title": "Where to get the IDP Metadata url from?"
+    },
+    {
+      "tags": [
+        "instagram-graph-api",
+        "facebook-webhooks",
+        "bubble.io"
+      ],
+      "question_score": 1,
+      "is_accepted": false,
+      "has_accepted_answer": false,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 68777678,
+      "item_type": "question",
+      "score": 1,
+      "last_activity_date": 1701191524,
+      "creation_date": 1628883932,
+      "body": "I&#39;m brand new to wrangling the IG Graph (and to API&#39;s, in general) and hoping someone might be willing to lend a hand. A bit of context: I am building a SaaS on Bubble.io. I have my authentication set up and am in the process of developing my FB App. In short, I want to enable the following:\n\nThose comments are intercepted via web hook (currently running smoothly on Integromat).\nThey payload is then passed to an API Workflow on Bubble, which parses the comment ID\nThe workflow then retrieves details of the comment and associated post.\nThe comment is correlated with the appropriate app user based on the username of the comment&#39;s owner.\n\nThe final two steps is where I&#39;m confused. Based on my reading of FB&#39;s documentation, it seems impossible to retrieve a username or user id for the owner of a mentioned comment, which clearly presents a problem for me. Is this the case or am I just missing something? It seems to me there should be a way of getting at this data.\nenter image description here",
+      "excerpt": "I&#39;m brand new to wrangling the IG Graph (and to API&#39;s, in <span class=\"highlight\">general</span>) and hoping someone might be willing to lend a hand. A bit of context: I am building a <span class=\"highlight\">SaaS</span> on Bubble.io. &hellip; They payload is then passed to an API <span class=\"highlight\">Workflow</span> on Bubble, which parses the comment ID\nThe <span class=\"highlight\">workflow</span> then retrieves details of the comment and associated post. &hellip; ",
+      "title": "Possible to get username for owner of mentioned comment?"
+    },
+    {
+      "tags": [
+        "python",
+        "dependencies",
+        "pickle",
+        "data-science",
+        "devops"
+      ],
+      "question_score": 5,
+      "is_accepted": false,
+      "has_accepted_answer": true,
+      "answer_count": 1,
+      "is_answered": true,
+      "question_id": 56150740,
+      "item_type": "question",
+      "score": 5,
+      "last_activity_date": 1582856488,
+      "creation_date": 1557927361,
+      "body": "Problem\n\nHow can I dump a pickle object with its own dependencies?\n\nThe pickle object is generally generated from a notebook.\n\nI tried creating  for the notebook to track dependencies, however this way I don&#39;t get only the imports of the pickle object but many more that&#39;s used in other places of the application, which is fine enough but not the best solution.\n\nBackground\n\nWhat I&#39;m trying to achieve\n\nI&#39;m trying to build a MLOps flow. Quick explanation: MLOps is a buzzword that&#39;s synonymous with DevOps for machine learning. There are different PaaS/SaaS solutions for it offered by  different companies and they commonly solve following problems:\n\n\nAutomation of creating web API&#39;s from models\nHandling requirements/dependencies\nStoring &amp; running scripts used for model generation, model binary and data sets.\n\n\nI&#39;ll skip the storage part and focus on the first two.\n\nHow I&#39;m trying to achieve\n\nIn my case I&#39;m trying to set up this flow using good old TeamCity where models are pickle objects generated by sk-learn. The requirements are:\n\n\nThe dependencies must be explicitly defined\nOther pickle objects (rather than sk-learn) must be supported.\nThe workflow for a data scientists will look like:\n\n\nData scientist uploads the pickle model with .\nData scientist commits a definition file which look like this:\n\n\n\n\n\nwhere predicter is a FLASK application with own . It&#39;s an API wrapper/layer of a pickle model that loads the model in the memory and serves predictions from a rest endpoint.\n\n\n\nThen a build configuration in TeamCity parses the file and executes the following:\n\n\nParse the definition file.\nFind the predicter code\nCopy the pickle model as model.pickle in predicter applications root folder\nMerge  of predicter with  of pickle model\nCreate virtualenv, install dependencies, push it as wheel\n\n\nAs output of the flow I have a package including a REST API that consumes a pickle model and exposes to the defined port.",
+      "excerpt": "There are different PaaS/<span class=\"highlight\">SaaS</span> solutions for it offered by  different companies and they commonly solve following problems:\n\n\nAutomation of creating web API&#39;s from models\nHandling requirements/dependencies &hellip; The <span class=\"highlight\">workflow</span> for a data scientists will look like:\n\n\nData scientist uploads the pickle model with requirements.txt. &hellip; ",
+      "title": "How to use requirements.txt or similar for a pickle object"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 142
+}
