@@ -1,0 +1,2411 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "im:name": {
+          "label": "Netflix"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Looking for the most talked about TV shows and movies from around the world? They're all on Netflix.\n\nDiscover award-winning series, movies, live events, podcasts, and games on the go - all in the mobile app. Now, you'll never miss a moment from the world of Netflix while you travel, commute, or just take a break.\n\nWhat you'll love about Netflix:\n\n- Smooth navigation with bottom shortcuts to quickly browse or jump back into your favorites.\n\n- A new way to discover what's next, including an upcoming clips feed.\n\n- A full world of entertainment in one place - series, movies, live events, games, and podcasts.\n\n- Keep track of everything you love, from your favorite moments to 'My List', in the 'My Netflix' tab.\n\n- Personalized recommendations based on your ratings. Instant notifications for new releases, episodes, and live events.\n\nNetflix membership is a month-to-month subscription that begins at sign-up. You can easily cancel anytime, online, 24 hours a day. There are no long-term contracts or cancellation fees. We just want you to love what you watch.\n\nPlease note that the App Privacy information applies to information collected through the Netflix iOS, iPadOS, and tvOS apps. See the Netflix Privacy Statement (link below) to learn more about information we collect in other contexts, including account registration.\n\nPrivacy policy: www.netflix.com/privacy\n\nTerms of use: www.netflix.com/terms\n\nPhone Number: +18667160414\n"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Netflix"
+        },
+        "title": {
+          "label": "Netflix - Netflix, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/netflix/id363590051?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/3b/db/133bdb70-4999-5c19-6914-d405de442598/freeform_U0023game-screenshot-ios-tablet-horizontal-12-9-inch_na_01_en-GB.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/netflix/id363590051?uo=2",
+          "attributes": {
+            "im:id": "363590051",
+            "im:bundleId": "com.netflix.Netflix"
+          }
+        },
+        "im:artist": {
+          "label": "Netflix, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/netflix-inc/id363590054?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2016-01-06T09:57:33-07:00",
+          "attributes": {
+            "label": "06 January 2016"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "DramaBox - Stream Drama Shorts"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f8/44/99f844a9-6a38-2397-5c6b-eb9c8974d81c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f8/44/99f844a9-6a38-2397-5c6b-eb9c8974d81c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f8/44/99f844a9-6a38-2397-5c6b-eb9c8974d81c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Looking for something to watch during your daily commute, lunch break, or just to unwind after a long day? Look no further than our Dramabox!\nWith our app, you can access a huge selection of high-quality content from some of the best creators out there. From indie films to award-winning TV series, we've got something for everyone. And with new content added regularly, you'll always have something fresh to watch.\n\nHere are just a few of the features you'll love about our app:\n\n- Stream your favorite shows and movies in HD quality, no matter where you are.\n- Discover new content based on your viewing preferences and what's trending in the app.\n- Get personalized recommendations based on your viewing history and ratings.\n- Enjoy ad-free streaming and uninterrupted viewing.\n- Create playlists and save your favorite titles for later.\n\nSo what are you waiting for? Download our app now and start watching the best short movies, TV series, and drama today!\n\nNote: If you subscribe through Apple, the payment will be deducted from your App Store account when you confirm the purchase. \nUnless the user turns off automatic renewal at least 24 hours before the current subscription period ends. Otherwise, the system automatically extends the validity period. Within 24 hours of the end of the current subscription period, the system will charge the account renewal fee according to the price of the selected plan. After completing the purchase, users can manage their subscriptions and automatic renewal in account Settings.\nPrivacy policy: https://support.dramaboxdb.com/privacy.html\nDramaBox Paid Terms of Service: https://www.apple.com/legal/internet-services/itunes/dev/stdeula\nDeveloper site：https://www.dramabox.com"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "Copyright © 2022 GoStory, All Right Reserved STORYMATRIX PTE. LTD."
+        },
+        "title": {
+          "label": "DramaBox - Stream Drama Shorts - STORYMATRIX PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/30/c0/6c30c0ae-24f3-1ead-f6f5-564377e42fad/01.png/480x480bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.storymatrix.drama"
+          }
+        },
+        "im:artist": {
+          "label": "STORYMATRIX PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/storymatrix-pte-ltd/id1608373134?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2023-04-18T00:00:00-07:00",
+          "attributes": {
+            "label": "18 April 2023"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "JioHotstar"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/4f/fa/1a4ffadf-6dc2-d75d-dde2-3c393c79305b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/4f/fa/1a4ffadf-6dc2-d75d-dde2-3c393c79305b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/4f/fa/1a4ffadf-6dc2-d75d-dde2-3c393c79305b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Welcome to the world of infinite possibilities – where non-stop sports, endless entertainment, and countless stories come alive!\n\nStream the biggest live sports and cricketing action, catch the latest Bollywood, Hollywood and regional blockbusters, binge on hit TV shows before they air on TV, and dive into exclusive Hotstar Specials created just for you. You can also enjoy global hits from HBO, Peacock, and Paramount and explore the magic of Disney, Pixar, Marvel, Star Wars, and National Geographic. Whatever you love to watch, you'll find it here—all in one place, only on JioHotstar, the ultimate hub for explosive live sports, cricket highlights, web shows, blockbuster movies & more!\n\nExplore Tadka, an all-new tab on the JioHotstar app for dumdaar micro shows packed with mazedaar entertainment. Perfect for short escapes from everyday life, anytime & anywhere. Toh laga Tadka On JioHotstar.\n\nWhat you'll love:\n\nNon-stop sports. Endless entertainment. Only on JioHotstar.\n\nA. LIVE Sports\n• Watch TATA IPL\n• Enjoy a superlative cricket viewing experience with our Commentary feed and detailed scorecards.\n• Football fans, we've got you covered! \n\nB. Tadka On JioHotstar\n• Dumdaar micro shows for mazedaar entertainment available exclusively on a brand new tab called Tadka on the JioHotstar app.\n• Gripping micro shows like Mitti Ka Sher, Rukega Nahi Saala, Undercover Boss - Scam Smash, Chawl Ke Sultan - Billionaire Tenant, Proxy War - The Human Calculator.\n• Genres like Betrayal, Rivalry, Romance, Contract Marriage, Reconciliation, Enemies to Lovers, Fake Scandal, Glow-up, Hidden Superpowers, Love Triangle, Mafia, Rags to Riches, Revenge, Scam, Start-up, Thriller, Office Politics & more\n\nC. Blockbuster Movies\nStream Bollywood blockbusters, regional gems, original movies, documentaries, and critically acclaimed films—all in one place.\n\nHollywood Movies:\nPrey, Indiana Jones and the Kingdom of the Crystal Skull, Jungle Cruise, Free Guy, & classics like Titanic, etc.\n\nBollywood Movies:\nKesari Chapter 2, 12th Fail, Sarfira, Brahmastra, Atrangi Re, Gaslight, Freddy, Cuttputli, Liger, Gulmohar, Shiddat, Sadak 2, Bhuj, etc.\n\nRegional Movies:\nManjummel Boys, Aavesham, Premalu, Kannur Squad, Neymar, Salaar & more\n\nD. Superhit TV Shows\nWeb series that the world can’t get enough of, TV serials that the nation comes together to enjoy, and titles that are the talk of the town - find them all under the same roof only at JioHotstar.\n\nHindi Shows:\nAnupama, Yeh Rishta Kya Kehlata Hai, Ghum Hai Kisikey Pyaar Meiin, Aashiqana, Gunaah, & more\n\nEnglish Shows:\nShogun, Skeleton Crew, Modern Family, Family Guy, Billions, The Bear, Only Murders in the Building & more\n\nRegional Shows:\nBigg Boss, Cooku with Comali, Krishna Mukunda Murari, Anurager Chhowa, etc.\n\nHotstar Specials:\nSpecial Ops 2, Criminal Justice, Thukra Ke Mera Pyaar, Koffee With Karan (All Seasons), Aarya (All Seasons), Aakhri Sach, The Trial, Commando, The Night Manager, City of Dreams, Kerala Crime Files & more\n\nE. The Ultimate Disney+ Destination:\nEnjoy the ever-expanding universe of stories from Disney+\n\nSuperhero movies & shows: Deadpool and Wolverine, Guardians of the Galaxy, Secret Invasion, Black Panther: Wakanda Forever, Avengers, Iron Man, Loki, Moon Knight, She-Hulk, etc.\n\nDisney+ Originals: Ahsoka, Rennervations, The Mandalorian, Encanto, Turning Red, Disenchanted, Moana, and more.\n\nIf you subscribe to JioHotstar via iTunes, payment will be charged to your iTunes Account at confirmation of purchase and your membership will automatically renew unless turned off at least 24 hours before the end of the current period. Subscription will be renewed within 24-hours before the end of each period at the rate of your selected plan. Turn off auto-renewal anytime through iTunes.\n\nDISCLAIMER: Content, features & data practices vary by country/region. Refer to your region’s Privacy Policy & Terms.\n\nPrivacy policy: https://www.hotstar.com/privacy-policy/in\nTerms of use: https://www.hotstar.com/tnc/in"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Jiostar India Private Limited"
+        },
+        "title": {
+          "label": "JioHotstar - JIOSTAR INDIA PRIVATE LIMITED"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/jiohotstar/id934459219?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/d2/f7/dbd2f76e-b470-0e42-979c-6d08190ef1ed/7f8d4626-a76a-4161-a70d-8da61090842c_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/jiohotstar/id934459219?uo=2",
+          "attributes": {
+            "im:id": "934459219",
+            "im:bundleId": "in.startv.hotstar"
+          }
+        },
+        "im:artist": {
+          "label": "JIOSTAR INDIA PRIVATE LIMITED",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/jiostar-india-private-limited/id440687246?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2015-01-08T15:24:32-07:00",
+          "attributes": {
+            "label": "08 January 2015"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "CupCut : Video Editor & Maker"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8d/bb/688dbb93-ff66-28c4-c54f-f3d6fb584a61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8d/bb/688dbb93-ff66-28c4-c54f-f3d6fb584a61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8d/bb/688dbb93-ff66-28c4-c54f-f3d6fb584a61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Make video editing simple with CupCut Video Editor, your all-in-one toolkit for editing, trimming, merging, compressing, and converting videos. Whether you want to cut unwanted clips, combine multiple videos, adjust playback speed, reduce video file size, or extract audio from your favorite videos, CupCut Video Editor gives you the essential tools in one convenient app.\n\nEnjoy a simple and user-friendly editing experience designed to help you manage your videos quickly and easily. Get creative with your videos and make every edit with just a few taps!\n\n- KEY FEATURES\n\n- Video Editor\nEdit your videos with easy-to-use editing tools. Manage your video content and make adjustments to create videos that match your preferences.\n\n- Video Trimmer\nCut and trim your videos effortlessly. Select the portion you want to keep and remove unwanted beginning or ending sections. Create shorter clips from your favorite videos with ease.\n\n- Video Merger\nCombine multiple video clips into one continuous video. Bring your favorite moments together and create a single video from multiple recordings.\n\n- Speed Changer\nAdjust your video playback speed according to your needs. Make videos play faster or slower to create different viewing experiences.\n\n- Video Compressor\nReduce the file size of your videos with the video compression tool. Make large video files more manageable while choosing compression settings that suit your requirements.\n\n- Video to Audio\nExtract audio from your video files with ease. Convert video into audio so you can enjoy or save the sound separately from the original video.\n\n- WHY CHOOSE CUPCUT VIDEO EDITOR?\n\n- Essential video editing tools in one app.\n- Simple and easy-to-use interface.\n- Quickly trim unwanted video sections.\n- Merge multiple clips into one video.\n- Adjust video playback speed.\n- Compress videos to reduce file size.\n- Extract audio from video files.\n- Convenient video editing experience.\n\nFrom simple trimming to combining clips and extracting audio, CupCut Video Editor makes everyday video editing convenient. Explore its useful tools and get more control over your video files.\n\nCupCut Video Editor – Your Videos, Your Creativity!\n\nRead our full Terms of Service and our Privacy Policy at:\n\n* Link to Privacy Policy: https://paulreed954601.blogspot.com/2026/11/privacy-policy.html\n\n* Link to EULA: https://paulreed954601.blogspot.com/2026/11/end-user-license-agreement-eula.html\n\n* Link to Terms of use: https://paulreed954601.blogspot.com/2026/11/terms-conditions.html"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Paul Reed"
+        },
+        "title": {
+          "label": "CupCut : Video Editor & Maker - Paul Reed"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/cf/35/eccf3562-b886-d352-64a5-1335680dfc82/ss_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.video.editors.app"
+          }
+        },
+        "im:artist": {
+          "label": "Paul Reed",
+          "attributes": {
+            "href": ""
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-11-28T00:00:00-07:00",
+          "attributes": {
+            "label": "28 November 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "GoodShort - Short Dramas Hub"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/93/2c/0d932c64-bef3-e5b4-72e5-d46445bf6a9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/93/2c/0d932c64-bef3-e5b4-72e5-d46445bf6a9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/93/2c/0d932c64-bef3-e5b4-72e5-d46445bf6a9f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "GoodShort: a must-have app for original dramas and movies\n\nTo enjoy original short dramas and movies of a minute or so, anytime, anywhere, whether in travel, at home, or at a restaurant\n\nWe have a myriad of short dramas and movies adapted from novels with high quality, high definition, and high update frequency, guaranteeing a different screen experience for you.\n\n[Diverse, all-inclusive content]\nThere are a lot of short dramas and reels adapted from novels, definitely something fascinating to you. From modern romance, urban romance, and youth romance to live-in sons-in-law, magic doctors, CEOs, billionaires, queens, and gods of war, all your favorite genres and themes can be found here!\n\n[A personalized list of works you may like]\nThe excellent recommendation system will help you find the best originals, short dramas, and short movies adapted from the hottest novels, meeting the preferences of all kinds of drama and movie lovers!\n\n[A user-friendly, elegant interface]\nThe simple, clear, user-friendly interface is an ergonomic fit for your eyes.\n\n[Smooth experience]\nSmooth streaming, as well as the comfortable interface design, will give you unparalleled viewing enjoyment. The high-quality content output provides a rich, high-definition, smooth, and flawless screen experience.\n\n[Unlimited resources, super fast updates]\nThe selected, diversified content will satisfy your viewing needs for different content. Subscribe to your favorite works to keep up with the latest updates of your favorite dramas.\n\nWhether you want to relax or pass the time while waiting, GoodShort is the best choice for you. Download it and start exploring!\n\nAbout the Automatic Subscription Renewal:\n\n1. Payment: After you confirm the purchase, the fee will be automatically charged to your Apple iTunes account.\n\n2. Renewal: 24 hours before your subscription expires, the renewal fee will be automatically deducted from your Apple iTunes account. After the renewal payment is processed, your premium membership will be extended automatically.\n\n3. If you want to unsubscribe, please open the iPhone \"Settings\"-->enter \"iTunes Store and App Store\"-->click \"Apple ID\", select \"View Apple ID\", go to the \"Account Settings\" page, click \"Subscribe\" choose GoodShort to unsubscribe. if you do not unsubscription at least 24 hours before the end of the subscription period, this subscription will be automatically renewed.\n\n\nService Agreement:https://m.goodreels.com/other/static_file/term_of_use.html\nPrivacy Policy:https://m.goodreels.com/other/static_file/privacy_policy.html"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2020 SINGAPORE NEW READING TECHNOLOGY PTE. LTD."
+        },
+        "title": {
+          "label": "GoodShort - Short Dramas Hub - SINGAPORE NEW READING TECHNOLOGY PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/65/cc/d665cccb-d34a-cd83-cf38-ab03e359f2c8/GoodShort_iPad_06.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.newreading.goodreels"
+          }
+        },
+        "im:artist": {
+          "label": "SINGAPORE NEW READING TECHNOLOGY PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/singapore-new-reading-technology-pte-ltd/id1503128131?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2023-06-12T00:00:00-07:00",
+          "attributes": {
+            "label": "12 June 2023"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "BlinkDrama - HD Short Dramas"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/58/42/0b5842ef-91d7-1229-0ba6-42cdf5b1fe00/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/58/42/0b5842ef-91d7-1229-0ba6-42cdf5b1fe00/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/58/42/0b5842ef-91d7-1229-0ba6-42cdf5b1fe00/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "BlinkDrama is a short drama app that brings you a rich collection of original short dramas and captivating stories. Whether you enjoy romance, mystery, lighthearted comedy, or unexpected plot twists, you'll find stories to love and enjoy exciting short dramas anytime, anywhere.\n\nDiscover More on BlinkDrama:\n• Diverse Content: Explore a wide range of genres, including billionaire romance, werewolf fantasy, revenge stories, fantasy and time travel, suspense and mystery. Discover exciting short dramas in different styles and find stories that match your interests.\n• Original Short Dramas: Explore BlinkDrama's original short dramas, featuring diverse storylines, memorable characters, and captivating plots. Discover more stories worth watching.\n• Daily Updates: BlinkDrama adds new short drama content every day. Whether you're catching up on your favorite series or discovering something new, there's always more to explore.\n• 19 Languages: Enjoy an app interface available in 19 languages, making it easy for users around the world to browse and use BlinkDrama.\n• Watch Anytime, Anywhere: Whether you're commuting, taking a lunch break, waiting in line, or relaxing at home, open BlinkDrama and enjoy entertaining short dramas whenever you have a spare moment.\n\nStart Your Short Drama Journey!\n\nExplore diverse short dramas, discover original stories, and enjoy daily updates. Download BlinkDrama now and find your next favorite story!\n\nBlinkDrama – Every Second, A Captivating Story.\n\nSubscription and Payment Rules:\n1. Subscriptions are processed through the Apple App Store. Payment will be charged to your Apple ID account upon purchase confirmation.\n2. All subscriptions automatically renew 24 hours before the current subscription period expires. You can cancel auto-renewal at any time. To avoid the next renewal charge, please cancel at least 24 hours before the current subscription period ends.\n3. Renewal fees will be charged to your Apple ID account within 24 hours before the end of the current subscription period, at the rate of your selected plan. No refunds will be issued after a successful renewal.\n4. You can manage or cancel your subscription at any time by going to iPhone Settings > Apple ID > Subscriptions.\n\nPrivacy Policy: https://www.blinkdrama.life/Privacy-Policy.html\nTerms of Service: https://www.blinkdrama.life/User-Agreement.html\nPayment Agreement: https://www.blinkdrama.life/User_Recharge_Agreement.html\n\nContact Us:\nOnline Customer Support: Open BlinkDrama and go to Profile > Contact Support to reach our online support team. Our customer support team is available 24/7 to assist you."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "©  Atlas Ventures Culture & Technology Limited"
+        },
+        "title": {
+          "label": "BlinkDrama - HD Short Dramas - Atlas Ventures Culture & Technology Limited"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/4c/70/2c4c7010-ba2b-0318-569d-767365bf00d3/1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.blink.drama.ios"
+          }
+        },
+        "im:artist": {
+          "label": "Atlas Ventures Culture & Technology Limited",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/atlas-ventures-culture-technology-limited/id1896588147?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-05-29T00:00:00-07:00",
+          "attributes": {
+            "label": "29 May 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "NetShort - Popular Dramas & TV"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/05/fb/ef05fb26-ef18-f377-cedd-fa895c282997/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/05/fb/ef05fb26-ef18-f377-cedd-fa895c282997/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/05/fb/ef05fb26-ef18-f377-cedd-fa895c282997/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "NetShort – Watch Short Dramas in Minutes\n\nLooking for a quick story that is easy to start? NetShort brings vertical short dramas to your phone, with romance, secrets, emotional twists, fantasy plots, revenge stories, and suspenseful moments made for mobile viewing.\n\nEach episode is short, fast-paced, and simple to enjoy during a break, commute, trip, or relaxing evening. Watch one episode when you have a few minutes, or continue a series when you want a longer drama session.\n\n■ Stories That Start Quickly\nNetShort is designed for viewers who enjoy short-form drama without a long setup. Episodes focus on key story moments such as confessions, reunions, hidden identities, family secrets, second chances, and unexpected turns.\n\n■ Explore popular short drama themes, including:\n- Billionaire romance and CEO love stories\n- Werewolf bonds and supernatural romance\n- Revenge, comeback, and family secret stories\n- Fantasy, time travel, rebirth, and second chances\n- Mystery, crime, suspense, and hidden identities\n- Sweet love, heartbreak, and emotional drama\n\n■ Find a Series for Your Mood\nWhether you want a romantic story, a fantasy twist, a revenge comeback, or a mystery with suspense, NetShort helps you discover short series that match what you like.\n\nYou can browse trending titles, follow series you enjoy, continue watching from where you left off, and receive updates when new episodes are available.\n\n■ Made for Mobile Watching\nNetShort makes short dramas easy to watch on your phone:\n- Vertical episodes made for phone screens\n- Short episodes that fit busy schedules\n- HD playback for clearer viewing\n- Offline downloads for supported content\n- Watch history and saved favorites\n- Playback controls for your preferred pace\n- Smart filters to help you find stories faster\n\n■ Fresh Episodes and Easy Discovery\nNetShort regularly updates its drama library with new episodes and series. Personalized recommendations help you discover romance, fantasy, revenge, mystery, suspense, and other short dramas based on your viewing interests.\n\n■ VIP Access\nSome content and features may require VIP access or in-app purchases. VIP members can enjoy benefits such as:\n- Ad-free viewing where available\n- HD playback for supported episodes\n- Offline downloads for supported content\n- Access to more episodes in selected series\n\n■ Why Try NetShort?\nNetShort is made for viewers who like compact stories with clear emotions, quick pacing, and mobile-first viewing. From romantic turns to fantasy surprises and revenge-driven plots, each series is built to deliver drama in a short amount of time.\n\nIf you enjoy short dramas, vertical series, mini dramas, romance stories, fantasy plots, revenge stories, mystery thrillers, or suspenseful cliffhangers, NetShort is ready whenever you want to watch.\n\nDownload NetShort and start watching short dramas on your phone.\n\nNotice\nIf you subscribe via Apple, payment will be charged to your App Store account upon purchase confirmation.\nYour subscription will take effect within 24 hours after purchase, depending on your order status in the App Store.\nWithin the 24 hours before your current subscription expires, your account will be charged for renewal based on the price of your selected plan. Upon successful renewal, your subscription period will be automatically extended.\nYou can cancel your subscription by going to: Settings > iTunes & App Store > Apple ID > View Apple ID > Subscriptions > NetShort.\nIf you do not cancel your subscription at least 24 hours before your current subscription expires, it will automatically renew.\n\nRelated Agreements\nTerms of Service: https://netshort.com/agreement/1\nPrivacy Policy: https://netshort.com/agreement/2\nRecharge Agreement: https://netshort.com/agreement/3\n\nFollow us on Facebook: https://www.facebook.com/profile.php?id=61564956644828\nFollow us on YouTube: https://www.youtube.com/@NetShort-app"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2024 NETSTORY PTE. LTD."
+        },
+        "title": {
+          "label": "NetShort - Popular Dramas & TV - NETSTORY PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/5c/be/9a5cbe48-3079-c25a-4fc9-a232a1fd67d9/01.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.netshort.abroad"
+          }
+        },
+        "im:artist": {
+          "label": "NETSTORY PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/netstory-pte-ltd/id1754094607?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2024-07-13T00:00:00-07:00",
+          "attributes": {
+            "label": "13 July 2024"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "ReelyGo - Stream Short Dramas"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9f/22/b69f2243-8a23-9173-daf1-b8932d210857/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9f/22/b69f2243-8a23-9173-daf1-b8932d210857/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9f/22/b69f2243-8a23-9173-daf1-b8932d210857/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "ReelyGo: Your Daily Drama Escape\n\nLife’s full of moments—fill them with drama. ReelyGo brings you bite-sized, binge-worthy stories packed with emotion, power, and plot twists, all designed to fit your life.\n\n\nSTORY THEMES YOU’LL LOVE\n\n• Supernatural & Mystery – Werewolf sagas, time-slip mysteries, and unseen forces at play\n\n• Power & Ambition – Billionaire rivalries, CEO takedowns, and boardroom betrayals\n\n• Women Who Rise – Revenge, reinvention, and rising from the ashes\n\n• Historical & Epic – Warlords, royal schemes, and legendary showdowns\n\n• Romance & Destiny – Fated encounters, sweet reunions, and heart-fluttering confessions\n\n\nDESIGNED FOR THE WAY YOU WATCH\n\n• Fresh Weekly Updates – New episodes added regularly; trending stories drop fast\n\n• Binge-Friendly Library – Watch completed series in one go with auto-play\n\n• HD Streaming & Downloads – Crystal-clear viewing online or off\n\n• Made-for-You Picks – Personalized recommendations based on your taste\n\n\nJoin thousands of drama lovers who start their day with ReelyGo.\n\n\nDownload now and turn your spare time into story time!\n\n\n\n\nLearn more at Official Website: https://www.reelygo.net/\nUser Agreement: https://www.reelygo.net/user.html\nPrivacy Policy: https://www.reelygo.net/policy.html"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© TITIAN PTE. LTD."
+        },
+        "title": {
+          "label": "ReelyGo - Stream Short Dramas - TITIAN PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/2f/c5/612fc53a-016d-b2cd-3db7-d6f330b0b344/1206_2622_1.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.titian.drama.play"
+          }
+        },
+        "im:artist": {
+          "label": "TITIAN PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/titian-pte-ltd/id1832953629?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-09-17T00:00:00-07:00",
+          "attributes": {
+            "label": "17 September 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Story TV - Watch Drama Shows"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/65/c8/f365c8ab-10e3-d71b-63b5-56d23360cf15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/65/c8/f365c8ab-10e3-d71b-63b5-56d23360cf15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/65/c8/f365c8ab-10e3-d71b-63b5-56d23360cf15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Ek minute ka break? Story TV Dekh!\nWelcome to Story TV -  India’s fastest-growing short drama app. Whether you want to watch quick entertainment during your chai break or binge-watch through the night, Story TV is your perfect companion.\nStory TV is crafted for how India watches content today. Each short drama and movie is crafted to move you, with just 1-minute reels, much like episodes. If you love short movies, drama-packed plots, and gripping twists, Story TV is for you!\nWhy watch Story TV?\n• Watch short movies daily.\n• Watch short dramas with bold twists.\n• Watch anytime, anywhere, no long intros.\n• Watch on the go, without missing a drama.\n• Watch something new every day\nWith Story TV, you can binge-watch high-quality drama in premium HD. You can watch our short dramas & movies in Hindi, Hinglish, and more, designed for Bharat. Just short entertaining drama & movies\nEvery day on Story TV, new short dramas and movies launch at 12 am. Whether it's a love story, family drama, or mystery thriller, the short format keeps it sharp and bingeable. Missed an episode? No problem -  just swipe and watch.\n What makes Story TV different?\n• Ultra short movies and dramas in HD\n• Intense dramas that stick with you\n• Daily content drops for endless binge-watching\n• High-definition mobile-first entertainment and dramas\nFrom tense showdowns to emotional reunions - these aren’t your average TV shows. These are short-format dramas and movies that pack a punch in every second.\nInstall Story TV now\nThousands have already switched to watching their favorite short stories, binge-friendly episodes on Story TV.  Story TV brings new daily drama, short movies, and fast-paced entertainment to your screen - no waiting, just watching.\nYou’re not just watching -  you’re living the story on Story TV. Watch dramatic twists unfold in just a swipe. Short dramas. Real feelings. Story TV delivers.\n If you love short content, TV-style drama, emotional movies, and daily binge content, you’ve found your home. Download Story TV and watch to unlock a universe of mini drama shows and short movies, crafted for mobile entertainment.\nDon’t just scroll. Watch. Binge. Repeat. With Story TV, every tap leads to a new short movie or drama. It’s entertainment that keeps up with your life.\n What you’ll discover inside Story TV:\n• Romantic short movies and dramas that stir emotions\n• Family dramas that feel like real life\n• Thrillers that grab your attention in seconds\n• Suspenseful cliffhangers that keep you hooked\n• Bite-sized binge-worthy entertainment that fits your time\nEvery short movie or mini-drama on Story TV is crafted for an emotional impact. You don’t need hours -  just a minute or two to feel something real. With multiple genres and stories inspired by everyday India, there’s always something relatable waiting for you.\nStory TV is mobile-first, which means everything from layout to load speed is optimized for seamless viewing. No buffering, no confusion. You open the app, and the world of stories and dramas opens with it.\nNew to short-format entertainment? Story TV is the easiest way to start. Whether you’re commuting, relaxing, or winding down, the short movies and mini dramas are perfect for any moment. No need to commit to long TV shows -  just swipe, watch, and move on.\nJoin lakhs of users across India who are switching to short, engaging movies and drama-filled content that feels personal. If TV dramas feel too long and reels feel too short, Story TV is your go-to short drama app\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://storytv.asia/privacy\nTerms & Conditions: https://storytv.asia/tnc"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2025 Greenhorn Wellness Pvt Ltd. All rights reserved."
+        },
+        "title": {
+          "label": "Story TV - Watch Drama Shows - Greenhorn wellness private limited"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/97/85/3497853d-f5d2-c84c-b6ca-9968e67e71f3/aso_ipad_clean_2_1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "story.tv.drama.reels"
+          }
+        },
+        "im:artist": {
+          "label": "Greenhorn wellness private limited",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/greenhorn-wellness-private-limited/id1782325469?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-08-30T00:00:00-07:00",
+          "attributes": {
+            "label": "30 August 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "BookMyShow | Movies & Events"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/39/66/e0396677-5dc6-0f3e-e302-63a683602a47/AppIcon-1x_U007epad-0-1-0-sRGB-85-220-0.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/39/66/e0396677-5dc6-0f3e-e302-63a683602a47/AppIcon-1x_U007epad-0-1-0-sRGB-85-220-0.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/39/66/e0396677-5dc6-0f3e-e302-63a683602a47/AppIcon-1x_U007epad-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Your access to all things entertainment is here!\n\nFrom epic concerts and the latest blockbusters to thrilling sports, theatre, and everything LIVE, it’s all on BookMyShow. And if you live for unforgettable experiences, this app deserves a front-row spot on your phone!\n\nNo matter what mood you’re in, there’s something for everyone. Whether you’re looking for the most amazing big-screen experience for the latest releases, or you want to step out with the gang for the most happening gigs in town, we’ve got it all. Oh, and did we mention that there are plenty of things to do for quality family time, too? From amusement parks to fun activities for kids of all ages, BookMyShow truly has it ALL.\n\nThis year is about entertainment-maxxing, thanks to upcoming Indian blockbusters like Toxic and Batwara 1947, as well as Hollywood releases like Insidious: Out of the Further and Spider-Man: Brand New Day and many more! Enjoy these movies on the big screen and make the most of this experience by booking the BestSeller Seats on the BookMyShow app. You can also get exciting offers from numerous banks and wallets.\n\nBookMyShow also brings you the biggest live events and sports experiences across India. Music lovers can look forward to spectacular concerts like Guns N’ Roses: India 2026, Foo Fighters India Tour 2027, Jasmine Sandlas India Tour, Rock On Harris Live in Concert Bengaluru, as well as comedy shows like Allow Me by Rahul Dua. There’s also something for theatre enthusiasts in the form of the world-famous Broadway show Cats. Browse a wide range of concerts, sports events, and LIVE experiences in your city and stay entertained all year round.\n\nThat’s not all! Discover world-class entertainment and blockbuster releases, Minions & Monsters, Michael, Evil Dead Burn & Obsession on BookMyShow Stream – where you don’t need any subscription and can rent/buy a title whenever you want.\n\nIn other words, BookMyShow is a comprehensive online platform that allows users to discover, explore, and book tickets for a wide range of entertainment events. With its user-friendly interface, extensive event database, personalised recommendations, and secure ticketing services, BookMyShow remains the preferred choice for entertainment enthusiasts seeking seamless and memorable experiences.\n\nAt BookMyShow, we take our users' privacy seriously.\n• Storage: We save some data locally to avoid making a lot of network calls.\n• Your Location: We use the location data to show you venues around you. No data is saved on our servers.\n• Your Social Information: We only need to read your contacts when you need to pick someone from the contacts to share the booking details. We don't save any of this data on our servers, ever.\n• Your application’s information & Logs: We use this to gather the information that helps us fix issues that you may experience with our app. We do not save any of this information.\n• Your Accounts: We require this to be able to send Push Notifications. Don’t worry, we never spam.\n• Your Contacts: We need access to your contacts so that you can invite your friends to chat or join you after you've booked your tickets. We ask for your contact permission for a bunch of features like chat, sharing tickets with friends. Your information will be kept confidential.\n• Read and Receive SMS: We need this permission to enable our app to read your One-Time-Password SMS and automatically enter the code while completing the payment. Your privacy will be respected, and no information will be saved.\n\nDownload our app for FREE and book tickets on the go. Entertainment is at your fingertips.\n\nFor more entertainment, follow us on social media!\n\nNeed help? Head to the Help Centre page on our mobile application, and we are sure you’d find answers to any queries that may cross your mind."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Bigtree Entertainment Pvt. Ltd."
+        },
+        "title": {
+          "label": "BookMyShow | Movies & Events - Bigtree Entertainment Pvt. Ltd."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/bookmyshow-movies-events/id405894842?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/c3/75/7ac3751b-c7af-87ee-813f-5bc9de6f726f/12.9-inch-Display_01.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/bookmyshow-movies-events/id405894842?uo=2",
+          "attributes": {
+            "im:id": "405894842",
+            "im:bundleId": "BookMyShow.com"
+          }
+        },
+        "im:artist": {
+          "label": "Bigtree Entertainment Pvt. Ltd.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/bigtree-entertainment-pvt-ltd/id405891629?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2010-12-16T22:40:01-07:00",
+          "attributes": {
+            "label": "16 December 2010"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Amazon Prime Video"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/0a/6d/590a6d18-0257-618a-2ef8-cf4e30ae57fc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/0a/6d/590a6d18-0257-618a-2ef8-cf4e30ae57fc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/0a/6d/590a6d18-0257-618a-2ef8-cf4e30ae57fc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Prime Video is your all-in-one destination for hit movies, series and TV, live sports, and more. Stream new originals like Off Campus, Every Year After and the noir thriller Spider-Noir, and follow British favourite Clarkson's Farm. From global hits such as Fallout, The Boys and The Lord of the Rings: The Rings of Power to blockbuster films and live entertainment, there is always something worth watching. Personalised recommendations help you find your next favourite show or movie without the endless scroll.\n\nPrime Video brings the best of TV and film together with live sports. Your Prime membership includes select UEFA Champions League matches and live select NBA games. Watch even more of the movies, TV, and live sports you love when you choose from 100+ subscriptions like Hayu and Paramount+ —all in one app. \n\nDownload videos for offline viewing, cast to your TV, and create profiles so everyone in the house gets a personalised entertainment experience.\n\nOne app. Endless entertainment. Watch your favourite movies, TV and live sport, all on Prime Video.\n\nTV and Series\n•\tEdge-of-your-seat originals like Off Campus, Every Year After and Spider-Noir, streaming on Prime Video\n•\tBritish favourites including Clarkson's Farm, back for a new season\n•\tGlobal hits brought to life with Fallout, The Boys and The Lord of the Rings: The Rings of Power\n•\tGo behind the scenes with exclusive X-Ray access, powered by IMDb\n\nMovies\n•\tWatch the drama Your Fault: London, streaming on Prime Video\n•\tStream new hit releases like Project Hail Mary\n•\tBlockbuster films including Gladiator, Saving Private Ryan and The Martian\n•\tDownload videos and watch your favourite movies offline, anywhere, anytime\n\nSports\n•\tWatch select NBA games and Champions League matches available to stream on Prime Video\n\nEnjoy Prime Video updates on your Apple TV or Mac by downloading the latest app from the App Store on your device. \n\nIf you subscribe to Prime Video, payment is charged to your Apple Account at confirmation of purchase, and your membership automatically renews monthly unless auto-renewal is turned off at least 24 hours before the end of the then current plan period. Your account is charged for renewal within 24 hours before the end of each plan period at the rate of your selected plan. Manage your subscription and turn off auto-renewal anytime by going to My Account.\n\nFor customers located within the European Union, United Kingdom or Brazil: By using this app, you agree to the Amazon Conditions of Use and the Prime Video Terms of Use at primevideo.com/ww-av-legal-home. See our Privacy Notice, Cookies Notice and Interest-Based Ads Notice at primevideo.com/ww-av-legal-home.\n\nFor all other customers: By using this app, you agree to the Amazon Conditions of Use, Privacy Notice, and the Prime Video Terms of Use at primevideo.com/ww-av-legal-home."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Copyright 2026 Amazon.com and its affiliates."
+        },
+        "title": {
+          "label": "Amazon Prime Video - AMZN Mobile LLC"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/amazon-prime-video/id545519333?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/2e/c4/a82ec471-1e7a-0ade-e90c-db19848efa9f/1_en-US_iPad-13_Maxton-Hall_Prime-Video.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/amazon-prime-video/id545519333?uo=2",
+          "attributes": {
+            "im:id": "545519333",
+            "im:bundleId": "com.amazon.aiv.AIVApp"
+          }
+        },
+        "im:artist": {
+          "label": "AMZN Mobile LLC",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/amzn-mobile-llc/id297606954?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2016-12-13T22:44:48-07:00",
+          "attributes": {
+            "label": "13 December 2016"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "MX Player - Video Player"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/54/bf/f854bfe7-b581-72dc-c4db-2b52c624c280/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/54/bf/f854bfe7-b581-72dc-c4db-2b52c624c280/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/54/bf/f854bfe7-b581-72dc-c4db-2b52c624c280/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Video Player is support all types of video format like MKV,AVI,MP4,3GP,MPEG.\n\nIt allows file synchronization with your Computer(iTunes),iCloud Drive.\n- Connect your device to iTunes and select your device. Select \"File Sharing\" on the left side menu of iTunes and look for \"MXPlayer\" to transfer files.\n\nVideo Player show and Play all video from Your Gallery(Photos).\n\nFeatures:\n- Supports all video format\n- Player has support for multi-track audio and subtitle\n- It supports auto-rotation, aspect-ratio adjustments and gestures to control volume, brightness and seeking.\n- Playback speed control\n- Easy screen brightness and volume control\n- You can take screenshot from video\n- Lock Your Application\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://chief-cheque-627.notion.site/Privacy-Policy-11a6adfdb37481e0ac52d0f26dc933cd"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Maniya"
+        },
+        "title": {
+          "label": "MX Player - Video Player - Jatin Maniya"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/mx-player-video-player/id1578866804?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/80/9b/b0809b10-9ea5-08a2-a9be-aae6c2b820a7/pad1_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/mx-player-video-player/id1578866804?uo=2",
+          "attributes": {
+            "im:id": "1578866804",
+            "im:bundleId": "com.dev.mxvideoplayer"
+          }
+        },
+        "im:artist": {
+          "label": "Jatin Maniya",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/jatin-maniya/id1578216434?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2021-07-29T00:00:00-07:00",
+          "attributes": {
+            "label": "29 July 2021"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Zee 5"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ac/8e/5bac8eb7-7003-ce10-6a88-be3edca1bd9d/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ac/8e/5bac8eb7-7003-ce10-6a88-be3edca1bd9d/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ac/8e/5bac8eb7-7003-ce10-6a88-be3edca1bd9d/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Home To India's Boldest Stories\nWhere original voices, iconic franchises, blockbuster entertainment and unforgettable characters come together across languages, genres, and formats.\nAnd now, get ready to experience an all-new Zee 5. Faster, smarter, AI-powered, and built to help you discover more of what you love.\n\nHere's what's waiting for you:\n\nSeries That Get Everyone Talking:\nBold, contemporary storytelling across genres, with fresh titles premiering regularly. Dive into acclaimed Series like Gyaarah Gyaarah, Rangbaaz, Brown, Murshid, Sattamum Neethiyum, Ayana Mane, Abar Proloy and many more.\n\nA Vast Library Of Movies & Series:\nFrom the latest blockbusters to timeless classics and critically-acclaimed series, discover world-class entertainment on demand. Watch titles such as Last Man in Tower, Bandar, Sumo Didi, Ghamasaan, Jana Nayagan, Sam Bahadur, Mrs., RRR, Tehran, Hanu-Man, Sirf Ek Bandaa Kaafi Hai and more.\n\nLive Sports & Unmissable Action:\nExperience the thrill of live sports with FIFA competitions, Bundesliga, Serie A, cricket, and other marquee sporting events, streamed live and on demand in India. \n\nYour Favourite TV Shows & Live Channels:\nStay connected to the stories you love with popular Zee Network channels and catch-up content. Enjoy shows like Tumm Se Tumm Tak, Ganga Mai Ki Betiyan, Karthigai Deepam, Sanai Chaughade, Karna and more. \n\nFree Entertainment For All:\nExplore a rich collection of free movies, series, Korean and Chinese dramas, Reality TV, dubbed international hits, and much more. \n\nPremium Hollywood Blockbusters:\nDive into critically-acclaimed cinema and top-tier titles like Normal, The Wizard Of Kremlin, Cold Storage, and more.\n\nA Dedicated Kids Zone:\nSafe, engaging and entertaining content tailored for younger viewers, featuring favourites such as Chhota Bheem, Shivlok ke Kundakka Mandakka, Inspector Chingum, Boonie Bears, and more.\n\nEntertainment In Your Language:\nDiscover content across Hindi, Tamil, Telugu, Malayalam, Bengali, Marathi, Kannada, English and more, curated for your viewing experience.\n\nLook Out For:\n● Personalised Recommendations: Discover content tailored to your tastes, habits, and viewing preferences.\n● Download & Watch Offline: Whether you're travelling or simply offline, download your favourites and take your entertainment with you, anywhere.\n● A Faster, Smoother Zee 5 Experience: Search less, watch more with redesigned navigation, faster playback, and AI-powered discovery.\n● Profiles For The Entire Family: Create individual profiles, receive personalised recommendations, and keep everyone's watchlists and viewing history separate.\n\nDisclaimer: The availability of some content may differ based on content rights as per individual countries or regions.\n\nPlease refer to the terms and conditions for details: https://www.zee5.com/termsofuse\n\nFor details on the privacy policy, please visit https://www.zee5.com/privacypolicy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Zee Digital Convergence Ltd"
+        },
+        "title": {
+          "label": "Zee 5 - Z5X Global FZ-LLC"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/zee-5/id743691886?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/db/9c/17db9c69-63b5-1a93-1515-0d15af78923c/iPad_12.9_U201d_Display__U00282048_U00d72732_U0029.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/zee-5/id743691886?uo=2",
+          "attributes": {
+            "im:id": "743691886",
+            "im:bundleId": "com.zeeTV.DIDS4"
+          }
+        },
+        "im:artist": {
+          "label": "Z5X Global FZ-LLC",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/z5x-global-fz-llc/id1298929437?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2013-11-17T17:48:00-07:00",
+          "attributes": {
+            "label": "17 November 2013"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "FlickReels - AI Story & Drama"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Explore endless amazing short dramas and dive into an immersive viewing experience anytime, anywhere. FlickReels brings together popular vertical short dramas, original stories, and AI-powered innovative content to deliver a cinematic storyline experience.\n\nVisual Revolution – A Brand-New Short Drama Experience\nAI technology creates a unique visual style, making every story more vivid. From romantic love to fantasy adventures, from emotional entanglements to heart-stopping plot twists, every episode delivers an immersive experience.\n\nAI Co-Creation – Craft Your Own Exclusive Story\nUnleash your imagination and embark on a new creative experience. With AI technology, you can explore different styles of storytelling, breathe fresh charm into classic scenes, and build a unique story world of your own. Every spark of inspiration could become the next brilliant storyline.\n\nA Vast Library – There's Always One That Captures Your Heart\nExplore a wide range of genres: CEO romance, werewolf legends, revenge and comeback, family drama, fantasy adventures... Exciting stories updated continuously to satisfy all tastes.\n\nMake the Most of Fragmented Time – Enjoy Brilliant Stories Anytime\nCompact, bite-sized episode design perfectly fits your fast-paced lifestyle. In just a few minutes, you can step into a brand-new story world and start your drama-watching moment whenever you want.\n\nSmart Recommendations – Discover Dramas Tailored Just for You\nThe algorithm accurately understands your preferences and handpicks stories you'll love, so every time you open the app, there's a new surprise waiting.\n\nJoin FlickReels now and explore your own short drama universe.\n\nStart Your Drama-Watching Journey in 3 Steps\n■ Download the FlickReels app\n■ Sign up and log in to your account\n■ Tap on any series to start watching\n\nFollow Our Official Website and Social Media\n■ Official Website:https://flickreels.net\n■ YouTube：https://youtube.com/@flickreels_app\n■ Facebook：https://www.facebook.com/profile.php?id=61583538213130\n■ TikTok：https://tiktok.com/@flickreels_dramatime\n\nNotes\n■ Subscription Notice: Subscriptions will automatically renew unless auto-renewal is turned off at least 24 hours before the end of the current period.\n■ Privacy Policy: https://pages.farsunpteltd.com/Privacy.html?package_id=1\n■ Terms of Service: https://pages.farsunpteltd.com/UserAgreement.html?package_id=1"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© FARSUN PTE. LTD."
+        },
+        "title": {
+          "label": "FlickReels - AI Story & Drama - FARSUN PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/ff/d4/16ffd44a-eff9-594b-b7f4-ed2d6d2d55e4/1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.farsun.shortplay"
+          }
+        },
+        "im:artist": {
+          "label": "FARSUN PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/farsun-pte-ltd/id1718856920?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2024-07-17T00:00:00-07:00",
+          "attributes": {
+            "label": "17 July 2024"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "ReelShort - Stream Drama & TV"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/ef/3f/95ef3fcc-f468-9eb6-9b53-b167f43e8d6a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/ef/3f/95ef3fcc-f468-9eb6-9b53-b167f43e8d6a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/ef/3f/95ef3fcc-f468-9eb6-9b53-b167f43e8d6a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Tired of never finishing a movie or paying for unused subscriptions? \n\nWatch ReelShort — Every Second is Drama\n\nSay hello to ReelShort, a next-gen HD streaming short movie platform offering exclusive vertical TV mini series. Recognized by Times100 for our movie reels innovation in the entertainment industry, we're changing the way you watch movies with our one-minute short movie episodes that you can enjoy anytime, anywhere, all from the convenience of your phone with the ReelShort App.\n\nChoose from our TV mini series library packed with endless addictive movie shorts added daily, from romantic encounters with billionaires and heart-wrenching tragedies to epic comeback stories and more—you won't ever be short on short movie entertainment!\n\nFeatured Shows:\n[Don't Miss Me When I'm Gone] After losing my parents, I move in with my godmother, Aunt Sandra. I live under her roof with her two sons-the Miller brothers-surrounded by love and care. I think I’ll end up with one of them. But everything changes when the maid’s daughter, Lola, moves in. The Miller brother I love most breaks my heart into pieces. After I leave, they lose their minds trying to find me.\n\n[Move Aside! I'm the Final Boss] Kingsley is the secret King of King's Corps and the richest man on Earth, but when he returns from the battlefield, his childhood sweetheart brutally dumps him, thinking he's a clown. How will the King of all men make her regret it?\n\nHere's why you'll love ReelShort:\n\nBite-sized original movie shorts designed for on-the-go viewing\n•Exclusive short movies with juicy vertical content that will keep you hooked\n•New TV mini series added daily, with hundreds of new episodes each month\n•Hollywood-quality entertainment, crafted for the big screen delivered to your small screen\n•The first ever interactive live action short movies, where you decide what happens next\nExperience the future of short movie entertainment, one minute at a time — download ReelShort now!\n\n\"Crazy Maple Studio is quietly changing the streaming game with its ReelShort app.\" - Time100 \n\n\"The biggest player in this new genre is ReelShort.\" - New York Times\n\n\"Every minute has a hook that keeps you watching.\" - Wall Street Journal\n\n\"ReelShort, which has dozens of shows — similarly light on character development and packed with curveballs — made for binge-watching in minutes.\" - Washington Post\n\nFollow Us on Social Media\n\nInstagram: https://www.instagram.com/reelshortapp\nFacebook: https://www.facebook.com/reelshortapp\nYouTube: https://youtube.com/@reelshortapp\nTikTok: https://www.tiktok.com/@reelshortapp\nReelShort's  Website: https://www.reelshort.com \n\nNotice:\nIf you subscribe through Apple, the payment will be deducted from your App Store account upon purchase confirmation.\nSubscription privileges: While your subscription is active, you can watch all tv mini series for free.\nYour subscription will take effect within 24 hours after purchase, depending on the status of your order in the Apple Store. The subscription is valid for 7 days.\nAuto-Renewal: Your subscription will automatically renew. You will be charged within 24 hours before the start of each subscription period until you cancel your subscription.\nCancellation: On iOS devices, you can cancel your subscription at least 24 hours before the next renewal date by going to Settings > iTunes & App Store > Apple ID > View Apple ID > Subscriptions > ReelShort.\nThe subscription is billed weekly. The actual price may vary by region.\n\nTerms of Service: https://crazymaplestudios.com/v/user-agreement\nPrivacy Policy: https://crazymaplestudios.com/v/privacy-agreement"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© New Leaf Publishing Inc."
+        },
+        "title": {
+          "label": "ReelShort - Stream Drama & TV - NewLeaf Publishing"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/reelshort-stream-drama-tv/id1636235979?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/cf/2b/75cf2b61-35ef-a833-7b91-473567f50dfd/en01.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/reelshort-stream-drama-tv/id1636235979?uo=2",
+          "attributes": {
+            "im:id": "1636235979",
+            "im:bundleId": "com.newleaf.app.ios.vic"
+          }
+        },
+        "im:artist": {
+          "label": "NewLeaf Publishing",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/newleaf-publishing/id1639983226?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2022-08-07T00:00:00-07:00",
+          "attributes": {
+            "label": "07 August 2022"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "QuickTV - Short Drama & Movies"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/3f/dc/d63fdc81-35f1-9e5a-5cbc-9daa5af07521/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/3f/dc/d63fdc81-35f1-9e5a-5cbc-9daa5af07521/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/3f/dc/d63fdc81-35f1-9e5a-5cbc-9daa5af07521/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Quick TV is your ultimate destination for bite-sized entertainment. Dive into short series, mini episodes, and quick dramas that you can watch anytime, anywhere.\nEach story is packed with emotion, twists, and fun, all in just a few minutes. Whether you’re into romance, thrillers, fantasy, or family drama, there’s always something exciting waiting for you.\nWhat makes Quick TV awesome:\n• Watch mini series and short videos without wasting time\n• Perfect for breaks, commutes, or just quick entertainment\n• Smooth, vertical HD videos made for your phone\n• Start watching and get hooked in under a minute\n• Just scroll and enjoy\nGenres you’ll love:\nRomance & Billionaire drama – Think secret crushes, rich twists, and dreamy love stories\nRevenge & marriage drama – Packed with betrayals, emotions, and unexpected turns\nFamily stories – Emotional and heartwarming moments\nFantasy & sci-fi – Magical worlds and wild futuristic adventures\nStart watching mini episodes anytime, anywhere.\nFast. Fun. Addictive. That’s Quick TV.\n\nPrivacy Policy: https://quicktv.co.in/privacy \nTerms of Use: https://quicktv.co.in/terms"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© MOHALLA TECH PRIVATE LIMITED"
+        },
+        "title": {
+          "label": "QuickTV - Short Drama & Movies - MOHALLA TECH PRIVATE LIMITED"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/f5/e8/d3f5e88b-de78-72c3-8c03-61ff4afadb08/12.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "in.mohalla.quicktv"
+          }
+        },
+        "im:artist": {
+          "label": "MOHALLA TECH PRIVATE LIMITED",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/mohalla-tech-private-limited/id1440640104?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-08-15T00:00:00-07:00",
+          "attributes": {
+            "label": "15 August 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Airtel Xstream Play"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/f8/0e/42f80e80-e449-896a-70e1-2217731b6d81/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/f8/0e/42f80e80-e449-896a-70e1-2217731b6d81/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/f8/0e/42f80e80-e449-896a-70e1-2217731b6d81/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Airtel Xstream Play – Your All-in-One Entertainment & Streaming App for Movies, Web Series, Cricket, News, and More! \n \nAccess a world of entertainment with Airtel Xstream Play, your go-to streaming destination for movies, TV shows, and web series from 25 OTT platforms. Catch thrilling cricket tournaments and other live sports as well on various OTT partners available on Airtel Xstream Play. Stay updated with the latest news, enjoy regional favorites, global blockbusters, and live TV, all with personalized recommendations.  \n \nPremium OTT Partners (Part of Xstream Play Subscription): \nNetflix \nJioHotstar \nZEE5 \nSony LIV \nAha \nETV Win \nLionsgate Play \nChaupal \nManorama Max \nSun NXT \nFridaay \nShemarooMe \nEpic On \nDocuBay \nULTRA \nKlikk \nHungama \nNammaflix \nPlayFlix \nShortsTV \nRaj Digital \nEros Now \nAddatimes \nTimes Play \nJOJO \n \nFREE OTT Partners: \nChanajor \nRunn TV \nSwift TV\n \nKey Features: \n- Stream 25 OTT platforms with one simple Airtel Xstream subscription \n- Watch the latest movies, web series, live cricket, and TV shows all in one app \n- Supports multiple languages, including Hindi, Tamil, Telugu, Malayalam & more \n- Personalized watchlist, smart content filters, and easy login with your Airtel number \n \nMovies for Every Mood & Language! \n- Watch blockbusters like Cocktail 2, Dhurandhar, 12th Fail, Mardaani 3, Assi & more from top OTTs with Airtel Xstream Play \n- Stream Bollywood, Tamil, Telugu, Kannada, and Malayalam movies like Vishwanath & Sons, Jana Nayagan, Kalamkaval, Idhayam Murali, Peddi, Irumudi& more in HD \n- Choose from genres like comedy, action, thriller, and romance movies \n \n TV Shows You Love, All in One App! \n- Stream popular Hindi TV shows like Big Boss, Anupama & Taarak Mehta Ka Ooltah Chashmah \n- Catch regional dramas in Tamil, Bengali, Malayalam & more like Dhoolpet Police Station or Byomkesh Bakshi \n- Binge cult-favourite web series like Gullak, or catch up on Korean TV shows dubbed in Indian languages \n- Whether you're into daily soaps or mini-series, this app for TV serials has it all! \n \nBinge-Worthy Web Series for Every Mood! \n- Watch Friends, Chumbak, Scam 1992, Musafir Cafe, India's Got Latent, Money Heist & more web series with Airtel Xstream Play   \n- Explore genres like crime, romance, thriller, and more in multiple Indian languages \n- The perfect web series app for endless binge sessions across 25 OTTs \n \n Live Sports & TV – Stream Anytime, Anywhere! \nNever miss live sports with Sony LIV on Airtel Xstream Play, streaming top events from cricket, football, and more. \n- Cricket: India tour of New Zealand 2026, West Indies tour of India 2026, Cricket World Cup 2026, live ODIs and T20s featuring Team India.\n- Football: Bundesliga 2025–26, UEFA Champions League, international friendlies & all major football matches live.\n- Combat & Others: Asian Games 2026, UFC Fight Nights, Asian Tour 2025 (Golf), World Archery Championships & more.\n \n Unlock 25 OTT Platforms with One Subscription!\n-   Access Netflix, JioHotstar, Zee5, Sony LIV, Aha, Sun Nxt, Lionsgate Play & more  \n- With one OTT subscription app, enjoy regional and global content without juggling multiple subscriptions\n- Airtel Xstream Play is your ultimate OTT aggregator - offering access to 25 OTT platforms all in one single subscription - Airtel Xstream\n \n Download Airtel Xstream Play Now & Get Started!\n- Sign in and customise your profile\n- Start streaming instantly\n \n Compatible Devices\n- Works with iPhone, iPad, and Apple TV\n \nRecent Updates – Better, Faster, Smarter!\n- Newly added premium and regional titles\n- Enhanced sports coverage and streaming quality\n- Smarter AI-based recommendations\n- Smoother offline download options\n- Refined parental controls for safer browsing\n \nReach out to us for any queries.\n- Watch on Desktop: https://www.airtelxstream.in/\n- Terms: http://webview.airtel.tv/terms_of_use.html\n- Privacy Policy: http://webview.airtel.tv/privacy_policy.html"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Bharti Airtel Ltd."
+        },
+        "title": {
+          "label": "Airtel Xstream Play - Bharti Airtel Ltd."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/airtel-xstream-play/id1000556753?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/airtel-xstream-play/id1000556753?uo=2",
+          "attributes": {
+            "im:id": "1000556753",
+            "im:bundleId": "com.airtel.wynkpremiere"
+          }
+        },
+        "im:artist": {
+          "label": "Bharti Airtel Ltd.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/bharti-airtel-ltd/id440691295?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2015-08-27T18:22:10-07:00",
+          "attributes": {
+            "label": "27 August 2015"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Netrnirror: Movies & Catcher"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/b1/49/b9b149fd-d1ed-5daf-2da1-f77be97cddff/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/b1/49/b9b149fd-d1ed-5daf-2da1-f77be97cddff/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/b1/49/b9b149fd-d1ed-5daf-2da1-f77be97cddff/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Step into a playful movie inspired arcade where every tap becomes a mini challenge and every second counts.\nThis app blends casual gameplay with cinematic fun, turning your favorite movie moments into fast paced\n\nDive into dynamic levels iconic where style movie posters fall from above.\nEach successful catch pushes you forward, unlocking new levels with increasing speed, complexity, and excitement.\n\nNot everything that falls is helpful.\nAlongside valuable poster drops, tricky obstacles and traps will appear to test your reflexes.\nMake quick decisions, grab the right items, and avoid hazards to keep your streak alive and your score climbing.\n\nExplore a growing collection of movies and transform them into interactive challenges.\nEach title brings a fresh visual theme and unique gameplay twist, giving you a new way to engage with cinematic content beyond\n\nProgress through the game to unlock adorable and fun catcher characters, each adding personality to your gameplay.\nEarn rewards, collect in game currency, and customize your experience as you advance.\n\nCompete with players worldwide and rise through the ranks.\nTrack your high scores, challenge yourself to improve, and aim for the top spot on the global leaderboard.\n\nJump in, start catching, and turn every movie moment into a game worth mastering.\n\n\nDISCLAIMER\n- This app is not for streaming/watching movies.\n-  All movies information and images are from TMDB.org licensed under CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/\n- This product uses the TMDB API but is not endorsed or certified by TMDB."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© NgaTran"
+        },
+        "title": {
+          "label": "Netrnirror: Movies & Catcher - Nga Tran Thi"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/fa/3b/36fa3b72-7c2b-899c-96a4-e63b4899b690/ipad_-_11.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.catcher.movie.card.puzzle"
+          }
+        },
+        "im:artist": {
+          "label": "Nga Tran Thi",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/nga-tran-thi/id1896127205?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-05-06T00:00:00-07:00",
+          "attributes": {
+            "label": "06 May 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "VibeShort: AI Drama Series"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/5d/3d/a95d3d3e-1bd1-7e92-650f-e4b739cecec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/5d/3d/a95d3d3e-1bd1-7e92-650f-e4b739cecec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/5d/3d/a95d3d3e-1bd1-7e92-650f-e4b739cecec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Welcome to VibeShort!\nVibeShort is a new kind of entertainment experience, bringing AI-powered short dramas and captivating stories to the mobile age. From intense romances and thrilling twists to stories of love, betrayal, ambition, and redemption, VibeShort delivers immersive entertainment in bite-sized episodes made for the way people watch today.\nWith compelling characters, cinematic visuals, and engaging storylines, every moment offers something unforgettable. Whether you're in the mood for a quick escape or your next drama obsession, VibeShort brings exciting stories and unexpected twists right to your screen.\n\nWhy Choose VibeShort?\nYour Daily Short-Drama Entertainment Hub\nBite-sized episodes – Each episode lasts just 1–2 minutes, packed with twists and cliffhangers designed for on-the-go viewing.\nFresh content daily – Discover new dramas and trending stories regularly.\nCinematic HD quality – Enjoy high-definition visuals and immersive sound, fully optimized for your mobile screen.\nVertical streaming – A smooth, mobile-first interface lets you watch seamlessly with one hand.\nOffline viewing – Download episodes and watch your favorites without an internet connection.\n\nExplore Popular Genres\nRomance – Emotional love stories, CEO romances, second chances, and heartfelt drama series.\nWerewolf Fantasy – Alpha wolves, fated mates, supernatural realms, and fantasy romance adventures.\nRevenge – Betrayal, comebacks, family conflicts, and characters fighting to reclaim their futures.\nTime Travel & Fantasy – Rebirth, parallel worlds, magical quests, and choices that change destiny.\nSci-Fi & Action – Futuristic worlds, heroic journeys, and adrenaline-fueled short tales.\nComedy & Slice of Life – Fun moments, relatable characters, and lighthearted entertainment.\n\nFeatured Short Dramas & Mini Series\nPrincess by Day, Ten-Time Champion by Night\nA boxing drama about a hidden champion who reveals her true identity to protect her family and reclaim their legacy.\nFated to the Alpha\nA fantasy werewolf short drama about a hidden identity, unexpected love, danger, and a powerful bond between two destined souls.\nLove Beyond Time\nA time-travel romance short drama where every decision changes the future. Can love survive when destiny keeps changing?\nBeastward Academy: Reborn, I Claimed My Sister's Serpent\nA fantasy drama about rebirth, betrayal, and a second chance to rewrite fate with memories from the past.\nMy Dad Is Poseidon\nA fantasy comedy series where an ancient sea god leaves behind his powers for a peaceful life, only to face unexpected modern adventures.\n\nSubscription & Payment Rules:\n（1）Payments are processed through the Apple App Store and charged to your Apple ID upon purchase confirmation.\n（2）Subscriptions automatically renew unless canceled at least 24 hours before the current period ends.\n（3）Renewal fees are charged within 24 hours before the next billing period at the selected plan's price.\n\nHow to Manage Your Subscription\n (1) You can cancel your subscription at least 24 hours before the end of the current subscription period by going to Settings(App Store) > Apple ID > Subscriptions > VibeShort.\n (2) You can also view, manage your VibeShort subscription through Profile > Setting > Manage Membership.\nContact Us\nWe're always glad to hear from you and appreciate your feedback. Thank you for choosing VibeShort!\n\nLegal Information\nPrivacy Policy: https://www.vibeshort.live/vibeshort-privacy-policy.html\nUser Agreement: https://www.vibeshort.live/vibeshort-terms-of-service.html\nPayment Agreement: https://www.vibeshort.live/vibeshort-user-recharge-agreement.html\nWebsite:https://www.vibeshort.live"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© AGILE QUADRANT MEDIA LIMITED"
+        },
+        "title": {
+          "label": "VibeShort: AI Drama Series - AGILE QUADRANT MEDIA LIMITED"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/ea/30/8bea305f-22f9-fee3-380d-4f3e25f1dd3d/1.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.vibeshort.visualnovel.ios"
+          }
+        },
+        "im:artist": {
+          "label": "AGILE QUADRANT MEDIA LIMITED",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/agile-quadrant-media-limited/id1874289215?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-02-25T00:00:00-07:00",
+          "attributes": {
+            "label": "25 February 2026"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Sony LIV"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/1d/5d/111d5d32-39bb-6b44-2037-a0b2cc34c076/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/1d/5d/111d5d32-39bb-6b44-2037-a0b2cc34c076/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/1d/5d/111d5d32-39bb-6b44-2037-a0b2cc34c076/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Experience the best entertainment, all in one place. Sony LIV brings you premium LIV originals, Live Sports, Binge-worthy TV Shows and blockbuster movies.  \nWith Sony LIV, you can enjoy:  \n- Content in 11+ Indian Regional Languages including Marathi, Tamil, Telugu, Malayalam, Bengali and Kannada.  \n- Diverse Genres including Thrillers, Action, Romance, Comedy, Historical Drama, Reality Shows, & Science Fiction.  \n\nWeb Series: From mind-bending thrillers and heartwarming stories to Historical dramas and laugh-out-loud comedies, explore the latest and most popular Indian series on our web series app.  \n- Scam 1992  \n- Undekhi  \n- Rocket Boys  \n- Maharani  \n- Scam 2003 - The Telgi Story  \n- Gullak  \n- Freedom at Midnight S2  \n- Waking of a Nation  \n- Chamak  \n- The Hunt - The Rajiv Gandhi Assassination Case  \n- Eyes  \n- The Legend of Karna  \n- Jazz City  \n- Perfect Family  \n- Kuttram Purindhavan  \n- The 4.5 Gang  \n…and more  \n\nMovies: Looking for action, romance, drama, or comedy Indian Films? Whether it's Bollywood, Tamil, Telugu, Kannada, Gujarati or Malayalam movies, Sony LIV has something for everyone on the OTT cinema platform!  \n- Hanuman Ansh  \n- DeSu7 \n- Anbil Avan  \n- Parivarik ManuRanjan   \n- DC  \n- Immortal  \n- Marco  \n- Sitaare Zameen Par   \n- Laalo  \n- Bramayugam \n- Summer Holidays \n- 2018  \n- Por Thozhil  \n- Kalamkaval  \n- Chennai Love Story  \n- Pallichattambi  \n- Balti  \n- Athiradi  \n- Madhuvidhu  \n- Anbe Diana  \n- Adiyae  \n- Haami 2  \n- Unmadham  \n…and more  \n\nTV Shows: Catch the latest episodes of popular Indian TV shows across mind-bending, dramatic, & classic favorites on the OTT platform.  \n- Taarak Mehta Ka Ooltah Chashmah  \n- CID  \n- Crime Patrol 2026  \n- Baalveer  \n- Lo Chudail Chali Sasural  \n- Hastinapur Ke Veer  \n- Vashikaranam  \n- Dear 90s  \n- Crime Patrol Tamil  \n- Iru Dhuruvam  \n- Notebook 90s  \n- Bhoot Ginni Jilipilata From 1942  \n…and more  \n\nReality Shows: Enjoy the perfect blend of dance, singing, & comedy, featuring thrilling competitive shows where talent, creativity, and humor shine in every episode of these Popular TV shows.  \n- Indian Idol Legends Return  \n- Indian Idol  \n- Shark Tank India  \n- Kaun Banega Crorepati (KBC)  \n- MasterChef India  \n- India's Got Talent  \n- Family Full House with Rohit Sharma  \n- Indian Game Show  \n- Celebrity Masterchef Tamil  \n- Tamil Idol  \n- Kon Honar Crorepati  \n…and more  \n\nHollywood: Enjoy a wide range of blockbuster English movies, all in one place!  \n- Spider-Man  \n- Groundhog Day  \n- The Pope's Exorcist  \n- Pixels  \n- A Man Called Otto  \n- Don't Breathe 2  \n- The Woman King  \n- Close Encounters Of The Third Kind (Director’s Cut)  \n- Bicentennial Man  \n- The Invitation  \n- Planet Earth III  \n... and more.  \n\nKids Section:  \nMake childhood unforgettable with a fantastic mix of live-action and animated content, especially curated for kids! Enjoy beloved shows like Baalveer, thrilling movies like Spider-Man: Across The Spider-Verse, and delightful stories such as Gopal Bhau, Gulte Mama, and many more!  \n\nSports:  \nNever miss a moment! Sony LIV brings you live coverage of global sports events like Live Cricket, Football, Tennis, Racing, Hockey, Kho Kho, Wrestling, MMA, Archery, Golf and Chess.  \n- UEFA Champions League 2026/27  \n- Indian Super League  \n... and more  \n\nSony LIV has several app versions & through these versions Sony LIV is available across multiple geographies. The app’s offering & the personal data that it collects differs for each country that it has a presence in. Sony LIV’s region-specific privacy policy provides an understanding of the nature of personal data being collected, lawful basis for data processing, data storage, retention & other privacy practices of Sony LIV. For more clarity, read the Privacy Policy as available on Sony LIV in your region. We also encourage you to read the Terms of Use."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Sony Pictures Networks India Private Limited (SPN)"
+        },
+        "title": {
+          "label": "Sony LIV - SONY PICTURES NETWORKS INDIA PVT LTD"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/sony-liv/id587794258?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/95/1a/a9951a5e-b507-6eb5-a28a-a27c2b3ede08/1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/sony-liv/id587794258?uo=2",
+          "attributes": {
+            "im:id": "587794258",
+            "im:bundleId": "com.msmpl.sonyliviphone"
+          }
+        },
+        "im:artist": {
+          "label": "SONY PICTURES NETWORKS INDIA PVT LTD",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/sony-pictures-networks-india-pvt-ltd/id580137932?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2012-12-27T10:46:03-07:00",
+          "attributes": {
+            "label": "27 December 2012"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "MX Player- All Media Player"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/19/5f/ff195f1c-fbb0-bd38-fa4e-a141fafeaa80/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/19/5f/ff195f1c-fbb0-bd38-fa4e-a141fafeaa80/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/19/5f/ff195f1c-fbb0-bd38-fa4e-a141fafeaa80/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "MX Player - All Media Player is a powerful HD media player for iOS. It plays all popular video and audio formats (MP4, AVI, MKV, MOV, FLV, MP3, WAV, etc.) in high definition (even 4K). Experience smooth playback for movies, TV shows, and music videos without quality loss. So you can watch content in any language.\n\nKey Features:\n\nWide Format Support: Plays virtually any video/audio file (MP4, MKV, AVI, 3GP, MPEG, FLAC, AAC, etc.) with full HD/4K quality.\n\nPlayback Speed Control: Adjust video speed (0.5x–2x) to watch faster or slower without changing pitch. Create and manage playlists for your favorite videos or music tracks.\n\nGesture Controls: Intuitive swipe gestures let you adjust volume, brightness, and seek position directly on the video screen. The player also handles auto-rotation and aspect-ratio adjustments smoothly.\n\nEasy Library Management: MX Player auto-scans and lists all video/audio files on your device, including those in your photo gallery. You can sync media via iTunes File.\n\nExtras: Take screenshots during playback and use the screen-lock feature to prevent accidental taps. Browse videos in specific folders or your camera roll. You can hide photos, videos, and files.\n\nMX Player also works great as an audio player. Enjoy music with gapless playback, create song playlists, and control playback with shuffle or repeat. Its powerful engine plays high-bitrate tracks (MP3, WAV, FLAC, etc.) smoothly without quality loss.\n\nDesigned for both casual users and media professionals, MX Player offers a simple, user-friendly interface plus advanced options for enthusiasts. The app is multilingual, supporting English, Spanish, French, Chinese, German, Arabic, Korean, and more, making it accessible worldwide.\n\nUpgrade to MX Player Pro to remove ads. Subscriptions renew automatically (monthly or yearly); manage them anytime in your iTunes account settings.\n\n\nPrivacy Policy: https://sites.google.com/view/mx-player-all-media-player/home\nTerms of Service: https://sites.google.com/view/mx-player-all-media-player/home\n\nDeveloper's comment \nMX Player: All Media Player is the most complete video player. \nWe listen to your feedback and develop it. Please give us many feature requests and feedback."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": ""
+        },
+        "title": {
+          "label": "MX Player- All Media Player - Asmita Patel"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/f2/aa/d7f2aabe-2274-33e1-6a71-2a96f5466032/1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.allmedia.mxplayer"
+          }
+        },
+        "im:artist": {
+          "label": "Asmita Patel",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/asmita-patel/id1726172202?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-12-02T00:00:00-07:00",
+          "attributes": {
+            "label": "02 December 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "WePlay - Games, Chat & Friends"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/e2/0c/12e20c89-304f-3965-67be-ca56cc8961ee/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/e2/0c/12e20c89-304f-3965-67be-ca56cc8961ee/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/e2/0c/12e20c89-304f-3965-67be-ca56cc8961ee/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "This app includes random-item purchases.\n\nWePlay brings together a variety of casual party games with quick challenges, playful competition, and voice-powered gameplay. Welcome to WePlay, where every game brings a fresh challenge and a new way to have fun.\n\nYou can play:\nLudo: The a classic board game played between friends and family\nJackaroo: Play your cards, move your marbles, and team up with friends to race to victory!\nHide and Seek: Transform into an object, hide in plain sight, and escape the seeker!\nWho’s the Spy: Spot the player with a different word before they fool everyone!\nGrab Mic: Sing the hottest songs and show off your singing voice\nTrickster’s Cafe: Every card hides a trap, and every decision can change the outcome\nSpace Werewolf：Join players aboard a spaceship and uncover the Impostors hiding among the crew!\nYou can explore more in WePlay!\n\n[More Ways to Play]\nPlay Show: Create your own 3D character, customize facial features, and mix and match hairstyles, outfits, and accessories to design a unique look.\nDaily Missions: Complete new tasks every day, earn experience points, and redeem selected in-game items as you progress.\nLeaderboards: Challenge different rankings, climb your way to the top.\n\n\n---------------\nIf you choose to purchase VIP, Silver Monthly Pack, Golden Monthly Pack, or Diamond Monthly Pack with auto-renewal, the fee will be charged to your Apple account. Your account will be charged for renewal within 24 hours prior to the end of the current subscription period. You can cancel auto-renewal at any time in your App Store settings. The current subscription cannot be canceled during its active period. If you do not wish to subscribe, you can continue using WePlay for free.\nAutomatic Renewal Agreement：https://weplayapp.com/docs/FcIs2wgW\nMonthly Pack Automatic Renewal Agreement：https://weplayapp.com/docs/RhGNkd6Y\nTerms of Use (EULA)：https://www.apple.com/legal/internet-services/itunes/dev/stdeula"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© WEJOY PTE. LTD."
+        },
+        "title": {
+          "label": "WePlay - Games, Chat & Friends - WEJOY PTE. LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/weplay-games-chat-friends/id1589399089?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/b5/46/06b54659-fabf-2c73-a27e-624ff325eef8/e482fad4-5fb5-4442-a372-31f0ab27cb1c_ipad-1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/weplay-games-chat-friends/id1589399089?uo=2",
+          "attributes": {
+            "im:id": "1589399089",
+            "im:bundleId": "com.wejoy.weplay.ar"
+          }
+        },
+        "im:artist": {
+          "label": "WEJOY PTE. LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/wejoy-pte-ltd/id1559722257?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2024-04-23T00:00:00-07:00",
+          "attributes": {
+            "label": "23 April 2024"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Kuku TV: Stream Drama & Series"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/59/8d/9c598daa-dbf3-e9ec-911f-7d7f7459fedb/AppIcontv-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/59/8d/9c598daa-dbf3-e9ec-911f-7d7f7459fedb/AppIcontv-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/59/8d/9c598daa-dbf3-e9ec-911f-7d7f7459fedb/AppIcontv-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Kuku TV: Your Daily Dose of Short Drama, Mini Web Series & Trending Movies — All in 2 Minutes!\n\nWith the trust of India’s Captain Cool, Mahendra Singh Dhoni (aka Thala), entertainment just got cooler and more engaging on Kuku TV. Step into a world of fast entertainment with Kuku TV — the ultimate micro drama and web series app. From the creators of Kuku FM and trusted by crores of users, Kuku TV brings you premium short drama stories, engaging mini web series, and trending movies that deliver big emotions in just 2 minutes!\n\nDon’t have hours to watch long shows anymore? You’re not alone. That’s exactly why Kuku TV was created — a fun movie streaming and web series app built for people who want entertainment that fits into their fast-paced lives.\n\nWith a 4.5 rating and 1.02 million+ reviews, Kuku TV is redefining how India watches entertainment on the go. Whether you’re travelling to work, are on a lunch or chai break, waiting in a queue, or just relaxing before bed, Kuku TV brings you short drama stories, engaging mini web series, and trending movies you can finish in minutes — not hours.\n\nWhy Viewers Love Watching Premium Short Drama Stories on Kuku TV?\n Quick 2-minute episodes perfect for short breaks\n Vertical short videos that you can easily swipe & watch\n Watch popular short web series in multiple languages (Hindi, Tamil, Telugu, Malayalam, English, Kannada & Bangla or Bengali)\n India’s largest entertainment library with 5000+ shows & 150,000+ episodes\n Fast movie streaming with smooth playback quality\n Download short movies & mini web series to watch offline anytime\n Personalised recommendations based on your interests and at any time of the day\n New shows and daily story content added every day \n Go Premium for uninterrupted streaming with 0 ads and exclusive shows\n\nEntertainment That Matches Your Mood\n Some days you want drama.\n Some days you want romance.\n Some days you want suspense.\n Some days you just want a lighthearted story to relax.\n\nKuku TV gives you all of it in one place.\nExplore:\n Romantic drama series that makes you feel every emotion\n Thriller web series that keeps you on the edge of your seat\n Horror short drama stories that make you sleep with the lights on\n Family drama stories full of relatable moments\n Comedy and light entertainment for stress-free viewing\n HD movies and short films you can finish quickly\n Daily short videos for entertainment on the go\n\n AI-Powered Storytelling \nExperience the future of entertainment with AI-powered storytelling on Kuku TV.\nOur advanced technology curates short drama stories you’ll love, recommends content tailored to your mood, and delivers engaging micro dramas that feel personal every time you watch.\n\n Watch Without Internet, Anytime\n\nGoing somewhere with a weak network? No problem.\n\nDownload your favourite mini web series or short movies and watch them anytime — during travel, on flights, or when internet access is limited. \n\n Upgrade to Premium for the Best Experience\n\nGet more from your entertainment with Kuku TV Premium:\n No ads — just uninterrupted stories\n Exclusive premium short series and drama content\n Early access to new episodes and releases\n A smoother, more enjoyable viewing experience\n\nNew Stories Added Regularly\n There’s always something new waiting for you on Kuku TV.\n Fresh short drama, mini web series, and trending stories are added frequently, so you never run out of content to watch. Every time you open our movie & drama streaming app, you’ll find something new, exciting, and ready to play.\n\nGrabs you in seconds, rushes through drama, surprises with twists, ends mid-moment— and you’re already on the next episode\n\nBig Entertainment Doesn’t Need Big Time Anymore! Start Watching on Kuku TV Today!\nDownload Kuku TV — the ultimate premium web series and movie streaming app built for fast, engaging entertainment.\n\nPrivacy Policy: https://kukutv.app/privacy-policy\nTerms and Conditions: https://kukutv.app/terms-condition"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Mebigo Labs Private Limited"
+        },
+        "title": {
+          "label": "Kuku TV: Stream Drama & Series - Kuku Technologies Limited"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/4e/65/3f4e6506-3b49-a077-9b49-b12efc5c554c/Artboard_1__U00284_U0029.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.vlv.kukufm.reels"
+          }
+        },
+        "im:artist": {
+          "label": "Kuku Technologies Limited",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/kuku-technologies-limited/id1512975420?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2024-12-17T00:00:00-07:00",
+          "attributes": {
+            "label": "17 December 2024"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Google TV: Watch movies & TV"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/fe/88/f5fe8863-fd01-34b0-ce0e-432cb8bef57f/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/fe/88/f5fe8863-fd01-34b0-ce0e-432cb8bef57f/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/fe/88/f5fe8863-fd01-34b0-ce0e-432cb8bef57f/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The Google TV app, previously Play Movies & TV, makes it easy to find and enjoy the entertainment that you love from across your apps, all in one place. With Google TV, you'll be able to:\n\nFind what to watch next\nBrowse movies and TV episodes from across your streaming apps, all in one place and organised into topics and genres. Discover new things with recommendations based on what you love and what’s trending across the services that you already have access to. Search for titles to see which apps are streaming them.\n\nCreate a list for all your discoveries\nAdd interesting shows and movies to your watchlist to keep track of your new discoveries and view them later. The watchlist is shared across your devices, so you can even add to your watchlist from your TV or phone and laptop through Search on any browser.\n\nTake your favourites on the go\nYour recommendations, library and watchlist go with you wherever you go, whether it is out of the front door or just to the other room. Start streaming straight on your mobile device, or download your previously purchased entertainment from your library to watch when you're not connected.\n\nUse your phone as your Google TV/Android TV remote\nWith a remote built straight into the app, you can find something great to watch even when the sofa has eaten your remote. And you can use your phone’s keyboard to quickly type complicated passwords, movie names or search terms on your Google TV or other Android TV OS device\n\nLearn more about Google TV: https://tv.google"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2025 Google LLC"
+        },
+        "title": {
+          "label": "Google TV: Watch movies & TV - Google"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/in/app/google-tv-watch-movies-tv/id746894884?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/in/app/google-tv-watch-movies-tv/id746894884?uo=2",
+          "attributes": {
+            "im:id": "746894884",
+            "im:bundleId": "com.google.Movies"
+          }
+        },
+        "im:artist": {
+          "label": "Google",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/google/id281956209?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2014-01-15T13:29:12-07:00",
+          "attributes": {
+            "label": "15 January 2014"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "FreeDrama: Watch Short Stories"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a4/24/69a4247d-8d27-765e-5f8f-e205d8227694/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a4/24/69a4247d-8d27-765e-5f8f-e205d8227694/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a4/24/69a4247d-8d27-765e-5f8f-e205d8227694/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "FreeDrama – Watch Drama and Earn Cash\n\nWelcome to FreeDrama — your go-to app for drama in short episodes. Stream bite-sized short series, mini series, and reel-style stories made for mobile: fast, emotional, and highly engaging. If you love drama with romance, thrills, twists, and cliffhangers, Drama is for you.\n\nWatch Drama in Minutes\nNo long intros. No filler. Just the best scenes, instantly. On Drama, jump straight into binge-worthy content anytime — during your commute, tea break, or late-night scrolling.\n\nEarn Rewards While You Watch\nEnjoy drama and earn rewards while staying engaged.\n\n* Watch short episodes and collect rewards\n* Complete simple in-app activities to boost earnings\n* Redeem rewards based on options available in India\n  (Reward availability and redemption options may vary by location and eligibility.)\n\nWhat You'll Find on Drama\nDiscover a fast-growing library of short entertainment:\n\n* Short Series & Mini Series: episodes under 2 minutes\n* Trending Reels: viral drama moments and popular scenes\n* Exclusive Originals: fresh stories you won't find elsewhere\n\nGenres for Every Mood\nFind your next obsession across top categories:\n\n* Romance and Love Stories\n* Emotional Drama\n* Thriller and Suspense\n* Action and Revenge\n* Family and Relationships\n* College and Youth Stories\n\nThere’s always something new waiting on Drama.\n\nFeatures You'll Love\n\n* Instant Play for smooth streaming on mobile networks\n* Personalized Feed with smart recommendations\n* Easy Sharing to share your favorite content\n\nDownload Drama Now\nJoin viewers across India discovering creators, rating stories, saving favorites, and binge-watching short episodes every day. Download Drama now and start watching anytime, anywhere.\n\nTerms and Conditions: https://freedrama.app/terms-condition\nPrivacy Policy: https://freedrama.app/privacy-policy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "INR"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Mebigo Labs Private Limited"
+        },
+        "title": {
+          "label": "FreeDrama: Watch Short Stories - Kuku Technologies Limited"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/98/88/4198887d-613f-c806-86fe-f553af9375d4/1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.vlv.kukufm.freedrama"
+          }
+        },
+        "im:artist": {
+          "label": "Kuku Technologies Limited",
+          "attributes": {
+            "href": "https://apps.apple.com/in/developer/kuku-technologies-limited/id1512975420?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6016",
+            "term": "Entertainment",
+            "scheme": "https://apps.apple.com/in/genre/ios-entertainment/id6016?uo=2",
+            "label": "Entertainment"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2026-06-05T00:00:00-07:00",
+          "attributes": {
+            "label": "05 June 2026"
+          }
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-28T09:21:57-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Top Free Applications in Entertainment"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://apps.apple.com/WebObjects/MZStore.woa/wa/viewTop?cc=in&id=134364&popId=96"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/in/rss/topfreeapplications/limit=25/genre=6016/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/in/rss/topfreeapplications/limit=25/genre=6016/json"
+    }
+  }
+}

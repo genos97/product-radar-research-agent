@@ -1,0 +1,400 @@
+{
+  "run_id": "v9_run_601",
+  "generated_at": "2026-12-28T17:34:13.838353+00:00",
+  "track": "W",
+  "cards": [
+    {
+      "card_id": "WAVE-02",
+      "pattern": "W3",
+      "status": "SURVIVOR",
+      "format": "Valentine couple newspaper print PDF, interactive opening-envelope mini-site, and 9:16 reaction Reel bundle",
+      "examples": [
+        "https://www.yourlovepage.com/",
+        "https://gogirgit.com/products/personalised-anniversary-newspaper-gift-4-pages-a3-couple-gift",
+        "https://blog.newspaperclub.com/the-ultimate-guide-to-making-a-wedding-newspaper/"
+      ],
+      "rising": {
+        "value": 20000,
+        "unit": "digital couple gifts posted on YourLovePage (48 days to Valentine's Day Feb 14, 2027)",
+        "source_url": "https://www.yourlovepage.com/",
+        "quote": "20,000+</p><p class=\"mt-3 text-center text-[16px]\" style=\"color:#4A1D2BA6\">digital gifts posted so far",
+        "retrieved_at": "2026-12-28T17:28:13.272323+00:00"
+      },
+      "window": {
+        "start_date": "2026-12-28",
+        "end_date": "2027-02-14",
+        "peak_buying_start": "2027-01-15",
+        "remaining_days": 48,
+        "anchor_event": "Valentine's Day 2027 (config/v9_calendar.yaml)",
+        "region": "US_GLOBAL_AND_IN"
+      },
+      "diy_friction": {
+        "minutes": 35,
+        "steps": [
+          "Select and edit a multi-column vintage newsletter or tabloid layout in Canva",
+          "Write custom headlines, inside jokes, and relationship milestones manually",
+          "Crop and convert 4 to 8 couple photos to grayscale and rebalance columns for print bleed",
+          "Export print-ready PDF separately from an interactive link-reveal webpage",
+          "Record and time a 9:16 Reel reveal teaser separately in a mobile video editor"
+        ],
+        "tutorial_urls": [
+          "https://blog.newspaperclub.com/the-ultimate-guide-to-making-a-wedding-newspaper/",
+          "https://www.canva.com/create/newsletters/"
+        ]
+      },
+      "input_they_have": "4 to 8 couple photos, both names, anniversary or first-meet date, and 5 short answers or inside jokes",
+      "free_defaults": [
+        {
+          "name": "YourLovePage",
+          "url": "https://www.yourlovepage.com/",
+          "price": "Free draft preview; $6.99 USD one-time to publish and send link",
+          "what_it_actually_produces": "Mobile-first interactive couple mini-site (timeline, photos, love letter, optional chat stats) published at a custom link after ~15 min setup and $6.99 payment; no printable newspaper PDF and no 9:16 Reel MP4 export.",
+          "same_outcome_under_2min": false,
+          "gap": "Digital web page only; does not generate a bouquet-wrap print-ready retro newspaper PDF or an instant 9:16 animated reaction Reel MP4.",
+          "inspected_live": true
+        },
+        {
+          "name": "Canva Newsletters",
+          "url": "https://www.canva.com/create/newsletters/",
+          "price": "Free tier with optional Pro assets",
+          "what_it_actually_produces": "Static multi-column newsletter layout exported manually as PDF or PNG after manual copywriting, photo placement, and formatting.",
+          "same_outcome_under_2min": false,
+          "gap": "25 to 40 min manual layout work; no interactive opening-envelope mini-site URL and no synced 9:16 video reveal.",
+          "inspected_live": true
+        },
+        {
+          "name": "CapCut",
+          "url": "https://www.capcut.com/",
+          "price": "Free tier with Pro effects",
+          "what_it_actually_produces": "Short vertical video edits and template clips (template web pages returned HTTP 451 in India); zero print-ready A4 or A3 newspaper PDF and zero interactive mini-site link.",
+          "same_outcome_under_2min": false,
+          "gap": "Video only; lacks both printable bouquet-wrap newspaper PDF and shareable envelope-reveal link.",
+          "inspected_live": true
+        },
+        {
+          "name": "GoGirgit Printed Anniversary Newspaper",
+          "url": "https://gogirgit.com/products/personalised-anniversary-newspaper-gift-4-pages-a3-couple-gift",
+          "price": "Rs 699 INR sale (regular Rs 999 INR)",
+          "what_it_actually_produces": "Physical 4-page A3 printed couple newspaper delivered in 5 to 7 days across India; no instant download PDF, no interactive link, and no Reel teaser.",
+          "same_outcome_under_2min": false,
+          "gap": "Slow physical fulfillment (5 to 7 days) and print-only output; cannot help last-minute or long-distance couples needing instant digital and print deliverables.",
+          "inspected_live": true
+        }
+      ],
+      "gap": "One 2-minute questionnaire plus 4 to 8 photos produces all three deliverables together: a print-ready A4 or bouquet-wrap retro Couple Newspaper PDF, an interactive opening-envelope mini-site URL, and a 9:16 reaction Reel MP4.",
+      "share_loop": "Partners film opening the animated envelope link or unwrapping a bouquet wrapped in the printed Couple Newspaper and post the reaction to Reels, Shorts, TikTok, or WhatsApp Status, driving gift-givers to make their own.",
+      "payment_trigger": "Build and preview all 3 artifacts watermarked for free; pay one-time only to download print-ready PDF, publish the clean custom envelope URL, and export the unwatermarked 1080p Reel MP4.",
+      "price_anchor": {
+        "value": 6.99,
+        "unit": "USD one-time publish fee (YourLovePage benchmark; printed A3 newspaper benchmark is Rs 699 INR on GoGirgit)",
+        "source_url": "https://www.yourlovepage.com/",
+        "quote": "Publish your page, $6.99",
+        "retrieved_at": "2026-12-28T17:28:13.272323+00:00"
+      },
+      "build_plan": {
+        "days_needed": 5,
+        "stack": "Next.js App Router, client-side Canvas and PDF print renderer (CSS print page rules), token-gated envelope mini-site route, browser ffmpeg.wasm 9:16 MP4 export, Stripe/Razorpay one-time checkout",
+        "milestones": [
+          "Day 1: Guided 5-step couple form and local photo crop/grayscale pipeline",
+          "Day 2: Retro newspaper HTML-to-PDF layout (A4 and bouquet-wrap framing) with live watermarked preview",
+          "Day 3: Interactive opening-envelope mini-site route with custom slug, optional passcode, and playful RSVP toggle",
+          "Day 4: 9:16 animated reveal Reel MP4 export (12s envelope-open and headline sweep)",
+          "Day 5: One-time payment unlock gate ($7.99 USD / Rs 299 INR), QA, and landing page live"
+        ]
+      },
+      "risks": [
+        "Strong seasonal cliff immediately after Feb 14, 2027 (mitigate by reusing template for anniversaries and birthdays)",
+        "YourLovePage owns digital-only $6.99 search intent; differentiation depends strictly on bundling print PDF and 9:16 Reel",
+        "Client-side PDF/MP4 export memory limits on older Android browsers (mitigate with lightweight JPEG-to-PDF fallback)"
+      ],
+      "test_plan": {
+        "channel": "Instagram Reels (Celera), YouTube Shorts, and Valentine gifting subreddits (value-first demo only)",
+        "budget_inr": 2000,
+        "primary_metric": "exports_to_payments >= 0.02 on live watermarked preview funnel"
+      },
+      "gates": {
+        "G1_rising": "PASS (20,000+ digital gifts posted on YourLovePage; 48d out from Valentine's Day 2027)",
+        "G2_friction": "PASS (35m DIY across Canva newspaper formatting, grayscale photos, separate web reveal, and Reel teaser; 2 verified tutorial URLs)",
+        "G3_free_default": "PASS (4 live-inspected alternatives; none deliver print PDF + interactive link + 9:16 Reel MP4 under 2 min)",
+        "G4_share_loop": "PASS (bouquet-wrap unboxing and envelope-reveal reaction Reels)",
+        "G5_payment_trigger": "PASS (proven pay-to-publish $6.99 USD digital and Rs 699 INR print WTP)",
+        "G6_buildable_7d": "PASS (5 days reusing Next.js form, Canvas renderer, and checkout stack)"
+      },
+      "score": {
+        "remaining_window": 0.9,
+        "friction": 0.85,
+        "share_loop": 0.9,
+        "price_anchor": 0.82,
+        "total": 0.5646
+      }
+    },
+    {
+      "card_id": "WAVE-03",
+      "pattern": "W4",
+      "status": "SURVIVOR",
+      "format": "Multi-function Indian wedding animated video invite and WhatsApp-ready PDF pack",
+      "examples": [
+        "https://invitemart.com/collections/wedding-invitation-video",
+        "https://videogiri.com/",
+        "https://www.selfanimate.com/",
+        "https://vinvite.in/"
+      ],
+      "rising": {
+        "value": 2000,
+        "unit": "curated multi-function invite designs on InviteMart ahead of peak Jan to Mar 2027 Indian wedding season (29 muhurat dates)",
+        "source_url": "https://invitemart.com/",
+        "quote": "2,000+ designs for every function",
+        "retrieved_at": "2026-12-28T17:28:15.399661+00:00"
+      },
+      "window": {
+        "start_date": "2026-12-28",
+        "end_date": "2027-03-14",
+        "peak_buying_start": "2027-01-15",
+        "remaining_days": 76,
+        "anchor_event": "Peak Jan to Mar 2027 Hindu wedding muhurat window before Meena Kharmas pause (Mar 15, 2027)",
+        "region": "IN_AND_DIASPORA"
+      },
+      "diy_friction": {
+        "minutes": 45,
+        "steps": [
+          "Select a multi-page 9:16 wedding video template with Indian motifs",
+          "Enter bilingual English and Hindi/Devanagari event details across 5 to 7 slides (Save the Date, Haldi, Mehendi, Sangeet, Pheras/Muhurat, Reception, Venue QR)",
+          "Match regional script fonts, animate text entries, and pace each slide to 4 to 5 seconds",
+          "Sync instrumental shehnai/flute music and export HD MP4",
+          "Compress a second WhatsApp-friendly copy under 16 MB and rebuild matching itinerary PDF separately"
+        ],
+        "tutorial_urls": [
+          "https://www.canva.com/create/wedding-invitations/",
+          "https://www.greetingsisland.com/invitations/wedding"
+        ]
+      },
+      "input_they_have": "Bride and groom names, parents' names, dates/times/venues for 3 to 6 wedding functions, optional couple photo, and language choice (English, Hindi, or Hinglish)",
+      "free_defaults": [
+        {
+          "name": "Greetings Island Wedding",
+          "url": "https://www.greetingsisland.com/invitations/wedding",
+          "price": "Free static card with watermark; $8.99 watermark removal or premium",
+          "what_it_actually_produces": "Static image or printable PDF card and basic online RSVP page; charges $8.99 to remove watermark and produces zero animated multi-function 9:16 MP4 wedding video with music.",
+          "same_outcome_under_2min": false,
+          "gap": "No animated multi-function Indian wedding video invite MP4 and no WhatsApp dual-export.",
+          "inspected_live": true
+        },
+        {
+          "name": "Selfanimate",
+          "url": "https://www.selfanimate.com/",
+          "price": "Free watermarked preview; paid templates listed around Rs 499 INR",
+          "what_it_actually_produces": "Single-template animated video invite preview with watermark; requires payment to remove watermark and download MP4, with limited paired multi-page PDF itinerary bundling.",
+          "same_outcome_under_2min": false,
+          "gap": "Does not bundle a single-form multi-function video, WhatsApp-compressed MP4, and matching multi-page PDF itinerary in one bilingual flow.",
+          "inspected_live": true
+        },
+        {
+          "name": "VideoGiri",
+          "url": "https://videogiri.com/",
+          "price": "Paid studio-edited digital invitations (agency pricing)",
+          "what_it_actually_produces": "Human-edited MP4 wedding video delivered on WhatsApp in 24 to 48 working hours, with a small videogiri.com logo on the last slide unless removed.",
+          "same_outcome_under_2min": false,
+          "gap": "Manual 24 to 48 hour studio turnaround; not instant self-serve editing when families spot a date or venue typo.",
+          "inspected_live": true
+        },
+        {
+          "name": "VInvite",
+          "url": "https://vinvite.in/",
+          "price": "Free watermarked preview; paid unwatermarked download",
+          "what_it_actually_produces": "Self-serve video preview supporting regional languages (Hindi, Gujarati, Marathi, English) with 30 to 60 minute turnaround on heavily customized or caricature designs.",
+          "same_outcome_under_2min": false,
+          "gap": "Slows down on multi-function custom layouts and still charges per output without a single-form HD + WhatsApp-compressed + matching itinerary PDF bundle.",
+          "inspected_live": true
+        },
+        {
+          "name": "Canva Wedding Invitations",
+          "url": "https://www.canva.com/create/wedding-invitations/",
+          "price": "Free tier with Pro assets",
+          "what_it_actually_produces": "General-purpose flat 5x7 card or manual multi-page slide design requiring manual Devanagari font setup, timing, music sync, and external compression.",
+          "same_outcome_under_2min": false,
+          "gap": "40 to 60 min manual workflow for multi-function animated Hindi/English video plus matching PDF.",
+          "inspected_live": true
+        }
+      ],
+      "gap": "Enter all 5 to 6 ceremony details once in English, Hindi, or Hinglish and instantly preview then export an unwatermarked 1080p HD MP4, a WhatsApp-compressed MP4, and a matching multi-page PDF itinerary with venue QR in under 3 minutes (no 24 to 48 hour designer wait).",
+      "share_loop": "Every wedding invite is forwarded across WhatsApp to 100 to 300+ family guests; families preparing upcoming Jan to Mar 2027 weddings see the video quality and ask where it was made.",
+      "payment_trigger": "Instant free watermarked preview so parents verify names, spellings, and muhurat timings before paying Rs 599 INR (or $9.99 USD for diaspora) one-time via UPI or card.",
+      "price_anchor": {
+        "value": 2399,
+        "unit": "INR (~28 USD) for a single wedding invitation video on InviteMart (24 to 48 hour turnaround; catalog spans up to Rs 7,999 INR)",
+        "source_url": "https://invitemart.com/",
+        "quote": "<span>Wedding invitation video</span><i>₹2,399</i>",
+        "retrieved_at": "2026-12-28T17:28:15.399661+00:00"
+      },
+      "build_plan": {
+        "days_needed": 7,
+        "stack": "Next.js multi-event wizard, Devanagari + Latin Google Fonts, Remotion/Canvas 9:16 ceremony scenes, ffmpeg.wasm dual-size MP4 export + PDF itinerary generator, Razorpay UPI checkout",
+        "milestones": [
+          "Days 1 to 2: Multi-function event schema (Haldi, Mehendi, Sangeet, Wedding, Reception) + Hindi/English font rendering",
+          "Days 3 to 4: 3 polished traditional/floral/royal 9:16 animated scene templates with licensed instrumental loops",
+          "Day 5: Watermarked instant preview + dual export (1080p HD + compressed WhatsApp MP4) + PDF itinerary with venue QR",
+          "Days 6 to 7: Razorpay UPI unlock gate (Rs 599 INR) + mobile WhatsApp-share QA"
+        ]
+      },
+      "risks": [
+        "Selfanimate and VInvite already serve instant watermarked previews in India; positioning must highlight instant multi-function HD + WhatsApp + PDF bundle at Rs 599 vs Rs 2,399 agencies",
+        "Typography bugs in Hindi/Devanagari conjunct shaping require rigorous real-device rendering checks",
+        "Lower public social virality than Instagram-native formats (spreads mainly through private WhatsApp family groups)"
+      ],
+      "test_plan": {
+        "channel": "Instagram Reels (Hindi/English wedding demo), YouTube Shorts, and Indian wedding planning communities",
+        "budget_inr": 3000,
+        "primary_metric": "exports_to_payments >= 0.02 at Rs 599 INR test price"
+      },
+      "gates": {
+        "G1_rising": "PASS (2,000+ designs on InviteMart, 209 video invitations in catalog; peak 29 muhurat dates Jan 15 to Mar 14, 2027)",
+        "G2_friction": "PASS (45m manual Canva edit or 24 to 48h WhatsApp agency wait; 2 verified URLs)",
+        "G3_free_default": "PASS (5 live-inspected alternatives; free tiers are static, watermarked, or slow manual agencies)",
+        "G4_share_loop": "PASS (100 to 300 guest WhatsApp forwards per wedding)",
+        "G5_payment_trigger": "PASS (Rs 2,399 INR studio anchor verified verbatim; strong margin at Rs 599 INR)",
+        "G6_buildable_7d": "PASS (7 days max build on Celera web media stack)"
+      },
+      "score": {
+        "remaining_window": 0.85,
+        "friction": 0.88,
+        "share_loop": 0.82,
+        "price_anchor": 0.85,
+        "total": 0.5214
+      }
+    },
+    {
+      "card_id": "WAVE-01",
+      "pattern": "W1",
+      "status": "SURVIVOR",
+      "format": "Auto-flow 20-slide seamless 3:4 Instagram scrapbook carousel studio",
+      "examples": [
+        "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
+        "https://apps.apple.com/in/app/scrl-photo-collage-maker/id1289057196",
+        "https://www.scrl.com/",
+        "https://postfolio.studio/"
+      ],
+      "rising": {
+        "value": 133000,
+        "unit": "US App Store ratings for SCRL (4.8 stars, #15 US Photo & Video; #2 IN Photo & Video with 77K ratings in v9_run_601 intake)",
+        "source_url": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
+        "quote": "133K Ratings",
+        "retrieved_at": "2026-12-28T17:27:13.465887+00:00"
+      },
+      "window": {
+        "start_date": "2026-12-28",
+        "end_date": "2027-03-28",
+        "remaining_days": 90,
+        "anchor_event": "Sustained Q1 2027 Instagram 3:4 grid and 20-slide photo-dump wave (New Year, Republic Day, Valentine's, Holi dumps)",
+        "region": "US_GLOBAL_AND_IN"
+      },
+      "diy_friction": {
+        "minutes": 30,
+        "steps": [
+          "Calculate custom wide canvas size (1080 x N width by 1440 px height for 3:4 slides)",
+          "Turn on rulers and drag vertical guides at every 1080 px interval manually",
+          "Import, rotate, frame, and overlap 15 to 25 raw photos across seams without slicing faces",
+          "Export one giant PNG and upload to a separate image splitter to download ordered tiles",
+          "Manually preview slide 1 against the 3:4 Instagram profile grid crop"
+        ],
+        "tutorial_urls": [
+          "https://www.youtube.com/watch?v=Gcydj-Fb9xc",
+          "https://mysocialboutique.co/instagram-grid-maker/",
+          "https://www.thecreativekatstudio.com/"
+        ]
+      },
+      "input_they_have": "10 to 25 raw trip, event, festival, or monthly photos sitting on phone or laptop camera roll",
+      "free_defaults": [
+        {
+          "name": "Postfolio Free",
+          "url": "https://postfolio.studio/",
+          "price": "Free (batch export capped at 3 slides); Pro one-time EUR 4.99 launch until 31 Dec 2026, then EUR 7.99",
+          "what_it_actually_produces": "Clean minimalist photographer gallery borders and manual seamless panorama splits in browser/mobile with no watermark; free tier caps Export all at once to up to 3 slides.",
+          "same_outcome_under_2min": false,
+          "gap": "Caps full batch export at 3 slides free and focuses on clean editorial margins, not one-click auto-arranged 10 to 20 slide layered scrapbook photo dumps with Polaroid/film overlaps.",
+          "inspected_live": true
+        },
+        {
+          "name": "My Social Boutique Image Splitter",
+          "url": "https://mysocialboutique.co/instagram-grid-maker/",
+          "price": "Free online utility",
+          "what_it_actually_produces": "Slices a pre-made panoramic image into Instagram grid or carousel tiles; provides zero collage layout, photo framing, or multi-photo arrangement.",
+          "same_outcome_under_2min": false,
+          "gap": "Splitter only; user still spends 25 to 35 min designing the master panorama elsewhere.",
+          "inspected_live": true
+        },
+        {
+          "name": "PineTools Split Image",
+          "url": "https://pinetools.com/split-image",
+          "price": "Free online utility",
+          "what_it_actually_produces": "Crops a single uploaded image into equal horizontal or vertical strips; no scrapbook templates, no text layers, and no 3:4 profile-grid preview.",
+          "same_outcome_under_2min": false,
+          "gap": "Utility splitter only; zero creative collage assembly or Instagram safe-zone guidance.",
+          "inspected_live": true
+        },
+        {
+          "name": "Canva",
+          "url": "https://www.canva.com/",
+          "price": "Free tier with Pro templates",
+          "what_it_actually_produces": "General canvas editor requiring manual custom width calculation, manual 1080 px guides, drag-and-drop placement of 20 photos, and external splitting.",
+          "same_outcome_under_2min": false,
+          "gap": "High manual layout effort (25 to 40 min) and no built-in auto-flow 20-slide seam slicing.",
+          "inspected_live": true
+        }
+      ],
+      "gap": "Drop 10 to 25 raw photos once in the browser and auto-generate layered, overlapping 3:4 seamless scrapbook spreads (up to 20 slides, Polaroid/film textures, auto face-safe seam positioning, 3:4 profile-grid cover preview, and single-click ordered ZIP export) with zero mobile-only app install or annual subscription.",
+      "share_loop": "Seamless panning photo dumps earn high saves and comment requests ('which app made this carousel?'), driving organic creator discovery across Instagram and Threads.",
+      "payment_trigger": "Preview full auto-arranged 10 to 20 slide carousel free in browser; one-time $4.99 USD (Rs 299 INR) pack unlock for unwatermarked full-res 1080x1440 ordered ZIP export (no recurring subscription).",
+      "price_anchor": {
+        "value": 39.99,
+        "unit": "EUR/year typical carousel app subscription (German App Store benchmark documented on postfolio.studio snapshot; raw snapshot encoding preserves EUR 39.99 to 44.99)",
+        "source_url": "https://postfolio.studio/",
+        "quote": "Yearly plan (â¬39.99â44.99)",
+        "retrieved_at": "2026-12-28T17:27:20.220721+00:00"
+      },
+      "build_plan": {
+        "days_needed": 6,
+        "stack": "Next.js App Router, client-side HTML5 Canvas + face-safe bounding heuristic, film/tape SVG overlays, JSZip ordered tile exporter, Stripe/Razorpay checkout",
+        "milestones": [
+          "Days 1 to 2: Batch uploader with EXIF auto-orient and auto-pack spread engine (10 to 20 slides at 1080x1440 px)",
+          "Days 3 to 4: 4 scrapbook visual presets (35mm film strip, Polaroid overlap, magazine editorial, clean dark dump) + 3:4 grid safe-zone cover preview",
+          "Days 5 to 6: Drag-to-tweak seam preview + ordered ZIP exporter + $4.99 one-time unlock gate"
+        ]
+      },
+      "risks": [
+        "Postfolio offers an aggressive EUR 4.99 to 7.99 one-time Pro competitor and is shipping Postfolio 2.0 (38 template families + video on slides), compressing pricing headroom",
+        "SCRL dominates iOS mobile discovery (#2 IN / #15 US Photo & Video); web-first positioning must emphasize zero-install laptop batch dumping",
+        "High visual taste bar — weak auto-layout heuristics look generic and fail conversion"
+      ],
+      "test_plan": {
+        "channel": "Instagram Reels (before/after 30-min Canva vs 60-sec batch dump), Threads, and photography subreddits",
+        "budget_inr": 1500,
+        "primary_metric": "visits_to_uploads >= 0.03 and exports_to_payments >= 0.02"
+      },
+      "gates": {
+        "G1_rising": "PASS (SCRL holds #2 Photo & Video IN / #15 US with 133K US ratings & 77K IN ratings; Crsel Recap Maker #20 IN)",
+        "G2_friction": "PASS (30m manual Canva + splitter workflow across 3 verified URLs)",
+        "G3_free_default": "PASS (4 live-inspected alternatives; Postfolio free caps batch export at 3 slides and splitters do not auto-layout)",
+        "G4_share_loop": "PASS (swipe-through comment/save discovery loop)",
+        "G5_payment_trigger": "PASS (EUR 39.99/yr category anchor tempered by EUR 4.99 to 7.99 Postfolio Pro one-time)",
+        "G6_buildable_7d": "PASS (6 days client-side Canvas + JSZip stack)"
+      },
+      "score": {
+        "remaining_window": 0.85,
+        "friction": 0.78,
+        "share_loop": 0.85,
+        "price_anchor": 0.7,
+        "total": 0.3945
+      }
+    }
+  ],
+  "killed_in_screening": [
+    {
+      "candidate": "Fake text-chat video story maker (W4)",
+      "reason": "KILLED at G3 Free Default during live inspection: https://chatclip.app/ delivers browser-based animated fake chat MP4 export with typing dots, ticks, sound, AI script import, no login, and free watermark removal in under 2 minutes."
+    },
+    {
+      "candidate": "Super Bowl LXI squares pool generator (W3)",
+      "reason": "KILLED at G3 Free Default: free generators (onlinefootballsquares.com, printyourbrackets.com, superbowlsquares.org, Canva) already produce printable and shareable grids free in under 2 minutes."
+    }
+  ]
+}

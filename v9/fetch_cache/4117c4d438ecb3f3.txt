@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility Cost</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel="preload" href="https://accessibilitycost.com/wp-content/themes/accessibility-cost/assets/fonts/roboto-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://accessibilitycost.com/wp-content/themes/accessibility-cost/assets/fonts/roboto-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Breakdowns of accessibility audit, VPAT, platform, remediation, and compliance costs. What drives price, and what to budget.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accessibility Cost">
+<meta property="og:title" content="Accessibility Cost">
+<meta property="og:description" content="Breakdowns of accessibility audit, VPAT, platform, remediation, and compliance costs. What drives price, and what to budget.">
+<meta property="og:url" content="https://accessibilitycost.com/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Accessibility Cost">
+<meta name="twitter:description" content="Breakdowns of accessibility audit, VPAT, platform, remediation, and compliance costs. What drives price, and what to budget.">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://accessibilitycost.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faccessibilitycost.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://accessibilitycost.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Faccessibilitycost.com%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='ac-main-css' href='https://accessibilitycost.com/wp-content/themes/accessibility-cost/assets/css/main.css?ver=2.1' media='all' />
+<link rel="https://api.w.org/" href="https://accessibilitycost.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://accessibilitycost.com/wp-json/wp/v2/pages/123" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://accessibilitycost.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel="canonical" href="https://accessibilitycost.com/" />
+<link rel='shortlink' href='https://accessibilitycost.com/' />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://accessibilitycost.com/#organization",
+            "name": "Accessibility Cost",
+            "url": "https://accessibilitycost.com/",
+            "description": "A reference on the cost and pricing of digital accessibility: audits, VPAT services, remediation, monitoring, platforms and software, and ADA and EAA compliance."
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://accessibilitycost.com/#website",
+            "name": "Accessibility Cost",
+            "url": "https://accessibilitycost.com/",
+            "publisher": {
+                "@id": "https://accessibilitycost.com/#organization"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://accessibilitycost.com/?s={search_term_string}"
+                },
+                "query-input": "required name=search_term_string"
+            }
+        }
+    ]
+}</script>
+</head>
+<body class="home wp-singular page-template-default page page-id-123 wp-theme-accessibility-cost">
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<div class="site-wrapper">
+
+<header class="site-header">
+  <div class="container">
+    <a class="site-logo" href="https://accessibilitycost.com/">
+      Accessibility Cost    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="https://accessibilitycost.com/blog/" class="">Blog</a>    </nav>
+  </div>
+</header>
+
+<main id="main-content" class="site-main">
+  <div class="container container--wide">
+    <header class="ac-home-hero">
+      <h1 class="ac-home-title">Accessibility Cost</h1>
+      <p class="ac-home-sub">Learn about the costs of accessibility audits, VPAT services, platforms and software, remediation, and compliance.</p>
+    </header>
+
+    <section class="ac-home-refs" aria-labelledby="ac-home-refs-heading">
+      <h2 class="ac-section-heading" id="ac-home-refs-heading">References</h2>
+      <ul class="ac-card-grid">
+        <li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/audit/">Accessibility Audit Cost</a></h3><p class="ac-card-price">From $500</p><p class="ac-card-desc">Per-page audit pricing typically falls between $100 and $250.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/vpat/">VPAT Cost</a></h3><p class="ac-card-price">From $300 plus the audit</p><p class="ac-card-desc">The VPAT is a free, blank template. You pay for the audit and the ACR.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/platform/">Accessibility Platform and Software Cost</a></h3><p class="ac-card-price">From $250 a year</p><p class="ac-card-desc">Enterprise configurations can exceed $10,000 per year.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/scan/">Accessibility Scan Cost</a></h3><p class="ac-card-price">Free to $500 per month</p><p class="ac-card-desc">Paid scanners generally cost $50 to $500 per month.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/remediation/">Accessibility Remediation Cost</a></h3><p class="ac-card-price">From $1,500</p><p class="ac-card-desc">A 10-page marketing site might cost $2,500 to $5,500 for full remediation.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/consultant/">Accessibility Consultant Cost</a></h3><p class="ac-card-price">From $150 per hour</p><p class="ac-card-desc">Monthly retainers generally cost $2,000 to $10,000.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/pdf-remediation-cost/">PDF Remediation Cost</a></h3><p class="ac-card-price">From $8 per page</p><p class="ac-card-desc">Complex PDFs cost $15 to $25 per page.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/monitoring/">Accessibility Monitoring Cost</a></h3><p class="ac-card-price">From $15 a month</p><p class="ac-card-desc">Enterprise-level coverage can exceed $1,000 per month.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/eaa-compliance-cost/">EAA Compliance Cost</a></h3><p class="ac-card-price">From $2,500</p><p class="ac-card-desc">A small to mid-size organization with one website: $2,500 to $8,000.</p></li><li class="ac-card"><h3 class="ac-card-title"><a href="https://accessibilitycost.com/ada-compliance-cost/">ADA Compliance Cost</a></h3><p class="ac-card-price">From $2,000</p><p class="ac-card-desc">A 10 to 20 page website: $2,000 to $5,000 for an initial audit and remediation.</p></li>      </ul>
+    </section>
+
+    <section class="ac-home-about" aria-labelledby="ac-home-about-heading">
+      <h2 class="ac-section-heading" id="ac-home-about-heading">About This Site</h2>
+      <div class="ac-home-about-body">
+        <p>Accessibility Cost is a reference focused on one subject: what digital accessibility actually costs for websites, web applications, mobile apps, software, and desktop applications. Learn about <a href="https://accessibilitycost.com/audit/">accessibility audit cost</a>, the <a href="https://accessibilitycost.com/vpat/">cost of VPAT services</a>, <a href="https://accessibilitycost.com/remediation/">remediation cost</a>, <a href="https://accessibilitycost.com/pdf-remediation-cost/">PDF remediation cost</a>, <a href="https://accessibilitycost.com/monitoring/">monitoring cost</a>, <a href="https://accessibilitycost.com/platform/">platform and software cost</a>, <a href="https://accessibilitycost.com/scan/">scan cost</a>, <a href="https://accessibilitycost.com/consultant/">consultant cost</a> for consultation, and <a href="https://accessibilitycost.com/ada-compliance-cost/">ADA compliance cost</a> and <a href="https://accessibilitycost.com/eaa-compliance-cost/">EAA compliance cost</a>. Every page explains the factors that move the number up or down.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-links" aria-label="Footer">
+      <ul class="footer-links-list">
+      <li><a href="https://accessibilitycost.com/privacy-policy/">Privacy Policy</a></li><li><a href="https://accessibilitycost.com/accessibility-statement/">Accessibility Statement</a></li>      </ul>
+    </nav>
+    <p class="footer-copy">&copy; 2026 Accessibility Cost</p>
+  </div>
+</footer>
+
+</div><!-- .site-wrapper -->
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/accessibility-cost/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+</body>
+</html>

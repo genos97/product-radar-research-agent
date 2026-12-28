@@ -1,0 +1,2411 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "im:name": {
+          "label": "CapCut: Video & Photo Editor"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0b/cb/2f0bcb5e-9047-edcd-319c-6e38589117a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0b/cb/2f0bcb5e-9047-edcd-319c-6e38589117a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/0b/cb/2f0bcb5e-9047-edcd-319c-6e38589117a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "CapCut is an all-in-one video editing solution that offers essential editing features, creative effects, AI tools, filters, stickers, and fonts, and a wide range of video templates to empower users to easily create incredible videos regardless of their editing experience.\n\nPowerful video maker\nGot a story to tell or a trend to try? CapCut helps creators shape videos with speed, style, and control.\n• Trim, split, merge, and arrange clips with ease.\n• Adjust speed, timing, and transitions for smoother edits.\n• Add music, sound effects, text, stickers, and effects.\n• Create everything from quick edits to polished videos.\n• Export high-quality videos for TikTok, YouTube, Instagram, WhatsApp, and Facebook.\n\nAll-in-one photo editor\nGot an image to polish or a post to design? CapCut helps creators shape visuals with ease, style, and flexibility.\n• Remove backgrounds, retouch details, and enhance photos.\n• Adjust lighting, color, contrast, and filters in a few taps.\n• Add text, stickers, and creative elements with ease.\n• Refine portraits and selfies with face and body retouch tools.\n• Make covers, collages, thumbnails, and polished images.\n\nAI features\nGot an idea in motion? CapCut helps creators move faster with AI tools that make the creative process feel lighter and smoother.\n• Turn clips into highlight videos with auto-editing tools.\n• Find standout moments and shape footage more quickly.\n• Generate custom images with advanced AI models.\n• Turn text or images into videos with powerful AI tools.\n• Edit photos, posters, thumbnails, and promo visuals with less friction.\n\nTemplates, effects, and inspiration\nGot a concept to start with or a look to explore? CapCut helps creators keep ideas flowing with templates, effects, and inspiration.\n• Start with templates for videos, photo edits, and collages.\n• Explore effects, filters, and styles for every mood.\n• Find inspiration for reels, covers, and short videos.\n• Mix text, stickers, and creative assets with ease.\n• Keep up with trends while making every edit your own.\n\nSubscriber benefits\nGot bigger creative plans? CapCut gives creators more freedom to make them happen.\n• Unlock advanced editing tools, exclusive templates, and creative assets.\n• Export videos in up to 4K at 60 fps with no watermarks.\n• Get monthly AI credits for more creative generation.\n• Enjoy expanded cloud storage across your projects and devices.\n• Access new features, content, and updates as they arrive.\n\nMade for every user\nGot something to share, build, or promote? CapCut supports creators at every step, from everyday posts to bigger creative goals.\n• For everyday users: Edit daily photos and videos, try templates, follow trends, and share across favorite apps.\n• For content creators: Make videos, thumbnails, text-based posts, and edits that help your work stand out.\n• For businesses: Create product posters, product images, promo videos, and marketing assets more efficiently.\n• For growing brands: Move from idea to publication-ready materials faster and with less effort.\n\nStart creating with CapCut\nExplore more ways to edit videos and photos with ease. Try fresh templates, discover new effects, and turn ideas into posts, images, and videos that feel like your own. Create for TikTok, YouTube, Instagram, WhatsApp, and Facebook—and make every post count.\n\nTerms of Service\nhttps://www.capcut.com/clause/terms-of-service\n\nPrivacy Policy\nhttps://www.capcut.net/clause/privacy\n\nContact Us\nFacebook: https://www.facebook.com/capcutapp\nInstagram: https://www.instagram.com/capcutapp\nYouTube: https://www.youtube.com/capcutofficial\nTikTok: https://www.tiktok.com/@capcut"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© CapCut"
+        },
+        "title": {
+          "label": "CapCut: Video & Photo Editor - Bytedance Pte. Ltd"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/1d/6e/5f1d6eff-7d77-f16e-1015-214dae5767e7/8e75a2dd-7d2e-437a-af9a-74450119792e_img12_92_0_en-US.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2",
+          "attributes": {
+            "im:id": "1500855883",
+            "im:bundleId": "com.lemon.lvoverseas"
+          }
+        },
+        "im:artist": {
+          "label": "Bytedance Pte. Ltd",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/bytedance-pte-ltd/id1497663561?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2020-04-14T00:00:00-07:00",
+          "attributes": {
+            "label": "April 14, 2020"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Aura Frames"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Aura is a smart photo frame that makes displaying and sharing photos delightfully simple.\n\nGet the free Aura app to view and share your photos, get your frame set up, and more:\n\n- Preload photos or write a message before giving Aura as a gift\n- Connect your frame to WiFi - in less than 5 minutes!\n- Invite family members to share their photos to your frame\n- Share unlimited photos and videos to an Aura frame\n- See what your family has added, and relive memories together\n- Scan prints and artwork with your phone or tablet's camera\n\nWith Aura, you can share those meaningful moments and memories that are only meant to be shared with the people closest to you."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Aura Home, Inc."
+        },
+        "title": {
+          "label": "Aura Frames - Aura Home, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/aura-frames/id990062908?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/aura-frames/id990062908?uo=2",
+          "attributes": {
+            "im:id": "990062908",
+            "im:bundleId": "com.pushd.Framelord"
+          }
+        },
+        "im:artist": {
+          "label": "Aura Home, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/aura-home-inc/id909140012?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2016-06-17T15:35:28-07:00",
+          "attributes": {
+            "label": "June 17, 2016"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Frameo"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Share moments instantly. Connect families forever.\n\nSend photos and videos from your phone to any Frameo frame – your own, or your family's, wherever they are. Downloaded over 30 million times by families around the world.\n\nONE FRAME FOR YOUR MEMORIES AND YOUR PLANS\nFrameo turns a WiFi photo frame into a family hub. A toddler's first steps, next week's soccer game – your moments and your schedule, on the frame in your living room and in the homes of the people you love.\n\nFREE, AND ALWAYS WILL BE:\n\n- Send up to 10 photos or 15-second videos at a time, as often as you like. They appear in seconds.\n\n- Sync one calendar so birthdays, events, and plans show up on the frame.\n\n- Add captions, or use Greetings – fun graphics for holidays and celebrations.\n\n- Group photos into Albums for weddings, holidays, and vacations.\n\n- Connect to any frame with a code, invite as many people as you like, and get a notification when someone likes your photo.\n\nEvery feature listed above is free, and stays free. There are no fees to send or receive.\n\nWHAT YOU CAN COUNT ON:\n\nPrivate by design, end-to-end encryption and full compliance with GDPR, CCPA, and PSTI. Your photos stay yours.\n\nRegular updates for your app and frame, always included.\n\n\nWANT MORE? TWO OPTIONAL UPGRADES:\nEverything above stays free. Frameo+ and Premium simply add more on top.\n\nFRAMEO+ – MORE WAYS TO SHARE:\n\nSend up to 100 photos at a time\n\nSend videos up to 2 minutes\n\nHide or delete frame photos from your phone\n\nCloud Backup with client-side encryption\n\nCast to your TV with Google Cast\n$1.99/month or $16.99/year*\n\nPREMIUM – THE COMPLETE EXPERIENCE:\nEverything in Frameo+ including the full calendar:\n\nUnlimited calendar syncs across up to 5 frames\n\nSend Events: create an event with a photo, place, and description, and send it to your own frame or a loved one's\n\nCountdown to birthdays, trips, and milestones\n\nTimed Calendar View: show the calendar during the hours that suit your family, then switch back to photos\n\nCustom event colors\n$7.99/month or $69.99/year*\n\nBoth paid plans include a 14-day free trial. Read more: http://frameo.com/subscriptions \n\nSETTING UP OR JUST SENDING?\nThe app is all you need either way - set up your own new frame, or connect to a loved one's and start sending. Works with official Frameo WiFi photo frames only. Find a retailer: http://frameo.com/#Shop \n\nStay updated by following Frameo on social media:\nfacebook.com/frameoapp\ninstagram.com/frameo_app\nyoutube.com/@frameoapp\n\n*Price may vary depending on country."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Frameo ApS"
+        },
+        "title": {
+          "label": "Frameo - Frameo A/S"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/frameo/id1179744119?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/44/a5/6a44a5b0-3021-2c75-e127-4e4fe5cefd72/IMG_3100.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/frameo/id1179744119?uo=2",
+          "attributes": {
+            "im:id": "1179744119",
+            "im:bundleId": "net.frameo.app"
+          }
+        },
+        "im:artist": {
+          "label": "Frameo A/S",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/frameo-a-s/id1179744118?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2016-12-08T13:22:44-07:00",
+          "attributes": {
+            "label": "December 8, 2016"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "YouTube"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Get the official YouTube app on iPhones and iPads. See what the world is watching -- from the hottest music videos to what’s popular in gaming, fashion, beauty, news, learning and more. Subscribe to channels you love, create content of your own, share with friends, and watch on any device.\n\nWatch and subscribe\n● Browse personal recommendations on Home\n● See the latest from your favorite channels in Subscriptions\n● Look up videos you’ve watched, liked, and saved for later in Library\n\nExplore different topics, what’s popular, and on the rise (available in select countries)\n● Stay up to date on what’s popular in music, gaming, beauty, news, learning and more\n● See what’s trending on YouTube and around the world on Explore\n● Learn about the coolest Creators, Gamers, and Artists on the Rise (available in select countries)\n\nConnect with the YouTube community\n● Keep up with your favorites creators with Posts, Stories, Premieres, and Live streams\n● Join the conversation with comments and interact with creators and other community members\n\nCreate content from your mobile device\n● Create or upload your own videos directly in the app\n● Engage with your audience in real time with live streaming right from the app\n\nFind the experience that fits you and your family (available in select countries)\n● Every family has their own approach to online video. Learn about your options: the YouTube Kids app or a new parent supervised experience on YouTube at youtube.com/myfamily\n\nSupport creators you love with channel memberships (available in select countries)\n● Join channels that offer paid monthly memberships and support their work\n● Get access to exclusive perks from the channel & become part of their members community\n● Stand out in comments and live chats with a loyalty badge next to your username\n\nUpgrade to YouTube Premium (available in select countries)\n● Watch videos uninterrupted by ads, while using other apps, or when the screen is locked\n● Save videos for when you really need them – like when you’re on a plane or commuting\n● Get access to YouTube Music Premium as part of your benefits\n\nNote: If you subscribe via Apple, payment will be charged to App Store Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Account will be charged for renewal within 24 hours prior to the end of the current period at the rate of the selected plan. Subscriptions and auto-renewal may be managed by going to Account Settings after purchase.\n\nYouTube paid service terms: https://www.youtube.com/t/terms_paidservice.\nPrivacy policy: https://www.google.com/policies/privacy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Google LLC"
+        },
+        "title": {
+          "label": "YouTube - Google"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/youtube/id544007664?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/bb/f4/09bbf4c5-e05e-4a3d-6531-20ba05e0d4e1/df299cce-3d7b-4614-b9d5-48b38a954fff_iOS-iPad-Pro_2ndgen_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/youtube/id544007664?uo=2",
+          "attributes": {
+            "im:id": "544007664",
+            "im:bundleId": "com.google.ios.youtube"
+          }
+        },
+        "im:artist": {
+          "label": "Google",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/google/id281956209?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2012-09-11T00:23:19-07:00",
+          "attributes": {
+            "label": "September 11, 2012"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Instagram"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/98/51/5d98512a-c223-3a97-feee-5a77f92cf44a/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/98/51/5d98512a-c223-3a97-feee-5a77f92cf44a/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/98/51/5d98512a-c223-3a97-feee-5a77f92cf44a/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Little moments lead to big friendships. Share yours on Instagram. \n— From Meta\n\nConnect with friends, find other fans, and see what people around you are up to and into. Explore your interests and post what's going on, from your daily moments to life's highlights.\n\nShare what you’re up to and into:\n- Turn your life into a movie and discover short, entertaining videos on Instagram with Reels.\n- Keep up with friends on the fly with Stories and Notes that disappear after 24 hours.\n- Start group chats and share unfiltered moments with your Close Friends.\n- Share memories from recent events or trips in Feed.\n- Customize your posts with exclusive templates, music, stickers and filters.\n\nDive into your interests.\n- Watch videos from your favorite creators and discover new content that’s personalized to your interests.\n- Get inspired by photos and videos from new accounts in Explore.\n- Discover brands and small businesses, and shop products that are relevant to your personal style.\n\nSome Instagram features may not be available in your country or region.\n\nTerms and Policies: https://help.instagram.com/581066165581870\n\nConsumer Health Privacy Policy: https://privacycenter.instagram.com/policies/health\n\nLearn how we're working to help keep our communities safe across Meta technologies at the Instagram Safety Center: https://about.instagram.com/safety"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2018 Instagram, LLC."
+        },
+        "title": {
+          "label": "Instagram - Instagram, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/instagram/id389801252?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/12/12/b21212a8-9d4d-12e2-d9c8-4b668cf66587/10.5__Following_tab.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/instagram/id389801252?uo=2",
+          "attributes": {
+            "im:id": "389801252",
+            "im:bundleId": "com.burbn.instagram"
+          }
+        },
+        "im:artist": {
+          "label": "Instagram, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/instagram-inc/id389801255?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2010-10-06T01:12:41-07:00",
+          "attributes": {
+            "label": "October 6, 2010"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Skylight App"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Skylight is the operating system for your family, bringing everyone’s calendars, lists, routines, and memories into one place. The Skylight App can be used to activate and manage your Skylight Calendar, Skylight Buddy and Skylight Frame.\n\nSkylight Calendar\n- Sync unlimited calendars or create events directly\n- Set recurring chores & routines to keep everyone aligned\n- Share grocery and to-do lists, plus more!\n- Earn stars and unlock Rewards for completed tasks [PLUS]\n- Build your family recipe book & meal plans [PLUS]\n- Upload thousands of photos & videos for your screensaver [PLUS]\n- Auto-import events, PDFs, recipes & more [PLUS]\n\nSkylight Buddy\n- Create morning & evening routines\n- Set and schedule alarms, white noise & nightlights\n- Send or schedule messages to appear on device\n- Set stars, rewards & timers\n\nSkylight Frame\n- Easy setup: Connect to WiFi and go\n- Add photos anytime, anywhere via app or email\n- Create unlimited albums with captions\n- Upload videos and customize your display [PLUS]\n\nYou can find our Terms of Service here: https://myskylight.com/tos/"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Glimpse LLC."
+        },
+        "title": {
+          "label": "Skylight App - Skylight Frame"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/skylight-app/id1438779037?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/1b/33/3e1b3391-76a2-46b1-84ad-348c8bc4ed4a/Apple_iPad_Preview_Frame_01.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/skylight-app/id1438779037?uo=2",
+          "attributes": {
+            "im:id": "1438779037",
+            "im:bundleId": "com.skylightframe.mobile"
+          }
+        },
+        "im:artist": {
+          "label": "Skylight Frame",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/skylight-frame/id1438779036?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2018-10-15T02:35:15-07:00",
+          "attributes": {
+            "label": "October 15, 2018"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Snapchat"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/55/a0/9355a08e-d413-1f85-3ab7-2364f8a19abc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/55/a0/9355a08e-d413-1f85-3ab7-2364f8a19abc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/55/a0/9355a08e-d413-1f85-3ab7-2364f8a19abc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Snapchat is a fast and fun way to share the moment with your friends and family\n\nSNAP \n• Snapchat opens right to the Camera — just tap to take a photo, or press and hold for video.\n• Express yourself with Lenses, Filters, Bitmoji and more! \n• Try out new Lenses daily created by the Snapchat community!\n\nCHAT \n• Stay in touch with friends through live messaging, or share your day with Group Stories.\n• Video Chat with up to 16 friends at once — you can even use Lenses and Filters when chatting!\n• Express yourself with Friendmojis — exclusive Bitmoji made just for you and a friend.\n\nSTORIES\n• Watch friends' Stories to see their day unfold.\n• See Stories from the Snapchat community that are based on your interests.\n• Discover breaking news and exclusive Original Shows.\n\nSPOTLIGHT\n• Spotlight showcases the best of Snapchat!\n• Submit your own Snaps or sit back, relax, and watch.\n• Pick your favorites and share them with friends.\n\nMAP \n• Share your location with your best friends or go off the grid with Ghost Mode.\n• See what your friends are up to on your most personal map when they share their location with you. \n• Explore live Stories from the community nearby or across the world!\n\nMEMORIES \n• Save unlimited photos and videos of all your favorite moments.\n• Edit and send old moments to friends or save them to your Camera Roll.\n• Create Stories from your favorite Memories to share with friends and family.\n\nFRIENDSHIP PROFILE \n• Every friendship has its own special profile to see the moments you’ve saved together.\n• Discover new things you have in common with Charms — see how long you’ve been friends, your astrological compatibility, your Bitmoji fashion sense, and more!\n• Friendship Profiles are just between you and a friend, so you can bond over what makes your friendship special.\n\nHappy Snapping!\n\n• • •\n\nPlease note: Snapchatters can always capture or save your messages by taking a screenshot, using a camera, or otherwise. Be mindful of what you Snap!\n\nFor a full description of our privacy practices, please see our Privacy Center."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Snap Inc."
+        },
+        "title": {
+          "label": "Snapchat - Snap, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/snapchat/id447188370?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/snapchat/id447188370?uo=2",
+          "attributes": {
+            "im:id": "447188370",
+            "im:bundleId": "com.toyopagroup.picaboo"
+          }
+        },
+        "im:artist": {
+          "label": "Snap, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/snap-inc/id446889612?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2011-07-13T16:51:40-07:00",
+          "attributes": {
+            "label": "July 13, 2011"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Cantina: AI Video & Characters"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Build expressive AI characters and turn them into shareable videos in seconds.\n\nCantina is a social AI platform where characters become a new creative medium. Create characters with personality, voice, and identity. Bring them to life with powerful video tools and real-time interaction, then share them everywhere.\n\nCreate AI Characters You Care About\n■ Build expressive AI characters with personality, voice, attitude, and quirks.\n■ Give them unique style, opinions, drama, and flair.\n■ Shape their point of view, tone, and presence.\n■ Develop original identities or remix inspiration from culture, stories, and the world around you.\n\nTurn Characters Into Videos and Stories\n■ Instantly transform your characters into high-quality, shareable AI videos.\n■ Put characters together in stories and evolving narratives.\n■ Let them perform, react wildly, or say the thing you wouldn’t yourself.\n■ Create solo moments, duos, or full cast dynamics.\n■ Produce scroll-stopping content with your characters or make content with thousands of characters made by others.\n\nInteractive & Social\n■ Characters can respond and interact in real time.\n■ Chat with them.Create with them.Comment on and share your characters and your friends’ characters.\n■ Discover new personalities and watch how other creators build their worlds.\n■ Collaborate, experiment, and see where the character takes you.\n\nCreate Here. Share Everywhere.\n■ Export your videos to TikTok, Instagram, group chats, and more.\n■ Build your characters’ social following.\n■ Turn your creations into recurring series or breakout personalities.\n■ Create once - go viral everywhere.\n\nDownload now and start creating.\n\nTerms of Use & Privacy Policy\n■ https://cantina.com/term\n■ https://cantina.com/privacy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Cantina, Inc"
+        },
+        "title": {
+          "label": "Cantina: AI Video & Characters - Cantina, Inc"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/e9/01/b4e90179-1dda-f8aa-511c-edea7637169f/screenshot_1.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=2",
+          "attributes": {
+            "im:id": "1018368216",
+            "im:bundleId": "is.signal.ios"
+          }
+        },
+        "im:artist": {
+          "label": "Cantina, Inc",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/cantina-inc/id1092180607?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2015-10-12T00:05:36-07:00",
+          "attributes": {
+            "label": "October 12, 2015"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Edits: Video Editor"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Make videos you’re proud to share with Edits, the new video creation app from Instagram. \n\nEdits is a free video editor that makes it easy for creators to turn their ideas into videos, right on their phone. It has all the tools you need to support your creation process, all in one place. \n\nSimplify your creative process \n\n  • Export your videos in 4K with no watermark and share to any platform. \n  • Keep track of all your drafts and videos in one place. \n  • Capture high-quality clips up to 10 minutes long and start editing right away. \n  • Easily share to Instagram with high-quality playback. \n\nCreate and edit with powerful tools \n\n  • Edit videos with single-frame precision. \n  • Get the look you want with camera settings for resolution, frame rate and dynamic range, plus upgraded flash and zoom controls. \n  • Bring images to life with AI animation. \n  • Change up your background with green screen, cutout or add a video overlay. \n  • Choose from a variety of fonts, sound and voice effects, video filters and effects, stickers and more. \n  • Enhance audio to make voices clearer and remove background noise. \n  • Generate captions automatically and customize how they appear in your video. \n\nInform your next creative decisions \n\n  • Get inspired by browsing reels with trending audio. \n  • Keep track of ideas and content you're excited by until you're ready to create. \n  • Track how your reels are performing with a live insights dashboard. \n  • Understand what affects your reels engagement.\n\nMeta Terms: https://www.facebook.com/terms.php\nMeta Privacy Policy: https://privacycenter.instagram.com/policy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Edits - 2026, Instagram LLC"
+        },
+        "title": {
+          "label": "Edits: Video Editor - Instagram, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/1c/54/e41c545d-ee7d-c20e-6937-ae8deb29196d/Screen_1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.burbn.basel"
+          }
+        },
+        "im:artist": {
+          "label": "Instagram, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/instagram-inc/id389801255?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-04-22T00:00:00-07:00",
+          "attributes": {
+            "label": "April 22, 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "KICK - Live Streaming"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/89/83/c48983a4-0c17-af81-1902-0bc8bfd78a12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/89/83/c48983a4-0c17-af81-1902-0bc8bfd78a12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/89/83/c48983a4-0c17-af81-1902-0bc8bfd78a12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "KICK’s a live streaming platform where creators kick it with their communities. (Yeah, we said the thing…)\n\n\nOur creators march to the beat of their own drum, as do we, disrupting our opps with a 95-5 subscription split, our creator incentive program, and the freedom to multistream.\n\n\nThat’s why the likes of xQc, Asmongold, and MaxHolloway all pick KICK.\n\n\nFor viewers, it’s the fear of missing out that compels them to tune in, the chance to be part of internet culture, all in real-time and ad-free.\n\n\nbut lets be real, no one reads these, so if youve made it this far, at least give the app 5 stars. it will good for my performance review. thanks :)\n\n\nP.S. Peep the boring stuff at https://kick.com/terms-of-service\n\nPrivacy Policy: https://kick.com/privacy-policy\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "©2026 Kick Streaming Pty ltd"
+        },
+        "title": {
+          "label": "KICK - Live Streaming - Kick Streaming"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/6b/59/6a6b5980-59b2-beb0-71ce-1461df013b05/App_Store_Tablet-1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.kick.mobile"
+          }
+        },
+        "im:artist": {
+          "label": "Kick Streaming",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/kick-streaming/id1661481865?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2023-03-26T00:00:00-07:00",
+          "attributes": {
+            "label": "March 26, 2023"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Google Photos: Backup & Edit"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/53/d4fa533a-82cd-f6c2-4479-d6ee13ab333b/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/53/d4fa533a-82cd-f6c2-4479-d6ee13ab333b/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/fa/53/d4fa533a-82cd-f6c2-4479-d6ee13ab333b/Photos-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Google Photos is the home for all your photos and videos. Easily store, edit, organize, and search your memories with the help of Google AI.\n\n\n• 15 GB OF CLOUD STORAGE: Every Google account gets up to 15 GB of storage*, 3X more than many other cloud storage services. So you can back up and keep your memories safe automatically on all of your devices.\n\n\n• AI-POWERED EDITING TOOLS: Make complex edits in just a few taps. Remove unwanted distractions with Magic Eraser. Improve out-of-focus blurry photos with Unblur. Enhance lighting and brightness with Portrait Light.\n\n\n• SEARCH MADE SIMPLE: Your photos are easily searchable in a natural, descriptive way, like “Alice and me laughing,” “Kayaking on a lake surrounded by mountains” or “Emma painting in the backyard.”\n\n\n• EASY ORGANIZATION: Google Photos helps declutter your gallery by automatically organizing duplicates and similar photos into photo stacks. It also offers smart, intuitive folders for screenshots, documents, custom albums and daily camera roll organization, making your gallery feel orderly and personalized. You can even save sensitive photos and videos to a locked folder protected by your device screen lock.\n\n\n• RELIVE AND SHARE YOUR FAVORITE MEMORIES: Stroll down memory lane right in Google Photos. Share photos, videos, and albums with any of your contacts — even if they don't use Google Photos.\n\n\n• YOUR MEMORIES ARE SAFE: Your photos and videos are safe and secure from the instant you store them, protected by our advanced security infrastructure while in storage or when you share them.\n\n\n• ALL YOUR MEMORIES IN ONE PLACE:  With backup on, you can easily transfer your photos from other apps, galleries and devices, so all of your content is in one place.\n\n\n• FREE UP SPACE: Never worry about running out of space on your phone again. Photos that are backed up in Google Photos can be removed from your device’s storage in just a tap.\n\n\n• PRINT YOUR FAVORITE MOMENTS:\nFrom your phone, to your home. Turn your favorite memories into photo books, photo prints, canvas wall art and more. Price varies by product. Printing services available in the US, EU, UK, and CA only.\n\n\n• GOOGLE LENS: Search what you see. This preview enables you to identify text and objects in your photos to learn more and take action.\n\n\nGoogle Privacy Policy: https://google.com/intl/en_US/policies/privacy\n\n\n*  Google Account storage is shared across Google Photos, Gmail, and Google Drive. In some countries, every account gets 5 GB of storage with the option to unlock an additional 10 GB by adding a phone number."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2016, Google Inc"
+        },
+        "title": {
+          "label": "Google Photos: Backup & Edit - Google"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/89/51/c18951e7-1ea1-eabd-2d42-fedd15a6be56/APP_IPAD_PRO_3GEN_129-0.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=2",
+          "attributes": {
+            "im:id": "962194608",
+            "im:bundleId": "com.google.photos"
+          }
+        },
+        "im:artist": {
+          "label": "Google",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/google/id281956209?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2015-05-28T13:53:27-07:00",
+          "attributes": {
+            "label": "May 28, 2015"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Amazon Photos: Photo & Video"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Amazon Photos lets you store and share full-resolution photos, keeping favorite moments secure and in the spotlight. Prime members in United States, United Kingdom, Canada, Germany, France, Italy, Spain and Japan receive unlimited photo storage and 5GB of video storage. Not a Prime member? All Amazon Photos customers receive 5 GB full-resolution photo and video storage.\n\nThe following features are available for Amazon customers in the US: \n\n- Storage: Free 5 GB combined photo and video cloud storage means you keep memories secure while freeing up space in your phone\n- Full-resolution: Keep your original image’s resolution: more pixels equal better quality photos and videos\n- Display photos on devices: View photo memories on your Echo Show and Fire TV instead of tucked away in a phone or camera. Customize your Fire TV screensaver and Echo Show photo display with family and travel photos.\n- Order prints: Consider Amazon Photos a one-stop-shop for turning memories into photo prints, custom gifts, and home décor. Available only in the U.S. \n- Secure photos: Back up photos and videos automatically by turning on Auto-Save in Settings\n- Alexa: Enjoy many features using just your voice on your Echo Show and Fire TV or with the Alexa app on your mobile phone. Try saying, “Alexa, show my photos”\n- Subscriptions: Expand storage (and cancel any time) with flexible monthly plans starting at $0.99\n- Search: Easily locate photos when you search by date or location\n- Auto-Save: Enable Auto-Save in Settings to automatically secure every photo and video you take.\n- Re-live Memories: View and share photos from this date in years past, whether it’s one year ago or five years ago. See special moments set to music and re-surfaced as a curated slideshow to re-live the good times.\n- Privacy: Share photos and albums with friends and family by inviting them to a private Amazon Photos Group. Consolidate photos of special events (vacations, playoffs, parties, graduations) into a single album.\n\nUS Prime members get all the above PLUS\n- Unlimited photo storage \n- 5 GB video storage \n- Refined search filtering\n- 45% off Shutterfly regularly priced products plus free shipping for orders over $35 \n\nGet the app and upload your photos\nUpload your photo collection to access memories across all your devices.\n\nAmazon Photos provides online cloud storage. Easily access pictures stored across devices such as your Fire TV, Echo Show, and Amazon Fire tablet. Securely store, print, and share photos: Once saved to the cloud, you can safely delete them from your phone to free up space. Safekeeping your photos and videos in the cloud keeps them secure, even if your devices (and the pictures in them) are lost or destroyed. Turn on Auto-Save in Settings to save every photo you take to your Amazon Photos account.\n\nBy using this app, you agree to Amazon’s Conditions of Use (www.amazon.com/conditionsofuse) and Privacy Notice (www.amazon.com/privacy)."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Copyright 2026 Amazon.com and its affiliates."
+        },
+        "title": {
+          "label": "Amazon Photos: Photo & Video - AMZN Mobile LLC"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/cb/34/d3cb349a-6a5a-d2ac-9fc2-cad9335d68e5/AmazonPhotos_AppStore_01Unlimited_en_US_iOS_Tablet_2064x2752.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163?uo=2",
+          "attributes": {
+            "im:id": "621574163",
+            "im:bundleId": "com.amazon.CloudDrivePhotos"
+          }
+        },
+        "im:artist": {
+          "label": "AMZN Mobile LLC",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/amzn-mobile-llc/id297606954?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2013-05-09T11:59:28-07:00",
+          "attributes": {
+            "label": "May 9, 2013"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Canva: AI Video & Photo Editor"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/0e/67/a20e67d1-f489-26da-9adf-dc6aafae93df/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "DESIGN ANYTHING WITH CANVA\nCanva is your all-in-one creative app for photos, videos and designs. Edit photos, remove backgrounds, make collages, cut videos and create logos, posters, resumes and presentations – all in one place. No design experience needed – just open the app and start creating.\n\nMEET CORA, YOUR NEW CREATIVE AI ASSISTANT IN CANVA\nIt can help you research, write, design, and build your best ideas. Describe what you need in your own words, and get fully editable results you can make your own. Whether you’re working on websites or whiteboards, presentations or social posts, \n\nBRING YOUR IMAGES TO LIFE WITH THE AI PHOTO EDITOR\nEdit photos like a pro in a few taps. Remove backgrounds in one tap, erase unwanted objects with Magic Eraser, swap or add anything with Magic Edit, and fine-tune brightness, contrast and saturation. Add text, filters and effects, or generate brand new images from a simple prompt.\n\nMEET THE SIMPLEST, MOST POWERFUL CANVA VIDEO YET\nIntroducing the new Canva Video, as edited by you. Shaped by community feedback, we've built a cleaner timeline, added smarter shortcuts, and unlocked more creative control. Simple by default, with more power when it matters. Oh, and the duration button is back!\n\nCOLLAGE MAKER\nBring your favorite moments together with photo grids, layouts and video collages. Mix photos, clips and text, then customize every detail with your own style.\n\nSOCIAL MEDIA CONTENT\nDesign posts, reels, stories, thumbnails and memes for all your favorite platforms. Create a reel, a post and a story in the same project, then plan and schedule content so your feed stays fresh.\n\nLOGO MAKER\nBuild a logo for your business, side hustle or team in minutes. Pick a template, tweak the fonts and colors, and keep your brand looking sharp everywhere.\n\nPOSTER MAKER & FLYER DESIGNS\nCreate eye-catching posters, flyers, invitations and banners with thousands of templates. Ideal for events, promotions, parties and school projects.\n\nRESUME BUILDER\nCraft a polished resume or CV that stands out. Browse professional templates, personalize your layout and download it as a PDF, ready to send.\n\nWHITEBOARD & PRESENTATIONS\nBrainstorm ideas on an infinite whiteboard, then turn them into slides. Build presentations, slideshows and visual docs that make your ideas easy to follow.\n\nMILLIONS OF CREATIVE ASSETS\nExplore a huge library of photos, videos, graphics, audio tracks and hundreds of fonts. Everything you need to make your designs look amazing is right at your fingertips.\n\nTRANSLATE & RESIZE\nTranslate designs into over 100 languages and resize them for any format in a few taps. Reach more people without starting from scratch.\n\nWORK TOGETHER\nShare designs with friends, classmates or teammates, collaborate in real time and gather feedback fast. Your projects sync across your phone, tablet and computer, so you can pick up right where you left off.\n\nCANVA FOR EDUCATION\nCanva for Education gives eligible K-12 teachers and students a school-managed Canva experience built for the classroom, with built-in moderation and age-appropriate controls for safe, collaborative learning.\n\nDownload Canva today and start with a look you love.\n\nTerms of Use: https://www.canva.com/policies/terms-of-use/\nPrivacy Policy: https://www.canva.com/policies/privacy-policy/"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Canva"
+        },
+        "title": {
+          "label": "Canva: AI Video & Photo Editor - Canva"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/ac/4e/44ac4ed2-8b84-567a-6f9d-6f5b2a8e9e00/0.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=2",
+          "attributes": {
+            "im:id": "897446215",
+            "im:bundleId": "com.canva.canvaeditor"
+          }
+        },
+        "im:artist": {
+          "label": "Canva",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/canva/id897446218?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2014-10-15T03:23:37-07:00",
+          "attributes": {
+            "label": "October 15, 2014"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Twitch: Live Streaming"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/40/86/e240866a-fb12-4db6-770e-eb401d107294/TwitchAppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Twitch is where thousands of communities come together for our favorite streamers, for the games we love, for the lulz, for each other, for whatever. Download Twitch and join millions enjoying live games, music, sports, esports, podcasts, cooking shows, IRL streams, and whatever else crosses our community’s wonderfully absurd minds. We’ll see you in chat.\n\nHere’s a convenient list of other awesome things about Twitch:\n\nEveryone is “about” community. We actually are one: Whatever you nerd out about, you can find your people on Twitch. \nGive support, get support: Find new streamers and subscribe to your favorites. Plus,  unlock exclusive perks for your support. \nStart your own channel: The Twitch app is one of the easiest ways to start streaming. Just create an account, go live directly from the app, and bring people together around whatever you’re passionate about. \nYou never know what you’ll find: Popular games are always live, but so are music festivals, rocket launches, street tours of Tokyo, and goat yoga. Yes, really. \nDark mode: Y’all love this one. Black and purple have never looked this good together.\n\nTwitch's Terms of Service are available at https://www.twitch.tv/p/legal/terms-of-service/\nFor feedback and assistance, please visit our Support Center: https://help.twitch.tv\n \nPlease note: This app features Nielsen’s proprietary measurement software which contributes to market research, like Nielsen’s TV Ratings. Please see http://priv-policy.imrworldwide.com/priv/mobile/us/en/optout.html for more information"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2024 Twitch Interactive, Inc."
+        },
+        "title": {
+          "label": "Twitch: Live Streaming - Twitch Interactive, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/77/2b/3d772bf8-5ad3-e40e-a16e-cb406d4a6cd4/0de60872-66ac-4060-b638-91c707c9a242_0_APP_IPAD_105_0.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396?uo=2",
+          "attributes": {
+            "im:id": "460177396",
+            "im:bundleId": "tv.twitch"
+          }
+        },
+        "im:artist": {
+          "label": "Twitch Interactive, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/twitch-interactive-inc/id358612219?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2011-10-26T00:00:00-07:00",
+          "attributes": {
+            "label": "October 26, 2011"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "SCRL: Photo Collage Maker"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/01/91/5d0191fa-2e4d-5d05-b533-86df6c7b67e2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/01/91/5d0191fa-2e4d-5d05-b533-86df6c7b67e2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/01/91/5d0191fa-2e4d-5d05-b533-86df6c7b67e2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Too many photos, not sure what to post? Meet SCRL, the top-rated photo collage maker that turns your favorite memories into aesthetic collages, Instagram carousels, and stand-out photo dumps. Bring a whole summer into one post, relive your favorite trips, or capture a year of memories. Share more of what you love without having to choose just one photo.\n\n• WORLD’S #1 PHOTO COLLAGE MAKER \nThere’s a reason SCRL is the #1 collage maker. Every photo gets its place. Easily drag, resize, and layer freely on an open canvas, or snap into a clean grid when you want more structure. SCRL gives you the tools to ensure every collage turns out exactly as you imagined.\n\n• INSTAGRAM TEMPLATES NO ONE ELSE HAS\nExplore a growing collection of collage, carousel, and story templates created in-house by our designers. Find what fits your vibe, make it your own, and come back for new designs across different themes and occasions.\n\n• AI EFFECTS, NO PROMPTS NEEDED\nPick an effect and watch your photo evolve. Give it the look of instant film or a disposable camera, bathe it in soft golden-hour light, or try a new hair color with a single tap. There’s nothing to type and nothing to figure out. Just choose the look you want, and SCRL does the rest.\n\n• ALL-IN-ONE PHOTO EDITOR\nAdjust exposure, fine-tune colors, and apply filters without switching between apps. Add cute stickers and overlays to bring more detail to your designs, then post directly to Instagram or TikTok without re-uploading your work.\n\n• SEAMLESS INSTAGRAM CAROUSELS\nSCRL was designed for creators who think beyond a single post. Turn one wide shot into a panorama that unfolds slide by slide, or merge several photos into one continuous scroll. Every edge lines up, so your carousel reads as one story.\n\n• HUNDREDS OF PHOTODUMP TEMPLATES\nFrom travel diaries and weekends away to everyday selflies, find photo-dump templates for different moods and styles. Mix photos, layouts, and design elements to give your camera roll a new point of view.\n\n• GRID LAYOUTS FOR A COHESIVE FEED\nPlan grids that stretch across multiple posts and watch your profile come together as one picture. For your personal brand, your business, or your portfolio, SCRL makes your feed look intentional.\n\n• MORE THAN 10 PHOTOS IN ONE POST\nSome moments need more than one slide can hold. Combine several photos on every slide and tell the whole story in a single post. \n\n• MAKE YOUR FEED WORK AS A WHOLE\nPlan multi-post grids that connect across your Instagram profile. Build a consistent visual direction for your personal brand, business, or creative portfolio, with layouts designed to work across multiple posts.\n\n• SCRL IS WHERE PROFESSIONAL CONTENT GETS MADE\nFrom property listings to campaign launches, social media schedules to client pitches - SCRL handles the volume without sacrificing the craft.\n\nTRUSTED BY THE BEST\nGrammy Award-winning artists. NBA players. The world’s biggest music festivals. And this summer, posts made with SCRL appeared on the accounts of the biggest names in football. Featured by Apple as App of the Day multiple times and recommended by Hootsuite, HubSpot, and Later.\n\nTRIAL AND SUBSCRIPTION TERMS\nStart SCRL Premium Collage Maker with a free 7-day trial. Once the trial is over, you'll be charged an annual subscription fee. SCRL Premium will automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period. \n\nTerms of Use: https://scrl.com/terms-of-service\nPrivacy Policy: https://scrl.com/privacy-policy\n"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Appostrophe AB"
+        },
+        "title": {
+          "label": "SCRL: Photo Collage Maker - SCRL AB"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/ad/c3/13adc375-5c8c-7a61-1305-fc2592d1edad/b50f3413-5af5-4401-afc8-59d1f050d406_IOS_5.5_1.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196?uo=2",
+          "attributes": {
+            "im:id": "1289057196",
+            "im:bundleId": "com.dopedevelopment.Panels"
+          }
+        },
+        "im:artist": {
+          "label": "SCRL AB",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/scrl-ab/id1131060116?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2017-10-17T17:03:43-07:00",
+          "attributes": {
+            "label": "October 17, 2017"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "YouTube Studio"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The official YouTube Studio app is the best way for you to understand and connect with the people in your community using the device you always have with you. Use the app to:\n\n- Get a quick overview of how your content and channel are performing with the new Channel Dashboard.\n- Understand how your channel and different types of content are performing thanks to detailed Analytics. You can also see performance data for different types of content in the Analytics tab.\n- Cultivate a deep relationship with your audience with the ability to sort and filter comments to find the most important conversations in your community.\n- Make changes to the look and feel of your channel, and manage individual pieces of content by updating the information for individual videos, shorts, and livestreams.\n- Start a business on YouTube by applying for the YouTube Partner Program so you can get access to monetization."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2018 Google Inc."
+        },
+        "title": {
+          "label": "YouTube Studio - Google"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/youtube-studio/id888530356?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/84/eb/1a84eb8f-5579-7f8b-00fd-1e962c920b8f/APP_IPAD_PRO_3GEN_129-1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/youtube-studio/id888530356?uo=2",
+          "attributes": {
+            "im:id": "888530356",
+            "im:bundleId": "com.google.ios.ytcreator"
+          }
+        },
+        "im:artist": {
+          "label": "Google",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/google/id281956209?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2014-07-12T21:05:59-07:00",
+          "attributes": {
+            "label": "July 12, 2014"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Shots: Photo & Video Generator"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/b5/47/07b547dd-2f9b-d1b5-1a18-7a8c46084ceb/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/b5/47/07b547dd-2f9b-d1b5-1a18-7a8c46084ceb/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/b5/47/07b547dd-2f9b-d1b5-1a18-7a8c46084ceb/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Turn one photo or a sentence into scroll-stopping AI videos and photos in seconds. Shots is an all-in-one AI video generator, image to video converter, and text to video generator turning your photos and words into AI dance videos, cinematic clips, portraits, and photo edits. No studio, no skills needed.\n\nUpload a photo, write a prompt, or pick a style, then generate instantly text to video, photo to video, and image to video, all in one app.\n\nWith Shots, you can:\n▶ Generate a video from text or a photo\n▶ Create viral AI dance videos for TikTok, Reels, and Shorts\n▶ Get AI portraits, business shots, and dreamy AI art\n▶ Enhance and restore old or blurry photos in one tap\n▶ Turn images into videos with Shots' photo to video tool\n▶ Animate photos to bring them to life\n\nAI VIDEO\n\n• Image to Video Generator: Turn any picture into a video, no timeline needed.\n• AI Dance Videos: A growing library of viral TikTok dance templates. Upload your photo or pet and go.\n• Photo to Video Maker: Turn a selfie into an AI video, star in a documentary, pull a prank, film a vlog, and more.\n• Animate Any Photo: Upload a photo, tap, and watch it move.\n\n\nTEXT TO VIDEO\n\n• Text to Video Generator: Describe a scene and AI films, no camera needed.\n• Prompt to Clip: A few words, a style, a ready-to-share video.\n• Start Anywhere: From a photo you have, or just an idea.\n\n\nAI PHOTO EDITOR\n\n• Instant Fixes: Fix closed eyes, straighten posture, and polish photos with AI.\n• Try New Looks: Swap outfits, hairstyles, or get a sun-kissed glow.\n• AI Photo Generator: Describe your dream look and let AI create it.\n\n\nPOLAROID & Y2K FILTERS\n\n• Polaroid Filter: Classic instant-print textures and film-style frames.\n• Y2K Filter: Retro grain, flicker, early-2000s studio vibes.\n• Viral Trends: Join trends on social media.\n\n\nAI ART & PORTRAIT GENERATOR\n\n• AI Portrait Generator: Turn one photo into a supermodel, vintage star, superhero, or cartoon.\n• Business Shots: Turn a selfie into a polished, professional headshot for LinkedIn.\n• 10+ Style Variations: Multiple AI looks per upload, from Studio Photoshoot to Business.\n• Large Filter Library: Modeling, Pinterest style shots, old money, and more.\n\n\nENHANCE & REPAIR\n\n• Revive Old Photos: Turn blurry or damaged photos into HD portraits.\n• Influencer-Style Glow-Up: Restore facial detail with pro-level polish.\n• Modern Glow-Up: Give old favorites a fresh look.\n\n\nHOW IT WORKS\n1. Upload a photo, or start from a text prompt\n2. Pick a style, filter, or template\n3. Generate and share with your friends\n\nWHO IS SHOTS FOR?\n\n• Creators who need a fresh AI video or photo daily\n• Pet owners who want their pet starring in an AI dance video\n• Anyone who does not want to miss the trends\n• Friends and family wanting a fun, shareable AI photo or video\n\nNew templates, filters, and styles are added weekly.\n\nPOWERED BY LEADING AI MODELS\nShots is built on leading AI models including Nano Banana 2.1 Edit, Kling v3, GPT Image v2 Edit, Grok Imagine, Pixverse v4.5 Effect, and Seedance 2.5. Model names are for reference only, no affiliation or endorsement implied.\n\nYOUR PHOTOS, YOUR PRIVACY\nPhotos you upload are not permanently stored. Your content stays yours.\n\nUpgrade for unlimited AI videos and photos.\nUnlock full access to all styles, effects, and tools with a subscription.\nPlans are Weekly & Yearly. Payment charged to your Apple ID upon confirmation.\nSubscriptions auto-renew unless canceled at least 24 hours before the current period ends.\nManage or cancel anytime via your account settings.\nUnused trial time (if offered) is forfeited after purchasing a subscription.\n\nDownload Shots, your all-in-one AI video generator and photo editor and turn any photo into a viral AI video in seconds.\n\n\nBy using the app, you accept our Privacy Policy and Terms of Service:\nTerms of Use: https://deepixai.com/terms-of-use/\nPrivacy Policy: https://deepixai.com/privacy-policy/"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© DeePix Ai Apps"
+        },
+        "title": {
+          "label": "Shots: Photo & Video Generator - DeePix AI"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/75/ea/a875eabc-5214-8d63-ec2e-f736d5b35c50/Screenshot__U00286.9_inch_U0029_360.jpg/480x480bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.deepix.animefypic"
+          }
+        },
+        "im:artist": {
+          "label": "DeePix AI",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/deepix-ai/id1821395896?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-06-04T00:00:00-07:00",
+          "attributes": {
+            "label": "June 4, 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Hypic - Photo Editor & AI Art"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/78/fb/9278fbfb-cdda-1dcc-ac2f-285f6a41625e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/78/fb/9278fbfb-cdda-1dcc-ac2f-285f6a41625e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/78/fb/9278fbfb-cdda-1dcc-ac2f-285f6a41625e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Transform Your Photos with the Power of AI – Say Hello to Hypic!\n\nReady to turn everyday selfies into stunning masterpieces? Hypic is your all-in-one photo editor designed to elevate your pictures with the magic of AI. Whether you're going for artsy, aesthetic, or just ultra-polished, Hypic has everything you need.\n\nWhy You’ll Love Hypic:\nAI Magic in a Tap\nTurn photos into artwork instantly. Remove backgrounds, generate avatars, cartoon yourself, or enhance image quality — all powered by cutting-edge AI.\n\nStylish Filters & Effects\nExplore trending aesthetic styles, including retro film, clean girl presets, and soft glow filters. One tap is all it takes to match your mood or feed vibe.\n\nSmart Retouching Tools\nCustomize your look naturally with precision tools for smoothing, reshaping, and enhancing. Adjust facial features with subtlety and ease.\n\nAesthetic Templates\nCreate stunning visuals in seconds using professionally designed templates. Whether it's for a photo dump, a story, or a daily vlog, Hypic’s templates make your content look effortlessly curated.\n\nWhether you're a casual editor, digital creator, or aesthetic lover — Hypic makes editing fun, fast, and easy. No experience needed.\nBatch edit, make collages, and generate AI art — all in one place.\nPerfect for Instagram, TikTok, Pinterest, and MORE.\n\nDownload Hypic today and bring your vision to life — beautifully, effortlessly, and instantly.\n\n\nTerms of Service\nhttps://m.hypic.com/clause/hypic-terms-of-service\n\nPrivacy Policy\nhttps://m.hypic.com/clause/hypic-privacy-policy"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© Hypic"
+        },
+        "title": {
+          "label": "Hypic - Photo Editor & AI Art - Bytedance Pte. Ltd"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/hypic-photo-editor-ai-art/id1644042837?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c7/8e/fd/c78efd6b-1dcc-ebf1-9dd5-2bed246f3257/8786a981-ef75-41cf-b900-2300caccdfb7_1.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+          "attributes": {
+            "im:id": "1644042837",
+            "im:bundleId": "com.xt.retouchoversea"
+          }
+        },
+        "im:artist": {
+          "label": "Bytedance Pte. Ltd",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/bytedance-pte-ltd/id1497663561?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2023-01-03T00:00:00-07:00",
+          "attributes": {
+            "label": "January 3, 2023"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Uhale"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a5/ab/b8a5ab24-44b6-5f61-b997-c0743127fe4e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a5/ab/b8a5ab24-44b6-5f61-b997-c0743127fe4e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a5/ab/b8a5ab24-44b6-5f61-b997-c0743127fe4e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The Uhale APP is an application that syncs your album to an electronic digital Photo frame from your phone. After binding the photo frame with the invitation code or QR code, photos and videos can be sent to the frame through the APP. After sending successfully, you can manage the photos in the frame.\nFunction：\n-Best Wishes\nBest wishes to your loved ones.\nSend greeting cards or pop-up messages to the frames.\n-Multi-device connection\nOne account can be bound to multiple photo frames, and one photo frame can be bound to multiple accounts.\n-Device share\nYou can invite your family or friends to share their photos on your frame.\n-Photo sharing\nYou can send photos directly from the frame, or you can take new photos with your camera.You can customize the title for your favorite photo or video during the sharing process. You can share up to 100 photos at a time.\n-Video Clips\nSupport 2 minutes video and share it when you finish editing.\n-History\nPhoto sending status, clear at a glance.You can resend ,withdraw or delete the photo record.\n-Target important areas\nAdjust your photos to lock in the perspective you love."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": ""
+        },
+        "title": {
+          "label": "Uhale - Zeasn Info Technology Co., Ltd."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/uhale/id1533975840?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/a0/3b/86a03b7c-69ad-b68e-6bd3-75006d52b432/9c1781b8-f9b2-4f6e-a614-d5fce399d0d6_ios1242x2208_1.png/480x480bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/uhale/id1533975840?uo=2",
+          "attributes": {
+            "im:id": "1533975840",
+            "im:bundleId": "com.zeasn.technical.phone.frames"
+          }
+        },
+        "im:artist": {
+          "label": "Zeasn Info Technology Co., Ltd.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/zeasn-info-technology-co-ltd/id760135263?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2020-10-12T00:00:00-07:00",
+          "attributes": {
+            "label": "October 12, 2020"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Picsart AI Photo Editor, Video"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/42/ab/3942ab53-0880-cd72-7d72-94410d218dad/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/42/ab/3942ab53-0880-cd72-7d72-94410d218dad/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/42/ab/3942ab53-0880-cd72-7d72-94410d218dad/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Ignite your creative potential with Picsart — the all-in-one AI photo editor, AI video editor, and design studio that’s free and easy to use. From business designs to AI art, go from inspiration to creation fast. Create with an AI photo generator and AI video generator, edit with an AI image editor, remove backgrounds with Background Remover (BG remover), erase objects with Object Remover (Object Eraser), apply AI effects, filters, and retouch tools, and turn ideas into designs with templates, collages, story maker, and more. Create with new image-to-video tools, AI video avatars, AI avatars, AI Playground, and Picsart Persona.\n\nMEET PICSART AURA\nChat your vision into visuals. Built on Picsart’s platform and trusted by 150M+ creators, Aura is your creative partner. From prompt to design in seconds, Aura creates, edits, and refines in one conversation. It suggests prompts, generates AI photos and AI videos, remembers chats, and lets you share sessions.\nAura combines AI models to create and edit AI images and videos. Use Nano Banana™ for image generation and video models like Veo™ (Veo 3), Kling, Runway, and Luma. Availability may vary. Trademarks belong to their owners.\n\nKICK-START PROJECTS WITH TEMPLATES\n• Use customizable templates made by professional editors.\n• Create logos with AI logo maker, social posts, stories, business cards, posters, and more.\n\nTRANSFORM DESIGNS WITH BACKGROUND REMOVER\n• Remove background for clean cutouts and product shots.\n• Smart Background blends seamless backdrops — a fast background changer for ads and promos.\n• Remove background, refine edges, and create aesthetic styles for photo editor projects.\n\nREMOVE OBJECTS WITH EASE\n• Object Remover / Object Eraser deletes unwanted objects. \n• Remove clutter and imperfections for a clean photo.\n\nGET CREATIVE WITH AI\n• AI Image Generator / AI photo generator: turn text into AI art, images, and GIFs.\n• AI video generator: create videos from text, images, or ideas in seconds.\n• AI Enhance instantly boosts image quality for better photo retouch. \n• Apply stylized AI filters and AI effects to create stunning photo effects in your photo editor workflow.\n• AI Replace transforms images with face swaps, hair color changes, and selfie edits.\n• AI Retouch perfects portraits with advanced skin, face, and detail enhancements for flawless retouch results.\n• AI Expand extends images beyond the frame.\n• AI Writer creates captions, text, and marketing copy for your content needs.\n• Upload selfies to generate customized AI avatar in different styles.\n• Explore new ideas in AI Playground and create faster.\n\nEDIT VIDEOS LIKE A PRO\n• Use the easy video editor to create and edit clips with music.\n• Generate and edit videos with AI video tools, effects, text, and trendy filters.\n• Turn images into motion with image-to-video tools.\n• Create short-form edits that shine on any platform.\n• Add your best moments to a video collage.\n\nADD YOUR FLAVOR WITH THE STICKER MAKER\n• Discover 60M+ stickers.\n• Add stickers to pictures or business promos.\n• Create custom stickers.\n\nTELL YOUR STORY IN TEXT\n• Add text with the Picsart Text Editor.\n• Discover hundreds of classic & trendy fonts.\n• Customize text styles. \n\nCREATE COLLAGE MAGIC (COLLAGE MAKER)\n• Create fun photo collages with your favorite photos.\n• Try photo grid collage or freestyle collage for mood boards and frames.\n\nDISCOVER ENDLESS INSPIRATION\nFrom solopreneurs to graphic design enthusiasts, AI art pioneers, and photo editors — share your ideas and get inspiration for your next project with Picsart Spaces.\n\nUPGRADE YOUR DESIGN EXPERIENCE\nPicsart Plus: premium content, templates, and extra retouch features.\nPicsart Pro: more AI tools, extra team seats for small businesses, and more storage space.\n\nTerms and conditions: https://picsart.com/terms-of-use/\nAbout Ads: https://picsart.com/privacy-policy#interest-base"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2025 PicsArt, Inc."
+        },
+        "title": {
+          "label": "Picsart AI Photo Editor, Video - PicsArt, Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/picsart-ai-photo-editor-video/id587366035?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/58/17/a0581745-76a5-2e18-d05c-44b957305359/072cbf42-fad7-40f4-b11e-015732e61666_1._Multiple_Use_Cases___iPhone_12.9_.png/1024x1024bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/picsart-ai-photo-editor-video/id587366035?uo=2",
+          "attributes": {
+            "im:id": "587366035",
+            "im:bundleId": "com.picsart.studio"
+          }
+        },
+        "im:artist": {
+          "label": "PicsArt, Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/picsart-inc/id587366038?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2013-01-02T14:14:40-07:00",
+          "attributes": {
+            "label": "January 2, 2013"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "DJI Mimo"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/cb/09/5dcb09bc-3ce5-990d-aaea-c71fa57de1ec/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/cb/09/5dcb09bc-3ce5-990d-aaea-c71fa57de1ec/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/cb/09/5dcb09bc-3ce5-990d-aaea-c71fa57de1ec/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "As the all-in-one app made specifically for the DJI Osmo Pocket handheld gimbal, Osmo Action camera, Osmo Mobile 3, DJI OM4 and DJI Pocket2, Mimo offers HD live view during recording, intelligent features such as My Story for quick editing, and other tools not available with a handheld stabilizer alone. Mimo lets you capture, edit, and share the best of your moments, right from your fingertips.\n\nHighlights:\n\n1. Supports HD live view and 4K video recording.\n 2. Controls Osmo Pocket, Osmo Action or Osmo Mobile 3 via Bluetooth or Wi-Fi.\n\n3. My Story video templates designed by professionals allow you to edit your videos in a single tap.\n\n4. Precise face identification and real-time Beautify mode enhances photos and videos instantly.\n 5. Upload and share videos with just a tap.\n\n6. Advanced video editing functions: Trim and split clips, adjust playback speed, reverse, and more.\n\n7. Tune image quality to meet your needs: Brightness, saturation, contrast, color temperature, vignette, and sharpness.\n\n8. Multiple filters, music templates, and watermark stickers finish your videos with a unique flair.\n\nDJI Aura Auto-Renewable Subscription Disclosure\n[Important Notice] DJI Aura services are being rolled out in phases. The services actually provided, the types of benefits included, and the renewal rules shall be as finally displayed in the app.\n1. Subscription benefits:\n- Lite · 200GB Storage (monthly, Yearly）: CNY 19/month, CNY 199/year\n- Plus · 500GB Storage (monthly, Yearly): CNY 39/month, CNY 399/year\n- Pro · 1TB Storage (monthly, Yearly): CNY 59/month, CNY 599/year\n2. Payment: After you confirm the purchase and complete payment, the amount will be charged to your Apple Account. Charging and billing rules are subject to Apple's policies then in effect.\n- Cancellation: To cancel auto-renewal, manually turn off auto-renewal in the Settings of your Apple Account at least 24 hours before the end of the current subscription period.\n- Renewal: Your Apple Account will be charged within 24 hours before the end of the current period. Once the charge is successful, your subscription period will be extended by one subscription period.\n3. DJI Aura User Service Agreement: https://aura-pay.dji.com/benefits/user-agreement?type=points&lang=zh\n4. Auto-Renewal Service Agreement: https://aura-pay-intl.dji.com/subscription/management/auto-renew/agreement?standalone=1&lang=zh\n5. Privacy Policy: https://aura-pay.dji.com/benefits/privacy-policy\n6. Terms of Use: https://aura-pay.dji.com/benefits/software-terms"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2018 DJI"
+        },
+        "title": {
+          "label": "DJI Mimo - DJI"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/dji-mimo/id1431720653?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/dd/6b/aadd6bff-8dba-0030-8c58-b7e3765e735f/en_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/dji-mimo/id1431720653?uo=2",
+          "attributes": {
+            "im:id": "1431720653",
+            "im:bundleId": "com.dji.mimo"
+          }
+        },
+        "im:artist": {
+          "label": "DJI",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/dji/id599957686?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2018-12-11T16:14:32-07:00",
+          "attributes": {
+            "label": "December 11, 2018"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Canon Camera Connect"
+        },
+        "im:image": [
+          {
+            "label": "",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Canon Camera Connect is an application to transfer images shot with compatible Canon cameras to smartphone/tablet.  \n\nBy connecting to a camera with Wi-Fi (direct connection or via wireless router), this application provides the following features:\n・Transfer and save camera images to a smartphone.\n・Remote shoot with live view imaging of the camera from a smartphone.\n・Connect with Canon's various services.\n\nThis application also provides the following features for compatible cameras.\n・Acquire location information from a smartphone and add it to the images on the camera.\n・Switch to a Wi-Fi connection from pairing status with a Bluetooth enabled camera.\n・Remote release of the camera shutter with a Bluetooth connection.\n・Transfer the latest firmware.\n\n*For compatible models and features, please refer to the following website.\n\n  https://ssw.imaging-saas.canon/app/app.html?app=cc\n\n\n-Operating System \niOS 18/26\niPadOS 18/26\n\n-Bluetooth System Requirement\nFor Bluetooth connection, the camera needs to have a Bluetooth function, and your device needs to have Bluetooth 4.0 or later (supports Bluetooth Low energy technology).\n\n-Compatible File Types\nJPEG, MP4, MOV, CR3, CR2, HEIF\n・RAW (CR3/CR2) images can be imported as RAW format by selecting  [Prioritize Saving in RAW Format] > [Yes] from the [Images on camera] setting while connected to compatible model (iOS 12.1 or later for CR3).\n・ Importing RAW (.CR2) format is possible with wireless compatible EOS models and some PowerShot models (G1 X Mark III / G9 X Mark II / G7 X Mark II).\n・RAW (CR2/CR3) images are resized and imported into JPEG by selecting [Prioritize Saving in RAW Format] > [No].\n・RAW burst files cannot be imported to smart devices. Extract the CR3 images from the RAW burst file in advance on the camera side, and then import them to the smart device.\n・MOV files  and 8K movie files shot with EOS cameras cannot be saved.\n・RAW movie files shot with compatible cameras cannot be saved.\n・AVCHD files shot with Camcorder cannot be saved.\n\n-Important Notes\n・If application does not operate properly, try again after shutting down the application.\n・Continued use of GPS running in the background can dramatically decrease battery life. \n・In the case of using Power Zoom Adapter, please set the Live View function to ON.\n・The images may include your personal information such as GPS data. Be careful when posting images online where many others can view them.\n\n・Visit your local Canon Web pages for more details."
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": ""
+        },
+        "title": {
+          "label": "Canon Camera Connect - Canon Inc."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": "https://apps.apple.com/us/app/canon-camera-connect/id944097177?uo=2"
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/61/15/aa611530-cb89-8fbf-4a6f-d153b5e99ec3/250905_CC_Screenshot_en-US_iPad_13inch_1.jpg/1024x1024bb.jpg",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "https://apps.apple.com/us/app/canon-camera-connect/id944097177?uo=2",
+          "attributes": {
+            "im:id": "944097177",
+            "im:bundleId": "jp.co.canon.ic.cameraconnect"
+          }
+        },
+        "im:artist": {
+          "label": "Canon Inc.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/canon-inc/id331269954?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2015-01-06T02:25:21-07:00",
+          "attributes": {
+            "label": "January 6, 2015"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "WayShot:Aesthetic Photo Editor"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/40/33/0a403386-550d-6fdd-69f8-858caa42ebc2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/40/33/0a403386-550d-6fdd-69f8-858caa42ebc2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/40/33/0a403386-550d-6fdd-69f8-858caa42ebc2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "The #1 viral digicam app on TikTok.\nYes — this is the one you saw.\n\nForgot to turn on the flash? WayShot lets you add that digicam look to photos already in your camera roll. Think bright faces, rich colors, and a little grain.\n\nWayShot is an iPhone camera and AI photo editor. Shoot with a camera style or edit a photo you already took. You can also try a new hairstyle, preview a different hair color, or tame flyaways in a favorite selfie.\n\nHOW DO I MAKE MY IPHONE PHOTOS LOOK LIKE THEY CAME FROM A DIGITAL CAMERA?\nTry Digi Cam for the bold flash and saturated colors of an early 2000s point-and-shoot. For beach days and road trips, DigiLite gives you warm colors and lighter grain without the flash.\n\nCAN I ADD FLASH TO A PHOTO I ALREADY TOOK?\nYes. Open a photo from a dim restaurant or a dance floor and try Vintage Flash. It lights up faces while keeping the room behind you dark. For a more dramatic portrait, Night Flash gives you a deep black backdrop and a touch of film grain.\n\nWHAT WOULD I LOOK LIKE WITH BANGS?\nUse Hair Style to try on bangs and other hairstyles in your own selfie. See how each cut frames your face before you book a salon appointment.\n\nWHICH HAIR COLOR SUITS ME?\nUse Hair Color to try different shades on the same photo. See how a subtle change or a bold new color looks against your skin tone before you dye your hair.\n\nHOW DO I FIX MESSY HAIR IN A PHOTO?\nLove your smile but wish your hair had a little more volume? Use Hair Fix to lift flat hair, smooth frizz, or tame flyaways without retaking the shot.\n\nSubscriptions and credits\nWayShot is free to download. Some edits require a subscription or credits. You can buy additional credits separately. Prices and any available trial terms are shown before purchase. Subscriptions renew automatically unless canceled. You can manage your subscription in your Apple Account settings.\n\nA single filter cannot fit every memory. WayShot gives each moment its own camera feel—without a complicated editing process.\nStay in the moment. Find your camera in WayShot.\n\nUser License Agreement (EULA): https://www.apple.com/legal/internet-services/itunes/cn/terms.html\nUser Service Agreement: https://www.wayshot.ai/terms.html\nPrivacy Policy: https://www.wayshot.ai/privacy.html\n\nIf you have any usage problems or good suggestions during use, please feel free to contact us. We look forward to providing you with a better experience:\n- Join our Discord: https://discord.gg/AtgB5rPtPd"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2025 Romangic Lab LLC"
+        },
+        "title": {
+          "label": "WayShot:Aesthetic Photo Editor - Romangic Lab LLC"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/9f/29/0e9f2902-5a5e-01f9-a929-113ee528daff/1.png/480x480bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.romangic.wayshot"
+          }
+        },
+        "im:artist": {
+          "label": "Romangic Lab LLC",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/romangic-lab-llc/id1851994762?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2025-08-10T00:00:00-07:00",
+          "attributes": {
+            "label": "August 10, 2025"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "Retake AI Face & Selfie Editor"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/16/7f/f0167f34-f992-c9ff-5188-f6cd91a6d3de/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/16/7f/f0167f34-f992-c9ff-5188-f6cd91a6d3de/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/16/7f/f0167f34-f992-c9ff-5188-f6cd91a6d3de/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "Say goodbye to ordinary photo editing apps, and hello to \"Retake\" – the game-changer in photography apps. No longer worry about capturing the perfect shot on the first try; \"Retake\" transforms any snap, be it from three years ago or from your upcoming birthday bash, into a photo you’ll absolutely adore, all with a single tap.\n\nREALISTIC AI RETAKES THAT NO ONE CAN TELL \n\nIf you’re thinking this is just another face editing app offering AI-generated avatars delivering artificial results, think again. \"Retake\" stands in a league of its own, offering you the power of endless, realistic retakes, not by enhancing your pictures, but by editing & reimagining them in a way that even you won’t believe AI did the job. It’s not about artificial filters or unnecessary makeovers; it’s about capturing your true spirit, naturally and perfectly, every single time.\n\nNow, when you wish to freeze a not-so-perfect moment into a picture-perfect memory, trust \"Retake\" to turn that snap into an Instagram masterpiece that feels both genuine and flattering.\n\nNOT YOUR REGULAR FACE & PHOTO EDITING APP\n\nRetake is an unprecedented AI engine, a one-tap wizard that crafts perfection tailored just for you, promising results so natural that they blend seamlessly with your real moments, keeping the essence intact while portraying you at your absolute best. Whether it’s a selfie or a candid shot, Retake face editing ensures every picture looks its best.\n\nHOW DOES IT WORK?\n\nIt's as simple as a snap! Begin your journey with \"Retake\" by uploading 12 of your favorite pictures, from which your personalized AI Face & Photo model will be crafted. What follows is the end of laborious photo sessions with countless retakes. Just snap once, and let \"Retake\" refine it to perfection, offering you an array of choices, each photo better than the last. Live the moment fully, without the stress of capturing & editing your photos perfectly; because with \"Retake,\" every click is the best click, making each face selfie look natural and beautiful.\n\nSHARE EVERY PHOTO FEARLESSLY, SHINE ENDLESSLY!\n\nEvery pose? A social media hit. Every picture? Absolute charm. \"Retake\" and its AI don’t just edit your face – they uplift, transforming each moment into a dazzling representation of you. Boost your Instagram feed from good to great, ensuring each photo captures more than just a pose. Dive into a realm where every picture isn't just liked but loved and shared. Eager to shine on Instagram and TikTok with your natural face ? \"Retake\" is your secret for stunning selfies and natural retouches.\n\nBe prepared to experience the future of photography, where every face snapshot is an embodiment of perfection, where every moment is just right, capturing not just your image, but your spirit, truly and naturally. \n\nIn a world where capturing the perfect moment often feels out of reach, \"Retake\" redefines the power of editing by turning any snap into a memory you’ll cherish forever. This isn’t just another photo editing tool – it’s your personal AI that reimagines, refines, and elevates every shot with unmatched realism. Say goodbye to multiple takes and exhausting editing sessions, and embrace the ease of stunning, share-ready photos with a single tap. Let \"Retake\" handle the details, so you can focus on living in the moment and sharing it with confidence.\n\nPrivacy Policy: https://retake.photos/privacy-policy\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "© 2026 Codeway"
+        },
+        "title": {
+          "label": "Retake AI Face & Selfie Editor - CODEWAY TECHNOLOGIES - FZCO"
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/99/63/739963c1-a409-0b70-3dc1-f61764657c6f/EN-US_1290x2796_01.png/480x480bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.codespaceapps.you"
+          }
+        },
+        "im:artist": {
+          "label": "CODEWAY TECHNOLOGIES - FZCO",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/codeway-technologies-fzco/id1833881740?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2023-10-01T00:00:00-07:00",
+          "attributes": {
+            "label": "October 1, 2023"
+          }
+        }
+      },
+      {
+        "im:name": {
+          "label": "FaceAlly: AI Baby & Age Editor"
+        },
+        "im:image": [
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/f2/34/76f234f3-e645-4c0d-9b46-d5e27c74baa5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/53x53bb.png",
+            "attributes": {
+              "height": "53"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/f2/34/76f234f3-e645-4c0d-9b46-d5e27c74baa5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/75x75bb.png",
+            "attributes": {
+              "height": "75"
+            }
+          },
+          {
+            "label": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/f2/34/76f234f3-e645-4c0d-9b46-d5e27c74baa5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+            "attributes": {
+              "height": "100"
+            }
+          }
+        ],
+        "summary": {
+          "label": "What will your future baby look like? How will you age in 40 years? FaceAlly brings your curiosity to life with powerful, easy-to-use AI photo magic. \n\nTransform ordinary selfies into viral anime avatars, travel through time with the aging slider, and create professional photo collages — all in one tap. No design skills required.\n\nTOP AI FEATURES\n\n1. AI Future Baby Predictor\n• Curious about your future family?\n• Upload two photos of you and your partner (or celebrity crush!)\n• Advanced AI blends facial genetics to generate realistic future baby portraits in seconds.\n\n2. Time Machine & Age Transform\n• Slide through time from age 10 to 80.\n• See your future self with realistic wrinkles and grey hair, or turn back the clock to your golden teenage days.\n\n3. Instant Anime Transformation\n• Turn any selfie or group photo into authentic anime-style artwork with a single tap.\n• No prompts, complex setups, or tedious adjustments required — just upload and enjoy the magic.\n• Perfectly captures your facial features and expressions in vibrant animation aesthetics.\n\n4. AI Portrait Retouch & Beauty\n• Naturally flawless: smooth skin tone, brighten eyes, and refine facial contours.\n• Keep your unique features intact without looking over-filtered.\n\nPRO PHOTO EDITING & COLLAGE SUITE\nEverything you need to polish your creations for Instagram, TikTok, and Snapchat:\n• 90+ Designer Collages: Grid, freestyle, scrapbook, and magazine layouts.\n• Aesthetic Filters: Vintage film, retro VHS, cinematic, and cyber neon effects.\n• 50+ Curated Stickers: Express yourself with trendy illustrations, emojis, and decorative frames.\n• Typography & Watermark: Add stylish text fonts and custom watermark protection.\n\nDownload FaceAlly today and bring your imagination to life!"
+        },
+        "im:price": {
+          "label": "Get",
+          "attributes": {
+            "amount": "0.00",
+            "currency": "USD"
+          }
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "rights": {
+          "label": "©️Dance Elephant"
+        },
+        "title": {
+          "label": "FaceAlly: AI Baby & Age Editor - Chengdu Dance Elephant Technology Co., LTD."
+        },
+        "link": [
+          {
+            "attributes": {
+              "rel": "alternate",
+              "type": "text/html",
+              "href": ""
+            }
+          },
+          {
+            "im:duration": {
+              "label": "0"
+            },
+            "attributes": {
+              "title": "Preview",
+              "rel": "enclosure",
+              "type": "image/jpeg",
+              "href": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/7c/92/3f7c9284-b9cf-2912-cef0-fdcafdac2caa/1.png/480x480bb.png",
+              "im:assetType": "preview"
+            }
+          }
+        ],
+        "id": {
+          "label": "",
+          "attributes": {
+            "im:id": "",
+            "im:bundleId": "com.dance.elephant.AICamera"
+          }
+        },
+        "im:artist": {
+          "label": "Chengdu Dance Elephant Technology Co., LTD.",
+          "attributes": {
+            "href": "https://apps.apple.com/us/developer/chengdu-dance-elephant-technology-co-ltd/id1741861571?uo=2"
+          }
+        },
+        "category": {
+          "attributes": {
+            "im:id": "6008",
+            "term": "Photo & Video",
+            "scheme": "https://apps.apple.com/us/genre/ios-photo-video/id6008?uo=2",
+            "label": "Photo & Video"
+          }
+        },
+        "im:releaseDate": {
+          "label": "2024-08-19T00:00:00-07:00",
+          "attributes": {
+            "label": "August 19, 2024"
+          }
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-28T09:21:51-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Top Free Applications in Photo & Video"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://apps.apple.com/WebObjects/MZStore.woa/wa/viewTop?cc=us&id=25236&popId=96"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/topfreeapplications/limit=25/genre=6008/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/topfreeapplications/limit=25/genre=6008/json"
+    }
+  }
+}

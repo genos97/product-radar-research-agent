@@ -1,0 +1,68 @@
+schema_version: "9.0"
+
+anti_anchoring_banned_seeds:
+  - "google maps timeline"
+  - "timeline.json"
+  - "map reel"
+  - "location history map"
+
+cadence:
+  mode: "weekly_deep_plus_daily_intake"
+  daily_intake_minutes: 15
+  weekly_deep_minutes: 210
+  owner_weekly_minutes: 30
+
+track_w:
+  window_days_min: 30
+  window_days_max: 100
+  min_friction_minutes: 15
+  min_example_urls: 3
+  min_tutorials_for_friction: 2
+  min_free_defaults: 3
+  free_default_kill_max_minutes: 2
+  max_build_days: 7
+  top_n_weekly: 3
+  patterns: ["W1", "W2", "W3", "W4", "W5", "W6"]
+
+track_b:
+  min_free_defaults: 3
+  min_explicit_spend_quotes: 2
+  min_money_weight_floor: 4.0
+  workarounds_count_as_money: false
+  top_n_weekly: 2
+
+template_linter:
+  banned_phrases:
+    - "Automation & Proof Engine"
+    - "Cross-Sector"
+    - "$12/year"
+    - "2-week, 1-feature"
+    - "2-week 1-feature"
+    - "without manual scripts or expensive consultants"
+    - "<3-min self-serve onboarding"
+    - "Short silent video demos + targeted founder communities"
+    - "YouTube Shorts / Reels silent demo + targeted founder communities"
+  max_job_cosine_similarity: 0.90
+  max_step_retries: 3
+
+source_health:
+  disable_after_consecutive_zero_runs: 2
+  youtube_cache_max_days: 30
+  trends_max_fetches_per_day: 1
+
+throttle:
+  no_test_days: 14
+  no_funnel_after_test_days: 14
+  require_weekly_taste_after_bootstrap: true
+
+funnel_targets:
+  visits_to_uploads_min: 0.03
+  uploads_to_exports_min: 0.20
+  exports_to_payments_min: 0.02
+  min_tests_for_weight_proposal: 5
+
+compliance:
+  ban_yt_dlp: true
+  ban_page_scraping_social: true
+  ban_unsolicited_outreach: true
+  require_prelaunch_disclosure: true

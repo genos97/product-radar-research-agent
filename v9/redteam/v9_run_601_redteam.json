@@ -1,0 +1,31 @@
+{
+  "run_id": "v9_run_601",
+  "created_at": "2026-12-28T17:31:58+00:00",
+  "reviews": [
+    {
+      "item_id": "V9-THESIS-v9_run_601-001",
+      "verdict": "NARROW",
+      "upheld_p0": true,
+      "counter_evidence_urls": [
+        "https://apps.shopify.com/app-cost-audit-monitor",
+        "https://apps.shopify.com/apptrim",
+        "https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps"
+      ],
+      "strongest_kill_argument": "Single-store Shopify invoice auditing is already crowded by free Watchdog: App Spend Audit (Free plan, Monitor INR 928.21/mo with 14-day trial) and AppTrim: App Spend Tracker (Free 1 invoice, $9 per invoice PAYG, INR 1,393.72/mo Unlimited). Worse, Shopify's own billing docs state that external card charges never appear on Shopify invoices, so an invoice-only auditor misses off-platform billing like legacy Bold/Privy subscriptions. One-time migration churn kills single-store LTV; only multi-store Shopify Partner agency QA (4,243 directory partners) with bank/card CSV matching survives.",
+      "required_falsification_test": "Confirm whether >=3 of 10 Shopify Partner agencies pay $49/mo for multi-store post-migration billing QA plus external charge reconciliation."
+    },
+    {
+      "item_id": "V9-THESIS-v9_run_601-002",
+      "verdict": "NARROW",
+      "upheld_p0": true,
+      "counter_evidence_urls": [
+        "https://pdfix.net/pricing/desktop/",
+        "https://verapdf.org/software/",
+        "https://www.gov.uk/guidance/publishing-accessible-documents",
+        "https://www.federalregister.gov/api/v1/documents.json?per_page=3&conditions%5Bterm%5D=Extension+of+Compliance+Dates+Title+II"
+      ],
+      "strongest_kill_argument": "Pure PDF/UA validation has zero pricing power because veraPDF (open source), axes4 PAC/axesCheck, and PDFix Desktop Lite are permanently free. Full remediation already sits at EUR 350/yr (PDFix Pro) and EUR 1,000/yr batch (PDFix Enterprise), leaving almost no margin above free and below enterprise, while broken auto-tagging creates screen-reader compliance liability. On top of that, public-sector HTML-first guidance (GOV.UK) tells teams to stop publishing PDFs, and DOJ's April 20, 2026 Interim Final Rule delayed ADA Title II deadlines by one full year to April 26, 2027 (50k+ pop) and April 26, 2028 (<50k and special districts), softening immediate urgency.",
+      "required_falsification_test": "Confirm whether non-enterprise 50k+ pop municipalities or colleges will pay >=$19/batch for HTML-vs-remediation triage rather than using free PDFix Lite/veraPDF or paying EUR 350/yr for PDFix Pro."
+    }
+  ]
+}

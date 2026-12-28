@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postfolio: free Instagram carousel maker â iPhone, Android, web</title>
+<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<meta name="description" content="Free Instagram carousel maker for photographers: seamless panoramas, 3:4 and 4:5 posts, profile grids, gallery borders. No login, no watermark. Pro â¬4.99 once.">
+<link rel="canonical" href="https://postfolio.studio/">
+<link rel="alternate" hreflang="en" href="https://postfolio.studio/">
+<link rel="alternate" hreflang="de" href="https://postfolio.studio/de/">
+<link rel="alternate" hreflang="es" href="https://postfolio.studio/es/">
+<link rel="alternate" hreflang="x-default" href="https://postfolio.studio/">
+<meta name="theme-color" content="#F2EFE7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Postfolio">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Postfolio: Carousel Maker â Instagram carousel app for iPhone, Android &amp; web">
+<meta property="og:description" content="Postfolio (post + portfolio) is a free Instagram carousel maker for iPhone, Android and web: seamless panoramas, 3:4 profile grids, gallery borders, editorial templates. No login, no watermark. Pro â¬4.99 once.">
+<meta property="og:url" content="https://postfolio.studio/">
+<meta property="og:image" content="https://postfolio.studio/assets/og-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Post like a portfolio. â Postfolio, Instagram carousels for photographers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Postfolio: Carousel Maker â Instagram carousel app for iPhone, Android &amp; web">
+<meta name="twitter:description" content="Postfolio (post + portfolio) is a free Instagram carousel maker for iPhone, Android and web: seamless panoramas, 3:4 profile grids, gallery borders, editorial templates. No login, no watermark. Pro â¬4.99 once.">
+<meta name="twitter:image" content="https://postfolio.studio/assets/og-v2.png">
+<link rel="preload" href="assets/fonts/Archivo-latin-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/JetBrainsMono-latin-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/carousel_10-web.webp" as="image" type="image/webp">
+<style>
+/* Selbst gehostet (Datenschutz, 29.10.26) â Variable Fonts, nur Latin */
+
+/* ââ Tokens âââââââââââââââââââââââââââââââââââââââââââââââ */
+:root{
+  --ink:#14140F; --bone:#F2EFE7; --paper:#FFFFFF; --greige:#E7E3D8; --mute:#6E6A63;
+  --accent:#D10101; --line:rgba(20,20,15,.14);
+  --font:'Archivo','Helvetica Neue',Arial,sans-serif; --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --gut:clamp(18px,4vw,56px); --max:1440px;
+  --ease:cubic-bezier(.22,.61,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;border-radius:3px;font-weight:600}
+.skip:focus{left:8px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.proof span::before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);margin-right:10px;vertical-align:2px}
+.def h2{font-size:clamp(20px,2.2vw,28px);line-height:1.3;font-weight:500;letter-spacing:-.015em;max-width:40ch;margin-top:12px}
+.voice{background:var(--paper);padding:clamp(56px,7vw,96px) 0}
+.voice figure{margin:0;max-width:980px;position:relative;padding-left:clamp(48px,6vw,88px)}
+.voice .qmark{position:absolute;left:0;top:-.08em;font-size:clamp(72px,9vw,128px);line-height:1;font-weight:800;color:var(--accent);letter-spacing:-.04em}
+.voice blockquote{font-size:clamp(26px,3.4vw,46px);line-height:1.12;font-weight:600;letter-spacing:-.03em;margin:0}
+.voice figcaption{margin-top:22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.voice figcaption b{color:var(--ink);font-weight:500}
+.voice-top{border-bottom:1px solid var(--line)}
+.voice .stars{color:var(--accent);font-size:20px;letter-spacing:.18em;margin:0 0 14px}
+.voice-review blockquote{font-size:clamp(22px,2.5vw,34px);line-height:1.25}
+.voice-review blockquote strong{display:block;font-weight:800;margin-bottom:.35em}
+.voice-review figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.guides{background:var(--paper);border-top:1px solid var(--line)}
+.guides .list{display:grid;gap:0;border-top:1px solid var(--line)}
+.guides .list a{display:block;padding:22px 0;border-bottom:1px solid var(--line)}
+.guides .list b{display:block;font-size:19px;font-weight:600;letter-spacing:-.02em;margin-bottom:6px;transition:color .3s}
+.guides .list a:hover b{color:var(--accent)}
+.guides .list span{font-size:15px;line-height:1.5;color:#2A2823}
+.guides h2.t{font-size:clamp(32px,4vw,56px)}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.35}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.arrow::after{content:"\2197";display:inline-block;margin-left:.35em;transition:transform .35s var(--ease)}
+a.arrow:hover::after{transform:translate(2px,-2px)}
+
+/* ââ Header ââââââââââââââââââââââââââââââââââââââââââââââââ */
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.scrolled{border-bottom-color:var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .wm{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.brand .wm i{font-style:normal;color:var(--accent)}
+.brand .sub{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);line-height:1.5}
+.lang{font-family:var(--mono);font-size:11px;border:1px solid var(--ink);padding:5px 8px;margin-left:10px;border-radius:2px}
+.hd nav{display:none;gap:28px;font-size:14px;font-weight:500}
+.hd nav a{position:relative;padding:4px 0}
+.hd nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;background:var(--ink);transition:right .3s var(--ease)}
+.hd nav a:hover::after{right:0}
+#menuBtn{width:44px;height:44px;position:relative;margin-right:-10px}
+#menuBtn span{position:absolute;left:11px;right:11px;top:50%;height:2px;background:var(--ink);transition:transform .4s var(--ease)}
+#menuBtn span:last-child{transform:rotate(90deg)}
+body.menu-open #menuBtn span:first-child{transform:rotate(45deg)}
+body.menu-open #menuBtn span:last-child{transform:rotate(-45deg)}
+
+/* ââ Drawer (ausklappbares MenÃ¼) âââââââââââââââââââââââââââ */
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--paper);z-index:45;transform:translateX(100%);transition:transform .55s var(--ease);box-shadow:-30px 0 60px rgba(0,0,0,.08);display:flex;flex-direction:column;justify-content:center;padding:100px var(--gut) 60px}
+body.menu-open #drawer{transform:none}
+#drawer .big{display:flex;flex-direction:column;gap:12px;margin-bottom:48px}
+#drawer .big a{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em;opacity:0;transform:translateY(16px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+body.menu-open #drawer .big a{opacity:1;transform:none}
+body.menu-open #drawer .big a:nth-child(2){transition-delay:.06s} body.menu-open #drawer .big a:nth-child(3){transition-delay:.12s} body.menu-open #drawer .big a:nth-child(4){transition-delay:.18s} body.menu-open #drawer .big a:nth-child(5){transition-delay:.24s} body.menu-open #drawer .big a:nth-child(6){transition-delay:.3s}
+#drawer .direct{border-top:1px solid var(--line);padding-top:22px}
+#drawer .direct .mono{display:block;margin-bottom:14px}
+#drawer .direct a{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 22px 12px 0;display:inline-block}
+#scrim{position:fixed;inset:0;background:rgba(20,20,15,.28);z-index:40;opacity:0;pointer-events:none;transition:opacity .4s}
+body.menu-open #scrim{opacity:1;pointer-events:auto}
+
+/* ââ Hero ââââââââââââââââââââââââââââââââââââââââââââââââââ */
+/* PF-VARIANTE-C 29.10.26: Hero auf Bone, Text links, gestapelte Template-Karten rechts (vorher: schwarzer Typo-Hero, Backup index.backup-vor-variante-C-20261029.html) */
+.hero{background:var(--bone);color:var(--ink);padding:132px 0 clamp(48px,6vw,80px);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);display:block;margin-bottom:22px}
+.hero h1{font-size:clamp(46px,8vw,112px);line-height:.92;font-weight:800;letter-spacing:-.04em;margin:0 0 24px}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.45;color:#2A2823;max-width:42ch;margin-bottom:28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:8px}
+.hero .ctas a{display:inline-flex;align-items:center;height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:3px;font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.hero .ctas a:hover{background:var(--ink);color:#fff}
+.hero .ctas a.solid{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero .ctas a.solid:hover{background:var(--ink);border-color:var(--ink)}
+.hero .stack{position:relative;height:clamp(360px,42vw,560px)}
+.hero .stack img{position:absolute;height:auto;aspect-ratio:4/5;object-fit:cover;background:#fff;padding:10px;box-sizing:border-box;border:1px solid var(--line);width:62%}
+.hero .stack img.a{left:0;top:7%}
+.hero .stack img.b{right:0;top:0;width:58%;transform:rotate(3deg)}
+.hero .stack .pic{position:absolute;right:0;top:0;width:58%;background:#fff;padding:10px;box-sizing:border-box;border:1px solid var(--line);transform:rotate(3deg)}
+.hero .stack .pic img{position:static;display:block;width:100%;height:auto;padding:0;border:0}
+.hero .stack .mono{position:absolute;left:0;bottom:0}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(.4em);animation:up .9s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.2s}.hero h1 .w:nth-child(4){animation-delay:.3s}
+.hero h1 .ac{color:var(--accent)}
+/* Wort-Wechsel portfolÄ±o â pro (von der alten Startseite Ã¼bernommen, 02.11.26) */
+.hero h1 .swap{display:inline-grid;vertical-align:baseline;position:relative;text-align:left}
+.swap .sw{grid-area:1/1;white-space:nowrap;position:relative;background:var(--bone);clip-path:inset(-0.2em 100% -0.25em 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.swap .sw.on{clip-path:inset(-0.2em 0 -0.25em 0)}
+.swap .sw.top{z-index:2}
+.swap .sw.snap{transition:none}
+.hero .loc{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.claim{background:var(--accent);color:#fff;padding:clamp(48px,7vw,96px) 0}
+.claim h2{font-size:clamp(34px,5.6vw,80px);line-height:1;font-weight:700;letter-spacing:-.035em;max-width:14ch}
+.claim .links{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:44px;font-weight:600;font-size:15px}
+.claim .links a{border-bottom:1.5px solid rgba(255,255,255,.55);padding-bottom:2px}
+
+/* ââ Sections ââââââââââââââââââââââââââââââââââââââââââââââ */
+section.blk{padding:clamp(56px,8vw,120px) 0}
+h2.t{font-size:clamp(40px,6vw,88px);font-weight:700;letter-spacing:-.035em;line-height:.98;margin-bottom:clamp(28px,4vw,56px)}
+
+/* Work grid */
+.work{display:grid;grid-template-columns:1fr;gap:28px var(--gut)}
+.card .media{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--greige)}
+.span2 .media{aspect-ratio:16/10}
+.cover .media{aspect-ratio:auto;background:#fff;padding:6%;box-sizing:border-box}
+.cover .media img{display:block;width:100%;height:auto}
+.pano .media{aspect-ratio:3/2;height:auto;display:grid;grid-template-columns:1fr 1fr;gap:0;background:transparent;border:0!important;overflow:visible}
+.pano .media img{aspect-ratio:3/4;width:100%;height:auto;object-fit:fill;display:block;border:0;transition:transform .7s var(--ease),box-shadow .7s var(--ease)}
+.pano:hover .media img:first-child{transform:translateX(-14px);box-shadow:8px 0 24px -12px rgba(20,20,15,.45)}
+.pano:hover .media img:last-child{transform:translateX(14px);box-shadow:-8px 0 24px -12px rgba(20,20,15,.45)}
+.tcard{aspect-ratio:3/4;background:var(--paper);border:1px solid var(--line);padding:clamp(18px,2vw,28px);display:flex;flex-direction:column;box-sizing:border-box}
+.tcard .mono{display:block}
+.work{align-items:start}
+.tcard h3{font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.025em;line-height:1.05;margin:auto 0 14px}
+.tcard .ex{list-style:none;margin:auto 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);display:grid;gap:8px}
+.tcard .ex i{font-style:normal;display:inline-block;width:18px;color:var(--accent)}
+.tcard p{font-size:15px;line-height:1.5;color:#2A2823;max-width:26ch;margin:0 0 18px}
+.card .cap .mono{display:block}
+/* Mobile (PF-MOBILE 02.11.26): Hero-Stapel bekommt eine HÃ¶he aus den Karten, Text-Kacheln der Looks werden kompakt */
+  .tcard{aspect-ratio:auto;padding:20px 20px 18px}
+  .tcard h3{margin:14px 0 8px;font-size:26px}
+  .tcard p{margin-bottom:14px}
+  .tcard .ex{margin-top:0;padding-top:12px}
+  .work{gap:20px}
+  .looks-lead{font-size:15px}
+}
+.card .media img,.card .media video{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .media img,.card:hover .media video{transform:scale(1.035)}
+.card .cap{margin-top:12px}
+.card .cap b{display:block;font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+.card .cap span{display:block;margin-top:4px}
+.more{display:inline-block;margin-top:40px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
+
+/* Vorher/Nachher + Schritte (PF-VARIANTE-C) */
+.workhead{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,56px)}
+.workhead h2.t{margin-bottom:0;max-width:14ch}
+.ba{display:grid;gap:24px}
+.ba figure{margin:0}
+.ba .media{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--greige);border:1px solid var(--line)}
+#work{background:var(--bone)}
+#work .card .media{border:1px solid var(--line)}
+.ba .media img,.ba .media video{width:100%;height:100%;object-fit:cover}
+.ba .tag{display:block;margin-bottom:12px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ba .tag::before{content:"";display:inline-block;width:8px;height:8px;background:var(--ink);margin-right:10px;vertical-align:1px}
+.ba .tag.after{color:var(--ink)}
+.ba .tag.after::before{background:var(--accent)}
+.ba figcaption{font-size:15px;line-height:1.5;color:#2A2823;margin-top:14px}
+.steps{display:grid;gap:24px;padding-top:32px;margin-top:40px;border-top:1px solid var(--line)}
+.steps .mono{display:block;margin-bottom:8px}
+.steps p{font-size:15px;line-height:1.5;color:#2A2823}
+.looks{margin-top:clamp(56px,8vw,96px);padding-top:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.looks h3{font-size:clamp(24px,3vw,36px);font-weight:600;letter-spacing:-.025em;margin-bottom:10px}
+.looks-lead{font-size:17px;line-height:1.5;color:#2A2823;max-width:56ch;margin-bottom:clamp(24px,3vw,40px)}
+.offer{background:var(--accent);color:#fff}
+.offer .wrap{display:grid;gap:40px;align-items:center}
+.offer h2{font-size:clamp(40px,6vw,88px);font-weight:700;letter-spacing:-.035em;line-height:.98;margin-bottom:24px}
+.offer .lead{font-size:clamp(17px,1.6vw,19px);line-height:1.45;max-width:44ch;color:rgba(255,255,255,.92);margin-bottom:24px}
+.offer ul{list-style:none;display:grid;gap:10px;font-size:16px;line-height:1.4}
+.offer li{padding-left:20px;position:relative}
+.offer li::before{content:"";position:absolute;left:0;top:.45em;width:8px;height:8px;background:#fff}
+.pcard{background:var(--paper);color:var(--ink);padding:clamp(28px,3vw,40px) clamp(24px,3vw,36px);border-radius:4px;display:flex;flex-direction:column;gap:20px}
+.pcard .big{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.pcard .big b{font-size:clamp(56px,6vw,88px);line-height:.9;font-weight:800;letter-spacing:-.04em}
+.pcard .big span{font-size:15px;color:var(--mute)}
+.pcard .mid{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+.pcard .mid b{font-size:44px;line-height:.9;font-weight:800;letter-spacing:-.04em}
+.pcard .mid span{font-size:15px;color:var(--mute)}
+.pcard .soonchip{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);padding:3px 7px;color:var(--mute)}
+.pcard .cta{display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.pcard .cta a{display:inline-flex;align-items:center;height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:3px;font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.pcard .cta a:hover{background:var(--ink);color:#fff}
+.pcard .cta a.solid{background:var(--accent);border-color:var(--accent);color:#fff}
+.pcard .cta a.solid:hover{background:var(--ink);border-color:var(--ink)}
+.pcard .fine{font-size:13px;color:var(--mute);line-height:1.5}
+.pcard .fine a{border-bottom:1px solid var(--line)}
+.pcard .cta .soonbtn{display:inline-flex;align-items:center;height:48px;padding:0 20px;border:1px dashed var(--line);border-radius:3px;font-weight:600;font-size:15px;color:var(--mute)}
+.price .sub{font-size:clamp(24px,3vw,36px);font-weight:600;letter-spacing:-.025em;margin-bottom:8px}
+
+/* Features â ausklappbare Reihen */
+.feat{background:var(--bone)}
+.rows{border-top:1px solid var(--line)}
+.row{border-bottom:1px solid var(--line)}
+.row button{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:26px 0;text-align:left}
+.row h3{font-size:clamp(24px,3.4vw,40px);font-weight:600;letter-spacing:-.025em;transition:color .3s}
+.row .hint{display:none;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-right:24px}
+.row .pl{width:22px;height:22px;position:relative;flex:0 0 auto}
+.row .pl::before,.row .pl::after{content:"";position:absolute;background:var(--ink);transition:transform .4s var(--ease)}
+.row .pl::before{left:0;right:0;top:10px;height:2px}.row .pl::after{top:0;bottom:0;left:10px;width:2px}
+.row.open .pl::after{transform:rotate(90deg)}
+.row.open h3{color:var(--accent)}
+.row .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.row.open .body{grid-template-rows:1fr}
+.row .body>div{overflow:hidden}
+.row .inner{display:grid;gap:24px;padding:0 0 32px;max-width:980px}
+.row .inner p{font-size:17px;line-height:1.5;color:#2A2823}
+.row .inner img{width:100%;max-width:300px;border:1px solid var(--line)}
+.row .inner .mono{display:block;margin-top:14px}
+
+/* Maker */
+.maker{position:relative;overflow:hidden}
+.maker .grid{display:grid;gap:40px}
+.maker h2{font-size:clamp(28px,3.6vw,44px);font-weight:700;letter-spacing:-.03em;margin-bottom:10px}
+.maker p{font-size:17px;line-height:1.55;max-width:52ch;color:#2A2823;margin-top:16px}
+.maker svg{width:100%;height:auto;color:var(--ink);opacity:.9}
+.maker .draw path,.maker .draw line{stroke-dasharray:1600;stroke-dashoffset:1600;transition:stroke-dashoffset 2.4s var(--ease)}
+.maker.in .draw path,.maker.in .draw line{stroke-dashoffset:0}
+.stat{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:36px}
+.stat div{border-top:1px solid var(--line);padding-top:12px}
+.stat b{display:block;font-size:15px;margin-bottom:4px}
+.stat span{font-size:13px;color:var(--mute);line-height:1.4}
+
+/* Download */
+.dl{background:var(--ink);color:#fff}
+.dl h2{font-size:clamp(40px,7vw,104px);font-weight:800;letter-spacing:-.04em;line-height:.95}
+.dl h2 i{font-style:normal;color:var(--accent)}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.stores a{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 20px;border:1px solid rgba(255,255,255,.35);border-radius:4px;font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.stores a:hover{background:#fff;color:var(--ink)}
+.stores a.web{background:var(--accent);border-color:var(--accent)}
+.stores a.web:hover{background:#fff;color:var(--accent)}
+.dl .side{display:grid;gap:28px;margin-top:56px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
+.dl .side .mono{color:rgba(255,255,255,.55);display:block;margin-bottom:10px}
+.dl .side p{font-size:15px;line-height:1.5;color:rgba(255,255,255,.85)}
+.dl form{display:flex;gap:8px;margin-top:12px}
+.dl input{flex:1;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:inherit;border-radius:3px}
+.dl form button{height:44px;padding:0 16px;border:1px solid #fff;border-radius:3px;font-weight:600}
+
+/* Definition (SEO-Satz) */
+.def{padding:clamp(40px,5vw,64px) 0 clamp(56px,7vw,96px)}
+.def p{font-size:clamp(20px,2.2vw,28px);line-height:1.3;font-weight:500;letter-spacing:-.015em;max-width:40ch;margin-top:12px}
+.def .links{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;font-size:14px;font-weight:600}
+.def .links a{border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+
+/* Pricing */
+.price .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.45;max-width:46ch;color:#2A2823;margin:-18px 0 40px}
+.plans{display:grid;gap:16px}
+.plan{border:1px solid var(--line);border-radius:4px;padding:26px 24px 24px;display:flex;flex-direction:column;background:var(--paper)}
+.plan.best{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plan .mono{display:flex;justify-content:space-between;gap:10px}
+.plan.best .mono{color:rgba(255,255,255,.6)}
+.plan .tag{color:var(--accent)}
+.plan h3{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:14px}
+.plan .amt{font-size:46px;font-weight:800;letter-spacing:-.04em;margin:10px 0 2px}
+.plan .amt small{font-size:14px;font-weight:500;letter-spacing:0;color:var(--mute);margin-left:6px}
+.plan.best .amt small{color:rgba(255,255,255,.6)}
+.plan .for{font-size:14px;color:var(--mute);margin-bottom:18px}
+.plan.best .for{color:rgba(255,255,255,.7)}
+.plan ul{list-style:none;display:grid;gap:9px;font-size:15px;line-height:1.4;margin-bottom:24px}
+.plan li{padding-left:20px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.plan .cta{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.plan .cta a,.plan .cta span{display:inline-flex;align-items:center;height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:3px;font-weight:600;font-size:14px;transition:background .3s,color .3s}
+.plan .cta a:hover{background:var(--ink);color:#fff}
+.plan.best .cta a,.plan.best .cta span{border-color:#fff}
+.plan.best .cta a:hover{background:#fff;color:var(--ink)}
+.plan .cta .soon{opacity:.6;cursor:default}
+.plan .cta a.solid{background:var(--accent);border-color:var(--accent);color:#fff}
+.plan .cta a.solid:hover{background:var(--ink);border-color:var(--ink)}
+.plan .keylink{display:block;margin-top:12px;font-size:13px;color:var(--mute);border-bottom:1px solid transparent;width:fit-content}
+.plan .keylink:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.dl .consent{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.7)}
+.dl .consent a{text-decoration:underline}
+.dl .consent input{flex:0 0 auto;width:16px;height:16px;margin-top:1px;padding:0;accent-color:#D10101}
+.dl .thanks{display:none;margin-top:10px;font-size:14px;color:#fff}
+.dl .thanks.on{display:block}
+.dl .err{display:none;margin-top:8px;font-size:12px;color:#ff8a8a}
+.dl .err.on{display:block}
+.cmpw{overflow-x:auto;margin-top:8px}
+.cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp th{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:400}
+.cmp td:not(:first-child),.cmp th:not(:first-child){text-align:center;width:18%}
+.cmp .y{color:var(--accent);font-weight:700}
+.cmp .n{color:var(--mute)}
+.price .note{display:grid;gap:22px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.price .note b{display:block;font-size:15px;margin-bottom:6px}
+.price .note p{font-size:15px;line-height:1.5;color:#2A2823}
+
+/* FAQ */
+.faq .row h3{font-size:clamp(19px,2.2vw,26px)}
+.faq .row .inner{grid-template-columns:1fr !important;max-width:72ch}
+
+footer{padding:28px 0 40px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer a{margin-right:18px}
+
+/* ââ Scroll-Reveal âââââââââââââââââââââââââââââââââââââââââ */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.vid{margin-top:clamp(40px,5vw,64px)}.vid .yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;background:#2A2826;cursor:pointer;overflow:hidden;border-radius:3px}.vid .yt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}.vid .yt:hover img{transform:scale(1.02)}.vid .yt .pl{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#F2EFE7;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}.vid .yt .pl:after{content:"";margin-left:6px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #14140F}.vid .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vid small{display:block;margin-top:10px;font-size:13px;color:var(--mute);line-height:1.45}.vid small a{color:inherit;text-decoration:underline}
+/* PF-VOICESLIDER-1411 */
+.vs{position:relative;max-width:980px}
+.vs-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:clamp(18px,2.4vw,30px);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.vs-count b{color:var(--ink);font-weight:500}
+.vs-count i{font-style:normal;color:var(--accent)}
+.vs-nav{display:flex;gap:8px}
+.vs-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 18px/1 var(--mono);cursor:pointer;display:grid;place-items:center;transition:border-color .3s,color .3s,background .3s}
+.vs-nav button:hover,.vs-nav button:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
+.vs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;outline:none;cursor:grab}
+.vs-track::-webkit-scrollbar{display:none}
+.vs-track figure{flex:0 0 100%;scroll-snap-align:start;box-sizing:border-box;transition:opacity .6s var(--ease)}
+.vs-track figure:not(.on){opacity:.18}
+.voice .vs-track figure.vs-long blockquote{font-size:clamp(22px,2.5vw,34px);line-height:1.25}
+.voice .vs-track figure.vs-long blockquote strong{display:block;font-weight:800;margin-bottom:.35em}
+.vs-track figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.vs-bars{display:flex;gap:6px;margin-top:clamp(26px,3vw,40px);padding-left:clamp(48px,6vw,88px)}
+.vs-bars button{flex:1;max-width:72px;height:22px;padding:0;border:0;background:none;cursor:pointer;position:relative}
+.vs-bars button::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--line);transition:background .4s}
+.vs-bars button.on::before{background:var(--accent)}
+.vs-bars button:focus-visible{outline:1px solid var(--accent);outline-offset:2px}
+.vs-hint{margin-left:auto;align-self:center;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+/* PF-UX-1411 */
+footer{padding:0;background:var(--ink);color:rgba(255,255,255,.6);font-size:14px}
+footer .wrap{display:block}
+footer a{margin:0;color:rgba(255,255,255,.85);transition:color .25s}
+footer a:hover{color:#fff}
+footer .fcols{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 24px;padding:44px 0 36px;border-top:1px solid rgba(255,255,255,.18)}
+footer nav{display:flex;flex-direction:column;gap:10px}
+footer nav .mono{color:rgba(255,255,255,.45);margin-bottom:4px}
+footer .fbot{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 24px;padding:22px 0 calc(34px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.12);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+footer .fbot .wm{font-family:var(--font);font-weight:800;font-size:20px;letter-spacing:-.02em;text-transform:none;color:#fff;margin-right:auto}
+footer .fbot .wm i{font-style:normal;color:var(--accent)}
+.faq .row.xtra{display:none}
+.faq.all .row.xtra{display:block}
+.faq-more{display:flex;align-items:center;gap:14px;margin-top:28px;padding:14px 22px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s}
+.faq-more i{font-style:normal;font-size:16px;color:var(--accent);transition:transform .3s}
+.faq-more:hover{background:var(--ink);color:#fff}
+.faq.all .faq-more i{transform:rotate(45deg)}
+ .cmpw{overflow:visible}
+ .cmp{min-width:0;font-size:15px}
+ .cmp thead{display:none}
+ .cmp tr{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+ .cmp td{border:0;padding:0}
+ .cmp td:first-child{grid-column:1/-1;font-weight:600;margin-bottom:8px}
+ .cmp td:not(:first-child){text-align:left;width:auto;font-size:14px}
+ .cmp td[data-l]::before{content:attr(data-l);display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+}
+
+/* PF-STEPS-ROT-2411: Nummern der 4 Schritte groÃ und rot */
+.steps .num{display:block;font-weight:800;font-size:46px;line-height:.9;letter-spacing:-.04em;color:var(--accent);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.steps .num::after{content:"";display:block;width:28px;height:2px;background:var(--accent);margin-top:12px}
+.steps .mono{display:block;margin-bottom:6px;color:var(--ink)}
+
+/* PF-FEATIMG-2411: passende Bilder im Funktionen-Akkordeon */
+.row .inner img{height:auto}
+.row .inner img.wide{max-width:520px;border:0}
+.row .inner .pano2{display:flex;gap:6px;max-width:440px}
+.row .inner .pano2 img{width:calc(50% - 3px);max-width:none;border:0;box-shadow:0 10px 24px -14px rgba(20,20,15,.35)}
+.row .inner img.grid9{max-width:320px;border:0}
+/* PF-SPEED-3011 */.hero .rv{opacity:1}
+/* PF-MAKER-0512 */.maker .grid{align-items:start}.blk.maker{padding-top:clamp(40px,5vw,72px)}.maker p a{text-decoration:underline;text-underline-offset:3px}.maker p a:hover{color:var(--accent)}
+/* PF-TEASER-20 */
+.t20pill{display:inline-flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin-bottom:22px;padding:9px 14px;background:var(--ink);color:#fff;border-radius:3px;font-size:14px;font-weight:600}
+.t20pill span{font-weight:400;color:rgba(255,255,255,.75)}.t20pill:hover{background:var(--accent)}.t20pill:hover span{color:#fff}
+.t20{background:var(--ink);color:#fff;padding:clamp(36px,4.5vw,64px) 0;scroll-margin-top:64px;overflow:hidden}
+.t20 .wrap{display:grid;gap:30px;align-items:center}
+.t20 .mono{color:rgba(255,255,255,.65)}
+.t20 h2{font-size:clamp(30px,3.2vw,46px);font-weight:700;letter-spacing:-.035em;line-height:1;margin:12px 0 14px}
+.t20 p{font-size:16px;line-height:1.5;color:rgba(255,255,255,.82);max-width:40ch}.t20 p+p{margin-top:12px;color:#fff;font-weight:600}
+.t20 ul{display:flex;gap:14px;list-style:none;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth;margin:0 calc(var(--gut)*-1);padding:0 var(--gut);scroll-padding:0 var(--gut);scroll-snap-type:x proximity}
+.t20 ul::-webkit-scrollbar{display:none}
+.t20 li{flex:0 0 156px;scroll-snap-align:start}.t20 li div{position:relative;background:#fff}
+.t20 li img,.t20 li video{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.t20 li .mono{display:block;margin-top:10px}
+.t20 .t20n{display:none;gap:8px;margin-top:22px}.t20n button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:500 16px/1 var(--mono);cursor:pointer;transition:border-color .3s,background .3s}
+.t20n button:hover{background:var(--accent);border-color:var(--accent)}
+/* /PF-TEASER-20 */
+</style>
+<style>/* PF-CALC-HOME 15.11.26 */
+.pfcalc{margin-top:40px;padding:26px 24px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.pfcalc h3{font-size:clamp(24px,3vw,40px);font-weight:700;letter-spacing:-.025em;line-height:1.05;margin:0 0 8px}
+.pfcalc .pc-lead{color:var(--mute);margin:0 0 18px;max-width:60ch}
+.pfcalc .pc-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:16px}
+.pfcalc label{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.pfcalc select{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bone)}
+.pfcalc input[type=range]{accent-color:var(--accent);width:140px}
+.pfcalc .pc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pfcalc .pc-box{padding:16px;border-radius:12px;background:var(--greige)}
+.pfcalc .pc-box.pf{background:rgba(209,1,1,.08)}
+.pfcalc .pc-k{font-family:var(--mono);font-size:12px;color:var(--mute)}
+.pfcalc .pc-v{font-size:clamp(30px,4vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.pfcalc .pf .pc-v{color:var(--accent)}
+.pfcalc .pc-fine{font-size:13px;color:var(--mute);margin:12px 0 0}
+.pfcalc .pc-fine a{border-bottom:1px solid currentColor}
+</style>
+<style>/* PF-CLAIM 15.11.26 */
+.herofig{position:relative}
+.pfclaim{position:absolute;z-index:3;left:-3%;bottom:4%;width:clamp(118px,11vw,156px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);box-shadow:0 10px 28px rgba(20,20,15,.22);transition:transform .35s var(--ease)}
+.pfclaim:hover{transform:rotate(-4deg) scale(1.04)}
+.pfclaim span{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;font-size:clamp(14px,1.35vw,19px);padding:0 14px}
+.pfclaim span i{font-style:normal;color:var(--ink)}
+</style>
+<!-- PF-IMG-0612 -->
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+<header id="hdr">
+  <div class="wrap hd">
+    <a class="brand" href="#top">
+      <span class="wm">postfol&#305;o<i>.</i></span>
+      <span class="sub">Carousels &amp; stories<br>for photographers</span>
+    </a>
+    <a class="lang" href="/de/" hreflang="de" lang="de" aria-label="Deutsche Version">DE</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#download">Download</a>
+    </nav>
+    <button id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div id="scrim"></div>
+<aside id="drawer" aria-hidden="true" inert>
+  <div class="big">
+    <a href="#features">Features</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#maker">Maker</a><a href="#download">Download</a>
+  </div>
+  <div class="direct">
+    <span class="mono">Direct to</span>
+    <a href="https://postfolio.studio/app/">Web app</a><a href="https://postfolio.studio/help/">Help</a><a href="https://postfolio.studio/guides/">Guides</a><a href="https://postfolio.studio/why-postfolio/">Compare</a><a href="https://postfolio.studio/instagram-sizes/">Instagram sizes</a>
+  </div>
+</aside>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <!-- PF-TEASER-20 --><a class="t20pill" href="#next">Postfolio 2.0 is coming <span>A first look &darr;</span></a><!-- /PF-TEASER-20 -->
+        <span class="eyebrow">Free Instagram carousel maker for photographers &middot; iOS &middot; Android &middot; Web &middot; Mainz, Germany</span>
+        <h1><span class="w">Post</span> <span class="w">like</span> <span class="w">a</span> <span class="w swap" id="heroSwap" aria-live="off"><span class="sw on top">portfol&#305;o<i class="ac" style="font-style:normal">.</i></span><span class="sw">pro<i class="ac" style="font-style:normal">.</i></span></span></h1><!-- PF-SWAP: portfolÄ±o â pro, Wipe wie auf der alten Startseite -->
+        <p class="lead rv">Photos deserve margins. Carousels deserve seams that line up. And type that reads like a magazine &mdash; not an hour in Photoshop before every post.</p>
+        <div class="ctas rv d1">
+          <a class="solid" href="https://postfolio.studio/app/">Open the free web app &rarr;</a>
+          <a href="https://play.google.com/store/apps/details?id=app.postfolio&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" target="_blank" rel="noopener" data-goatcounter-click="store-android-home">Google Play</a>
+        </div>
+        <div class="proof rv d2"><span>Live on App Store &amp; Google Play</span><span>No account, no upload</span><span>Free to create</span><span>Made in Mainz</span></div>
+      </div>
+      <div class="herofig"><!-- PF-CLAIM 15.11.26 -->
+        <div class="stack rv d1" aria-hidden="true">
+          <img class="a" src="assets/carousel_10-web.webp" alt="" width="900" height="1125" fetchpriority="high" decoding="async">
+          <span class="pic"><img src="assets/look-magazine-calanques.webp" alt="" width="854" height="1077" fetchpriority="high" decoding="async"></span>
+        </div>
+        <a class="pfclaim" href="/our-promise/" aria-label="What you buy stays yours â our promise"><span>What you buy stays yours<i>.</i></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PF-TEASER-20 --><section class="t20" id="next" aria-label="Postfolio 2.0 is coming">
+    <div class="wrap">
+      <div><span class="mono">Coming soon</span><h2>Postfolio 2.0 is&nbsp;coming.</h2><p>38 template families. Carousels you can save as a Reel. Video on your slides. And a planner for your feed.</p><p>Bought Pro already? 2.0 is included.</p><div class="t20n"><button type="button" aria-label="Back">&larr;</button><button type="button" aria-label="Next">&rarr;</button></div></div>
+      <ul tabindex="0" aria-label="A first look"><li><div><img src="/assets/t20/plastic.webp" alt="Preview: Plastic template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Plastic</span></li><li><div><video src="/assets/t20/video.mp4" poster="/assets/t20/video.webp" width="450" height="600" muted loop playsinline preload="none" aria-label="Preview: a slide with a playing video"></video></div><span class="mono">Video</span></li><li><div><img src="/assets/t20/lookbook.webp" alt="Preview: Lookbook template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Lookbook</span></li><li><div><img src="/assets/t20/layered.webp" alt="Preview: Layered template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Layered</span></li><li><div><img src="/assets/t20/booth.webp" alt="Preview: Booth template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Booth</span></li><li><div><img src="/assets/t20/stamped.webp" alt="Preview: Stamped template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Stamped</span></li><li><div><img src="/assets/t20/buch.webp" alt="Preview: Photo Book template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Photo Book</span></li><li><div><img src="/assets/t20/taped.webp" alt="Preview: Taped template" width="660" height="880" loading="lazy" decoding="async"></div><span class="mono">Taped</span></li></ul>
+    </div>
+  </section><script>(function(){var s=document.getElementById('next'),u=s.querySelector('ul'),v=s.querySelector('video');s.querySelectorAll('.t20n button').forEach(function(b,i){b.onclick=function(){u.scrollBy({left:(i?1:-1)*388,behavior:'smooth'})}});if(!window.IntersectionObserver||matchMedia('(prefers-reduced-motion: reduce)').matches){v.controls=true;return}new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=v.play();if(p)p.catch(function(){v.controls=true})}else v.pause()},{threshold:.25}).observe(v)})();</script><!-- /PF-TEASER-20 -->
+  <section class="voice voice-top" aria-label="What a photographer says">
+    <div class="wrap">
+      <!-- PF-VOICESLIDER-1411 -->
+      <div class="vs rv" aria-roledescription="carousel" aria-label="What photographers say">
+        <div class="vs-head"><span class="vs-count">Voices &middot; <b class="vs-cur">01</b> <i>/</i> 06</span><span class="vs-nav"><button type="button" class="vs-prev" aria-label="Previous quote">&larr;</button><button type="button" class="vs-next" aria-label="Next quote">&rarr;</button></span></div>
+        <div class="vs-track" tabindex="0">
+          <figure class="on" role="group" aria-roledescription="slide" aria-label="1 / 6">
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <blockquote>I don&rsquo;t get how to use Canva. Postfolio is far more better aesthetically and very practical for photographers who don&rsquo;t want to spend too much time online.</blockquote>
+            <figcaption><b>Sophie</b> &middot; photojournalist, Spain</figcaption>
+          </figure>
+          <figure class="" role="group" aria-roledescription="slide" aria-label="2 / 6"><!-- PF-VOICE-ARIEL -->
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <blockquote>You don&rsquo;t know how much I&rsquo;ve wanted to get a quick-carousel app that&rsquo;s not subscription-based.</blockquote>
+            <figcaption><b>Ariel</b> &middot; designer, Philippines &middot; <a href="https://www.instagram.com/luine_eruraviel/" target="_blank" rel="noopener nofollow">@luine_eruraviel</a></figcaption>
+          </figure>
+          <figure class="" role="group" aria-roledescription="slide" aria-label="3 / 6">
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <blockquote>Amazing product!</blockquote>
+            <figcaption><b>Peter</b> &middot; Pro user</figcaption>
+          </figure>
+          <figure class="" role="group" aria-roledescription="slide" aria-label="4 / 6">
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <blockquote>Absolutely love it! I stumbled across Postfolio today and straight away made a 20-slide post. Without Postfolio, nobody would have seen these photos for years.</blockquote>
+            <figcaption><b>Urban</b> &middot; photographer, Switzerland &middot; translated from German</figcaption>
+          </figure>
+          <figure class="" role="group" aria-roledescription="slide" aria-label="5 / 6">
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <blockquote>I hate this subscription economy. It&rsquo;s as if nobody is being allowed to own anything anymore.</blockquote>
+            <figcaption><b>Peter</b> &middot; found Postfolio through ChatGPT</figcaption>
+          </figure>
+          <figure class=" vs-long" role="group" aria-roledescription="slide" aria-label="6 / 6">
+            <span class="qmark" aria-hidden="true">&ldquo;</span>
+            <p class="stars" role="img" aria-label="5 / 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><strong>Amazing!</strong>It&rsquo;s intuitive, beautifully designed, and does exactly what it promises. Even better, the developer is remarkably responsive to feedback.</blockquote>
+          </figure>
+        </div>
+        <div class="vs-bars"><button type="button" aria-label="1 / 6" class="on"></button><button type="button" aria-label="2 / 6"></button><button type="button" aria-label="3 / 6"></button><button type="button" aria-label="4 / 6"></button><button type="button" aria-label="5 / 6"></button><button type="button" aria-label="6 / 6"></button><span class="vs-hint" aria-hidden="true">Swipe &harr;</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="def">
+    <div class="wrap">
+      <span class="mono rv">What is Postfolio</span>
+      <h2 class="rv d1">Postfolio is an Instagram carousel maker for photographers â seamless panoramas, gallery borders, profile grids and editorial templates, in the browser or as an app for iOS and Android. Free to create, no login. Pro once, never a subscription.</h2>
+      <div class="links rv d2"><a href="https://postfolio.studio/instagram-sizes/">Instagram sizes 2027 &rarr;</a><a href="https://postfolio.studio/guides/">Guides for photographers &rarr;</a><a href="https://postfolio.studio/why-postfolio/">Compared with Canva, Unfold &amp; Co. &rarr;</a></div>
+    </div>
+  </section>
+
+  <section class="blk" id="work">
+    <div class="wrap">
+      <div class="workhead">
+        <h2 class="t rv">From camera roll to magazine cover.</h2>
+        <span class="mono rv d1">Under a minute &middot; no layers &middot; no artboards</span>
+      </div>
+      <div class="ba">
+        <figure class="rv"><span class="tag">Before</span><div class="media"><img src="assets/before-web.webp" alt="Before Postfolio: the photo as it comes out of the camera" width="1200" height="1500" loading="lazy" decoding="async"></div><figcaption>The photo, straight from the camera. Good &mdash; but just a file.</figcaption></figure>
+        <figure class="rv d1"><span class="tag after">After &middot; Postfolio</span><div class="media"><img src="assets/after-web.webp" alt="The same photo as a Postfolio magazine cover: Les Calanques" width="1200" height="1500" loading="lazy" decoding="async"></div><figcaption>Margins, type and a seam that lines up. One tap, one template.</figcaption></figure>
+      </div>
+      <div class="steps">
+        <div class="rv"><span class="num">01</span><span class="mono">Drop in</span><p>Your photos, straight from the camera roll. Nothing is uploaded.</p></div>
+        <div class="rv d1"><span class="num">02</span><span class="mono">Pick a look</span><p>Journal, Magazine, Frames, Statement, Archive &mdash; or just Post 3:4.</p></div>
+        <div class="rv d2"><span class="num">03</span><span class="mono">Export</span><p>1080 &times; 1440, numbered in posting order, no recompression.</p></div>
+        <div class="rv d3"><span class="num">04</span><span class="mono">Post</span><p>Feed and profile grid show the whole picture. No crop.</p></div>
+      </div>
+      <div class="looks">
+        <h3 class="rv">Looks</h3>
+        <p class="looks-lead rv d1">A selection. The app holds more than a dozen template families &mdash; Haze, Archive, Statement, Strips, Negatives, profile grids &mdash; and new ones arrive with every update.</p>
+      <div class="work">
+        <div class="card tcard rv"><span class="mono">01 &middot; Template</span><h3>Magazine</h3><p>Your photo becomes a cover: title, issue line, editorial type. The printed object &mdash; in one tap.</p><ul class="ex"><li><i>1</i>The Alps &middot; travel diary</li><li><i>2</i>Les Calanques &middot; cover</li></ul></div>
+        <a class="card cover rv d1" href="#features"><div class="media"><img src="assets/look-magazine-alps.webp" alt="Postfolio â Magazine template: The Alps as a travel-diary cover" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card cover rv d2" href="#features"><div class="media"><img src="assets/look-magazine-calanques.webp" alt="Postfolio â Magazine template: Les Calanques cover" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">02 &middot; Template</span><h3>Frames</h3><p>Two photos, each framed inside the other &mdash; the scroll-stopper look, without masks or layers.</p><ul class="ex"><li><i>1</i>Eye &middot; waterfall</li><li><i>2</i>Surf &middot; sea</li></ul></div>
+        <a class="card rv d1" href="#features"><div class="media"><img src="assets/look-frames-eye.webp" alt="Postfolio â Frames look: an eye and a waterfall framed inside each other" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="#features"><div class="media"><img src="assets/look-frames-surf.webp" alt="Postfolio â Frames look: a surfer and the sea framed inside each other" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">03 &middot; Template</span><h3>Journal</h3><p>Complete ten-page issues in one tap: cover, itinerary, feature pages, a closing quote. Your trip reads like a magazine.</p><ul class="ex"><li><i>1</i>Four issues &middot; one tap</li><li><i>2</i>Spread &middot; words and photo</li></ul></div>
+        <a class="card rv d1" href="#features"><div class="media"><img src="assets/look-journal-stack.webp" alt="Postfolio â Journal template: four issues of The Alpine Issue fanned out" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="#features"><div class="media"><img src="assets/look-journal-spread.webp" alt="Postfolio â Journal spread: text page and a full-bleed photo" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">04 &middot; Template</span><h3>Minimal</h3><p>Photos on white, equal margins, small labels. Gallery style &mdash; for one page or a whole series.</p><ul class="ex"><li><i>1</i>Photo on white &middot; labels</li><li><i>2</i>Full bleed &middot; one line</li></ul></div>
+        <a class="card rv d1" href="#features"><div class="media"><img src="assets/look-minimal-outdoor.webp" alt="Postfolio â Minimal template: photo on white with small labels" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="#features"><div class="media"><img src="assets/look-minimal-mountain.webp" alt="Postfolio â Minimal template: full-bleed mountain photo with one line of type" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">05 &middot; Template</span><h3>Film</h3><p>Real negative edges &mdash; 35 mm, 120 and contact sheet. Your photo looks shot on film.</p><ul class="ex"><li><i>1</i>Contact sheet &middot; 4 frames</li><li><i>2</i>Negative frame &middot; single</li></ul></div>
+        <a class="card rv d1" href="#features"><div class="media"><img src="assets/look-film-contact.webp" alt="Postfolio â Film template: four frames on a contact sheet" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="#features"><div class="media"><img src="assets/look-film-single.webp" alt="Postfolio â Film template: one photo inside a negative frame" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">06 &middot; Template</span><h3>Arthouse</h3><p>Black and white with one signal red. Portraits, About pages, quotes.</p><ul class="ex"><li><i>1</i>B/W &middot; signal red</li><li><i>2</i>About page &middot; quotes</li></ul></div>
+        <a class="card rv d1" href="#features"><div class="media"><img src="assets/look-arthouse-jeep.webp" alt="Postfolio â Arthouse template: black-and-white photo with signal red" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="#features"><div class="media"><img src="assets/look-arthouse-about.webp" alt="Postfolio â Arthouse template: About page with portrait and quotes" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">07 &middot; Template</span><h3>Split panorama</h3><p>One wide photo, cut into slides that share an exact edge. Swipe, and the picture simply continues.</p><ul class="ex"><li><i>1</i>One photo &middot; two slides &middot; seamless</li></ul></div>
+        <a class="card span2 pano rv d1" href="#features"><div class="media"><img src="assets/look-pano-1.webp" alt="Postfolio â Split panorama, slide 1 of 2" width="900" height="1200" loading="lazy" decoding="async"><img src="assets/look-pano-2.webp" alt="Postfolio â Split panorama, slide 2 of 2" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <div class="card tcard rv"><span class="mono">08 &middot; Template</span><h3>Feed break</h3><p>The pop out effect &mdash; your subject is cut out on the phone and breaks out over the like row. No Photoshop.</p><ul class="ex"><li><i>1</i>Auto cut-out &middot; dark or light</li><li><i>2</i><a href="guides/instagram-pop-out-effect/">How it works &rarr;</a></li></ul></div>
+        <a class="card rv d1" href="guides/instagram-pop-out-effect/"><div class="media"><img src="assets/look-feedbreak-before.webp" alt="Postfolio â Feed break: the original photo of a cow on an alpine meadow" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+        <a class="card rv d2" href="guides/instagram-pop-out-effect/"><div class="media"><img src="assets/look-feedbreak-cow.webp" alt="Postfolio â Feed break template: the cow is cut out and breaks out over the Instagram like row" width="900" height="1200" loading="lazy" decoding="async"></div></a>
+      </div>
+      <a class="more rv" href="https://postfolio.studio/app/">See every template in the free web app &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="voice" aria-label="What users say">
+    <div class="wrap">
+      <figure class="rv">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <blockquote>Absolutely love it! I stumbled across Postfolio today and straight away made a 20-slide post. Without Postfolio, nobody would have seen these photos for years.</blockquote>
+        <figcaption><b>Urban</b> &middot; photographer, Switzerland &middot; translated from German</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk feat" id="features">
+    <div class="wrap">
+      <h2 class="t rv">Features</h2>
+      <div class="rows rv">
+        <div class="row">
+          <button aria-expanded="false"><h3>Templates</h3><span class="hint">Editorial families, not collages.</span><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Journal builds complete ten-page issues in one tap. Magazine gives your photo a real cover with editorial type. Statement, Arthouse, Archive, Negatives and the mirrored Frames look each have their own voice and their own typography. Pick one, drop photos in, done.</p><div><img class="wide" src="content/usp-frames.webp" alt="Three Postfolio templates: Frames, magazine cover, Frames look" width="906" height="400" loading="lazy"><span class="mono">Three looks &middot; a selection</span></div></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Panoramas</h3><span class="hint">Seams that actually line up.</span><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Postfolio cuts one wide photo into slides that share an exact edge. When someone swipes, the image continues without a visible seam. Two or three slides, post them in order, Instagram does the rest.</p><div><div class="pano2"><img src="assets/pano-1.webp" alt="Postfolio â Panorama, slide 1" width="800" height="1000" loading="lazy"><img src="assets/pano-2.webp" alt="Postfolio â Panorama, slide 2" width="800" height="1000" loading="lazy"></div><span class="mono">Split &middot; 2 slides, one seamless photo</span></div></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Profile grid</h3><span class="hint">One picture across 3, 6 or 9 posts.</span><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Grid trio, six and nine spread one photo over your profile. The editor shows the 3:4 crop Instagram applies, a live grid preview lets you move the photo across all tiles at once, and the export comes out in posting order, file 01 first.</p><div><img class="grid9" src="content/grid-9-chania.webp" alt="Postfolio â One photo split into a 9-post profile grid, numbered in posting order" width="906" height="1206" loading="lazy"><span class="mono">Grid &middot; posting order 01 &rarr; 09</span></div></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Export</h3><span class="hint">Exactly the size Instagram wants.</span><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>1080 &times; 1440 or 1080 &times; 1350 for posts, 1080 &times; 1920 for stories, nothing recompressed on the way out. Every single slide exports free, any time, in high resolution. Pro exports whole carousels in one go.</p><div><img src="assets/after-web.webp" alt="" width="900" height="1125" loading="lazy" decoding="async"><span class="mono">Post &middot; 1080 &times; 1350</span></div></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Privacy</h3><span class="hint">Nothing leaves your device.</span><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>No upload, no server, no account. Your photos stay where they are, and your work is saved locally on your own device. The website counts clicks anonymously and that is all.</p></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk offer" id="pricing">
+    <div class="wrap">
+      <div>
+        <h2 class="rv">Pay once.<br>Post forever.</h2>
+        <p class="lead rv d1">Creating is free, in the browser and in the apps. Pro adds every template and exports whole carousels at once &mdash; bought once, kept forever. No subscription. Ever.</p>
+        <ul class="rv d2">
+          <li>Free: place, crop, frame, panorama split, single-slide export</li>
+          <li>Pro: all templates, export all slides at once, new templates included</li>
+          <li>14-day refund, no questions asked</li>
+        </ul>
+      </div>
+      <div class="pcard rv d1">
+        <span class="mono">Postfolio Pro &middot; one-time</span>
+        <div class="big"><b>&euro;4.99</b><span>in the app now &middot; browser soon</span></div>
+        <div class="mid"><b>&euro;7.99</b><span>Everywhere &mdash; browser <i style="font-style:normal">and</i> app, one key</span><span class="soonchip" data-checkout="everywhere">Coming soon</span></div>
+        <div class="cta">
+          <a href="https://play.google.com/store/apps/details?id=app.postfolio&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dpricing" target="_blank" rel="noopener" data-goatcounter-click="store-android-home">Get Pro on Android</a>
+          <!-- PF-WEBPRO-GOLIVE: sobald der Web-Pro-Patch online ist, diesen Span durch den Polar-Knopf ersetzen:
+               <a class="solid" href="https://buy.polar.sh/polar_cl_9dLiWAtjAtsLQZ2JCMycWyYdV1cve63PDwHma021KIs" data-checkout="web-pro">Get Web Pro &rarr;</a> -->
+          <span class="soonbtn" data-checkout="web-pro">Web Pro &middot; coming soon</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk price" id="pricing-details">
+    <div class="wrap">
+      <h3 class="sub rv">What you get, free and Pro.</h3>
+      <div class="cmpw rv">
+        <table class="cmp">
+          <thead><tr><th>What you get</th><th>Free</th><th>Pro</th></tr></thead>
+          <tbody>
+            <tr><td>Photos on slides, crop, borders, text</td><td class="y" data-l="Free">&#10003;</td><td class="y" data-l="Pro">&#10003;</td></tr>
+            <tr><td>Seamless panorama split</td><td class="y" data-l="Free">&#10003;</td><td class="y" data-l="Pro">&#10003;</td></tr>
+            <tr><td>Export single slides (full size)</td><td class="y" data-l="Free">&#10003;</td><td class="y" data-l="Pro">&#10003;</td></tr>
+            <tr><td>Export all at once</td><td data-l="Free">up to 3 slides</td><td class="y" data-l="Pro">any length</td></tr>
+            <tr><td>Templates (Journal, Magazine, Frames, Profile grid &hellip;)</td><td data-l="Free">try all, export starter pages</td><td class="y" data-l="Pro">export all</td></tr>
+            <tr><td>High-resolution export</td><td class="y" data-l="Free">&#10003;</td><td class="y" data-l="Pro">&#10003;</td></tr>
+            <tr><td>New templates as they arrive</td><td class="n" data-l="Free">&ndash;</td><td class="y" data-l="Pro">&#10003;</td></tr>
+            <tr><td>Subscription</td><td data-l="Free">never</td><td data-l="Pro">never</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note rv">
+        <div><b>No account, no tracking.</b><p>The licence key lives in your browser. Your photos never leave your device &mdash; with or without Pro.</p></div>
+        <div><b>Never a subscription.</b><p>No monthly fee, no trial that quietly turns into a charge. What you buy stays yours. Not happy? Full refund within 14 days, no questions asked.</p></div>
+      </div>
+
+      <div class="pfcalc rv" id="calculator"><!-- PF-CALC-HOME 15.11.26 -->
+        <h3>What would a subscription cost you?</h3>
+        <p class="pc-lead">Carousel apps usually charge every week, month or year. Postfolio Pro costs once.</p>
+        <div class="pc-row"><label for="hcPlan">Typical plan</label><select id="hcPlan"><option value="year">Yearly plan (â¬39.99â44.99)</option><option value="month">Monthly plan (â¬9.99)</option><option value="week">Weekly plan (â¬5.99)</option></select>
+          <label for="hcYears">Years</label><input id="hcYears" type="range" min="1" max="5" value="3"><b id="hcYearsV">3</b></div>
+        <div class="pc-grid"><div class="pc-box"><div class="pc-k">Subscription carousel app</div><div class="pc-v" id="hcSub">â</div></div>
+          <div class="pc-box pf"><div class="pc-k">Postfolio Pro, once</div><div class="pc-v">â¬4.99</div></div></div>
+        <p class="pc-fine">Subscription prices: the largest carousel apps in the German App Store, checked 15 Nov 2026. Postfolio Pro: â¬4.99 launch price until 31 Dec 2026, then â¬7.99 â both once. <a href="/our-promise/">Our no-subscription promise â</a></p>
+      </div>
+      <script>(function(){var P={year:[39.99,44.99],month:[119.88,119.88],week:[311.48,311.48]},L='en-IE';
+      function f(v){return 'â¬'+v.toLocaleString(L,{maximumFractionDigits:0});}
+      function u(){var y=+document.getElementById('hcYears').value,p=P[document.getElementById('hcPlan').value];document.getElementById('hcYearsV').textContent=y;
+      var a=p[0]*y,b=p[1]*y;document.getElementById('hcSub').textContent=(Math.round(a)===Math.round(b)?f(a):f(a)+' â '+f(b));}
+      document.getElementById('hcYears').addEventListener('input',u);document.getElementById('hcPlan').addEventListener('change',u);u();})();</script>
+    </div>
+  </section>
+
+  <section class="voice voice-top" aria-label="What a user says about subscriptions"><!-- PF-VOICE-PETER-ABO -->
+    <div class="wrap">
+      <figure class="rv">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <blockquote>I hate this subscription economy. It&rsquo;s as if nobody is being allowed to own anything anymore.</blockquote>
+        <figcaption><b>Peter</b> &middot; found Postfolio through ChatGPT</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk guides" id="guides">
+    <div class="wrap">
+      <h2 class="t rv">Read before you post.</h2>
+      <div class="list">
+        <a class="rv" href="https://postfolio.studio/instagram-sizes/"><b>Instagram sizes 2027 â every format on one page</b><span>3:4 at 1080 &times; 1440, what the profile grid crops, a free crop checker and a cheat sheet to save.</span></a>
+        <a class="rv d1" href="https://postfolio.studio/guides/instagram-grid-split-3-6-9-posts/"><b>Split one photo into a 3, 6 or 9 post grid</b><span>The puzzle-feed look, the 3:4 profile crop and the backwards posting order.</span></a>
+        <a class="rv d2" href="https://postfolio.studio/guides/seamless-panorama-instagram-carousel/"><b>Seamless panorama carousels</b><span>Why seams show, the sizes that work, and the one-tap way to split a wide photo.</span></a>
+        <a class="rv d3" href="https://postfolio.studio/best-instagram-carousel-apps/"><b>Best Instagram carousel apps in 2027</b><span>Postfolio, Canva, Unfold, SCRL, Crsel, Photoshop, Lightroom and Preview â honestly compared.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk maker rv" id="maker">
+    <div class="wrap grid">
+      <div>
+        <span class="mono">Maker</span>
+        <h2>Built by a photographer, for one job.</h2>
+        <p>Postfolio exists because posting good photos on Instagram meant Photoshop, artboards and pixel math every single time. One tool, one job: turn a set of photos into a post that looks like a portfolio page. Made in Mainz by Silvan Rapp, photographer.</p>
+        <p data-pf="PF-PRESS-0512">Featured in <a href="https://www.profifoto.de/neuheiten/software/2026/11/11/vom-bildarchiv-zum-instagram-portfolio" target="_blank" rel="noopener">ProfiFoto</a>, the German magazine for professional photographers: âVom Bildarchiv zum Instagram-Portfolioâ (11 November 2026).</p>
+        <div class="stat">
+          <div><b>Eight years</b><span>behind the camera, before that in front of it</span></div>
+          <div><b>One job</b><span>carousels, stories, profile grids</span></div>
+          <div><b>No account</b><span>no upload, no server, no tracking</span></div>
+          <div><b>One price</b><span>Pro once from &euro;4.99, never a subscription</span></div>
+        </div>
+      </div>
+      <svg class="draw" viewBox="0 0 600 460" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M60 80h480v300H60z"/><line x1="220" y1="80" x2="220" y2="380"/><line x1="380" y1="80" x2="380" y2="380"/>
+        <path d="M60 180h480M60 280h480"/><path d="M60 80l480 300M540 80L60 380"/>
+        <circle cx="300" cy="230" r="6" fill="#D10101" stroke="none"/>
+      </svg>
+    </div>
+    <div class="wrap vid">
+      <button class="yt" type="button" data-yt="aKubVvLl0Ks" aria-label="Play the Postfolio trailer on YouTube"><img src="/content/yt-trailer.webp" alt="Silvan Rapp, photographer from Mainz, introduces Postfolio â I built my own app" width="1280" height="720" loading="lazy"><span class="pl" aria-hidden="true"></span></button>
+      <small>Watch: Silvan Rapp, photographer from Mainz, on why he built Postfolio (20 sec). Loads from YouTube only after you click â <a href="/datenschutz.html#youtube">privacy</a>. More short tutorials on <a href="https://www.youtube.com/channel/UC1A1mTX7m7KLg35VAYk7bIQ" rel="noopener">YouTube</a>.</small>
+    </div>
+  </section>
+
+  <section class="blk feat faq" id="faq">
+    <div class="wrap">
+      <h2 class="t rv">Questions</h2>
+      <div class="rows rv">
+        <div class="row">
+          <button aria-expanded="false"><h3>What does Postfolio cost?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Creating is free â in the browser and in the iOS and Android apps: no login, no watermark, no time limit. Pro is a one-time purchase: â¬4.99 in the phone app until 31 December 2026 (launch price), then â¬7.99 including Web Pro; Web Pro alone will be â¬4.99. Pro adds all templates and exports whole carousels at once â new templates included as they arrive. There is no subscription, and there never will be.</p></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>What is free, and what is Pro?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Free: placing, cropping and framing photos on slides, the seamless panorama split, borders, backgrounds and text, and exporting every slide one by one. You can try every template; the starter pages of each family (for example a Journal cover or a Magazine cover) export free. Pro: exporting all templates (Journal, Magazine, Frames, profile grids and more), and exporting whole carousels in one go. Every export comes in high resolution â free or Pro.</p></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Is Postfolio a subscription?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>No â and it never will be. You can use Postfolio for free, and if you want Pro, you pay once: â¬4.99 in the app until 31 December 2026, then â¬7.99 for app and browser together. That&#x27;s it. No monthly fee, no trial that quietly turns into a charge, no account holding your work hostage. We&#x27;re as tired of subscriptions as you are.</p></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>I bought Pro in the app â do I pay again for the web app?</h3><span class="pl"></span></button>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>How does Web Pro work without an account?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>You buy once and get a licence key by email. Enter it in the web app and Pro is unlocked in that browser â it keeps working offline. One key covers several of your own devices. Your photos still never leave your computer.</p></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>Can I get a refund?</h3><span class="pl"></span></button>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>How do I split one photo into 3 posts for my Instagram grid?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Open Postfolio, go to Templates â Profile and pick Grid trio. Drop in one photo â it spreads across three slides. Export gives you three files already in posting order: post 01 first, then 02 and 03, and your profile shows one continuous picture in a row. The editor marks the 3:4 crop Instagram uses on the profile so nothing important gets cut.</p></div></div></div>
+        </div>
+        <div class="row">
+          <button aria-expanded="false"><h3>How do I make a 6 or 9 post grid (puzzle feed) on Instagram?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Pick Grid six (3 Ã 2) or Grid nine (3 Ã 3) under Templates â Profile and tap one tile to add a photo â every row gets its slice automatically. In the Profile grid view you see the result like your Instagram profile and can drag, pinch or use Fit to show the whole photo. Export: six or nine files, numbered in the order you post them.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>In which order do I post grid tiles so the picture lines up?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Backwards: Instagram puts the newest post top-left, so the bottom-right tile goes up first and the top-left tile last. Postfolio exports the files already in that order (â¦-post-01 is the first one to post), so you simply upload 01, 02, 03 and so on. Don&#x27;t post anything else in between, or the grid shifts.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Why does Instagram crop my grid posts on the profile?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Since 2025 the Instagram profile shows posts as 3:4 tiles, while feed posts are often 4:5 (1080 Ã 1350). The profile therefore trims a little off the left and right of every 4:5 post. Postfolio&#x27;s Profile grid templates show that 3:4 safe zone in the editor and in the grid preview, so faces and horizons stay inside the visible area.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Should I post 3:4 or 4:5 on Instagram?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Both work. 3:4 (1080 Ã 1440) is the tallest feed format Instagram allows and matches the profile grid exactly, so nothing gets trimmed â that is why it is Postfolio&#x27;s default. 4:5 (1080 Ã 1350) is the older standard: it shows in full in the feed but loses a strip left and right on the profile. If your grid matters, post 3:4. Postfolio exports both.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>What happens to my photos?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Nothing leaves your device. Postfolio runs entirely in your browser or on your phone â no upload, no server, no account. Your photos stay where they are, and so does your work: it is saved locally on your own device.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Do split panoramas really line up on Instagram?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Yes. Postfolio cuts one wide photo into slides that share an exact edge, so when someone swipes, the image continues without a visible seam. Post the slides in order and Instagram does the rest. The panorama split is free.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Browser or app â what is the difference?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>The editor is the same. The browser version needs no download and runs on Mac, PC and phone alike, which is handy when your high-res photos are on the computer. The native app adds direct access to your camera roll, the share sheet and native speed. Creating is free on both; Pro is bought per platform, or once for both with Everywhere.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>In what resolution does it export?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Exactly the size Instagram wants: 1080 Ã 1440 or 1080 Ã 1350 for posts, 1080 Ã 1920 for stories, as PNG. Exports come in double resolution for a crisp result â for everyone, free or Pro. Nothing gets recompressed on the way out.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>What exactly is the Frames look?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Two framed photos, stacked, each showing a small piece of the other â the editorial look that is all over Instagram right now. Elsewhere that means masks and layers in Photoshop. Here it is a template plus zoom inside the frame.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>How do I make an Instagram carousel without Photoshop or Canva?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Open Postfolio, drop in your photos, arrange them on slides, export â the slides come out in exactly the size Instagram wants. No layers, no artboards, no pixel math â and no design-tool subscription. With Pro, templates cover the frames look, magazine covers, journal issues and profile grids, and everything stays editable.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Can I build carousels on my iPhone, for free?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Yes. The iOS and Android apps are free downloads, and the web app runs free in Safari â no login, no watermark. You can place photos, split panoramas and export every slide for free. Pro is a single one-time purchase, never a subscription.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Which templates are in Postfolio?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Editorial families, not generic collages: Journal builds complete ten-page issues in one tap, Magazine gives your photo a real cover with editorial type, plus Statement, Arthouse, Archive, Negatives, profile grids and the mirrored frames look. Each family has its own voice â and its own typography. Templates are part of Pro.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Can I build a travel magazine carousel â with itinerary and top spots?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>That&#x27;s exactly what the Journal templates are for: pick an issue and ten matched pages appear â cover, itinerary, top spots, full-bleed photos, feature pages, a closing quote. Drop in your photos, change the headlines, done. Your trip reads like a travel magazine, not a photo dump.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>How fast is a finished carousel, really?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Three steps: drop in photos, arrange or pick a template, export. No setup, no login, no googling dimensions â a polished carousel in minutes, often less. Postfolio was built for the hour before prime posting time, when nothing is ready yet.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>What about fonts and typography?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Curated editorial fonts instead of an endless font list: every template family has its own typographic voice, from magazine serifs to clean grotesques. Text reflows like in a word processor, manual line breaks stay put, and a shuffle button cycles matched headline and subline pairs.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Does Postfolio do Instagram stories too?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Yes. Posts and stories are built in the same place, and you can switch a project&#x27;s format without losing your layout. Stories export in exactly Instagram&#x27;s size, 1080 Ã 1920.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Do I need design skills?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>No. The templates carry the design â spacing, type and color are already considered, and the layouts stay balanced while you swap photos and text. If you do have design experience, everything stays fully editable: borders, palettes, spacing, type.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>What makes Postfolio different from other template apps?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>It&#x27;s built by a photographer for one job â and priced like a tool, not a service. You get editorial looks (magazine covers, journal issues, the frames look), gallery-grade borders, seamless panoramas and real typographic control. And you pay once for Pro â from â¬4.99 â instead of renting your own posts through a subscription.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Is there an app like Canva or Unfold â without the subscription?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>If what you build is Instagram carousels and stories: yes. Postfolio covers exactly that job â editorial templates, seamless panoramas, gallery borders, real typography â free to create in the browser and as an app. Pro is a single purchase from â¬4.99, not a monthly plan. Canva and Unfold are fine tools, but their pro features run on subscriptions; Postfolio never will.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>What is the best carousel maker without a subscription?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Postfolio was built for exactly this: a carousel maker you don&#x27;t rent. Creating and exporting your slides is free, forever. If you want the templates and one-click export of big carousels, you pay once â â¬4.99 until 31 December 2026, then â¬7.99 for app and browser together â and what you buy stays yours. Everyone who buys by 31 December gets every future Pro feature included.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Is there a free carousel maker without a watermark?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>Yes â Postfolio is free with no watermark, no login and no time limit, and exports in Instagram&#x27;s full size. It&#x27;s not a trial: the free version stays free. Pro adds templates and faster export for a one-time price, never a subscription.</p></div></div></div>
+        </div>
+        <div class="row xtra">
+          <button aria-expanded="false"><h3>Is Postfolio the same as Adobe Portfolio?</h3><span class="pl"></span></button>
+          <div class="body"><div><div class="inner"><p>No. Postfolio (postfolio.studio, listed as âPostfolio: Carousel Makerâ in the App Store and on Google Play) is an independent Instagram carousel app for photographers, made by photographer Silvan Rapp in Mainz, Germany. It is not related to Adobe Portfolio, Adobeâs website builder for portfolios, or to other sites with a similar name such as mypostfolio.com. Postfolio does not build websites â it turns photos into Instagram carousels, profile grids and stories.</p></div></div></div>
+        </div>
+      </div>
+      <button type="button" class="faq-more" aria-expanded="false" data-less="Show fewer" data-more="Show all 29 questions"><span>Show all 29 questions</span><i aria-hidden="true">+</i></button>
+    </div>
+  </section>
+
+  <section class="voice voice-review" aria-label="App Store review"><!-- PF-VOICE-PETER -->
+    <div class="wrap">
+      <figure class="rv">
+        <span class="qmark" aria-hidden="true">&ldquo;</span>
+        <p class="stars" role="img" aria-label="5 / 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <blockquote><strong>Amazing!</strong>Postfolio is a delight to use, both in the iPhone app and in the browser. The pricing is a refreshing throwback to the days when apps didn&rsquo;t cost an arm and a leg or demand yet another subscription. It&rsquo;s intuitive, beautifully designed, and does exactly what it promises. Even better, the developer is remarkably responsive to feedback. Highly recommended!</blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <section class="blk dl" id="download">
+    <div class="wrap">
+      <h2 class="rv">Let&rsquo;s make posts<i>.</i></h2>
+      <div class="stores rv d1">
+        <a class="web" href="https://postfolio.studio/app/">Open the free web app &rarr;</a>
+        <a href="https://play.google.com/store/apps/details?id=app.postfolio&referrer=utm_source%3Dwebsite%26utm_medium%3Dbutton" data-goatcounter-click="store-android-home">Google Play</a>
+      </div>
+      <div class="side rv d2">
+          <iframe name="bd-frame" title="newsletter" aria-hidden="true" style="display:none"></iframe>
+          <label class="consent"><input type="checkbox" id="nlConsent"><span>I agree to receive occasional emails about Postfolio. See the <a href="/datenschutz">privacy policy</a>.</span></label>
+          <div class="err" id="nlErr">Please enter a valid email and tick the box.</div>
+          <div class="thanks" id="nlThanks">&check; Thanks. Watch your inbox for a confirmation.</div></div>
+        <div><span class="mono">Follow</span><p><a href="https://instagram.com/postfolio.app">@postfolio.app</a><br><a href="https://instagram.com/silvan.rapp">@silvan.rapp</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><!-- PF-UX-1411 -->
+  <div class="wrap">
+    <div class="fcols"><nav><span class="mono">Learn</span><a href="https://postfolio.studio/help/">Help</a><a href="https://postfolio.studio/guides/">Guides</a><a href="https://postfolio.studio/our-promise/">No-subscription promise</a><a href="https://postfolio.studio/lab/">Lab</a><a href="https://postfolio.studio/journal/">Journal</a><a href="https://postfolio.studio/changelog/">Changelog</a><a href="https://postfolio.studio/instagram-sizes/">Instagram sizes</a></nav><nav><span class="mono">Tools</span><a href="/tools/instagram-panorama-splitter/">Panorama splitter</a><a href="https://postfolio.studio/best-instagram-carousel-apps/">Best carousel apps</a><a href="https://postfolio.studio/why-postfolio/">Compare</a><a href="/tools/instagram-grid-splitter/">Grid splitter</a><a href="/tools/mov-to-mp4-converter/">MOV to MP4 converter</a><a href="/compare/canva/">Postfolio vs Canva</a><a href="/compare/scrl/">SCRL alternative</a><a href="/guides/best-instagram-grid-maker-3x3/">Best 3x3 grid tools</a><!-- PF-VISUAL-3011 --></nav><nav><span class="mono">Language</span><a href="https://postfolio.studio/">English</a><a href="https://postfolio.studio/de/">Deutsch</a><a href="https://postfolio.studio/es/">EspaÃ±ol</a></nav><nav><span class="mono">Legal</span><a href="/impressum">Imprint</a><a href="/privacy/" data-pf="PF-PRIV-0412">Your photos &amp; privacy</a><a href="/datenschutz">Privacy policy</a><a href="https://instagram.com/postfolio.app">Instagram</a></nav></div>
+    <div class="fbot"><span class="wm">postfol&#305;o<i>.</i></span><span>&copy; 2026 Postfolio &middot; Made in Mainz</span><a href="#top">Back to top &uarr;</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Wort-Wechsel im Hero: portfolÄ±o â pro (PF-SWAP)
+  (function(){
+    var box=document.getElementById('heroSwap');
+    if(!box||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+    var ws=box.querySelectorAll('.sw'),cur=0;
+    function step(){
+      var out=ws[cur],inn=ws[1-cur];
+      inn.classList.add('top');out.classList.remove('top');inn.classList.add('on');
+      setTimeout(function(){out.classList.add('snap');out.classList.remove('on');void out.offsetWidth;out.classList.remove('snap');},950);
+      cur=1-cur;
+    }
+    setTimeout(function(){step();setInterval(step,3400);},2600);
+  })();
+  // Header-Schatten beim Scrollen
+  const hdr=document.getElementById('hdr');
+  const onS=()=>hdr.classList.toggle('scrolled',scrollY>8); addEventListener('scroll',onS,{passive:true}); onS();
+  // Drawer-MenÃ¼ (Plus â X)
+  const btn=document.getElementById('menuBtn'), dr=document.getElementById('drawer');
+  const setMenu=o=>{document.body.classList.toggle('menu-open',o);btn.setAttribute('aria-expanded',o);dr.setAttribute('aria-hidden',!o);dr.inert=!o;};
+  btn.addEventListener('click',()=>setMenu(!document.body.classList.contains('menu-open')));
+  document.getElementById('scrim').addEventListener('click',()=>setMenu(false));
+  dr.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+  addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+  // Ausklappbare Feature-Reihen (eine offen, die anderen schlieÃen)
+  document.querySelectorAll('.row > button').forEach(b=>b.addEventListener('click',()=>{
+    const row=b.parentElement, open=row.classList.contains('open');
+    document.querySelectorAll('.row.open').forEach(r=>{r.classList.remove('open');r.querySelector('button').setAttribute('aria-expanded','false');});
+    if(!open){row.classList.add('open');b.setAttribute('aria-expanded','true');}
+  }));
+  // Scroll-Reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  // Newsletter (Buttondown, Double-Opt-in, Tag ânewsletter") â PF-NEWSLETTER 29.10.26
+  const nf=document.getElementById('nlForm');
+  if(nf) nf.addEventListener('submit',e=>{
+    const em=document.getElementById('nlEmail'), ok=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim()) && document.getElementById('nlConsent').checked;
+    document.getElementById('nlErr').classList.toggle('on',!ok);
+    if(!ok){e.preventDefault();return;}
+    setTimeout(()=>{document.getElementById('nlThanks').classList.add('on');nf.reset();document.getElementById('nlConsent').checked=false;},400);
+  });
+  // Videos nur abspielen, wenn sichtbar
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{});}else v.pause();}),{threshold:.2});
+  document.querySelectorAll('video').forEach(v=>vio.observe(v));
+})();
+</script>
+<script>
+document.querySelectorAll('.yt[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceChildren(f);b.style.cursor='default';},{once:true});});
+</script>
+<script data-goatcounter="https://silvpostfolio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  // ?ref= / utm_source der Landingpage an Store-KnÃ¶pfe weitergeben (ct= bei Apple, referrer bei Google) + Klick-Events
+  var q=new URLSearchParams(location.search);
+  var h=new URLSearchParams((location.hash||'').replace(/^#/,''));var s=(q.get('ref')||h.get('ref')||q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
+  window.pfSrc=s;
+  function tag(){
+    document.querySelectorAll('a[href*="apps.apple.com/app/"],a[href*="play.google.com/store/apps/details"],a[href*="buy.polar.sh/"]').forEach(function(a){
+      try{
+        var u=new URL(a.href);
+        if(s){
+          if(/apple\.com$/.test(u.hostname)){u.searchParams.set('ct',s);}
+          else if(/polar\.sh$/.test(u.hostname)){u.searchParams.set('reference_id',s);u.searchParams.set('utm_source',s);u.searchParams.set('utm_medium','website-v2');}
+          else{var r=new URLSearchParams(u.searchParams.get('referrer')||'');r.set('utm_source',s);u.searchParams.set('referrer',r.toString());}
+          a.href=u.toString();
+        }
+        if(!a.dataset.pfc){
+          a.dataset.pfc='1';
+          a.addEventListener('click',function(){
+            var w=/apple\.com/.test(a.href)?'click-appstore':/polar\.sh/.test(a.href)?'click-webpro':'click-googleplay';
+            if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:w+(s?'-'+s:''),title:w,event:true});
+          });
+        }
+      }catch(e){}
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',tag);else tag();
+})();
+</script>
+<script>/* PF-VOICESLIDER-1411 */
+document.querySelectorAll('.vs').forEach(function(vs){
+  var t=vs.querySelector('.vs-track'),f=[].slice.call(t.children),bars=[].slice.call(vs.querySelectorAll('.vs-bars button')),cur=vs.querySelector('.vs-cur'),idx=0;
+  function go(i){i=(i+f.length)%f.length;t.scrollTo({left:f[i].offsetLeft-t.offsetLeft,behavior:'smooth'});}
+  function mark(i){if(i===idx&&f[i].classList.contains('on'))return;idx=i;f.forEach(function(x,k){x.classList.toggle('on',k===i);});bars.forEach(function(x,k){x.classList.toggle('on',k===i);});cur.textContent=('0'+(i+1)).slice(-2);}
+  var raf;t.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(function(){mark(Math.max(0,Math.min(f.length-1,Math.round(t.scrollLeft/t.clientWidth))));});},{passive:true});
+  vs.querySelector('.vs-prev').onclick=function(){go(idx-1);};
+  vs.querySelector('.vs-next').onclick=function(){go(idx+1);};
+  bars.forEach(function(b,k){b.onclick=function(){go(k);};});
+  t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(idx+1);}else if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1);}});
+  var down=null;t.addEventListener('mousedown',function(e){down=e.clientX;});window.addEventListener('mouseup',function(e){if(down===null)return;var d=e.clientX-down;down=null;if(Math.abs(d)>40)go(idx+(d<0?1:-1));});
+});
+</script>
+<script>/* PF-UX-1411 */
+(function(){var b=document.querySelector('.faq-more');if(!b)return;var sec=b.closest('.faq');
+if(location.hash&&location.hash!=='#faq'&&sec.querySelector(location.hash))sec.classList.add('all');
+b.addEventListener('click',function(){var on=sec.classList.toggle('all');b.setAttribute('aria-expanded',on);b.querySelector('span').textContent=on?b.dataset.less:b.dataset.more;if(!on)sec.scrollIntoView({behavior:'smooth'});});})();
+</script>
+</body>
+</html>

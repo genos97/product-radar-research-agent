@@ -1,0 +1,180 @@
+{
+  "run_id": "v9_run_601",
+  "created_at": "2026-12-28T17:31:58+00:00",
+  "dropped_noise_summary": [
+    "google_play_in: 4 scraper JS error fragments ('recordIsAboveFold error') dropped",
+    "remoteok_jobs: 5 generic finance/IT hiring titles dropped (no problem/spend quote)",
+    "us_federal_register (intake query 'e-invoicing'): 4 unmatched grant/circular docs dropped",
+    "npm_registry_search: 5 generic PDF parser libraries dropped (no buyer spend signal)"
+  ],
+  "signals": [
+    {
+      "id": "SIG-601-SH-001",
+      "source_url": "https://apps.shopify.com/bold-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "b9e9974b08cbb326eec48b9b527eb875aa7a16057318c004a48bf8dff5921ea3",
+      "buyer_role": "Shopify merchant migrating subscription apps",
+      "job": "Verify legacy app uninstall stops duplicate recurring charges after version migration",
+      "quote": "A merge was required for an updated subscription version, was never informed that old version needed to be uninstalled, therefore was double charged for nearly 3 yrs before I noticed the charges.",
+      "money_type": "loses_money",
+      "basis_quote": "A merge was required for an updated subscription version, was never informed that old version needed to be uninstalled, therefore was double charged for nearly 3 yrs before I noticed the charges.",
+      "need_signal": "double_billing_after_migration_unnoticed_for_3_years",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-002",
+      "source_url": "https://apps.shopify.com/bold-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "b9e9974b08cbb326eec48b9b527eb875aa7a16057318c004a48bf8dff5921ea3",
+      "buyer_role": "Shopify merchant migrating subscription apps",
+      "job": "Verify legacy app uninstall stops duplicate recurring charges after version migration",
+      "quote": "We were also double charged during the transition between our old subscription and the new Bold migration that took place in October.",
+      "money_type": "loses_money",
+      "basis_quote": "We were also double charged during the transition between our old subscription and the new Bold migration that took place in October.",
+      "need_signal": "double_billing_during_bold_october_migration",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-003",
+      "source_url": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "b840bfe6a4788ea2f0c7db0ee146dfddf5438bfec4dc25f6940a65b4bc2b00c6",
+      "buyer_role": "Shopify merchant uninstalling marketing/popup apps",
+      "job": "Stop post-uninstall billing and collect evidence for refund/chargeback disputes",
+      "quote": "They charge 6 months more after I uninstalled the service. Worst customer service. I had to contact the card company to stop charging it.",
+      "money_type": "loses_money",
+      "basis_quote": "They charge 6 months more after I uninstalled the service. Worst customer service. I had to contact the card company to stop charging it.",
+      "need_signal": "charged_6_months_post_uninstall_required_card_block",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-004",
+      "source_url": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "b840bfe6a4788ea2f0c7db0ee146dfddf5438bfec4dc25f6940a65b4bc2b00c6",
+      "buyer_role": "Shopify merchant paying for email/popup apps",
+      "job": "Detect silent tier/usage price jumps before switching to native Shopify Messaging",
+      "quote": "I originally signed up for a monthly plan of $15 to create a pop-up. Without knowing, I have been charged $45 monthly",
+      "money_type": "pays_tool",
+      "basis_quote": "I originally signed up for a monthly plan of $15 to create a pop-up. Without knowing, I have been charged $45 monthly",
+      "need_signal": "plan_jumped_from_15_to_45_monthly_unnoticed",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-005",
+      "source_url": "https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "8fa607be7132d27875ec4a8abe554d43c77f1b276d2f5da880c6174920a358f8",
+      "buyer_role": "Shopify merchant paying for product review apps",
+      "job": "Audit sudden monthly review-app overages and switch to fixed-fee or free Judge.me",
+      "quote": "I was shocked to see that Loox charged me €362.31 for just one month.",
+      "money_type": "loses_money",
+      "basis_quote": "I was shocked to see that Loox charged me €362.31 for just one month.",
+      "need_signal": "surprise_eur_362_31_single_month_bill",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-006",
+      "source_url": "https://apps.shopify.com/omnisend/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "e9d8f8c126ba284ef4b0f5c048e2791f6af0aef4c8f95ef0bf0380696cc818f1",
+      "buyer_role": "Shopify merchant paying for high-volume email/SMS apps",
+      "job": "Flag paid email-app spend failing delivery and document refund request",
+      "quote": "I paid $750 for nothing.",
+      "money_type": "loses_money",
+      "basis_quote": "I paid $750 for nothing.",
+      "need_signal": "paid_750_usd_failed_send_no_refund",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-SH-007",
+      "source_url": "https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+      "snapshot_sha256": "8fa607be7132d27875ec4a8abe554d43c77f1b276d2f5da880c6174920a358f8",
+      "buyer_role": "Shopify merchant switching review apps",
+      "job": "Switch away from order-tier review apps to predictable pricing",
+      "quote": "Use Judge.me instead it is a fixed monthly fee so it actually costs you what the app says your plan will cost.",
+      "money_type": "none",
+      "basis_quote": "",
+      "need_signal": "active_switch_recommendation_to_judgeme",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-PDF-001",
+      "source_url": "https://vheap.org/vendor/allyant/",
+      "snapshot_sha256": "106a86914febc4b8f0fce328ba66d946e5cea81f29e0d5f0d35fcb34d5a2242a",
+      "buyer_role": "Higher-education accessibility coordinator (public procurement)",
+      "job": "License MS Office accessibility remediation tools at point of content creation",
+      "quote": "Remediation software to help content creators using MS Office to incorporate accessibility remediation at the point of content creation.",
+      "money_type": "pays_tool",
+      "basis_quote": "$400.00",
+      "need_signal": "public_consortium_contract_commonlook_office_400_usd",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-PDF-001B",
+      "source_url": "https://vheap.org/vendor/allyant/",
+      "snapshot_sha256": "106a86914febc4b8f0fce328ba66d946e5cea81f29e0d5f0d35fcb34d5a2242a",
+      "buyer_role": "Higher-education accessibility coordinator (public procurement)",
+      "job": "License PDF/UA remediation desktop software faster than manual Adobe Acrobat",
+      "quote": "Helps users to remediate 10x faster than using Adobe. Includes two editing workflows (simplified and advanced) to support any user, regardless of experience.",
+      "money_type": "pays_tool",
+      "basis_quote": "$1,199.00",
+      "need_signal": "public_consortium_contract_commonlook_pdf_1199_usd",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-PDF-002",
+      "source_url": "https://accessibilitycost.com/pdf-remediation-cost/",
+      "snapshot_sha256": "7afddbb63bdb3437b1f0bb6ae0d489ef4c67b2df20eaba8728fde49dd5a4962a",
+      "buyer_role": "Public-sector or SMB document publisher outsourcing PDF remediation",
+      "job": "Estimate and avoid high per-page manual PDF accessibility remediation fees",
+      "quote": "Most documents cost $8 to $25 per page, depending on the complexity of the document",
+      "money_type": "pays_person",
+      "basis_quote": "Most documents cost $8 to $25 per page, depending on the complexity of the document",
+      "need_signal": "market_rate_8_to_25_usd_per_page_manual_remediation",
+      "is_workaround": false
+    },
+    {
+      "id": "SIG-601-PDF-003",
+      "source_url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+      "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73",
+      "buyer_role": "Developer building accessible PDF export pipelines",
+      "job": "Generate PAC-verifiable accessible PDFs programmatically using PDFBox",
+      "quote": "How can I create an accessible PDF with Java PDFBox 2.0.8 library that is also verifiable with PAC 2 tool?",
+      "money_type": "none",
+      "basis_quote": "",
+      "need_signal": "diy_pdfbox_accessibility_verification_friction",
+      "is_workaround": true
+    },
+    {
+      "id": "SIG-601-PDF-004",
+      "source_url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+      "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73",
+      "buyer_role": "Developer building accessible PDF export pipelines",
+      "job": "Preserve accessibility tags when rendering PDFs from HTML",
+      "quote": "Generate a PDF from HTML with tags for accessibility",
+      "money_type": "none",
+      "basis_quote": "",
+      "need_signal": "html_to_tagged_pdf_generation_gap",
+      "is_workaround": true
+    },
+    {
+      "id": "SIG-601-PDF-005",
+      "source_url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+      "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73",
+      "buyer_role": "Developer inspecting PDF accessibility status",
+      "job": "Detect programmatically whether an incoming PDF contains structure tags",
+      "quote": "How to tell whether a PDF is tagged",
+      "money_type": "none",
+      "basis_quote": "",
+      "need_signal": "programmatic_tag_detection_preflight_need",
+      "is_workaround": true
+    },
+    {
+      "id": "SIG-601-ACC-001",
+      "source_url": "https://itunes.apple.com/us/rss/customerreviews/id=441880705/sortBy=mostRecent/json",
+      "snapshot_sha256": "ae4bf08fc023c7e7d76a755a0316cddd626dc8a651945672d1c89bc2f6ba5a16",
+      "buyer_role": "Small-business accounting app subscriber",
+      "job": "Evaluate switching back to QuickBooks Online after annual price hikes",
+      "quote": "now after raising prices every year, and doubled over 3 years, they no longer have any selling point. Planning to move over to QBO",
+      "money_type": "none",
+      "basis_quote": "",
+      "need_signal": "intake_watch_price_doubled_over_3_years_switch_intent",
+      "is_workaround": false
+    }
+  ]
+}

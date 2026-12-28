@@ -1,0 +1,42 @@
+{
+  "run_id": "v9_run_601",
+  "card_id": "WAVE-02",
+  "target_format": "Valentine couple newspaper print PDF, interactive opening-envelope mini-site, and 9:16 reaction Reel bundle",
+  "days_needed": 5,
+  "celera_components_reused": [
+    "Next.js App Router intake form and multi-step photo upload shell",
+    "Client-side HTML5 Canvas image cropper, grayscale filter, and frame compositor",
+    "Browser media export pipeline (Canvas frame loop to MP4 via ffmpeg.wasm)",
+    "Watermarked live preview gate before one-time checkout unlock",
+    "Mobile-first vertical landing page layout with silent demo preview slot",
+    "Stripe and Razorpay one-time checkout webhook handler"
+  ],
+  "spec_summary": "A single-input Valentine's Day 2027 generator where couples upload 4 to 8 photos and answer 5 short prompts to preview and unlock three synchronized artifacts: (1) an A4 and bouquet-wrap retro Couple Newspaper PDF rendered via deterministic HTML and CSS print page rules, (2) a shareable interactive opening-envelope mini-site URL with optional passcode and playful runaway No button, and (3) a 12-second 1080x1920 animated envelope-open Reel MP4. All drafts build locally in the browser and stay watermarked until one-time payment ($7.99 USD or Rs 299 INR).",
+  "milestones": [
+    {
+      "day": 1,
+      "deliverable": "Guided 5-step intake wizard (names, milestone date, 5 Q&As, 4 to 8 photos) with client-side crop, EXIF rotation fix, and vintage grayscale presets",
+      "done_when": "User completes full draft on mobile Chrome in under 2 minutes with zero server upload errors"
+    },
+    {
+      "day": 2,
+      "deliverable": "Retro Couple Newspaper HTML template with A4 and bouquet-wrap margins, mock edition number, photo captions, and watermarked PDF print export",
+      "done_when": "Print PDF exports sharp 300 DPI text and images across 2 classic broadsheet presets"
+    },
+    {
+      "day": 3,
+      "deliverable": "Interactive opening-envelope mini-site route with animated wax-seal reveal, photo carousel, love note, playful Yes/No prompt, and optional passcode lock",
+      "done_when": "Published slug opens smoothly under 1.5s on mobile Safari and Chrome with correct OG preview card"
+    },
+    {
+      "day": 4,
+      "deliverable": "Client-side 12-second 9:16 reaction Reel MP4 exporter (envelope flap animation, newspaper front-page zoom, and optional royalty-free music bed)",
+      "done_when": "Exports playable 1080x1920 H.264 MP4 under 12 MB with clean fallback message on low-memory devices"
+    },
+    {
+      "day": 5,
+      "deliverable": "Watermarked-to-clean unlock gate ($7.99 USD / Rs 299 INR), 14-day export-failure refund policy text, funnel event tracking (visit, upload, export, payment), and production deploy",
+      "done_when": "End-to-end sandbox payment unlocks PDF, custom slug, and clean MP4 and fires all 4 funnel events"
+    }
+  ]
+}

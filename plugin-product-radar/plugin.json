@@ -1,14 +1,14 @@
 {
   "name": "product-radar",
-  "displayName": "Product Radar v8",
-  "version": "8.0.0",
-  "description": "Multi-mode open-discovery startup opportunity research (v8) with M1/M3/M4/M7/M8 + M5 priors, open SVD clustering, anti-anchoring, T1-T12 Market-Reality + 5-Gate Freemium Critic, MAP-Elites, multiplicative scoring, and Harness² ANSWER_FREE_SELECT.",
+  "displayName": "Product Radar v9",
+  "version": "9.0.0",
+  "description": "Agent-reasoned Product Radar v9 with Track W (30-100d viral wave hunting W1-W6 + 7-day Celera build/test kits), Track B (coherent B2B free-defaults + explicit spend first), compliant intake, live free-default checks, real AB/BA pairwise judging, and Python schema/snapshot validators.",
   "author": {
     "name": "Local"
   },
   "suggestedPrompts": [
-    "Run a full Product Radar v8 discovery cycle (tools/v8/orchestrator.py)",
-    "Rebuild the V8 thesis inventory (tools/v8/inventory.py) and inspect v8_progress_benchmark.md",
-    "Verify v4/v5/v6/v7/v8 hash-locks, PII scan, and customizations"
+    "Run Product Radar v9 weekly deep cycle (v9-weekly-run)",
+    "Run V9 daily intake (python tools/v9/intake.py --mode daily)",
+    "Verify V9 Part 8 gates, locks, and customizations"
   ]
 }

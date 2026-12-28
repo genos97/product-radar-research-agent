@@ -1,0 +1,9 @@
+{
+  "thesis_id": "V9-THESIS-v9_run_601-002",
+  "verdict": "pass",
+  "checked_at": "2026-12-28T17:31:58+00:00",
+  "verified_snapshot_quotes": 7,
+  "free_defaults_count": 4,
+  "explicit_spend_count": 3,
+  "notes": "All quotes verified verbatim against scrubbed snapshots in v9/snapshots/url_index.json. StackExchange rows separated as is_workaround=true need signals. Spend quotes flagged as published contract/benchmark pricing rather than SMB forum loss quotes."
+}

@@ -1,0 +1,9 @@
+{
+  "thesis_id": "V9-THESIS-v9_run_601-001",
+  "verdict": "pass",
+  "checked_at": "2026-12-28T17:31:58+00:00",
+  "verified_snapshot_quotes": 9,
+  "free_defaults_count": 5,
+  "explicit_spend_count": 6,
+  "notes": "All quotes verified verbatim against scrubbed snapshots in v9/snapshots/url_index.json. Unrelated v8 noise stripped. Kept at NARROWED pending agency WTP validation."
+}

@@ -1,0 +1,6 @@
+{
+  "total_pairs": 10,
+  "consistent": 9,
+  "order_swap_consistency": 0.9,
+  "disagreements": 1
+}

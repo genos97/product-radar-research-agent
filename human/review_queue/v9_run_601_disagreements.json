@@ -1,0 +1,13 @@
+{
+  "run_id": "v9_run_601",
+  "disagreements": [
+    {
+      "item_a": "WAVE-01",
+      "item_b": "V9-THESIS-v9_run_601-001",
+      "ab_winner": "WAVE-01",
+      "ba_winner": "V9-THESIS-v9_run_601-001",
+      "ab_reason": "Close contest where WAVE-01 wins 3 of 4 criteria even though V9-THESIS-v9_run_601-001 holds stronger explicit cash-loss evidence. Payment trigger and spend: 001 clearly leads with 6 live Shopify App Store loss quotes (nearly 3 yrs double-charged on Bold, Bold Oct migration double-charge, 6 months post-uninstall on Privy, $15 to $45 silent Privy hike, EUR 362.31/mo Loox, $750 wasted Omnisend) and potential $49/mo agency pricing, versus WAVE-01's discretionary $4.99 USD one-time pack squeezed by Postfolio Pro (EUR 4.99 launch / EUR 7.99) and SCRL (#2 IN / #15 US Photo & Video). However, on free-default survival both are squeezed: Watchdog Free (Monitor INR 928.21/mo) and AppTrim (Free 1 invoice, $9/invoice PAYG, INR 1,393.72/mo Unlimited) already handle single-store Shopify invoice auditing, forcing Red Team to NARROW 001 (upheld_p0=true) to multi-store Partner agency QA (4,243 directory agencies, $458,244/yr single-invoice ceiling) plus external card CSV reconciliation because Shopify docs exclude external billing. On distribution, WAVE-01 has an organic Instagram and Threads swipe-through discovery loop, whereas 001 has zero viral loop and requires interviewing 10 agencies before coding. On 7-day Celera buildability, WAVE-01 ships client-side in 6 days (HTML5 Canvas + JSZip, zero financial PII), while 001 demands multi-store OAuth, sensitive card/bank CSV ingestion, and refund-packet tooling beyond a lightweight 7-day build.",
+      "ba_reason": "V9-THESIS-v9_run_601-001 brings the strongest verified explicit spend/loss evidence in the run: six live Shopify App Store review quotes covering nearly 3 years of Bold double-billing (SIG-601-SH-001), Bold migration double-charges (SIG-601-SH-002), 6 months of Privy post-uninstall billing (SIG-601-SH-003), silent $15 to $45/mo creep (SIG-601-SH-004), Loox EUR 362.31 in one month (SIG-601-SH-005), and Omnisend $750 lost (SIG-601-SH-006). Despite Red Team narrowing it (Watchdog Free and AppTrim at $9/invoice or INR 1,393.72/mo cover single stores, leaving a $458,244/yr ceiling at $108/yr across 4,243 directory agencies), multi-store post-migration QA plus external card CSV reconciliation retains real B2B recurring potential ($49/mo test hypothesis). WAVE-01 has a faster 6-day build and organic Instagram discovery loop, but SCRL's dominance and Postfolio Pro (EUR 4.99 to EUR 7.99 one-time) leave weak pricing power for a $4.99 one-time photo-dump tool."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legitimate</title>
+<meta name="description" content="Legitimate is an independent software studio in Atlanta making apps for iPhone and Apple Watch, tools for Shopify stores, and utilities for the web.">
+<link rel="canonical" href="https://legitimateapps.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Legitimate">
+<meta property="og:title" content="Legitimate">
+<meta property="og:description" content="Legitimate is an independent software studio in Atlanta making apps for iPhone and Apple Watch, tools for Shopify stores, and utilities for the web.">
+<meta property="og:url" content="https://legitimateapps.com/">
+<meta property="og:image" content="https://legitimateapps.com/assets/brand/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#08130F" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="preload" href="/fonts/mona-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles/site.css?v=f7d389c13b">
+<script src="/scripts/site.js?v=f7d389c13b" defer></script>
+<script type="application/ld+json">
+</script>
+<script src="/_visit/check.js" async></script></head>
+<body class="home">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Legitimate, home"><img src="/assets/brand/mark.svg" alt="" width="30" height="30"><span>Legitimate</span></a>
+    <nav class="site-nav" aria-label="Main"><ul><li><a href="/apps">Work</a></li><li><a href="/about">About</a></li><li><a href="/support">Support</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle><span class="menu-toggle__bars" aria-hidden="true"></span><span data-menu-label>Menu</span></button>
+  </div>
+</header>
+<div class="menu-sheet" id="site-menu">
+  <nav aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/apps">Work</a></li><li><a href="/about">About</a></li><li><a href="/support">Support</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+  <div class="menu-sheet__small"><span>Write to <a href="/cdn-cgi/l/email-protection#b2dbdcd4ddf2ded7d5dbc6dbdfd3c6d7d3c2c2c19cd1dddf"><span class="__cf_email__" data-cfemail="365f585059765a53515f425f5b574253574646451855595b">[email&#160;protected]</span></a></span><span><a href="/privacy">Privacy</a> and <a href="/terms">Terms</a></span></div>
+</div>
+<div data-scroll-sentinel aria-hidden="true"></div>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__copy">
+        <h1 class="display" id="hero-title">Software that does what it says.</h1>
+        <p class="lead">Legitimate is an independent software studio in Atlanta. We make apps for iPhone and Apple Watch, apps for Shopify stores, and services that run in your browser. Each one does a single job and tells you plainly what it costs and where your data goes.</p>
+        <div class="actions">
+          <a class="button" href="#work">See what we make</a>
+          <a class="textlink" href="/contact">Write to us</a>
+        </div>
+      </div>
+      <div class="hero__art"><div class="rosette" data-rosette="hero" data-animate></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="work-title">What we make</h2>
+        <p>Eighteen products, all live today.</p>
+      </div>
+      <section class="shelf" aria-labelledby="shelf-apple"><div class="shelf__head"><h3 id="shelf-apple">For iPhone, iPad and Apple Watch</h3><p>Free on the App Store.</p></div><ul class="items" role="list"><li class="item" style="--accent:#A3302A"><a class="item__link" href="/speedread"><img class="item__icon" src="/assets/products/speedread.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">SpeedRead</span><span class="item__line">A cozy e-reader for your own books that can also show them one word at a time, so you read faster without moving your eyes.</span></span><span class="item__meta"><b>Free</b>iPhone, iPad, Apple Watch</span></a></li><li class="item" style="--accent:#1F5A40"><a class="item__link" href="/bullion"><img class="item__icon" src="/assets/products/bullion.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Bullion</span><span class="item__line">Live gold, silver, platinum and palladium prices on your Home Screen, and the melt value of the coins and bars you own.</span></span><span class="item__meta"><b>Free</b>iPhone</span></a></li><li class="item" style="--accent:#B8862B"><a class="item__link" href="/orrery"><img class="item__icon" src="/assets/products/orrery.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Orrery</span><span class="item__line">An astrolabe for your wrist: where the Sun, Moon and planets stand right now, and which planet rules the hour.</span></span><span class="item__meta"><b>Free</b>Apple Watch, iPhone</span></a></li><li class="item" style="--accent:#17605C"><a class="item__link" href="https://ntf-ai.app" rel="noopener"><img class="item__icon" src="/assets/products/ntf-ai.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">NTF-AI</span> <span class="visually-hidden">(opens ntf-ai.app)</span><span class="item__line">Push notifications from your scripts, servers and AI agents, and you can answer them with a tap.</span></span><span class="item__meta"><b>Free</b>iPhone, iPad, Mac</span></a></li><li class="item" style="--accent:#A8492B"><a class="item__link" href="/fleet-remote"><img class="item__icon" src="/assets/products/fleet-remote.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Fleet Remote</span><span class="item__line">Answer Claude Code, Codex, Antigravity and Kimi Code from your phone while they work on your Mac.</span></span><span class="item__meta"><b>Free</b>iPhone, iPad</span></a></li><li class="item" style="--accent:#B0632A"><a class="item__link" href="https://gainimals.com" rel="noopener"><img class="item__icon" src="/assets/products/gainimals.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">GAINimals</span> <span class="visually-hidden">(opens gainimals.com)</span><span class="item__line">A gym log with a capybara who bulks up every time you show up to train.</span></span><span class="item__meta"><b>Free</b>iPhone</span></a></li></ul></section><section class="shelf" aria-labelledby="shelf-shopify"><div class="shelf__head"><h3 id="shelf-shopify">For Shopify stores</h3><p>On the Shopify App Store. Each has a free plan. <a class="textlink" href="/shopify">Try the free scans</a></p></div><ul class="items" role="list"><li class="item" style="--accent:#1D3F8F"><a class="item__link" href="https://apps.shopify.com/app-cost-audit-monitor" rel="noopener"><img class="item__icon" src="/assets/products/watchdog.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Watchdog: App Spend Audit</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Maps the apps on your store and finds duplicates, price rises and apps that bill you but never load.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li><li class="item" style="--accent:#1E7A72"><a class="item__link" href="https://apps.shopify.com/storelinter" rel="noopener"><img class="item__icon" src="/assets/products/storelinter.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">StoreLinter: Store Health</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Finds SEO, catalog and policy problems in your store, and fixes them with one click you can undo.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li><li class="item" style="--accent:#C2552E"><a class="item__link" href="https://apps.shopify.com/geo-ify" rel="noopener"><img class="item__icon" src="/assets/products/geo-ify.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Geo-ify: AEO &amp; AI Visibility</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Shows how ChatGPT, Google AI Mode, Copilot and Perplexity read your catalog, and suggests rewrites you approve and can undo.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li><li class="item" style="--accent:#7A3FA0"><a class="item__link" href="https://apps.shopify.com/product-quiz-2" rel="noopener"><img class="item__icon" src="/assets/products/quinn.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Quinn AI Product Quiz Builder</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Builds a quiz from your own catalog that matches each shopper to the right product.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li><li class="item" style="--accent:#D9822B"><a class="item__link" href="https://apps.shopify.com/quote-desk" rel="noopener"><img class="item__icon" src="/assets/products/quote-desk.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Quote Desk: AI B2B Quotes</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Adds a request-a-quote button, prices each line, and turns accepted quotes into draft orders.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li><li class="item" style="--accent:#2F7D3A"><a class="item__link" href="https://apps.shopify.com/labelforge-1" rel="noopener"><img class="item__icon" src="/assets/products/easynutrifact.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">EasyNutriFact: Nutrition Facts</span> <span class="visually-hidden">(opens apps.shopify.com)</span><span class="item__line">Makes FDA-style Nutrition Facts and Supplement Facts labels with the rounding rules done for you, ready to print.</span></span><span class="item__meta"><b>Free plan</b>Shopify</span></a></li></ul></section><section class="shelf" aria-labelledby="shelf-web"><div class="shelf__head"><h3 id="shelf-web">On the web</h3><p>Open them in any browser.</p></div><ul class="items" role="list"><li class="item" style="--accent:#14212B"><a class="item__link" href="https://mailmanapi.com" rel="noopener"><img class="item__icon" src="/assets/products/mailmanapi.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">MailmanAPI</span> <span class="visually-hidden">(opens mailmanapi.com)</span><span class="item__line">Certified Mail, letters and postcards sent from your browser or your AI agent. We print and mail them, and you see the exact price first.</span></span><span class="item__meta">mailmanapi.com</span></a></li><li class="item" style="--accent:#14212B"><a class="item__link" href="https://certifiedmailsender.com" rel="noopener"><img class="item__icon" src="/assets/products/certified-mail-sender.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Certified Mail Sender</span> <span class="visually-hidden">(opens certifiedmailsender.com)</span><span class="item__line">Send USPS Certified Mail without an account. Write the letter or upload a PDF, and see the price before you pay.</span></span><span class="item__meta">certifiedmailsender.com</span></a></li><li class="item" style="--accent:#C0407A"><a class="item__link" href="https://attribloom.com" rel="noopener"><img class="item__icon" src="/assets/products/attribloom.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Attribloom</span> <span class="visually-hidden">(opens attribloom.com)</span><span class="item__line">Affiliate programs for iOS apps: connect your app, invite affiliates, and track what they earn. Works for Shopify and the web too.</span></span><span class="item__meta">attribloom.com</span></a></li><li class="item" style="--accent:#3446D3"><a class="item__link" href="https://sibackgroundremover.com" rel="noopener"><img class="item__icon" src="/assets/products/si-background-remover.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">SI Background Remover</span> <span class="visually-hidden">(opens sibackgroundremover.com)</span><span class="item__line">Removes the background from a photo inside your browser. Free, full resolution, no sign-up, and no watermark.</span></span><span class="item__meta"><b>Free</b>sibackgroundremover.com</span></a></li><li class="item" style="--accent:#2563EB"><a class="item__link" href="https://gridfinitygen.com" rel="noopener"><img class="item__icon" src="/assets/products/gridfinity-generator.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">Gridfinity Generator</span> <span class="visually-hidden">(opens gridfinitygen.com)</span><span class="item__line">Set your drawer size and download free STL files for Gridfinity bins and baseplates that fit it.</span></span><span class="item__meta"><b>Free</b>gridfinitygen.com</span></a></li><li class="item" style="--accent:#F2687A"><a class="item__link" href="https://superindex.app" rel="noopener"><img class="item__icon" src="/assets/products/superindex.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">SuperIndex</span> <span class="visually-hidden">(opens superindex.app)</span><span class="item__line">A leaderboard of AI models by benchmark score and token price, with a source behind every number.</span></span><span class="item__meta"><b>Free</b>superindex.app</span></a></li><li class="item" style="--accent:#8B7BFF"><a class="item__link" href="https://superintelligence-plugins.com" rel="noopener"><img class="item__icon" src="/assets/products/si-plugins.svg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="item__text"><span class="item__name">SI Plugins</span> <span class="visually-hidden">(opens superintelligence-plugins.com)</span><span class="item__line">What developers on Reddit and Hacker News say about MCP servers and agent plugins, ranked, with every quote checked.</span></span><span class="item__meta"><b>Free</b>superintelligence-plugins.com</span></a></li></ul></section>
+    </div>
+  </section>
+
+  <section class="section section--tint" aria-labelledby="build-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h2" id="build-title">How we build</h2>
+      </div>
+      <ul class="tenets" role="list">
+        <li>
+          <h3>No ads, nothing sold</h3>
+          <p>We don't sell your data or show you ads for other companies. Each product's privacy policy lists what it collects and why, and this website sets no cookies at all.</p>
+        </li>
+        <li>
+          <h3>Your data stays close</h3>
+          <p>Most of our iPhone and Apple Watch apps keep what you make on your device. When a product needs a server, as MailmanAPI and our Shopify apps do, we say so on its page and in its <a href="/privacy">privacy policy</a>.</p>
+        </li>
+        <li>
+          <h3>A person answers</h3>
+          <p>Write to us and a person reads it, not a queue. We aim to reply within two business days, and <a href="/support">support</a> covers the common questions.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="company-title">
+    <div class="wrap record-grid">
+      <div class="section-head">
+        <h2 class="h2" id="company-title">The company</h2>
+        <p>Legitimate LLC is a single-member limited liability company, formed in Georgia in March 2026. It publishes every product on this page.</p>
+        <div class="actions"><a class="button button--quiet" href="/about">About the studio</a></div>
+      </div>
+      <dl class="record">
+        <dt>Registered name</dt><dd>Legitimate LLC</dd>
+        <dt>Entity</dt><dd>Single-member LLC, Georgia, USA</dd>
+        <dt>Formed</dt><dd>4 March 2026</dd>
+        <dt>Control number</dt><dd>26055272</dd>
+        <dt>Shopify Partner ID</dt><dd>218320942</dd>
+        <dt>Address</dt><dd>8735 Dunwoody Place Ste N<br>Atlanta, GA 30350, USA</dd>
+        <dt>Email</dt><dd><a href="/cdn-cgi/l/email-protection#0e676068614e626b69677a67636f7a6b6f7e7e7d206d6163"><span class="__cf_email__" data-cfemail="bad3d4dcd5fad6dfddd3ced3d7dbcedfdbcacac994d9d5d7">[email&#160;protected]</span></a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="Legitimate, home"><img src="/assets/brand/mark.svg" alt="" width="30" height="30"><span>Legitimate</span></a>
+        <address>Legitimate LLC<br>8735 Dunwoody Place Ste N<br>Atlanta, GA 30350, USA</address>
+      </div>
+      <div class="footer-col"><h2>Work</h2><ul><li><a href="/speedread">SpeedRead</a></li><li><a href="/bullion">Bullion</a></li><li><a href="/orrery">Orrery</a></li><li><a href="/fleet-remote">Fleet Remote</a></li><li><a href="/shopify">Shopify apps</a></li><li><a href="/apps">Everything we make</a></li></ul></div>
+      <div class="footer-col"><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/support">Support</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/terms">Terms of use</a></li></ul></div>
+    </div>
+    <div class="footer-base"><span>Â© 2026 Legitimate LLC, a Georgia limited liability company.</span><span>This site sets no cookies, has no advertising or tracking, and counts anonymous page views with Cloudflare Web Analytics.</span></div>
+  </div>
+</footer>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-scroll-behavior="smooth"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="/assets/logo-mark-BqnShfru.webp" fetchPriority="high"/><link rel="preload" as="image" imageSrcSet="https://storage.dramapilot.com/cdn-cgi/image/format=auto,width=360,quality=72/video/fcca317a8759d27cdc0fda6d561ef02c.jpg 360w, https://storage.dramapilot.com/cdn-cgi/image/format=auto,width=560,quality=72/video/fcca317a8759d27cdc0fda6d561ef02c.jpg 560w, https://storage.dramapilot.com/cdn-cgi/image/format=auto,width=720,quality=72/video/fcca317a8759d27cdc0fda6d561ef02c.jpg 720w, https://storage.dramapilot.com/cdn-cgi/image/format=auto,width=960,quality=72/video/fcca317a8759d27cdc0fda6d561ef02c.jpg 960w" imageSizes="(max-width: 768px) 92vw, 560px" fetchPriority="high" referrerPolicy="no-referrer"/><link rel="stylesheet" href="/assets/global-BoSOuJCl.css" data-precedence="default"/><link rel="stylesheet" href="/assets/index-D8DuMFaX.css" data-precedence="default"/><title>DramaPilot - AI Short Drama Generator &amp; AI Film Creator</title><meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)"/><meta name="description" content="Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools."/><meta name="keywords" content="AI short drama generator,AI micro drama,vertical short drama,AI script generator,AI storyboard,character turnaround,episode production,text to short drama"/><meta name="robots" content="index, follow"/><meta property="og:title" content="DramaPilot - AI Short Drama Generator &amp; AI Film Creator"/><meta property="og:description" content="Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools."/><meta property="og:url" content="https://dramapilot.com/"/><meta property="og:site_name" content="DramaPilot"/><meta property="og:locale" content="en_US"/><meta property="og:image" content="https://dramapilot.com/preview.png"/><meta property="og:locale:alternate" content="hi_IN"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="DramaPilot - AI Short Drama Generator &amp; AI Film Creator"/><meta name="twitter:description" content="Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools."/><meta name="twitter:image" content="https://dramapilot.com/preview.png"/><link rel="modulepreload" href="/assets/index-BJXcLCXN.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/rolldown-runtime-BWaJ3C7D.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/vendor-react-BxaCfcS9.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/_-_locale_--5R6LLlj.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/sonner-BK0t41Yx.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/_-_locale_-Cw310SUa.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/_landing-3NHQAVtB.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/_landing-CswaON4i.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/render-BfWfoN3M.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/_landing-D782wgmm.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/vendor-icons-CkzSvPw9.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/short-drama-content-language-BuZKRwyf.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/short-drama-mentions-DEdW_NdI.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/components-DpL_unB-.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/content-language-picker-BbJxPzzK.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/delete-project-dialog-CtAA-m3v.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/dialog-BZMaqem4.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/short-drama-dialog-CieVQcvJ.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/docx-file-validation-BwVSkTXl.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/insufficient-credits-dialog-CVtXnBEf.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/landing-shell-Bv7B3QTT.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/project-card-D1WuezkZ.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/studio-header-BtppYz6N.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/style-picker-dialog-CPPkxpxL.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/media-preview-DTV0ff_T.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/use-project-creation-CEuULEG0.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/use-session-draft-DbYiTOLb.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/use-short-drama-request-error-BxW5rwMR.js" fetchPriority="low"/><link rel="modulepreload" href="/assets/use-short-drama-request-signal-BbRswwsf.js" fetchPriority="low"/><link rel="preconnect" href="https://storage.dramapilot.com"/><link rel="icon" href="/favicon.ico"/><link rel="alternate icon" href="/favicon.ico"/><link rel="apple-touch-icon" href="/apple-touch-icon.png"/><link rel="canonical" href="https://dramapilot.com/"/><link rel="alternate" hrefLang="en" href="https://dramapilot.com/"/><link rel="alternate" hrefLang="zh" href="https://dramapilot.com/zh"/><link rel="alternate" hrefLang="es" href="https://dramapilot.com/es"/><link rel="alternate" hrefLang="pt-BR" href="https://dramapilot.com/pt-BR"/><link rel="alternate" hrefLang="id" href="https://dramapilot.com/id"/><link rel="alternate" hrefLang="ja" href="https://dramapilot.com/ja"/><link rel="alternate" hrefLang="ko" href="https://dramapilot.com/ko"/><link rel="alternate" hrefLang="zh-TW" href="https://dramapilot.com/zh-TW"/><link rel="alternate" hrefLang="ms" href="https://dramapilot.com/ms"/><link rel="alternate" hrefLang="fr" href="https://dramapilot.com/fr"/><link rel="alternate" hrefLang="ar" href="https://dramapilot.com/ar"/><link rel="alternate" hrefLang="vi" href="https://dramapilot.com/vi"/><link rel="alternate" hrefLang="hi" href="https://dramapilot.com/hi"/><link rel="alternate" hrefLang="x-default" href="https://dramapilot.com/"/><meta property="og:locale:alternate" content="zh_CN"/><meta property="og:locale:alternate" content="es_MX"/><meta property="og:locale:alternate" content="pt_BR"/><meta property="og:locale:alternate" content="id_ID"/><meta property="og:locale:alternate" content="ja_JP"/><meta property="og:locale:alternate" content="ko_KR"/><meta property="og:locale:alternate" content="zh_TW"/><meta property="og:locale:alternate" content="ms_MY"/><meta property="og:locale:alternate" content="fr_FR"/><meta property="og:locale:alternate" content="ar_SA"/><meta property="og:locale:alternate" content="vi_VN"/></head><body class="overflow-x-hidden"><span hidden=""></span><a href="#main-content" class="bg-primary text-primary-foreground sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-full focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:shadow-lg">Skip to main content</a><!--$--><!--/$--><!--$--><!--$--><!--$--><script>((e, i, s, u, m, a, l, h) => {
+	let d = document.documentElement, w = ["light", "dark"];
+	function p(n) {
+		(Array.isArray(e) ? e : [e]).forEach((y) => {
+			let k = y === "class", S = k && a ? m.map((f) => a[f] || f) : m;
+			k ? (d.classList.remove(...S), d.classList.add(a && a[n] ? a[n] : n)) : d.setAttribute(y, n);
+		}), R(n);
+	}
+	function R(n) {
+		h && w.includes(n) && (d.style.colorScheme = n);
+	}
+	function c() {
+		return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+	}
+	if (u) p(u);
+	else try {
+		let n = localStorage.getItem(i) || s;
+		p(l && n === "system" ? c() : n);
+	} catch (n) {}
+})("class","theme","system",null,["light","dark"],null,true,true)</script><!--$--><!--$--><div class="bg-background text-foreground min-h-screen overflow-x-clip"><!--$--><!--/$--><main><div id="main-content" tabindex="-1" class="outline-none"></div><!--$--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://dramapilot.com/#organization","name":"DramaPilot","description":"Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools.","url":"https://dramapilot.com/","logo":{"@type":"ImageObject","url":"https://dramapilot.com/logo.png","width":1024,"height":1024},"sameAs":["https://x.com/dramapilot","https://discord.com/invite/8mrdXBsRhN"]},{"@type":"WebSite","@id":"https://dramapilot.com/#website","name":"DramaPilot","url":"https://dramapilot.com/","publisher":{"@id":"https://dramapilot.com/#organization"}},{"@type":"SoftwareApplication","@id":"https://dramapilot.com/#software","name":"DramaPilot","description":"Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools.","url":"https://dramapilot.com/","inLanguage":"en-US","applicationCategory":"MultimediaApplication","operatingSystem":"Web","publisher":{"@id":"https://dramapilot.com/#organization"}},{"@type":"WebPage","@id":"https://dramapilot.com/#webpage","name":"DramaPilot - AI Short Drama Generator & AI Film Creator","description":"Create complete AI short dramas from one idea with script, character, scene, storyboard, video, and episode production tools.","url":"https://dramapilot.com/","inLanguage":"en-US","isPartOf":{"@id":"https://dramapilot.com/#website"}}]}</script><div data-dp-home="true" class="bg-[var(--sd-bg)]"><style>
+[data-dp-home],
+[data-dp-menu] {
+  color-scheme: light;
+  --sd-primary: #6964FF;            /* 主色 */
+  --sd-primary-hover: #5751F5;
+  --sd-primary-button: #5B55F0;     /* 按钮专用主色（白字对比度 5.25:1，WCAG AA） */
+  --sd-primary-button-hover: #4F49E0;
+  --sd-primary-contrast: #FFFFFF;   /* 白色 */
+  --sd-primary-disabled: #D2D0FF;   /* 主色·禁用 */
+  --sd-primary-disabled-text: #FFFFFF;
+  --sd-danger: #FF4D4F;
+  --sd-accent: #6964FF;             /* 主色 */
+  --sd-accent-soft: rgba(105, 100, 255, 0.1);
+  --sd-text: #333333;               /* 文字1 */
+  --sd-text-2: #666666;             /* 文字2 */
+  --sd-text-muted: #999999;         /* 文字3 */
+  --sd-text-soft: #AEAEB2;
+  --sd-border: #E5E5E5;             /* 分割线 */
+  --sd-border-strong: #D5D5DB;
+  --sd-header-foreground: var(--sd-text);       /* 标题栏 文字1 */
+  --sd-header-icon-muted: var(--sd-text-muted); /* 标题栏 文字3 */
+  --sd-header-control-border: var(--sd-border); /* 标题栏 分割线 */
+  --sd-bg: #FFFFFF;
+  --sd-panel: #FFFFFF;              /* 白色 */
+  --sd-panel-muted: #F7F7F7;        /* 背景色 */
+  --sd-surface-elevated: #F2F2F5;
+  --sd-shadow: 0 18px 40px -24px rgba(31, 31, 51, 0.25);
+  --sd-shadow-soft: 0 8px 24px -18px rgba(31, 31, 51, 0.2);
+  --sd-media-fallback: #F2F2F5;
+  --sd-media-fallback-strong: #E7E6FF;
+  --sd-media-pending: #F1F1F1;      /* 设计稿待生成图片底色，也用作加载骨架底色 */
+  --sd-placeholder: #999999;
+  --sd-menu-shadow: 0 9px 28px 0 rgba(0, 0, 0, 0.05),
+    0 12px 48px 16px rgba(0, 0, 0, 0.03), 0 6px 16px -8px rgba(0, 0, 0, 0.08);
+}
+
+.dark [data-dp-home],
+.dark [data-dp-menu] {
+  color-scheme: dark;
+  --sd-primary-hover: #7b77ff;
+  --sd-primary-button: #5B55F0;     /* 暗色下保持白字对比度 5.25:1（WCAG AA） */
+  --sd-primary-button-hover: #4F49E0;
+  --sd-primary-disabled: color-mix(in srgb, var(--color-primary) 26%, var(--color-muted));
+  --sd-primary-disabled-text: color-mix(in srgb, #ffffff 50%, var(--color-muted-foreground));
+  --sd-danger: #ff5a5f;
+  --sd-accent: #8c88ff;
+  --sd-accent-soft: color-mix(in srgb, var(--color-primary) 22%, transparent);
+  --sd-text: var(--color-foreground);
+  --sd-text-2: color-mix(in srgb, var(--color-foreground) 76%, var(--color-muted-foreground));
+  --sd-text-muted: var(--color-muted-foreground);
+  --sd-text-soft: color-mix(in srgb, var(--color-muted-foreground) 80%, transparent);
+  --sd-border: var(--color-border);
+  --sd-border-strong: color-mix(in srgb, var(--color-border) 58%, var(--color-foreground) 42%);
+  --sd-bg: var(--color-background);
+  --sd-panel: var(--color-card);
+  --sd-panel-muted: color-mix(in srgb, var(--color-card) 64%, var(--color-muted));
+  --sd-surface-elevated: color-mix(in srgb, var(--color-card) 88%, var(--color-background));
+  --sd-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.6);
+  --sd-shadow-soft: 0 8px 24px -18px rgba(0, 0, 0, 0.5);
+  --sd-media-fallback: color-mix(in srgb, var(--color-card) 78%, var(--color-background));
+  --sd-media-fallback-strong: color-mix(in srgb, var(--color-primary) 24%, var(--color-card));
+  --sd-media-pending: color-mix(in srgb, var(--color-muted) 72%, var(--color-card));
+  --sd-placeholder: color-mix(in srgb, var(--color-muted-foreground) 76%, transparent);
+  --sd-menu-shadow: 0 9px 28px 0 rgba(0, 0, 0, 0.5),
+    0 12px 48px 16px rgba(0, 0, 0, 0.34), 0 6px 16px -8px rgba(0, 0, 0, 0.6);
+}
+
+[data-dp-home] textarea {
+  background: transparent !important;
+  color: var(--sd-text) !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+[data-dp-home] textarea::placeholder {
+  color: var(--sd-text-muted) !important;
+}
+    body {
+      padding-bottom: calc(6.5rem + env(safe-area-inset-bottom));
+    }
+  }
+    body {
+      padding-bottom: calc(8rem + env(safe-area-inset-bottom));
+    }
+  }

@@ -1,0 +1,318 @@
+{
+  "objects": [
+    {
+      "downloads": {
+        "monthly": 2825675,
+        "weekly": 585690
+      },
+      "dependents": "162",
+      "updated": "2026-12-28T06:56:35.129Z",
+      "searchScore": 111.95568,
+      "package": {
+        "name": "pdf2json",
+        "keywords": [
+          "pdf",
+          "pdf parser",
+          "pdf2json",
+          "convert pdf to json",
+          "convert pdf form to json",
+          "server side PDF parser",
+          "port pdf.js to node.js",
+          "PDF to text",
+          "PDF text extractor",
+          "PDF binary to text",
+          "PDF form extractor",
+          "command line utility to parse pdf to json",
+          "JSON",
+          "javascript",
+          "PDF canvas",
+          "pdf-parser",
+          "pdf-to-json",
+          "pdf-to-text",
+          "pdf-extraction",
+          "pdf-form",
+          "acroform",
+          "form-fields",
+          "pdfjs",
+          "nodejs",
+          "typescript",
+          "cli"
+        ],
+        "version": "4.1.2",
+        "description": "PDF to JSON parser for Node.js: extract text, form fields and layout from PDF files. Zero dependencies, TypeScript types, CLI included.",
+        "sanitized_name": "pdf2json",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "Apache-2.0",
+        "date": "2026-12-26T01:06:16.505Z",
+        "links": {
+          "homepage": "https://github.com/modesty/pdf2json",
+          "repository": "git+https://github.com/modesty/pdf2json.git",
+          "bugs": "https://github.com/modesty/pdf2json/issues",
+          "npm": "https://www.npmjs.com/package/pdf2json"
+        }
+      },
+      "score": {
+        "final": 111.95568,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 7252411,
+        "weekly": 1690565
+      },
+      "dependents": "139",
+      "updated": "2026-12-28T06:49:50.712Z",
+      "searchScore": 107.808266,
+      "package": {
+        "name": "officeparser",
+        "keywords": [
+          "office",
+          "docx",
+          "pptx",
+          "xlsx",
+          "odt",
+          "odp",
+          "ods",
+          "odg",
+          "pdf",
+          "rtf",
+          "csv",
+          "parser",
+          "text extraction",
+          "document parser",
+          "word",
+          "excel",
+          "powerpoint",
+          "spreadsheet",
+          "presentation",
+          "slides",
+          "ast",
+          "ocr",
+          "typescript",
+          "browser",
+          "metadata",
+          "formatting",
+          "attachments",
+          "tesseract",
+          "pdf.js",
+          "structured-data",
+          "openoffice",
+          "libreoffice",
+          "generator",
+          "rag",
+          "chunking",
+          "markdown",
+          "html",
+          "epub",
+          "ebook",
+          "latex",
+          "tex",
+          "beamer",
+          "overleaf"
+        ],
+        "version": "8.9.1",
+        "description": "A robust, strictly-typed Node.js and Browser library for parsing office files (.docx, .pptx, .xlsx, .odt, .odp, .ods, .odg, .pdf, .rtf, .csv, .md, .html, .epub, .tex) and generating high-fidelity outputs in DOCX, ODT, XLSX, ODS, PPTX, ODP, LaTeX, Markdown",
+        "sanitized_name": "officeparser",
+        "publisher": {
+          "actor": {
+            "name": "harshankur",
+            "type": "user"
+          },
+          "trustedPublisher": {
+            "oidcConfigId": "46eca351-4ec7-4466-80f4-58b4ab1e3327",
+            "id": "github"
+          }
+        },
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-12-17T01:56:49.411Z",
+        "links": {
+          "homepage": "https://officeparser.harshankur.com",
+          "repository": "git+https://github.com/harshankur/officeParser.git",
+          "bugs": "https://github.com/harshankur/officeParser/issues",
+          "npm": "https://www.npmjs.com/package/officeparser"
+        }
+      },
+      "score": {
+        "final": 107.808266,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 89850613,
+        "weekly": 22125335
+      },
+      "dependents": "1496",
+      "updated": "2026-12-28T06:57:07.245Z",
+      "searchScore": 103.90752,
+      "package": {
+        "name": "pdfkit",
+        "keywords": [
+          "pdf",
+          "pdf writer",
+          "pdf generator",
+          "graphics",
+          "document",
+          "vector"
+        ],
+        "version": "0.21.0",
+        "description": "A JavaScript PDF generation library",
+        "sanitized_name": "pdfkit",
+        "publisher": {},
+        "maintainers": [
+          {},
+          {},
+          {},
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-11-20T03:58:22.664Z",
+        "links": {
+          "homepage": "http://pdfkit.org/",
+          "repository": "git+https://github.com/foliojs/pdfkit.git",
+          "bugs": "https://github.com/foliojs/pdfkit/issues",
+          "npm": "https://www.npmjs.com/package/pdfkit"
+        }
+      },
+      "score": {
+        "final": 103.90752,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 1784018365,
+        "weekly": 414056425
+      },
+      "dependents": "8094",
+      "updated": "2026-12-28T06:49:50.950Z",
+      "searchScore": 99.66182,
+      "package": {
+        "name": "",
+        "keywords": [
+          "babel",
+          "javascript",
+          "parser",
+          "tc39",
+          "ecmascript",
+          ""
+        ],
+        "version": "8.1.9",
+        "description": "A JavaScript parser",
+        "sanitized_name": "",
+        "publisher": {
+          "actor": {
+            "name": "nicolo-ribaudo",
+            "type": "user"
+          },
+          "trustedPublisher": {
+            "oidcConfigId": "36a144f8-d0fc-469f-b79b-346a5c607fd7",
+            "id": "github"
+          },
+          "approver": {
+            "name": "jlhwung"
+          }
+        },
+        "maintainers": [
+          {},
+          {},
+          {},
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-12-18T18:39:46.072Z",
+        "links": {
+          "homepage": "https://babel.dev/docs/en/next/babel-parser",
+          "repository": "git+https://github.com/babel/babel.git",
+          "bugs": "https://github.com/babel/babel/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22pkg%3A+parser+%28babylon%29%22+is%3Aopen",
+          "npm": "https://www.npmjs.com/package/@babel/parser"
+        }
+      },
+      "score": {
+        "final": 99.66182,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 32675432,
+        "weekly": 7664232
+      },
+      "dependents": "5",
+      "updated": "2026-12-28T07:01:25.480Z",
+      "searchScore": 98.54031,
+      "package": {
+        "name": "",
+        "keywords": [],
+        "version": "1.1.1",
+        "description": "SVG parsing for react-pdf",
+        "sanitized_name": "",
+        "publisher": {
+          "trustedPublisher": {
+            "oidcConfigId": "",
+            "id": "github"
+          }
+        },
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-08-23T02:40:39.022Z",
+        "links": {
+          "homepage": "https://github.com/diegomura/react-pdf#readme",
+          "repository": "git+https://github.com/diegomura/react-pdf.git",
+          "bugs": "https://github.com/diegomura/react-pdf/issues",
+          "npm": "https://www.npmjs.com/package/@react-pdf/svg"
+        }
+      },
+      "score": {
+        "final": 98.54031,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    }
+  ],
+  "total": 95593,
+  "time": "2026-12-28T17:22:10.262Z"
+}

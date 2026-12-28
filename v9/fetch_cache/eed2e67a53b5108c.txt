@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="The veraPDF project, definitive, open source PDF/A validation.">
+	<meta name="author" content="veraPDF Consortium">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<title>Software | veraPDF</title>
+  <link href="../wp-content/themes/verapdf/includes/img/favicon.ico" rel="icon" type="image/x-icon" />
+
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://verapdf.org/xmlrpc.php">
+
+	<link rel='dns-prefetch' href='https://ajax.googleapis.com/' />
+<link rel='dns-prefetch' href='https://verapdf.org/' />
+<link rel='dns-prefetch' href='https://s.w.org/' />
+<link rel="alternate" type="application/rss+xml" title="veraPDF &raquo; Feed" href="https://verapdf.org/feed/" />
+<link rel="alternate" type="application/rss+xml" title="veraPDF &raquo; Comments Feed" href="https://verapdf.org/comments/feed/" />
+<link rel='stylesheet' id='wp-block-library-css'  href='../wp-includes/css/dist/block-library/style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='verapdf-bootstrap-wp-css'  href='../wp-content/themes/verapdf/includes/css/bootstrap-wp.css' type='text/css' media='all' />
+<link rel='stylesheet' id='verapdf-bootstrap-css'  href='../wp-content/themes/verapdf/includes/resources/bootstrap/css/bootstrap.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='verapdf-font-awesome-css'  href='../wp-content/themes/verapdf/includes/css/font-awesome.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='verapdf-style-css'  href='../wp-content/themes/verapdf/style.css' type='text/css' media='all' />
+<link rel='https://api.w.org/' href='https://verapdf.org/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../xmlrpc.php" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.0.30" />
+<link rel="canonical" href="index.html" />
+<link rel='shortlink' href='https://verapdf.org/?p=64' />
+<link rel="alternate" type="application/json+oembed" href="https://verapdf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fverapdf.org%2Fsoftware%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://verapdf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fverapdf.org%2Fsoftware%2F&#038;format=xml" />
+
+	<!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+	<script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+	<![endif]-->
+
+	<!-- Google analytics -->
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+		// veraPDF Tracking Code
+	  ga('create', 'UA-64476051-1', 'auto');
+	  ga('send', 'pageview');
+		// PREFORMA Tracking Code
+		ga('create', 'UA-25697327-3', 'auto', {'name' : 'preformaTracker'});
+	  ga('preformaTracker.send', 'pageview');
+	</script>
+</head>
+
+<body class="page-template-default page page-id-64 group-blog">
+
+		
+	<nav class="site-navigation" id="top">
+			<div class="container">
+			<div class="row">
+				<div class="site-navigation-inner col-sm-10">
+					<div class="navbar navbar-default">
+						<div class="navbar-header">
+							<!-- .navbar-toggle is used as the toggle for collapsed navbar content -->
+							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+								<span class="sr-only">Toggle navigation </span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+
+							<!-- Your site title as branding in the menu -->
+							<a class="navbar-brand" href="/home/" title="veraPDF" rel="home">veraPDF</a>
+						</div>
+
+						<!-- The WordPress Menu goes here -->
+						<div class="collapse navbar-collapse"><ul id="main-menu" class="nav navbar-nav"><li id="menu-item-20" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20"><a title="Project" href="/project/">Project</a></li>
+<li id="menu-item-66" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-64 current_page_item menu-item-66 active"><a title="Software" href="/">Software</a></li>
+<li id="menu-item-74" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-74"><a title="Roadmap" href="/roadmap/">Roadmap</a></li>
+<li id="menu-item-36" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36"><a title="Community" href="/community/">Community</a></li>
+<li id="menu-item-42" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42"><a title="News" href="/news/">News</a></li>
+<li id="menu-item-545" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-545"><a title="Donate" href="/donate/">Donate</a></li>
+</ul></div>					</div><!-- .navbar -->
+				</div>
+  			<div class="col-sm-2 text-center">
+	  			<a href="https://lists.verapdf.org/postorius/lists/users.lists.verapdf.org/" title="subscribe" class="btn btn-lg">Subscribe&nbsp;&nbsp;<i class="fa fa-envelope"></i></a>
+		  	</div>
+			</div>
+		</div><!-- .container -->
+	</nav><!-- .site-navigation -->
+
+	<header id="masthead" class="page-header radialmask" role="banner">
+    <div class="container">
+      <div class="row">
+          <h1>Software</h1>
+          <p class="lead">From GitHub projects to downloadable software</p>
+      </div><!-- .row -->
+    </div><!-- .container -->
+</header><!-- #masthead -->
+
+<section class="main-content">
+	<div class="container">
+		<div class="row">
+			<div id="content" class="main-content-inner col-sm-12">
+
+	
+		
+<article id="post-64" class="post-64 page type-page status-publish hentry">
+	<div class="entry-content">
+		<div class="entry-content-thumbnail">
+					</div>
+		<p class="lead">An overview of development status, version numbering and quality management.</p>
+<h2>Software Releases</h2>
+<h3>veraPDF Prototyping</h3>
+<p>We&#8217;re currently in the the prototyping phase, our future plans are on our <a href="../roadmap.html">Roadmap page</a>. Right now we&#8217;re focusing on PDF/A and PDF/UA validation fundamentals and making regular software releases as we develop new features.</p>
+<h4>Versioning</h4>
+<p>We&#8217;ve adopted <a href="http://semver.org/">semantic versioning</a> with the proviso that we were delivering 1.x.x software at least until the end of PREFORMA&#8217;s prototyping phase at the end of 2016. At the moment we are delivering two types of releases:</p>
+<ul>
+<li>development releases which will have odd numbered minor versions, e.g. 1.23.x, 1.25.x, 1.27.x, etc. and</li>
+<li>official releases with even numbered minor versions, e.g. 1.24.x, 1.26.x, etc..</li>
+</ul>
+<h4>Get the Latest veraPDF Installer</h4>
+<p>Our installer is currently in a java based installer with supporting scripts to start the installer.</p>
+<p class="text-center"><a class="btn btn-primary btn-lg" href="https://software.verapdf.org/rel/verapdf-installer.zip">veraPDF for Windows</a><a class="btn btn-primary btn-lg" href="https://software.verapdf.org/rel/verapdf-installer.zip">veraPDF for Mac</a><a class="btn btn-primary btn-lg" href="https://software.verapdf.org/rel/verapdf-installer.zip">veraPDF for Linux</a></p>
+<p>Installation instructions are available <a href="/install/">here</a>.</p>
+<h4>Development Downloads</h4>
+<p>We&#8217;re making all of our successful development snapshots available in our <a href="https://software.verapdf.org/dev/">downloads area</a>. The latest development release can always be obtained at this linkÂ <a href="https://software.verapdf.org/dev/verapdf-installer.zip">https://software.verapdf.org/dev/verapdf-installer.zip</a>.</p>
+<p>We emphasise that these are development prototypes with accompanying bugs and missing features. You&#8217;re welcome to try them at your own risk, but we offer no support or guarantees.</p>
+<h2>Documentation</h2>
+<p>The detailed technical veraPDF documentation is available atÂ <a href="https://docs.verapdf.org">https://docs.verapdf.org</a>.</p>
+<h2>GitHub</h2>
+<p>veraPDF&#8217;sÂ <a href="https://github.com/verapdf">GitHub page</a>.</p>
+<h3>A beginners guide to veraPDF projects</h3>
+<h4>The veraPDF Validation Model Projects</h4>
+<p>We&#8217;re developing theÂ PDF/A validation model in a domain specific language using <a href="https://eclipse.org/Xtext/">Xtext</a> in two GitHub projects. These model projects both produce Java Archives (JARs) for use by the library project and veraPDF model developers.</p>
+<h5>veraPDF-model-syntax</h5>
+<p>The <a href="https://github.com/veraPDF/veraPDF-model-syntax">veraPDF-model-syntax project</a>:</p>
+<ul>
+<li>defines the Xtext grammar for the model DSL; and</li>
+<li>provides <a href="https://eclipse.org/">Eclipse IDE</a> support for developing the model.</li>
+</ul>
+<h5>veraPDF-model</h5>
+<p>The <a href="https://github.com/veraPDF/veraPDF-model">veraPDF-model project</a> describes the veraPDF validation model using the DSL. The description is used to generate Java interface definitions for the model for implementation in the veraPDF-library.</p>
+<h4>The veraPDF Validation Library</h4>
+<p>The <a href="https://github.com/veraPDF/veraPDF-library">veraPDF-library project</a> implements the model API and calls either the <a href="https://github.com/veraPDF/veraPDF-parser">veraPDF Greenfield PDF parser</a> or the <a href="http://pdfbox.apache.org">Apache PDFBox project&#8217;s</a> PDF parser in order to populate it. The library is available in 3 forms:</p>
+<ul>
+<li>a Java Archive (JAR) distribution available through Maven for developers wishing to use our PDF Validation engine in their own software;</li>
+<li>a simple GUI application for desktop users; and</li>
+<li>a command line application for experienced users.</li>
+</ul>
+<h4>Validation Profiles and Test corpora</h4>
+<p>README files provide download and build instructions.</p>
+<p>The <a href="https://github.com/veraPDF/veraPDF-corpus">test files (corpora)</a> are also assembled on GitHub. Unreviewed submissions can be found in the <a href="https://github.com/veraPDF/veraPDF-corpus/tree/staging">staging branch</a>.</p>
+<hr />
+<h2>Software Quality</h2>
+<p>Developing PDF/A validator that&#8217;s supported by the whole PDF industry means following software development best practices.<br />We&#8217;re creating a Continuous Deployment/Release environment so that software&#8217;s available as soon as it&#8217;s ready.</p>
+<h3>Automated build workflows</h3>
+<p>All of our software projects are equipped with the automated builds based on GitHub actions. See, for example,Â <a href="https://github.com/veraPDF/veraPDF-apps/actions">https://github.com/veraPDF/veraPDF-apps/actions</a>Â for the current build status of <a href="https://github.com/veraPDF/veraPDF-apps">veraPDF-apps</a> GitHub repository.</p>
+<h3>Jenkins</h3>
+<p>We&#8217;re using the <a title="Open Preservation Foundation home page" href="https://openpreservation.org">OPF</a> hosted <a title="OPF Jenkins" href="https://jenkins.openpreservation.org/">Jenkins server</a>. The current status of all active veraPDF jobs can be <a title="veraPDF active jobs" href="https://jenkins.openpreservation.org/job/veraPDF/">seen here</a>.Â </p>
+<h3>Static code analysis</h3>
+<p>We use <a href="https://about.codecov.io/">Codecov</a> and <a href="https://www.codacy.com/">Codacy</a> tools as a part of automated build workflows as additional quality assurance gateways to ensure the code quality.</p>
+
+
+<p></p>
+			</div><!-- .entry-content -->
+	</article><!-- #post-## -->
+
+		
+	
+	      </div><!-- close .*-inner (main-content or sidebar, depending if sidebar is used) -->
+    </div><!-- close .row -->
+  </div><!-- close .container -->
+</section><!-- close .main-content -->
+
+<footer id="colophon" class="site-footer" role="contentinfo">
+    <div class="container">
+    <div class="row">
+      <div class="site-footer-inner col-sm-2">
+        <div class="back-to-top text-left">
+          <a class="back-to-top" href="/#top">Back to top</a>
+        </div>
+      </div>
+      <div class="site-footer-inner col-sm-8">
+        <div class="site-info">
+                    <span>Copyright &copy; 2015 - 2026 veraPDF consortium</span>
+        </div><!-- close .site-info -->
+      </div>
+      <div class="site-footer-inner col-sm-2">
+        <div class="cc-info text-left small">
+          <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />
+          <small>Except where otherwise noted site content created by the <a xmlns:cc="http://creativecommons.org/ns#" href="/" property="cc:attributionName" rel="cc:attributionURL"> veraPDF Consortium</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.</small>
+        </div>
+      </div>
+    </div>
+  </div><!-- close .container -->
+</footer><!-- close #colophon -->
+
+<script type='text/javascript' src='https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js?ver=1.11.3'></script>
+<script type='text/javascript' src='../wp-content/themes/verapdf/includes/resources/bootstrap/js/bootstrap.min.js'></script>
+<script type='text/javascript' src='../wp-content/themes/verapdf/includes/js/bootstrap-wp.js'></script>
+<script type='text/javascript' src='../wp-content/themes/verapdf/includes/js/skip-link-focus-fix.js'></script>
+<script type='text/javascript' src='../wp-content/themes/verapdf/includes/js/ie10-viewport-bug-workaround.js'></script>
+<script type='text/javascript' src='../wp-includes/js/wp-embed.min.js'></script>
+
+</body>
+</html>
+<svg height="0" width="0" xmlns="http://www.w3.org/2000/svg">
+<filter id="drop-shadow">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+<feOffset dx="12" dy="12" result="offsetblur"/>
+<feFlood flood-color="rgba(0,0,0,0.5)"/>
+<feComposite in2="offsetblur" operator="in"/>
+<feMerge>
+<feMergeNode/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</svg>

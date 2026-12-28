@@ -1,0 +1,33 @@
+{
+  "run_id": "v9_run_601",
+  "card_id": "WAVE-02",
+  "reel_script": {
+    "duration_seconds": 15,
+    "format": "9:16 vertical Reel / Short (silent-readable captions plus soft paper-rustle audio)",
+    "beats": [
+      "0 to 2s (Hook): Split-screen — left shows messy 35-min Canva grid and blank CapCut timeline; text overlay: 'Still editing a Valentine card in 3 apps?'",
+      "2 to 6s (Input): Fast screen recording dropping 5 couple photos and typing 2 inside jokes into the single 2-minute form.",
+      "6 to 11s (3-Artifact Reveal): Whip-pan across (1) A4 bouquet-wrap retro newspaper printed around roses, (2) phone tapping open the wax-seal envelope link, and (3) crisp 9:16 Reel reveal MP4.",
+      "11 to 15s (CTA): Text overlay: 'Preview all 3 free before you pay — early Valentine 2027 drop. Link in bio.'"
+    ]
+  },
+  "landing_copy": {
+    "headline": "Turn 5 couple photos into a Valentine Newspaper PDF, Envelope Link, and Reveal Reel",
+    "subhead": "Skip 35 minutes of Canva columns and separate video apps. Fill one 2-minute questionnaire, preview all 3 gifts free with a watermark, and only pay when you are ready to print and send.",
+    "bullets": [
+      "Print-ready A4 and bouquet-wrap retro Couple Newspaper PDF with crisp vintage headlines",
+      "Mobile-first opening-envelope website link with custom slug, passcode option, and playful prompt",
+      "12-second 9:16 reveal Reel MP4 ready for Instagram Reels, TikTok, or WhatsApp Status",
+      "No subscription — one-time unlock after you approve the live preview"
+    ],
+    "cta_primary": "Build your free preview",
+    "cta_secondary": "See sample newspaper and envelope link"
+  },
+  "price": "$7.99 USD one-time (Rs 299 INR India launch tier; no subscription)",
+  "prelaunch_disclosure": "Early-access Valentine's Day 2027 release: you can build and inspect the full watermarked preview of the newspaper PDF, envelope link, and Reel for free before paying. Payment unlocks clean downloadable files and link publishing. If any export fails to render on your device, we issue a full refund within 14 days.",
+  "funnel_targets": {
+    "visits_to_uploads": 0.03,
+    "uploads_to_exports": 0.2,
+    "exports_to_payments": 0.02
+  }
+}

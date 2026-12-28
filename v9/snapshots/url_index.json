@@ -1,0 +1,590 @@
+{
+  "https://trends.google.com/trending/rss?geo=US": {
+    "snapshot_path": "v9\\fetch_cache\\b2e86c0dabf20ac9.txt",
+    "sha256": "b004fc4464401e0a06260cacb2842e790e926922936717d071bc964e396e637a",
+    "retrieved_at": "2026-12-28T17:21:41.569329+00:00",
+    "source_label": "google_trends_rss"
+  },
+  "https://trends.google.com/trending/rss?geo=IN": {
+    "snapshot_path": "v9\\fetch_cache\\8237ef2dec17e0d2.txt",
+    "sha256": "b5bc95841bcadaf58f08cc0d8559585cd32c5556bf721941c613f8b191bd66df",
+    "retrieved_at": "2026-12-28T17:21:43.554096+00:00",
+    "source_label": "google_trends_rss"
+  },
+  "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/25/apps.json": {
+    "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+    "sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b",
+    "retrieved_at": "2026-12-28T17:21:48.160722+00:00",
+    "source_label": "apple_top_free_us"
+  },
+  "https://rss.applemarketingtools.com/api/v2/in/apps/top-free/25/apps.json": {
+    "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+    "sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b",
+    "retrieved_at": "2026-12-28T17:21:50.588984+00:00",
+    "source_label": "apple_top_free_in"
+  },
+  "https://itunes.apple.com/us/rss/topfreeapplications/limit=25/genre=6008/json": {
+    "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+    "sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459",
+    "retrieved_at": "2026-12-28T17:21:52.204735+00:00",
+    "source_label": "apple_photo_video_us"
+  },
+  "https://itunes.apple.com/in/rss/topfreeapplications/limit=25/genre=6008/json": {
+    "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+    "sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26",
+    "retrieved_at": "2026-12-28T17:21:54.200214+00:00",
+    "source_label": "apple_photo_video_in"
+  },
+  "https://itunes.apple.com/us/rss/topfreeapplications/limit=25/genre=6016/json": {
+    "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+    "sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be",
+    "retrieved_at": "2026-12-28T17:21:56.105847+00:00",
+    "source_label": "apple_entertainment_us"
+  },
+  "https://itunes.apple.com/in/rss/topfreeapplications/limit=25/genre=6016/json": {
+    "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+    "sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff",
+    "retrieved_at": "2026-12-28T17:21:57.892668+00:00",
+    "source_label": "apple_entertainment_in"
+  },
+  "https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2": {
+    "snapshot_path": "v9\\fetch_cache\\96519abe3266af95.txt",
+    "sha256": "8fa607be7132d27875ec4a8abe554d43c77f1b276d2f5da880c6174920a358f8",
+    "retrieved_at": "2026-12-28T17:22:00.172793+00:00",
+    "source_label": "shopify_app_reviews"
+  },
+  "https://apps.shopify.com/bold-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2": {
+    "snapshot_path": "v9\\fetch_cache\\8a7b8604c1e296fa.txt",
+    "sha256": "b9e9974b08cbb326eec48b9b527eb875aa7a16057318c004a48bf8dff5921ea3",
+    "retrieved_at": "2026-12-28T17:22:02.141543+00:00",
+    "source_label": "shopify_app_reviews"
+  },
+  "https://itunes.apple.com/us/rss/customerreviews/id=584606479/sortBy=mostRecent/json": {
+    "snapshot_path": "v9\\fetch_cache\\3169fdd6b91dd996.txt",
+    "sha256": "21d7fe04995522f68660fdf5ce00dc89551613c0a423edba7dbb41291e7d63fa",
+    "retrieved_at": "2026-12-28T17:22:02.968162+00:00",
+    "source_label": "app_store_us_b2b_rss"
+  },
+  "https://itunes.apple.com/us/rss/customerreviews/id=441880705/sortBy=mostRecent/json": {
+    "snapshot_path": "v9\\fetch_cache\\99924f820de452a9.txt",
+    "sha256": "ae4bf08fc023c7e7d76a755a0316cddd626dc8a651945672d1c89bc2f6ba5a16",
+    "retrieved_at": "2026-12-28T17:22:04.886699+00:00",
+    "source_label": "app_store_us_b2b_rss"
+  },
+  "https://play.google.com/store/apps/details?id=com.zoho.books&hl=en_IN&gl=IN": {
+    "snapshot_path": "v9\\fetch_cache\\18a6a97cd347be01.txt",
+    "sha256": "09cf2d585dad79984076d132cd71be9b023d74428bb52dea19f6185fd7581ba5",
+    "retrieved_at": "2026-12-28T17:22:06.228800+00:00",
+    "source_label": "google_play_in"
+  },
+  "https://play.google.com/store/apps/details?id=com.shiprocket.shiprocket&hl=en_IN&gl=IN": {
+    "snapshot_path": "v9\\fetch_cache\\e058161c82c9160d.txt",
+    "sha256": "772c37c8b28fe765424e1c83a45ff221a2262815dba7cc22b53b51ae695d920f",
+    "retrieved_at": "2026-12-28T17:22:08.214936+00:00",
+    "source_label": "google_play_in"
+  },
+  "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5": {
+    "snapshot_path": "v9\\fetch_cache\\096ca9ef753baf45.txt",
+    "sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a",
+    "retrieved_at": "2026-12-28T17:22:10.402419+00:00",
+    "source_label": "npm_registry_search"
+  },
+  "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5": {
+    "snapshot_path": "v9\\fetch_cache\\f7608445d58383be.txt",
+    "sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73",
+    "retrieved_at": "2026-12-28T17:22:11.638584+00:00",
+    "source_label": "stackexchange_questions"
+  },
+  "https://remoteok.com/api": {
+    "snapshot_path": "v9\\fetch_cache\\8af0f7ea7fed35c2.txt",
+    "sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc",
+    "retrieved_at": "2026-12-28T17:22:14.597186+00:00",
+    "source_label": "remoteok_jobs"
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?per_page=4&conditions%5Bterm%5D=e-invoicing": {
+    "snapshot_path": "v9\\fetch_cache\\64f88c51ea1d19b0.txt",
+    "sha256": "87700ac50f8bb0dc2e27e9cc8958b80575bf11f220127244947954d8c4382d5c",
+    "retrieved_at": "2026-12-28T17:22:16.433685+00:00",
+    "source_label": "us_federal_register"
+  },
+  "https://apptrim.io/": {
+    "snapshot_path": "v9\\fetch_cache\\f52c2d7d556aa8b2.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:24:58.422933+00:00",
+    "source_label": "track_b_shopify_incumbent"
+  },
+  "https://www.shopify.com/email-marketing": {
+    "snapshot_path": "v9\\fetch_cache\\e6e83b610d6e7d09.txt",
+    "sha256": "f0c9e126e3f07adf566bd3b9bec8e43d23da4e04cd75a43ca0989d7052946e1f",
+    "retrieved_at": "2026-12-28T17:27:17.468695+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-messaging": {
+    "snapshot_path": "v9\\fetch_cache\\b0ce0120797c0dc5.txt",
+    "sha256": "8fb521b18a9f2b8675827adb8e635f0ae3cd7d84296c0696fdbd0debdfb83bc9",
+    "retrieved_at": "2026-12-28T17:25:02.048820+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps": {
+    "snapshot_path": "v9\\fetch_cache\\4863465d57b882b1.txt",
+    "sha256": "690749c6de9144dd6b153d741b58a2e4025d6cf1af2a1e9b8165dfe37a7a709f",
+    "retrieved_at": "2026-12-28T17:25:04.413057+00:00",
+    "source_label": "track_b_shopify_native_billing"
+  },
+  "https://pdfix.net/products/pdfix-desktop/": {
+    "snapshot_path": "v9\\fetch_cache\\8efabc5f42d8efad.txt",
+    "sha256": "a3ed68e16f68e103f997c79c4a822e8c43e1f5fcfd332e26509c29f3d22f0b1e",
+    "retrieved_at": "2026-12-28T17:25:12.890188+00:00",
+    "source_label": "track_b_pdf_incumbent"
+  },
+  "https://verapdf.org/software/": {
+    "snapshot_path": "v9\\fetch_cache\\eed2e67a53b5108c.txt",
+    "sha256": "370a8865f08b64c662acb28cbd56be806c4b63e75fecd051bd170757852745b0",
+    "retrieved_at": "2026-12-28T17:25:15.563864+00:00",
+    "source_label": "track_b_pdf_free_default"
+  },
+  "https://pave-pdf.org/": {
+    "snapshot_path": "v9\\fetch_cache\\17568e4b31fb1835.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:25:22.140441+00:00",
+    "source_label": "track_b_pdf_free_default"
+  },
+  "https://www.adobe.com/acrobat/pricing.html": {
+    "snapshot_path": "v9\\fetch_cache\\9d0373d82c927b52.txt",
+    "sha256": "199bf3383883994c120b7065be4396f1ff08219faf2938cc306f4401b92c2687",
+    "retrieved_at": "2026-12-28T17:25:24.755188+00:00",
+    "source_label": "track_b_pdf_incumbent"
+  },
+  "https://apps.shopify.com/watchdog": {
+    "snapshot_path": "v9\\fetch_cache\\e02b58db8603288e.txt",
+    "sha256": "c6ac7bd5b22623d03f503587cee3a5c2ea19d3f9bf7b19951a4b14554b64e3ef",
+    "retrieved_at": "2026-12-28T17:26:02.621736+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://apps.shopify.com/apptrim": {
+    "snapshot_path": "v9\\fetch_cache\\2e8051c78ae8f4ff.txt",
+    "sha256": "c297d20b5dc5e557f0fe61be5b31343eebaa8ca51897883a226c623c9fbbd854",
+    "retrieved_at": "2026-12-28T17:26:05.155879+00:00",
+    "source_label": "track_b_shopify_incumbent"
+  },
+  "https://apps.shopify.com/judgeme": {
+    "snapshot_path": "v9\\fetch_cache\\d55aa3080abd119e.txt",
+    "sha256": "c5e71f833eb4f8404a8cacd7af333f9eb9b57bd0d774a3c3c20dceed6be7dfba",
+    "retrieved_at": "2026-12-28T17:26:06.696692+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://apps.shopify.com/shopify-subscriptions": {
+    "snapshot_path": "v9\\fetch_cache\\ecebf48c3044b429.txt",
+    "sha256": "228b8fed6956238c9b38438aef292a8ccc942c182c44392d3a2a35eb53bf37cd",
+    "retrieved_at": "2026-12-28T17:26:08.824557+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2": {
+    "snapshot_path": "v9\\fetch_cache\\7d8947226c7799a6.txt",
+    "sha256": "b840bfe6a4788ea2f0c7db0ee146dfddf5438bfec4dc25f6940a65b4bc2b00c6",
+    "retrieved_at": "2026-12-28T17:26:10.509169+00:00",
+    "source_label": "track_b_shopify_spend"
+  },
+  "https://apps.shopify.com/omnisend/reviews?ratings%5B%5D=1&ratings%5B%5D=2": {
+    "snapshot_path": "v9\\fetch_cache\\13ee2af8169cf6d2.txt",
+    "sha256": "e9d8f8c126ba284ef4b0f5c048e2791f6af0aef4c8f95ef0bf0380696cc818f1",
+    "retrieved_at": "2026-12-28T17:26:12.608899+00:00",
+    "source_label": "track_b_shopify_spend"
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?per_page=3&conditions%5Bterm%5D=Extension+of+Compliance+Dates+Title+II": {
+    "snapshot_path": "v9\\fetch_cache\\74d00bbe48dca3af.txt",
+    "sha256": "fc23d8a071c9c4811b781bade57afddaed3fe59afa5505ef2bc5663fa50cc04a",
+    "retrieved_at": "2026-12-28T17:26:14.204141+00:00",
+    "source_label": "track_b_pdf_regulation"
+  },
+  "https://www.ada.gov/resources/2024-03-08-web-rule/": {
+    "snapshot_path": "v9\\fetch_cache\\e1e0d53d2d8beba4.txt",
+    "sha256": "8861d7c7c1d606ad6719732a99aeedf867d11a04fc390e7f4fa55b52ede50466",
+    "retrieved_at": "2026-12-28T17:26:15.963921+00:00",
+    "source_label": "track_b_pdf_regulation"
+  },
+  "https://webaim.org/discussion/mail_message?id=47989": {
+    "snapshot_path": "v9\\fetch_cache\\a50582e3917044bf.txt",
+    "sha256": "6d4bcb700b615a9e1596ca45688af796b4170adcab1ac3fea2e5dbd1c256eaea",
+    "retrieved_at": "2026-12-28T17:26:18.913590+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://www.gov.uk/guidance/publishing-accessible-documents": {
+    "snapshot_path": "v9\\fetch_cache\\a49147a0624b501a.txt",
+    "sha256": "56c9c4545812570f72a534fc94b27146172ffe013b3e1d55a114c40f5be89bb8",
+    "retrieved_at": "2026-12-28T17:26:21.043801+00:00",
+    "source_label": "track_b_pdf_redteam"
+  },
+  "https://accessibilitycost.com/": {
+    "snapshot_path": "v9\\fetch_cache\\4117c4d438ecb3f3.txt",
+    "sha256": "c51acd6771c3041753a2e0bc587c693a80258f4c4492373182022c58adeeec8b",
+    "retrieved_at": "2026-12-28T17:26:28.686533+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://pdfix.net/pricing/desktop/": {
+    "snapshot_path": "v9\\fetch_cache\\6ddf07b69341d69c.txt",
+    "sha256": "5150fa573f29ce0cf74b122ab78f943632b56d8d56e500cd65b74cd32100b6a6",
+    "retrieved_at": "2026-12-28T17:27:13.240013+00:00",
+    "source_label": "track_b_pdf_incumbent"
+  },
+  "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196": {
+    "snapshot_path": "v9\\fetch_cache\\abaac5af53d9a1f5.txt",
+    "sha256": "b93125e5fb76fc4d9a325d77c6c54c2bc212fcd82ee23aed6c5fad8bf78709bb",
+    "retrieved_at": "2026-12-28T17:27:13.465887+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.scrl.com/": {
+    "snapshot_path": "v9\\fetch_cache\\b6e0d711753a88cc.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:27:16.421160+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.census.gov/programs-surveys/gus.html": {
+    "snapshot_path": "v9\\fetch_cache\\ce8c7f3e87459025.txt",
+    "sha256": "f38893c167ec774c2654717b93be9b56cfd41ba986e07f7daa1bb10385821f1c",
+    "retrieved_at": "2026-12-28T17:27:16.455351+00:00",
+    "source_label": "track_b_pdf_buyer_count"
+  },
+  "https://instacarousel.io/": {
+    "snapshot_path": "v9\\fetch_cache\\ecaf59f2c47236fc.txt",
+    "sha256": "f4d63411edde7307757fa2c22b946dde513a2e8bfc7f8a5e8840b21bd0a709be",
+    "retrieved_at": "2026-12-28T17:27:18.935920+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://postfolio.studio/": {
+    "snapshot_path": "v9\\fetch_cache\\800f689e0fc955a8.txt",
+    "sha256": "ccee04fda679ee0f49d3b82eb51f7da60ae7ba7f94273b5d80391d7b0f99c486",
+    "retrieved_at": "2026-12-28T17:27:20.220721+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://fauxchat.app/": {
+    "snapshot_path": "v9\\fetch_cache\\48be27d05c7de168.txt",
+    "sha256": "4456499e589c877612f1d5de90e7349def514c580d5040d10581a645952a6a34",
+    "retrieved_at": "2026-12-28T17:27:24.519117+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://thefake.design/": {
+    "snapshot_path": "v9\\fetch_cache\\8f194e814dc0cf68.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:27:27.840162+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://legitimateapps.com/": {
+    "snapshot_path": "v9\\fetch_cache\\e5fab931dbcb1de9.txt",
+    "sha256": "9a2b46d40d393194c70f3f675a2ac44760c38595ab489974b459bff273f9baa9",
+    "retrieved_at": "2026-12-28T17:27:29.463199+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://textingstory.com/": {
+    "snapshot_path": "v9\\fetch_cache\\930a3923be8106b5.txt",
+    "sha256": "eae8d1c072c277acf6c538c63290f8f6763479340b075ee59f9a168c8b25594d",
+    "retrieved_at": "2026-12-28T17:27:30.608060+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://facelessreel.app/": {
+    "snapshot_path": "v9\\fetch_cache\\c979ce222aee7de1.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:27:32.141076+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://accessibilitycost.com/pdf-remediation-cost/": {
+    "snapshot_path": "v9\\fetch_cache\\17363dbcad78c440.txt",
+    "sha256": "7afddbb63bdb3437b1f0bb6ae0d489ef4c67b2df20eaba8728fde49dd5a4962a",
+    "retrieved_at": "2026-12-28T17:27:33.663807+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://www.capcut.com/": {
+    "snapshot_path": "v9\\fetch_cache\\080b8ca5fc3b8b4f.txt",
+    "sha256": "4fe7cc456f8539e7009940558798594a121379bf27bdd9ed460d94e0412d259d",
+    "retrieved_at": "2026-12-28T17:27:33.734760+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://apps.shopify.com/search?q=Watchdog+App+Spend": {
+    "snapshot_path": "v9\\fetch_cache\\e38d614b9d849b9b.txt",
+    "sha256": "b32f9ba7347f8d60e3f6230580f584595dfb2fdf78f4793df0e167bbad90fca4",
+    "retrieved_at": "2026-12-28T17:27:34.855526+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://mysocialboutique.co/instagram-grid-maker/": {
+    "snapshot_path": "v9\\fetch_cache\\fb30d7914e5707cd.txt",
+    "sha256": "bd8e38d21d840d9648a7dfd09505a8ea71bb2c0a1a3c3b6d0b6c53afda80b67b",
+    "retrieved_at": "2026-12-28T17:28:03.175949+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.yourlovepage.com/": {
+    "snapshot_path": "v9\\fetch_cache\\9c7687da94cb45c5.txt",
+    "sha256": "1318d7bdbc7ceb3e6ed040b3b6b8468ed39b1375b5ef0474d992d62f47daab1c",
+    "retrieved_at": "2026-12-28T17:28:13.272323+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://invitemart.com/": {
+    "snapshot_path": "v9\\fetch_cache\\79f6daae3f8a75f1.txt",
+    "sha256": "425d1c66bb53f241f0f38ec2d72b7a315aec3bb38fe96a7e3c58db94ad5cca4b",
+    "retrieved_at": "2026-12-28T17:28:15.399661+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://apps.apple.com/in/app/scrl-photo-collage-maker/id1289057196": {
+    "snapshot_path": "v9\\fetch_cache\\ad6529e9d4e866bc.txt",
+    "sha256": "82dac255d8fc0ae873cbafd09e6acf54100c0111ba8f45a4355d370301abb510",
+    "retrieved_at": "2026-12-28T17:28:17.303670+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://apps.apple.com/us/app/textingstory-chat-story-maker/id1083676922": {
+    "snapshot_path": "v9\\fetch_cache\\88095d4151614e24.txt",
+    "sha256": "74856518db9d2cec472f5228626de1e1504358cf78751971a8e6e25ea776c927",
+    "retrieved_at": "2026-12-28T17:28:18.866349+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.canva.com/": {
+    "snapshot_path": "v9\\fetch_cache\\ee76fbba779289eb.txt",
+    "sha256": "26c94753b0958e44f9b7112acbdb3e7a8faec2b8fc517b02549321520d7b7c46",
+    "retrieved_at": "2026-12-28T17:28:20.262207+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://wavegen.ai/": {
+    "snapshot_path": "v9\\fetch_cache\\37fc94c1ac914c7a.txt",
+    "sha256": "a20cab901cefc0c46bf7838cdd2921aab5dccec3148e8a67995446838bacd7c6",
+    "retrieved_at": "2026-12-28T17:28:21.381747+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://apps.shopify.com/app-cost-audit-monitor": {
+    "snapshot_path": "v9\\fetch_cache\\4080c4d7707d07a6.txt",
+    "sha256": "e812eca8c608992c011d574c70010a78cc1258e6f21c8a5040e5961dde46c9b6",
+    "retrieved_at": "2026-12-28T17:28:21.892930+00:00",
+    "source_label": "track_b_shopify_free_default"
+  },
+  "https://www.shopify.com/about": {
+    "snapshot_path": "v9\\fetch_cache\\20b8d8917a359a47.txt",
+    "sha256": "f0c9e126e3f07adf566bd3b9bec8e43d23da4e04cd75a43ca0989d7052946e1f",
+    "retrieved_at": "2026-12-28T17:28:23.054273+00:00",
+    "source_label": "track_b_shopify_buyer_count"
+  },
+  "https://wishs.in/": {
+    "snapshot_path": "v9\\fetch_cache\\681ff322556b352f.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:28:23.965916+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.axes4.com/en/": {
+    "snapshot_path": "v9\\fetch_cache\\82f71d62fb062e81.txt",
+    "sha256": "f1b6794a4a55f03295665c82d6f8d67df552695ce80f4c7801c905915532729e",
+    "retrieved_at": "2026-12-28T17:28:25.137926+00:00",
+    "source_label": "track_b_pdf_free_default"
+  },
+  "https://gogirgit.com/": {
+    "snapshot_path": "v9\\fetch_cache\\87053f57807cc622.txt",
+    "sha256": "02c879d19fde16e6d2449152cb09d9a61a3556d89a0c0d3e7f852c7b0bc4c59c",
+    "retrieved_at": "2026-12-28T17:28:25.784912+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://basemap.studio/": {
+    "snapshot_path": "v9\\fetch_cache\\91d573b8d68b9128.txt",
+    "sha256": "7e78e185bc788df5305c2b761ee3887df62840593bcd5ff3e2548d8af632dd2f",
+    "retrieved_at": "2026-12-28T17:28:27.530285+00:00",
+    "source_label": "track_b_pdf_buyer_count"
+  },
+  "https://ordecto.com/": {
+    "snapshot_path": "v9\\fetch_cache\\5b795a5400d86c2f.txt",
+    "sha256": "0acdcb07d90da01dc3f3c495665f212e3f56d08b18793be018db2874858e75d3",
+    "retrieved_at": "2026-12-28T17:28:30.116652+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://www.digital.gov/resources/21st-century-integrated-digital-experience-act/": {
+    "snapshot_path": "v9\\fetch_cache\\fef4b44eabb0e85e.txt",
+    "sha256": "9cca88ff487da968cadb2ec5f92846a354d0debe22eeba928d78896e9866ae29",
+    "retrieved_at": "2026-12-28T17:28:33.712792+00:00",
+    "source_label": "track_b_pdf_redteam"
+  },
+  "https://www.census.gov/data/tables/2022/econ/gus/2022-governments.html": {
+    "snapshot_path": "v9\\fetch_cache\\01bdeda934031eaa.txt",
+    "sha256": "0f78123158cf16459bbcc8a6bc8b4c90a54d963d8511b2aacea251c1fa1fe884",
+    "retrieved_at": "2026-12-28T17:28:51.005748+00:00",
+    "source_label": "track_b_pdf_buyer_count"
+  },
+  "https://gogirgit.com/products/personalised-anniversary-newspaper-gift-4-pages-a3-couple-gift": {
+    "snapshot_path": "v9\\fetch_cache\\42244681c8520e08.txt",
+    "sha256": "af108a32575745e2d69267781455dbcce494bd0311d431b68b4cfbf3f766256a",
+    "retrieved_at": "2026-12-28T17:29:10.600354+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://invitemart.com/collections/wedding-invitation-video": {
+    "snapshot_path": "v9\\fetch_cache\\4f396816ef19da71.txt",
+    "sha256": "87e1378c34d31e5798794bd56da50f60cb272c09e6fedfe152815fd430123013",
+    "retrieved_at": "2026-12-28T17:29:12.950814+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://pinetools.com/split-image": {
+    "snapshot_path": "v9\\fetch_cache\\d6bbdd460c5850e1.txt",
+    "sha256": "6b2a75ad0167ecd45d350dbf7554634e160b22c9f89f95aca25a274b70b1c51f",
+    "retrieved_at": "2026-12-28T17:29:14.420992+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://mockchats.com/": {
+    "snapshot_path": "v9\\fetch_cache\\77d09648b6d1bb21.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:29:18.613615+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://solomediagroup.com/blogs/insights/shopify-partner-directory-statistics": {
+    "snapshot_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v9\\fetch_cache\\8029d90156febb16.txt",
+    "sha256": "1b441d607fcf867d5b132080f49f9abd7ff3670f7d37edcdaf5c5ffe5f3006c3",
+    "retrieved_at": "2026-12-28T17:29:21.016144+00:00",
+    "source_label": "track_b_shopify_buyer_count"
+  },
+  "https://www.youtube.com/watch?v=Gcydj-Fb9xc": {
+    "snapshot_path": "v9\\fetch_cache\\d9636d0b372bd6fb.txt",
+    "sha256": "6cc6b7299f3405ce667ce1306fea198578664da7c91408306c0202a8df595cf0",
+    "retrieved_at": "2026-12-28T17:29:21.065345+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.youtube.com/watch?v=Z4KPh-aAzsU": {
+    "snapshot_path": "v9\\fetch_cache\\e901646bac4dc419.txt",
+    "sha256": "ed17a44ebf418507ed9b1cd46d0420dc12b5b5f11b760918099512abb3193cc1",
+    "retrieved_at": "2026-12-28T17:29:23.089396+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.thecreativekatstudio.com/": {
+    "snapshot_path": "v9\\fetch_cache\\b6871c8399f94935.txt",
+    "sha256": "04c12e2e815030e692d7738656a724c6b2013b5503df5f60a69007ee33698b7f",
+    "retrieved_at": "2026-12-28T17:29:26.726616+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219": {
+    "snapshot_path": "v9\\fetch_cache\\3ae86460cf1388dc.txt",
+    "sha256": "2df8d9582cef6c510806a9b2d8713f0fe378254ba71a02645d0f0f2c28164e8f",
+    "retrieved_at": "2026-12-28T17:29:28.732067+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.promarket.org/2024/04/29/the-state-of-the-2-trillion-local-government-checkbook/": {
+    "snapshot_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v9\\fetch_cache\\01d59e6c86c76b88.txt",
+    "sha256": "58d6b3f85af53ef1d04ff6a207aa9bbc762e5ad0fca8558106eb7db6c77458e8",
+    "retrieved_at": "2026-12-28T17:30:10.036980+00:00",
+    "source_label": "track_b_pdf_buyer_count"
+  },
+  "https://vheap.org/": {
+    "snapshot_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v9\\fetch_cache\\088a573206b2c868.txt",
+    "sha256": "9dff1eb53b81e2e3dd6b3a85738494c44c050bd1cf56db6e1c96a78a9086f3f0",
+    "retrieved_at": "2026-12-28T17:30:14.961551+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Gcydj-Fb9xc&format=json": {
+    "snapshot_path": "v9\\fetch_cache\\7721cc66af493220.txt",
+    "sha256": "1346c6007a7d5ad74d0290ae63fc91b67fcf2d948a6655cdb7454ef52cc027ab",
+    "retrieved_at": "2026-12-28T17:30:17.659047+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://vheap.org/vendor/allyant/": {
+    "snapshot_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v9\\fetch_cache\\0128e469c2f5faee.txt",
+    "sha256": "106a86914febc4b8f0fce328ba66d946e5cea81f29e0d5f0d35fcb34d5a2242a",
+    "retrieved_at": "2026-12-28T17:30:17.994264+00:00",
+    "source_label": "track_b_pdf_spend"
+  },
+  "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=Z4KPh-aAzsU&format=json": {
+    "snapshot_path": "v9\\fetch_cache\\6ec080fe25856c13.txt",
+    "sha256": "02fc1de8680e425dbc24a972b00a5da9495de2fab0bf69c3db6c8b2126583b23",
+    "retrieved_at": "2026-12-28T17:30:19.704597+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://pdfix.net/pricing/": {
+    "snapshot_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v9\\fetch_cache\\8c9940ecc374a629.txt",
+    "sha256": "1417b273629821148e94e374276ad4f7accd0139b9bc30ee1457fdfaa315fa3e",
+    "retrieved_at": "2026-12-28T17:30:20.481373+00:00",
+    "source_label": "track_b_pdf_incumbent"
+  },
+  "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979": {
+    "snapshot_path": "v9\\fetch_cache\\e4d3aed7432420e8.txt",
+    "sha256": "e5dc498028dbd23f8cd100d0ae319373ed6578e73820d1ebd3aefce61181fe2e",
+    "retrieved_at": "2026-12-28T17:30:20.673127+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.dramapilot.com/": {
+    "snapshot_path": "v9\\fetch_cache\\30782784f9db1fcf.txt",
+    "sha256": "511ca9b427b0bf24117d05df4a2f8babc23b91edd1597deecb4695d7d19abb8c",
+    "retrieved_at": "2026-12-28T17:30:23.843375+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://chatclip.app/": {
+    "snapshot_path": "v9\\fetch_cache\\7fb1cce85b7cc69f.txt",
+    "sha256": "653c7415cd03b8547fd3cae21e1da49862cd3a6224edce8e78403e932cebe2fc",
+    "retrieved_at": "2026-12-28T17:30:25.468433+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://mimicly.net/": {
+    "snapshot_path": "v9\\fetch_cache\\c77791258b78e354.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:30:27.931431+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.frameloop.ai/": {
+    "snapshot_path": "v9\\fetch_cache\\abf98bfb4627d043.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:30:34.026023+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.canva.com/create/newsletters/": {
+    "snapshot_path": "v9\\fetch_cache\\8c4bd2f740d3d529.txt",
+    "sha256": "ded6461273ab78153c40063ef499a1b118a34970d94bc3e4b4cf26ec5ead94f3",
+    "retrieved_at": "2026-12-28T17:30:36.012027+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://blog.newspaperclub.com/the-ultimate-guide-to-making-a-wedding-newspaper/": {
+    "snapshot_path": "v9\\fetch_cache\\0335c436aeb01628.txt",
+    "sha256": "80308dd80d0926318df841c6ab00dedcdabc97265d69a8d341245de141e10273",
+    "retrieved_at": "2026-12-28T17:30:49.965195+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://chatclip.dev/": {
+    "snapshot_path": "v9\\fetch_cache\\6d213ed6b7879f3d.txt",
+    "sha256": "515895a3b3109c619638eb87c983f34056cfbabb9d5ad0d9ef27976ebf874df9",
+    "retrieved_at": "2026-12-28T17:30:52.387389+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://thefake.design/pricing": {
+    "snapshot_path": "v9\\fetch_cache\\8b5bce2ecb222008.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:30:55.197544+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://altftool.com/": {
+    "snapshot_path": "v9\\fetch_cache\\73e4b57cd5007255.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retrieved_at": "2026-12-28T17:30:59.677665+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.selfanimate.com/": {
+    "snapshot_path": "v9\\fetch_cache\\4a0aeb12dedc045b.txt",
+    "sha256": "6959400282fd86a7199a79b07cdb509e77f63084a75d5136777f034a17458b9e",
+    "retrieved_at": "2026-12-28T17:31:23.515282+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://videogiri.com/": {
+    "snapshot_path": "v9\\fetch_cache\\6402b19c774c922d.txt",
+    "sha256": "4c76eece536502f0d9a796ccfdadd30365e3374b2d57d27486adceb861069919",
+    "retrieved_at": "2026-12-28T17:31:26.400356+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://vinvite.in/": {
+    "snapshot_path": "v9\\fetch_cache\\866a52778af2a0b7.txt",
+    "sha256": "e03fcd3a55beef5ab58915ed742698ce8a198dd9e847c46b13932e8e654ff88d",
+    "retrieved_at": "2026-12-28T17:31:27.890766+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.greetingsisland.com/invitations/wedding": {
+    "snapshot_path": "v9\\fetch_cache\\80db7f1bd987748e.txt",
+    "sha256": "77cd2ca90cd271220afce829df24fc4b575d0ad92502f3b4fb8557ed5afd0c16",
+    "retrieved_at": "2026-12-28T17:31:29.478646+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.wedmegood.com/": {
+    "snapshot_path": "v9\\fetch_cache\\609bd44ef14655df.txt",
+    "sha256": "765f9902986cd8b0f64a922741273a24a932ecd47b1603f47e62693dc23ba60d",
+    "retrieved_at": "2026-12-28T17:31:30.931723+00:00",
+    "source_label": "wave_hunter"
+  },
+  "https://www.canva.com/create/wedding-invitations/": {
+    "snapshot_path": "v9\\fetch_cache\\8a9685baa5afdce5.txt",
+    "sha256": "d0c56cd057ee20578bb927991d0923d15ba15b0ff9676cf18db45c982afcf6c8",
+    "retrieved_at": "2026-12-28T17:31:33.216548+00:00",
+    "source_label": "wave_hunter"
+  }
+}

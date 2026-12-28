@@ -1,0 +1,131 @@
+{
+  "description": "Documents matching 'e-invoicing'",
+  "count": 4,
+  "total_pages": 1,
+  "results": [
+    {
+      "title": "Fiscal Year 2024 Competitive Funding Opportunity: Technology Transfer (T2) Program",
+      "type": "Notice",
+      "abstract": "The Federal Transit Administration (FTA) announces the opportunity to apply for a total of $5,000,000 from Fiscal Years (FY) 2022, 2023, and 2024 in Public Transportation Innovation Program funds for a competitive cooperative agreement to develop and manage a new FTA Technology Transfer (T2) Program.",
+      "document_number": "2024-28271",
+      "html_url": "https://www.federalregister.gov/documents/2024/12/03/2024-28271/fiscal-year-2024-competitive-funding-opportunity-technology-transfer-t2-program",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2024-12-03/pdf/2024-28271.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2024-28271.pdf?1733147125",
+      "publication_date": "2024-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Transit Administration",
+          "name": "Federal Transit Administration",
+          "id": 193,
+          "url": "https://www.federalregister.gov/agencies/federal-transit-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/193",
+          "parent_id": 492,
+          "slug": "federal-transit-administration"
+        }
+      ],
+      "excerpts": "Reporting System (\n https://www.FSRS.gov \n ) for all sub-awards and sub-contracts issued for $30,000 or more, as well as addressing executive compensation for both award recipients and sub-award organizations. The selected recipient will be required to disburse via Delphi and <span class=\"match\">E-invoicing</span>.\n \n \n The successful applicant should include any goals, targets, and indicators referenced in its application \n \n in the Executive Summary of the TrAMS application.\n \n As part of completing the annual certifications and assurances required of FTA grant recipients, a successful"
+    },
+    {
+      "title": "Fiscal Year 2025 Competitive Funding Opportunity: Bus Safety and Accessibility Research Program",
+      "type": "Notice",
+      "abstract": "The Federal Transit Administration (FTA) announces the opportunity to submit applications for the Bus Safety and Accessibility Research Program for up to $10,000,000 under the Public Transportation Innovation Program in multiple fiscal years. The strategic goal for this program is to make existing and new buses safer for their operators and vulnerable road users, and safer and more accessible for their passengers. The Bus Safety and Accessibility Research Program seeks proposals to research standard bus designs, safety innovations and systems, and bus compartments that support these safety and accessibility goals. Additionally, this NOFO will require the development of detailed design specifications and production of a prototype that is available through a retrofit on existing buses and for installation in new buses.",
+      "document_number": "2024-26835",
+      "html_url": "https://www.federalregister.gov/documents/2024/11/18/2024-26835/fiscal-year-2025-competitive-funding-opportunity-bus-safety-and-accessibility-research-program",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2024-11-18/pdf/2024-26835.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2024-26835.pdf?1731678342",
+      "publication_date": "2024-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Transit Administration",
+          "name": "Federal Transit Administration",
+          "id": 193,
+          "url": "https://www.federalregister.gov/agencies/federal-transit-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/193",
+          "parent_id": 492,
+          "slug": "federal-transit-administration"
+        }
+      ],
+      "excerpts": "Award Reporting System (\n https://www.FSRS.gov \n ) for all sub-awards and sub-contracts issued for $30,000 or more, as well as addressing executive compensation for both award recipients and sub-award organizations. The recipient will be required to disburse via Delphi and <span class=\"match\">E-invoicing</span>.\n \n The successful applicant should include any goals, targets, and indicators referenced in its application in the Executive Summary of the TrAMS application. \n As part of completing the annual certifications and assurances required of FTA grant recipients, a successful"
+    },
+    {
+      "title": "FY 2022 and 2023 Competitive Funding Opportunity: Accelerating Advanced Digital Construction Management Systems Program",
+      "type": "Notice",
+      "abstract": "The Federal Transit Administration (FTA) announces the opportunity to competitively apply for $5,093,000 under the Fiscal Year (FY) 2022 and 2023 Public Transportation Innovation Program to serve as the Program Lead for the Accelerating Advanced Digital Construction Management Systems (\"ADCMS\") program.",
+      "document_number": "2023-22521",
+      "html_url": "https://www.federalregister.gov/documents/2023/10/13/2023-22521/fy-2022-and-2023-competitive-funding-opportunity-accelerating-advanced-digital-construction",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-10-13/pdf/2023-22521.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2023-22521.pdf?1697114738",
+      "publication_date": "2023-10-13",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Transit Administration",
+          "name": "Federal Transit Administration",
+          "id": 193,
+          "url": "https://www.federalregister.gov/agencies/federal-transit-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/193",
+          "parent_id": 492,
+          "slug": "federal-transit-administration"
+        }
+      ],
+      "excerpts": "Reporting System (\n https://www.FSRS.gov \n ) for all sub-awards and sub-contracts issued for $30,000 or more, as well as addressing executive compensation for both award recipients and sub-award organizations. The selected recipient will be required to disburse via Delphi and <span class=\"match\">E-invoicing</span>.\n \n The successful applicant should include any goals, targets, and indicators referenced in its application in the Executive Summary of the TrAMS application. \n As part of completing the annual certifications and assurances required of FTA grant recipients, a successful"
+    },
+    {
+      "title": "Award Management Requirements: Proposed Circular",
+      "type": "Notice",
+      "abstract": "FTA has placed in the docket and on its Web site proposed guidance in the form of proposed FTA Circular, 5010.1E, \"Award Management Requirements,\" to facilitate implementation of FTA's assistance programs. The purpose of the proposed circular is to update the current \"Grants Management Requirements\" circular to reflect various changes in the law, regulations, and FTA's transition to a new electronic award and management system. The proposed circular provides guidance regarding the management responsibilities accompanying FTA awards of federal assistance through Grants and Cooperative Agreements. By this notice, FTA seeks public comment on the proposed circular.",
+      "document_number": "2016-04273",
+      "html_url": "https://www.federalregister.gov/documents/2016/02/29/2016-04273/award-management-requirements-proposed-circular",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2016-02-29/pdf/2016-04273.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2016-04273.pdf?1456494383",
+      "publication_date": "2016-02-29",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "Federal Transit Administration",
+          "name": "Federal Transit Administration",
+          "id": 193,
+          "url": "https://www.federalregister.gov/agencies/federal-transit-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/193",
+          "parent_id": 492,
+          "slug": "federal-transit-administration"
+        }
+      ],
+      "excerpts": "assistance, proposed Chapter VI reminds recipients to verify the availability of that federal assistance in FTA's current electronic award and management system. \n Proposed Chapter VI provides information regarding requisition payments to include information on the DELPHI <span class=\"match\">e-Invoicing</span> System or DELPHI Markview system. \n G. Appendices \n Following are changes made to the Appendices of FTA Circular 5010.1D and information about new appendices that have been added to the Proposed Circular: \n Proposed Appendix A, “Table of FTA Circulars,” has been updated"
+    }
+  ]
+}

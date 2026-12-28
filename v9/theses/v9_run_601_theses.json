@@ -1,0 +1,220 @@
+{
+  "run_id": "v9_run_601",
+  "created_at": "2026-12-28T17:31:58+00:00",
+  "theses": [
+    {
+      "thesis_id": "V9-THESIS-v9_run_601-001",
+      "title": "Shopify Post-Migration Double-Billing & Legacy App-Spend Auditor for Agencies",
+      "buyer_role": "Shopify Partner agency operations lead managing 10 to 50 client stores",
+      "job": "Audit Shopify client invoices after app migrations to flag duplicate or post-uninstall charges and assemble developer refund evidence packets",
+      "dropped_noise_from_v8": [
+        "Justdial",
+        "BharatPe",
+        "Printful",
+        "US Federal Register e-invoicing grants",
+        "RemoteOK finance job postings",
+        "Google Play JS error fragments"
+      ],
+      "free_defaults_checked": [
+        {
+          "name": "Watchdog: App Spend Audit",
+          "url": "https://apps.shopify.com/app-cost-audit-monitor",
+          "price": "Free plan; Monitor plan INR 928.21/mo (14-day free trial)",
+          "what_it_actually_produces": "Maps installed app stack, flags duplicate apps, identifies lower-cost swaps, shows invoice-confirmed spend, and flags apps billing without storefront loading",
+          "same_outcome_under_2min": false,
+          "gap": "Detects duplicates and spend on one store, but does not run agency multi-store post-migration verification checklists or generate refund-dispute evidence packets",
+          "inspected_live": true
+        },
+        {
+          "name": "AppTrim: App Spend Tracker",
+          "url": "https://apps.shopify.com/apptrim",
+          "price": "Free (1 invoice); $9 per invoice PAYG; INR 1,393.72/mo Unlimited; INR 46,364.26 Expert Audit",
+          "what_it_actually_produces": "Parses uploaded Shopify PDF/CSV billing invoices, lists every app including uninstalled apps still billing, flags duplicates, and compares later invoices for hikes",
+          "same_outcome_under_2min": false,
+          "gap": "Reads Shopify-billed invoices only (cannot see external card charges) and lacks multi-store agency migration workflows or automated developer refund packets",
+          "inspected_live": true
+        },
+        {
+          "name": "Shopify Admin Billing & Native App Invoice Docs",
+          "url": "https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps",
+          "price": "$0 native",
+          "what_it_actually_produces": "Settings > Billing shows View current charges and Past Bills; documents 30-day cycle mismatch and notes external billing is excluded",
+          "same_outcome_under_2min": false,
+          "gap": "Shows raw line items per store without cross-invoice diffing, duplicate category tagging, or refund-dispute packet drafting",
+          "inspected_live": true
+        },
+        {
+          "name": "Judge.me Product Reviews (destination alternative)",
+          "url": "https://apps.shopify.com/judgeme",
+          "price": "Forever Free ($0 unlimited + photo/video); Awesome INR 1,393.72/mo",
+          "what_it_actually_produces": "Free destination app for merchants leaving order-tier review apps like Loox",
+          "same_outcome_under_2min": false,
+          "gap": "Replaces review app spend after migration, does not audit billing invoices",
+          "inspected_live": true
+        },
+        {
+          "name": "Shopify Subscriptions (native destination alternative)",
+          "url": "https://apps.shopify.com/shopify-subscriptions",
+          "price": "Free ($0)",
+          "what_it_actually_produces": "Native recurring subscriptions with customer pause, skip, and cancel controls",
+          "same_outcome_under_2min": false,
+          "gap": "Replaces legacy subscription apps like Bold, does not verify old app billing stopped",
+          "inspected_live": true
+        }
+      ],
+      "explicit_spend_quotes": [
+        {
+          "signal_id": "SIG-601-SH-001",
+          "source_url": "https://apps.shopify.com/bold-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "loses_money",
+          "basis_quote": "A merge was required for an updated subscription version, was never informed that old version needed to be uninstalled, therefore was double charged for nearly 3 yrs before I noticed the charges."
+        },
+        {
+          "signal_id": "SIG-601-SH-002",
+          "source_url": "https://apps.shopify.com/bold-subscriptions/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "loses_money",
+          "basis_quote": "We were also double charged during the transition between our old subscription and the new Bold migration that took place in October."
+        },
+        {
+          "signal_id": "SIG-601-SH-003",
+          "source_url": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "loses_money",
+          "basis_quote": "They charge 6 months more after I uninstalled the service. Worst customer service. I had to contact the card company to stop charging it."
+        },
+        {
+          "signal_id": "SIG-601-SH-004",
+          "source_url": "https://apps.shopify.com/privy/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "pays_tool",
+          "basis_quote": "I originally signed up for a monthly plan of $15 to create a pop-up. Without knowing, I have been charged $45 monthly"
+        },
+        {
+          "signal_id": "SIG-601-SH-005",
+          "source_url": "https://apps.shopify.com/loox/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "loses_money",
+          "basis_quote": "I was shocked to see that Loox charged me €362.31 for just one month."
+        },
+        {
+          "signal_id": "SIG-601-SH-006",
+          "source_url": "https://apps.shopify.com/omnisend/reviews?ratings%5B%5D=1&ratings%5B%5D=2",
+          "money_type": "loses_money",
+          "basis_quote": "I paid $750 for nothing."
+        }
+      ],
+      "buyer_count": {
+        "value": 4243,
+        "unit": "Shopify Partner Directory agencies (Select 2,848; Plus 1,065; Premier 185; Platinum 145)",
+        "source_url": "https://solomediagroup.com/blogs/insights/shopify-partner-directory-statistics",
+        "quote": "4,243 partners are listed on Shopify's Partner Directory, in 87 countries.",
+        "retrieved_at": "2026-12-28T17:31:58+00:00"
+      },
+      "price_anchor": {
+        "value": 108,
+        "unit": "USD/year (12 monthly single-invoice audits at $9/invoice AppTrim PAYG anchor)",
+        "source_url": "https://apps.shopify.com/apptrim",
+        "quote": "$9 per invoice",
+        "retrieved_at": "2026-12-28T17:31:58+00:00"
+      },
+      "annual_ceiling_usd": 458244,
+      "state": "NARROWED",
+      "synthesis": {
+        "summary": "Real merchant money loss is strongly verified (6 explicit live App Store review quotes across Bold, Privy, Loox, and Omnisend). However, Watchdog Free and AppTrim ($9/invoice, INR 1,393.72/mo Unlimited) already cover single-store invoice parsing. Only the multi-store Shopify Partner agency migration QA + external-bill reconciliation + developer refund-packet workflow remains open.",
+        "bottom_up_note": "4,243 directory agencies x $108/yr single-invoice anchor = $458,244/yr ceiling. Agency pricing across 10 client stores/mo would lift ARPU if WTP holds, but only a subset of the 4,243 agencies run recurring app migrations.",
+        "recommended_next_step": "Validate willingness to pay with 10 Shopify Partner agencies running app migrations before writing code (test if they pay $49/mo for multi-store post-migration billing QA + external credit-card CSV matching)."
+      }
+    },
+    {
+      "thesis_id": "V9-THESIS-v9_run_601-002",
+      "title": "PDF/UA Accessibility Preflight & HTML-vs-Tag Triage for Non-Enterprise Public Publishers",
+      "buyer_role": "Small US municipal, county, or higher-education web accessibility coordinator",
+      "job": "Preflight public-facing PDFs against WCAG 2.1 AA / PDF/UA blockers to triage HTML conversion versus targeted remediation before publishing",
+      "dropped_noise_from_v8": [
+        "GST compliance rows",
+        "VBA macro rows",
+        "Terraform rows",
+        "Commerce/Shopify rows",
+        "npm invoice PDF parser packages",
+        "US Federal Register e-invoicing grants"
+      ],
+      "free_defaults_checked": [
+        {
+          "name": "PDFix Desktop Lite",
+          "url": "https://pdfix.net/pricing/desktop/",
+          "price": "Free (Lite); Pro EUR 350/yr; Enterprise EUR 1,000/yr",
+          "what_it_actually_produces": "Free cross-platform PDF/UA, WCAG, Section 508, ADA, and EAA validator powered by veraPDF with no time limit; Pro adds AI auto-tagging and remediation; Enterprise adds batch automation",
+          "same_outcome_under_2min": false,
+          "gap": "Validation is free, but non-watermarked fixes require Pro EUR 350/yr and batch triage automation requires Enterprise EUR 1,000/yr",
+          "inspected_live": true
+        },
+        {
+          "name": "veraPDF",
+          "url": "https://verapdf.org/software/",
+          "price": "Free (open source)",
+          "what_it_actually_produces": "Desktop GUI and CLI open-source validator for PDF/A and PDF/UA rules with downloadable test corpora",
+          "same_outcome_under_2min": false,
+          "gap": "Emits technical machine-level rule failures without non-technical HTML-vs-remediation triage or guided fix checklists",
+          "inspected_live": true
+        },
+        {
+          "name": "axes4 PAC & axesCheck",
+          "url": "https://www.axes4.com/en/",
+          "price": "Free (PAC desktop & axesCheck web)",
+          "what_it_actually_produces": "Checks PDF documents against PDF/UA and WCAG standards with structured reports and visual preview",
+          "same_outcome_under_2min": false,
+          "gap": "Checks compliance only; fixing requires paid axesPDF or axesService, and PAC desktop is Windows-centric",
+          "inspected_live": true
+        },
+        {
+          "name": "GOV.UK HTML-First Publishing Guidance",
+          "url": "https://www.gov.uk/guidance/publishing-accessible-documents",
+          "price": "$0 policy guidance",
+          "what_it_actually_produces": "Directs public publishers to publish HTML instead of PDFs whenever possible to avoid remediation burden and improve assistive-tech support",
+          "same_outcome_under_2min": false,
+          "gap": "Eliminates new PDFs going forward but does not triage existing legacy or signed/print-layout PDFs",
+          "inspected_live": true
+        }
+      ],
+      "explicit_spend_quotes": [
+        {
+          "signal_id": "SIG-601-PDF-001",
+          "source_url": "https://vheap.org/vendor/allyant/",
+          "money_type": "pays_tool",
+          "basis_quote": "$400.00"
+        },
+        {
+          "signal_id": "SIG-601-PDF-002",
+          "source_url": "https://accessibilitycost.com/pdf-remediation-cost/",
+          "money_type": "pays_person",
+          "basis_quote": "Most documents cost $8 to $25 per page, depending on the complexity of the document"
+        },
+        {
+          "signal_id": "SIG-601-PDF-002B",
+          "source_url": "https://pdfix.net/pricing/desktop/",
+          "money_type": "pays_tool",
+          "basis_quote": "€350/yr"
+        }
+      ],
+      "buyer_count": {
+        "value": 90837,
+        "unit": "US units of local government (2022 US Census count cited by ProMarket)",
+        "source_url": "https://www.promarket.org/2024/04/29/the-state-of-the-2-trillion-local-government-checkbook/",
+        "quote": "there are 90,837 units of local government.",
+        "retrieved_at": "2026-12-28T17:31:58+00:00"
+      },
+      "price_anchor": {
+        "value": 400,
+        "unit": "USD/year (CommonLook Office license under GMU/VHEAP university contract)",
+        "source_url": "https://vheap.org/vendor/allyant/",
+        "quote": "$400.00",
+        "retrieved_at": "2026-12-28T17:31:58+00:00"
+      },
+      "annual_ceiling_usd": 36334800,
+      "state": "NARROWED",
+      "synthesis": {
+        "summary": "Public-sector procurement pricing is real ($400/yr CommonLook Office, $1,199/yr CommonLook PDF/EDU, $8 to $25/page manual remediation, PDFix Pro EUR 350/yr, Enterprise EUR 1,000/yr). However, validation itself is completely commoditized for free (PDFix Lite, veraPDF, axes4 PAC/axesCheck), DOJ delayed ADA Title II deadlines by one year to April 26, 2027 (50k+ pop) and April 26, 2028 (<50k and special districts), and HTML-first policy cuts new PDF demand. StackExchange developer questions are DIY workarounds (need signals only, not money).",
+        "spend_caveat": "Zero direct SMB-voiced forum money-loss quotes appeared in v9_run_601 intake; explicit_spend_quotes reflect published university consortium contract pricing (VHEAP/GMU), vendor pricing (PDFix), and published per-page remediation cost benchmarks.",
+        "bottom_up_note": "90,837 local governments x $400/yr = $36,334,800/yr statutory ceiling only; realistic SAM is much smaller because special districts (39,555) have until April 26, 2028 and free validators + HTML-first handle many cases.",
+        "recommended_next_step": "Do NOT build automated PDF/UA auto-remediation (legal liability + PDFix Pro at EUR 350/yr). Only test a lightweight preflight triage wrapper ('which legacy PDFs to archive vs convert to HTML vs outsource') with 50k+ pop entities preparing for April 26, 2027."
+      }
+    }
+  ]
+}

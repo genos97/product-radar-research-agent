@@ -1,0 +1,136 @@
+{
+  "run_id": "v9_run_601",
+  "counts": {
+    "owner_sightings": 0,
+    "youtube_data_api_v3": 0,
+    "apple_top_free_us": 25,
+    "apple_top_free_in": 25,
+    "apple_photo_video_us": 25,
+    "apple_photo_video_in": 25,
+    "apple_entertainment_us": 25,
+    "apple_entertainment_in": 25,
+    "shopify_app_reviews": 0,
+    "app_store_us_b2b_rss": 4,
+    "google_play_in": 4,
+    "npm_registry_search": 5,
+    "stackexchange_questions": 5,
+    "remoteok_jobs": 5,
+    "us_federal_register": 4,
+    "github_repos_api": 0
+  },
+  "flagged_disabled": [],
+  "health": {
+    "owner_sightings": {
+      "consecutive_zero_runs": 1,
+      "disabled": false,
+      "last_count": 0,
+      "status": "zero_rows_warning",
+      "last_run": "v9_run_601"
+    },
+    "youtube_data_api_v3": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 0,
+      "status": "awaiting_owner_key",
+      "last_run": "v9_run_601"
+    },
+    "apple_top_free_us": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "apple_top_free_in": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "apple_photo_video_us": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "apple_photo_video_in": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "apple_entertainment_us": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "apple_entertainment_in": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 25,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "shopify_app_reviews": {
+      "consecutive_zero_runs": 1,
+      "disabled": false,
+      "last_count": 0,
+      "status": "zero_rows_warning",
+      "last_run": "v9_run_601"
+    },
+    "app_store_us_b2b_rss": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 4,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "google_play_in": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 4,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "npm_registry_search": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 5,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "stackexchange_questions": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 5,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "remoteok_jobs": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 5,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "us_federal_register": {
+      "consecutive_zero_runs": 0,
+      "disabled": false,
+      "last_count": 4,
+      "status": "healthy",
+      "last_run": "v9_run_601"
+    },
+    "github_repos_api": {
+      "consecutive_zero_runs": 1,
+      "disabled": false,
+      "last_count": 0,
+      "status": "zero_rows_warning",
+      "last_run": "v9_run_601"
+    }
+  }
+}

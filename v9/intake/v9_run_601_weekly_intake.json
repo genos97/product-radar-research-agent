@@ -1,0 +1,1546 @@
+{
+  "run_id": "v9_run_601",
+  "mode": "weekly",
+  "created_at": "2026-12-28T17:22:17.344965+00:00",
+  "sightings": [],
+  "trends_prior": {
+    "status": "fetched",
+    "US": 10,
+    "IN": 10
+  },
+  "youtube": {
+    "status": "awaiting_owner_key",
+    "missing_env": "YOUTUBE_API_KEY",
+    "items": [],
+    "purged": 0,
+    "kept_video_ids": 0
+  },
+  "apple_charts": {
+    "apple_top_free_us": [
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 1,
+        "app_name": "frenzy - friends only",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 2,
+        "app_name": "Muse from Meta",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 3,
+        "app_name": "TikTok Pro - Events",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 4,
+        "app_name": "Trump Accounts: Official App",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 5,
+        "app_name": "Netflix Game Controller",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 6,
+        "app_name": "Vinted: Pre-loved marketplace",
+        "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 7,
+        "app_name": "ChatGPT",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 8,
+        "app_name": "PineDrama - Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 9,
+        "app_name": "Claude by Anthropic",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 10,
+        "app_name": "BlinkDrama - HD Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 11,
+        "app_name": "CapCut: Video & Photo Editor",
+        "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 12,
+        "app_name": "Aura Frames",
+        "url": "https://apps.apple.com/us/app/aura-frames/id990062908",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 13,
+        "app_name": "Playout: Get Rewarded",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 14,
+        "app_name": "TikTok - Videos, Shop & LIVE",
+        "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 15,
+        "app_name": "NetShort - Popular Dramas & TV",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 16,
+        "app_name": "Frameo",
+        "url": "https://apps.apple.com/us/app/frameo/id1179744119",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 17,
+        "app_name": "Google Gemini",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 18,
+        "app_name": "HBO Max: Stream Movies & TV",
+        "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 19,
+        "app_name": "YouTube",
+        "url": "https://apps.apple.com/us/app/youtube/id544007664",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 20,
+        "app_name": "WhatsApp",
+        "url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 21,
+        "app_name": "Gmail - Email by Google",
+        "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 22,
+        "app_name": "Whatnot: Shop, Sell, Connect",
+        "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 23,
+        "app_name": "Google",
+        "url": "https://apps.apple.com/us/app/google/id284815942",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 24,
+        "app_name": "X",
+        "url": "https://apps.apple.com/us/app/x/id333903271",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      },
+      {
+        "source_id": "apple_top_free_us",
+        "rank": 25,
+        "app_name": "VIZIO Remote (Official)",
+        "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219",
+        "snapshot_path": "v9\\fetch_cache\\33b8a73beb73f457.txt",
+        "snapshot_sha256": "c30ebdd6c2f34f1d1dcaa975edada083dbb373ae63b7f05637287aad7adb6d7b"
+      }
+    ],
+    "apple_top_free_in": [
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 1,
+        "app_name": "Muse from Meta",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 2,
+        "app_name": "Aadhaar",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 3,
+        "app_name": "Claude by Anthropic",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 4,
+        "app_name": "Edits: Video Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 5,
+        "app_name": "ChatGPT",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 6,
+        "app_name": "Google Maps",
+        "url": "https://apps.apple.com/in/app/google-maps/id585027354",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 7,
+        "app_name": "Rapido: Bike-Taxi, Auto & Cabs",
+        "url": "https://apps.apple.com/in/app/rapido-bike-taxi-auto-cabs/id1198464606",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 8,
+        "app_name": "Blinkit: Groceries & more",
+        "url": "https://apps.apple.com/in/app/blinkit-groceries-more/id960335206",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 9,
+        "app_name": "Google Gemini",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 10,
+        "app_name": "mAadhaar",
+        "url": "https://apps.apple.com/in/app/maadhaar/id1435469474",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 11,
+        "app_name": "Netflix",
+        "url": "https://apps.apple.com/in/app/netflix/id363590051",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 12,
+        "app_name": "Meesho: Online Shopping",
+        "url": "https://apps.apple.com/in/app/meesho-online-shopping/id1457958492",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 13,
+        "app_name": "DramaBox - Stream Drama Shorts",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 14,
+        "app_name": "DigiLocker",
+        "url": "https://apps.apple.com/in/app/digilocker/id1320618078",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 15,
+        "app_name": "Gmail - Email by Google",
+        "url": "https://apps.apple.com/in/app/gmail-email-by-google/id422689480",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 16,
+        "app_name": "Google Chrome",
+        "url": "https://apps.apple.com/in/app/google-chrome/id535886823",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 17,
+        "app_name": "Google - More ways to search",
+        "url": "https://apps.apple.com/in/app/google-more-ways-to-search/id284815942",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 18,
+        "app_name": "SCRL: Photo Collage Maker",
+        "url": "https://apps.apple.com/in/app/scrl-photo-collage-maker/id1289057196",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 19,
+        "app_name": "Flipkart - Online Shopping App",
+        "url": "https://apps.apple.com/in/app/flipkart-online-shopping-app/id742044692",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 20,
+        "app_name": "Facebook",
+        "url": "https://apps.apple.com/in/app/facebook/id284882215",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 21,
+        "app_name": "toing - Food Delivery",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 22,
+        "app_name": "JioHotstar",
+        "url": "https://apps.apple.com/in/app/jiohotstar/id934459219",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 23,
+        "app_name": "MyJio: For Everything Jio",
+        "url": "https://apps.apple.com/in/app/myjio-for-everything-jio/id1074964262",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 24,
+        "app_name": "Instagram",
+        "url": "https://apps.apple.com/in/app/instagram/id389801252",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      },
+      {
+        "source_id": "apple_top_free_in",
+        "rank": 25,
+        "app_name": "Where is My Train - by Google",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\69d72d42f2054fa2.txt",
+        "snapshot_sha256": "def305fc4a497c4603bd9045415508d4de8df0e3d0e4890dfb926665ba2c2b0b"
+      }
+    ],
+    "apple_photo_video_us": [
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 1,
+        "app_name": "CapCut: Video & Photo Editor",
+        "url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 2,
+        "app_name": "Aura Frames",
+        "url": "https://apps.apple.com/us/app/aura-frames/id990062908?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 3,
+        "app_name": "Frameo",
+        "url": "https://apps.apple.com/us/app/frameo/id1179744119?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 4,
+        "app_name": "YouTube",
+        "url": "https://apps.apple.com/us/app/youtube/id544007664?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 5,
+        "app_name": "Instagram",
+        "url": "https://apps.apple.com/us/app/instagram/id389801252?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 6,
+        "app_name": "Skylight App",
+        "url": "https://apps.apple.com/us/app/skylight-app/id1438779037?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 7,
+        "app_name": "Snapchat",
+        "url": "https://apps.apple.com/us/app/snapchat/id447188370?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 8,
+        "app_name": "Cantina: AI Video & Characters",
+        "url": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 9,
+        "app_name": "Edits: Video Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 10,
+        "app_name": "KICK - Live Streaming",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 11,
+        "app_name": "Google Photos: Backup & Edit",
+        "url": "https://apps.apple.com/us/app/google-photos-backup-edit/id962194608?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 12,
+        "app_name": "Amazon Photos: Photo & Video",
+        "url": "https://apps.apple.com/us/app/amazon-photos-photo-video/id621574163?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 13,
+        "app_name": "Canva: AI Video & Photo Editor",
+        "url": "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 14,
+        "app_name": "Twitch: Live Streaming",
+        "url": "https://apps.apple.com/us/app/twitch-live-streaming/id460177396?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 15,
+        "app_name": "SCRL: Photo Collage Maker",
+        "url": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 16,
+        "app_name": "YouTube Studio",
+        "url": "https://apps.apple.com/us/app/youtube-studio/id888530356?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 17,
+        "app_name": "Shots: Photo & Video Generator",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 18,
+        "app_name": "Hypic - Photo Editor & AI Art",
+        "url": "https://apps.apple.com/us/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 19,
+        "app_name": "Uhale",
+        "url": "https://apps.apple.com/us/app/uhale/id1533975840?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 20,
+        "app_name": "Picsart AI Photo Editor, Video",
+        "url": "https://apps.apple.com/us/app/picsart-ai-photo-editor-video/id587366035?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 21,
+        "app_name": "DJI Mimo",
+        "url": "https://apps.apple.com/us/app/dji-mimo/id1431720653?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 22,
+        "app_name": "Canon Camera Connect",
+        "url": "https://apps.apple.com/us/app/canon-camera-connect/id944097177?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 23,
+        "app_name": "WayShot:Aesthetic Photo Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 24,
+        "app_name": "Retake AI Face & Selfie Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      },
+      {
+        "source_id": "apple_photo_video_us",
+        "rank": 25,
+        "app_name": "FaceAlly: AI Baby & Age Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c3d902664ce20d4c.txt",
+        "snapshot_sha256": "63f0f1fc5aaa0b1f8ee1185b7890ef8161b9992b96ea1701d4c50c43f6213459"
+      }
+    ],
+    "apple_photo_video_in": [
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 1,
+        "app_name": "Edits: Video Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 2,
+        "app_name": "SCRL: Photo Collage Maker",
+        "url": "https://apps.apple.com/in/app/scrl-photo-collage-maker/id1289057196?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 3,
+        "app_name": "Instagram",
+        "url": "https://apps.apple.com/in/app/instagram/id389801252?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 4,
+        "app_name": "Snapchat: Chat with friends",
+        "url": "https://apps.apple.com/in/app/snapchat-chat-with-friends/id447188370?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 5,
+        "app_name": "YouTube",
+        "url": "https://apps.apple.com/in/app/youtube/id544007664?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 6,
+        "app_name": "VN: Photo & Video Editor",
+        "url": "https://apps.apple.com/in/app/vn-photo-video-editor/id1343581380?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 7,
+        "app_name": "Google Photos: Backup & Edit",
+        "url": "https://apps.apple.com/in/app/google-photos-backup-edit/id962194608?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 8,
+        "app_name": "Canva: AI Video & Photo Editor",
+        "url": "https://apps.apple.com/in/app/canva-ai-video-photo-editor/id897446215?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 9,
+        "app_name": "GPS Map Camera - Geotag Photo",
+        "url": "https://apps.apple.com/in/app/gps-map-camera-geotag-photo/id1503116917?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 10,
+        "app_name": "VLC media player",
+        "url": "https://apps.apple.com/in/app/vlc-media-player/id650377962?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 11,
+        "app_name": "InShot - AI Video Editor",
+        "url": "https://apps.apple.com/in/app/inshot-ai-video-editor/id997362197?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 12,
+        "app_name": "Travel Map Animation : MapAnim",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 13,
+        "app_name": "YouTube Studio",
+        "url": "https://apps.apple.com/in/app/youtube-studio/id888530356?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 14,
+        "app_name": "Shots: Photo & Video Generator",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 15,
+        "app_name": "Dazz Cam - Vintage Camera",
+        "url": "https://apps.apple.com/in/app/dazz-cam-vintage-camera/id1422471180?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 16,
+        "app_name": "EasyCut : Video Editor & Maker",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 17,
+        "app_name": "Adobe Premiere: Video Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 18,
+        "app_name": "YouTube Create: Video editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 19,
+        "app_name": "Muse: Reels Video Editor",
+        "url": "https://apps.apple.com/in/app/muse-reels-video-editor/id1638320348?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 20,
+        "app_name": "Crsel: 2026 Recap Maker",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 21,
+        "app_name": "Picsart AI Photo Editor, Video",
+        "url": "https://apps.apple.com/in/app/picsart-ai-photo-editor-video/id587366035?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 22,
+        "app_name": "FaceAlly: AI Baby & Age Editor",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 23,
+        "app_name": "ism: 90s Camera & Vintage",
+        "url": "https://apps.apple.com/in/app/ism-90s-camera-vintage/id1580668065?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 24,
+        "app_name": "Kwikpic - Smart Photo Sharing",
+        "url": "https://apps.apple.com/in/app/kwikpic-smart-photo-sharing/id1635944378?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      },
+      {
+        "source_id": "apple_photo_video_in",
+        "rank": 25,
+        "app_name": "SuperZoom: Camera HD Clear",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\64f46ee5957965fc.txt",
+        "snapshot_sha256": "e3ca5aae5e90304b360a928f81704c8200851437db294ede8cd58e4e780fcd26"
+      }
+    ],
+    "apple_entertainment_us": [
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 1,
+        "app_name": "TikTok Pro - Events",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 2,
+        "app_name": "Netflix Game Controller",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 3,
+        "app_name": "PineDrama - Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 4,
+        "app_name": "BlinkDrama - HD Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 5,
+        "app_name": "Playout: Get Rewarded",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 6,
+        "app_name": "TikTok - Videos, Shop & LIVE",
+        "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 7,
+        "app_name": "NetShort - Popular Dramas & TV",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 8,
+        "app_name": "HBO Max: Stream Movies & TV",
+        "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 9,
+        "app_name": "VIZIO Remote (Official)",
+        "url": "https://apps.apple.com/us/app/vizio-remote-official/id1054033219?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 10,
+        "app_name": "DramaBox - Stream Drama Shorts",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 11,
+        "app_name": "ReelShort - Stream Drama & TV",
+        "url": "https://apps.apple.com/us/app/reelshort-stream-drama-tv/id1636235979?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 12,
+        "app_name": "tonies",
+        "url": "https://apps.apple.com/us/app/tonies/id1504496868?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 13,
+        "app_name": "Netflix",
+        "url": "https://apps.apple.com/us/app/netflix/id363590051?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 14,
+        "app_name": "VibeShort: AI Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 15,
+        "app_name": "Untraced: Find the Suspect",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 16,
+        "app_name": "FreeDrama: Watch Short Stories",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 17,
+        "app_name": "FlickReels - AI Story & Drama",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 18,
+        "app_name": "Roku Remote (Official)",
+        "url": "https://apps.apple.com/us/app/roku-remote-official/id482066631?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 19,
+        "app_name": "Freecash - Get Rewarded",
+        "url": "https://apps.apple.com/us/app/freecash-get-rewarded/id1673567402?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 20,
+        "app_name": "Amazon Prime Video",
+        "url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 21,
+        "app_name": "Disney+",
+        "url": "https://apps.apple.com/us/app/disney/id1446075923?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 22,
+        "app_name": "GoodShort - Short Dramas Hub",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 23,
+        "app_name": "PlayStation App",
+        "url": "https://apps.apple.com/us/app/playstation-app/id410896080?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 24,
+        "app_name": "Scoopz: Your People Your Video",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      },
+      {
+        "source_id": "apple_entertainment_us",
+        "rank": 25,
+        "app_name": "DramaWave - Dramas & Reels",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\5f6a699cd9269fbd.txt",
+        "snapshot_sha256": "2f1e67d4bd0ad799ab97e4bc1b826d25fadb3cf3640d65e7eecfa19bf067b2be"
+      }
+    ],
+    "apple_entertainment_in": [
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 1,
+        "app_name": "Netflix",
+        "url": "https://apps.apple.com/in/app/netflix/id363590051?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 2,
+        "app_name": "DramaBox - Stream Drama Shorts",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 3,
+        "app_name": "JioHotstar",
+        "url": "https://apps.apple.com/in/app/jiohotstar/id934459219?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 4,
+        "app_name": "CupCut : Video Editor & Maker",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 5,
+        "app_name": "GoodShort - Short Dramas Hub",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 6,
+        "app_name": "BlinkDrama - HD Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 7,
+        "app_name": "NetShort - Popular Dramas & TV",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 8,
+        "app_name": "ReelyGo - Stream Short Dramas",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 9,
+        "app_name": "Story TV - Watch Drama Shows",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 10,
+        "app_name": "BookMyShow | Movies & Events",
+        "url": "https://apps.apple.com/in/app/bookmyshow-movies-events/id405894842?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 11,
+        "app_name": "Amazon Prime Video",
+        "url": "https://apps.apple.com/in/app/amazon-prime-video/id545519333?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 12,
+        "app_name": "MX Player - Video Player",
+        "url": "https://apps.apple.com/in/app/mx-player-video-player/id1578866804?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 13,
+        "app_name": "Zee 5",
+        "url": "https://apps.apple.com/in/app/zee-5/id743691886?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 14,
+        "app_name": "FlickReels - AI Story & Drama",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 15,
+        "app_name": "ReelShort - Stream Drama & TV",
+        "url": "https://apps.apple.com/in/app/reelshort-stream-drama-tv/id1636235979?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 16,
+        "app_name": "QuickTV - Short Drama & Movies",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 17,
+        "app_name": "Airtel Xstream Play",
+        "url": "https://apps.apple.com/in/app/airtel-xstream-play/id1000556753?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 18,
+        "app_name": "Netrnirror: Movies & Catcher",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 19,
+        "app_name": "VibeShort: AI Drama Series",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 20,
+        "app_name": "Sony LIV",
+        "url": "https://apps.apple.com/in/app/sony-liv/id587794258?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 21,
+        "app_name": "MX Player- All Media Player",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 22,
+        "app_name": "WePlay - Games, Chat & Friends",
+        "url": "https://apps.apple.com/in/app/weplay-games-chat-friends/id1589399089?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 23,
+        "app_name": "Kuku TV: Stream Drama & Series",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 24,
+        "app_name": "Google TV: Watch movies & TV",
+        "url": "https://apps.apple.com/in/app/google-tv-watch-movies-tv/id746894884?uo=2",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      },
+      {
+        "source_id": "apple_entertainment_in",
+        "rank": 25,
+        "app_name": "FreeDrama: Watch Short Stories",
+        "url": "",
+        "snapshot_path": "v9\\fetch_cache\\c03f9e05d31c25f7.txt",
+        "snapshot_sha256": "bfe9d691a83dcb6042bfdf8434a9fc0d4ce378f390c8e5fdbd13bdd908515fff"
+      }
+    ]
+  },
+  "track_b_feeds": {
+    "shopify_app_reviews": [],
+    "app_store_us_b2b_rss": [
+      {
+        "source_id": "app_store_us_b2b_rss",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=584606479/sortBy=mostRecent/json",
+        "quote": "I have used this for years and it just keeps getting worse with reading the wrong people I do t use. The AI has screwed it up. It stopped tracking trips and it is a bug that keeps crashing Ming up over and over. It will also take FOREVER to load now. Find another company I’m gett",
+        "snapshot_sha256": "21d7fe04995522f68660fdf5ce00dc89551613c0a423edba7dbb41291e7d63fa"
+      },
+      {
+        "source_id": "app_store_us_b2b_rss",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=441880705/sortBy=mostRecent/json",
+        "quote": "The app is definitely helpful and mostly good to use when it comes to writing up invoices and keep track of business expenses. But the actual app it self crashes way too much freezes up while in use. I’ll be considering other accounting options if this continues.",
+        "snapshot_sha256": "ae4bf08fc023c7e7d76a755a0316cddd626dc8a651945672d1c89bc2f6ba5a16"
+      },
+      {
+        "source_id": "app_store_us_b2b_rss",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=441880705/sortBy=mostRecent/json",
+        "quote": "Their product is ok, not as good as QBO. Their price used to be the selling point. but now after raising prices every year, and doubled over 3 years, they no longer have any selling point. Planning to move over to QBO, And I’m telling all my friends on social media to do the same",
+        "snapshot_sha256": "ae4bf08fc023c7e7d76a755a0316cddd626dc8a651945672d1c89bc2f6ba5a16"
+      },
+      {
+        "source_id": "app_store_us_b2b_rss",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=441880705/sortBy=mostRecent/json",
+        "quote": "Coming from quickbooks thinking it would be similar. I mean the app crashes constantly, stripe partner is terrible for payments, nothing but headaches since day 1. DO NOT recommend",
+        "snapshot_sha256": "ae4bf08fc023c7e7d76a755a0316cddd626dc8a651945672d1c89bc2f6ba5a16"
+      }
+    ],
+    "google_play_in": [
+      {
+        "source_id": "google_play_in",
+        "url": "https://play.google.com/store/apps/details?id=com.zoho.books&hl=en_IN&gl=IN",
+        "quote": "\\nrecordIsAboveFold error for defer inlined image",
+        "snapshot_sha256": "09cf2d585dad79984076d132cd71be9b023d74428bb52dea19f6185fd7581ba5"
+      },
+      {
+        "source_id": "google_play_in",
+        "url": "https://play.google.com/store/apps/details?id=com.zoho.books&hl=en_IN&gl=IN",
+        "quote": "\\nrecordIsAboveFold error for img element with <src:",
+        "snapshot_sha256": "09cf2d585dad79984076d132cd71be9b023d74428bb52dea19f6185fd7581ba5"
+      },
+      {
+        "source_id": "google_play_in",
+        "url": "https://play.google.com/store/apps/details?id=com.shiprocket.shiprocket&hl=en_IN&gl=IN",
+        "quote": "\\nrecordIsAboveFold error for defer inlined image",
+        "snapshot_sha256": "772c37c8b28fe765424e1c83a45ff221a2262815dba7cc22b53b51ae695d920f"
+      },
+      {
+        "source_id": "google_play_in",
+        "url": "https://play.google.com/store/apps/details?id=com.shiprocket.shiprocket&hl=en_IN&gl=IN",
+        "quote": "\\nrecordIsAboveFold error for img element with <src:",
+        "snapshot_sha256": "772c37c8b28fe765424e1c83a45ff221a2262815dba7cc22b53b51ae695d920f"
+      }
+    ],
+    "npm_registry_search": [
+      {
+        "source_id": "npm_registry_search",
+        "url": "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5",
+        "quote": "pdf2json: PDF to JSON parser for Node.js: extract text, form fields and layout from PDF files. Zero dependencies, TypeScript types, CLI included.",
+        "snapshot_sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a"
+      },
+      {
+        "source_id": "npm_registry_search",
+        "url": "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5",
+        "quote": "officeparser: A robust, strictly-typed Node.js and Browser library for parsing office files (.docx, .pptx, .xlsx, .odt, .odp, .ods, .odg, .pdf, .rtf, .csv, .md, .html, .epub, .tex) and generating high-fidelity outputs in DOCX, ODT, XLSX, ODS, PPTX, ODP, LaTeX,",
+        "snapshot_sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a"
+      },
+      {
+        "source_id": "npm_registry_search",
+        "url": "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5",
+        "quote": "pdfkit: A JavaScript PDF generation library",
+        "snapshot_sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a"
+      },
+      {
+        "source_id": "npm_registry_search",
+        "url": "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5",
+        "quote": ": A JavaScript parser",
+        "snapshot_sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a"
+      },
+      {
+        "source_id": "npm_registry_search",
+        "url": "https://registry.npmjs.org/-/v1/search?text=invoice+pdf+parser&size=5",
+        "quote": ": SVG parsing for react-pdf",
+        "snapshot_sha256": "0a2c33502137fc5493a4010b710b13a4ed7d525400ccd2263a0e1bfda0f34f0a"
+      }
+    ],
+    "stackexchange_questions": [
+      {
+        "source_id": "stackexchange_questions",
+        "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+        "quote": "How can I create an accessible PDF with Java PDFBox 2.0.8 library that is also verifiable with PAC 2 tool?",
+        "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73"
+      },
+      {
+        "source_id": "stackexchange_questions",
+        "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+        "quote": "PDFBox - Accessible PDF - How to check if PDF Tags have properties as per Accessiblity guidelines",
+        "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73"
+      },
+      {
+        "source_id": "stackexchange_questions",
+        "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+        "quote": "Generate a PDF from HTML with tags for accessibility",
+        "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73"
+      },
+      {
+        "source_id": "stackexchange_questions",
+        "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+        "quote": "How to tell whether a PDF is tagged",
+        "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73"
+      },
+      {
+        "source_id": "stackexchange_questions",
+        "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=pdf;accessibility&site=stackoverflow&pagesize=5",
+        "quote": "How to set an image's alt-text with pandoc for docx conversion",
+        "snapshot_sha256": "860292d638349464edc40574b50cc8cd6f4fb829f4c418f97491599a86c63a73"
+      }
+    ],
+    "remoteok_jobs": [
+      {
+        "source_id": "remoteok_jobs",
+        "url": "https://remoteok.com/api",
+        "quote": "Zoom — Head of Product and Technology Finance",
+        "snapshot_sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc"
+      },
+      {
+        "source_id": "remoteok_jobs",
+        "url": "https://remoteok.com/api",
+        "quote": "CDW — Sr Payroll Analyst",
+        "snapshot_sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc"
+      },
+      {
+        "source_id": "remoteok_jobs",
+        "url": "https://remoteok.com/api",
+        "quote": "OpsMill — IT & Security Lead",
+        "snapshot_sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc"
+      },
+      {
+        "source_id": "remoteok_jobs",
+        "url": "https://remoteok.com/api",
+        "quote": "Sardine — Fraud Ops Analyst",
+        "snapshot_sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc"
+      },
+      {
+        "source_id": "remoteok_jobs",
+        "url": "https://remoteok.com/api",
+        "quote": "Lyzr Inc. — Business Finance Manager",
+        "snapshot_sha256": "8b6687fc4cbf511d396f89641c60a11fe63aef7ad4403eb5d96416e571a7d9fc"
+      }
+    ],
+    "us_federal_register": [
+      {
+        "source_id": "us_federal_register",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=4&conditions%5Bterm%5D=e-invoicing",
+        "quote": "Fiscal Year 2024 Competitive Funding Opportunity: Technology Transfer (T2) Program",
+        "snapshot_sha256": "87700ac50f8bb0dc2e27e9cc8958b80575bf11f220127244947954d8c4382d5c"
+      },
+      {
+        "source_id": "us_federal_register",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=4&conditions%5Bterm%5D=e-invoicing",
+        "quote": "Fiscal Year 2025 Competitive Funding Opportunity: Bus Safety and Accessibility Research Program",
+        "snapshot_sha256": "87700ac50f8bb0dc2e27e9cc8958b80575bf11f220127244947954d8c4382d5c"
+      },
+      {
+        "source_id": "us_federal_register",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=4&conditions%5Bterm%5D=e-invoicing",
+        "quote": "FY 2022 and 2023 Competitive Funding Opportunity: Accelerating Advanced Digital Construction Management Systems Program",
+        "snapshot_sha256": "87700ac50f8bb0dc2e27e9cc8958b80575bf11f220127244947954d8c4382d5c"
+      },
+      {
+        "source_id": "us_federal_register",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=4&conditions%5Bterm%5D=e-invoicing",
+        "quote": "Award Management Requirements: Proposed Circular",
+        "snapshot_sha256": "87700ac50f8bb0dc2e27e9cc8958b80575bf11f220127244947954d8c4382d5c"
+      }
+    ],
+    "github_repos_api": []
+  },
+  "source_health": {
+    "run_id": "v9_run_601",
+    "counts": {
+      "owner_sightings": 0,
+      "youtube_data_api_v3": 0,
+      "apple_top_free_us": 25,
+      "apple_top_free_in": 25,
+      "apple_photo_video_us": 25,
+      "apple_photo_video_in": 25,
+      "apple_entertainment_us": 25,
+      "apple_entertainment_in": 25,
+      "shopify_app_reviews": 0,
+      "app_store_us_b2b_rss": 4,
+      "google_play_in": 4,
+      "npm_registry_search": 5,
+      "stackexchange_questions": 5,
+      "remoteok_jobs": 5,
+      "us_federal_register": 4,
+      "github_repos_api": 0
+    },
+    "flagged_disabled": [],
+    "health": {
+      "owner_sightings": {
+        "consecutive_zero_runs": 1,
+        "disabled": false,
+        "last_count": 0,
+        "status": "zero_rows_warning",
+        "last_run": "v9_run_601"
+      },
+      "youtube_data_api_v3": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 0,
+        "status": "awaiting_owner_key",
+        "last_run": "v9_run_601"
+      },
+      "apple_top_free_us": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "apple_top_free_in": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "apple_photo_video_us": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "apple_photo_video_in": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "apple_entertainment_us": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "apple_entertainment_in": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 25,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "shopify_app_reviews": {
+        "consecutive_zero_runs": 1,
+        "disabled": false,
+        "last_count": 0,
+        "status": "zero_rows_warning",
+        "last_run": "v9_run_601"
+      },
+      "app_store_us_b2b_rss": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 4,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "google_play_in": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 4,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "npm_registry_search": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 5,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "stackexchange_questions": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 5,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "remoteok_jobs": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 5,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "us_federal_register": {
+        "consecutive_zero_runs": 0,
+        "disabled": false,
+        "last_count": 4,
+        "status": "healthy",
+        "last_run": "v9_run_601"
+      },
+      "github_repos_api": {
+        "consecutive_zero_runs": 1,
+        "disabled": false,
+        "last_count": 0,
+        "status": "zero_rows_warning",
+        "last_run": "v9_run_601"
+      }
+    }
+  }
+}

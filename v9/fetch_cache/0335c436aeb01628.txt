@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html class='legacy-min-width' lang='en-GB'>
+<head>
+<title>Newspaper Club - Blog</title>
+<meta name="description" content="Find tips, advice and inspiration for your own newspaper by exploring Newspaper Club&#39;s blog" />
+<meta property="og:description" content="Find tips, advice and inspiration for your own newspaper by exploring Newspaper Club&#39;s blog" />
+<meta property="og:title" content="Newspaper Club - Blog" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.newspaperclub.com/blog" />
+<meta property="og:image" content="https://www.newspaperclub.com/assets/mascots/og.png" />
+<meta property="og:image:secure_url" content="https://www.newspaperclub.com/assets/mascots/og.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@newspaperclub" />
+<meta name="twitter:author" content="@newspaperclub" />
+<meta name="twitter:title" content="Newspaper Club - Blog" />
+<meta name="twitter:description" content="Find tips, advice and inspiration for your own newspaper by exploring Newspaper Club&#39;s blog" />
+<meta name="twitter:image" content="https://www.newspaperclub.com/assets/mascots/og.png" />
+<meta name="ahrefs-site-verification" content="eff2032eed799e445758c4ae9b3c9039a27f6b615e4d43e06b4de108b7179ca8" />
+<meta content='width=device-width, initial-scale=1.0' name='viewport'>
+<meta content='text/html; charset=utf-8' http-equiv='Content-Type'>
+<meta content='hmb58jhn2xubuwrvcqmmlw3bcxqyh3' name='facebook-domain-verification'>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<link rel="canonical" href="https://www.newspaperclub.com/blog" />
+<link rel="preload" href="//cdn.production.prod.newspaperclub.com/assets/SpaceGrotesk-Regular-custom-a721da546186389820463295ed28e60f3ad6a5ba5f47cde6eeb24b89418f3747.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" href="//cdn.production.prod.newspaperclub.com/assets/SpaceGrotesk-Medium-custom-0ac45d608b6abb6fa1b5d20178b0cb7269a11000cf65a991d8de07f0eccb2924.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" href="//cdn.production.prod.newspaperclub.com/assets/SpaceGrotesk-Bold-custom-026c3a57cc2fdb2f8508a3e7105c94c9491aef1b12d48a22c9e0eb8c4704f1f3.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" href="//cdn.production.prod.newspaperclub.com/assets/NCHeadline/NCHeadlineVF-a3f232db1b414a91f5fc4f4befe4988f724bbf98e2dbf5c07b63936e7c1ecc1f.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+<script>
+  console.log("GTM ID:", "GTM-WVW6CD");
+  console.log("production?:", true);
+  console.log("staging?:", false);
+</script>
+<script>
+  (function(w,d,s,l,i){
+    w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var f=d.getElementsByTagName(s)[0], j=d.createElement(s), dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true; j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WVW6CD');
+</script>
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '549408478595506');
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none" 
+       src="https://www.facebook.com/tr?id=549408478595506&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+<!--[if lte IE 8]>
+<![endif]-->
+<link rel="stylesheet" crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.15.2/css/all.css" integrity="sha384-vSIIfh2YWi9wW0r9iZe7RJPrKwp6bG+s9QZMoITbCckVJqGCCRhc+ccxNcdpHuYu" />
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/select2/4.0.0/css/select2.min.css" />
+<link rel="stylesheet" href="//cdn.production.prod.newspaperclub.com/assets/application-aa7d32ffbe308dee63dbe3f0506710437f5cf7bede733036e0126aad836a4c25.css" media="all" />
+<script src="//code.jquery.com/jquery-3.0.0.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.6/handlebars.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.10.6/moment.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/select2/4.0.0/js/select2.min.js"></script>
+<script src="https://www.paypalobjects.com/api/checkout.min.js"></script>
+<script src="//widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async="async"></script>
+<script
+  src="https://js.sentry-cdn.com/14be81cebd9641f5b1b7401fbf8fd6cd.min.js"
+  crossorigin="anonymous"
+></script>
+
+<script>
+  var environment_name = "production";
+                environment: environment_name});
+</script>
+
+<script src="//cdn.production.prod.newspaperclub.com/assets/application-b6a80e57d08e7394146cf7d0072d31395bc3932bcf852fbbe9e518824a63495d.js"></script>
+<script src="//cdn.production.prod.newspaperclub.com/assets/stimulus-cb193e7d70603150a26d2bfc04a6e701618ebd9db352bb925e1995d411489e98.js"></script>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="icWRxGX0EOutB89uNLx_Fk2OVgOMNnBH63lTVO7h2GulOBdvg7DgWy-InBo32jZMDUvZPFbw0NbPUnpqksoYUA" />
+
+
+
+</head>
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVW6CD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="btn btn-small btn-nc btn-nc--dark skip-to-content-link" href="#main-content">Skip to Content</a>
+
+
+<!-- = render 'shared/environment_bar' -->
+<div class='nc-wrapper'>
+<div class='wrapper'>
+
+  <aside class="nc promoBar" aria-label="Promotion">
+    <div class="u-container">
+      <a class="promoBar__message" href="/choose/orders-and-delivery/free-sample">
+        Get your <span class="promoBar__highlight">free</span> sample pack!
+</a>    </div>
+  </aside>
+
+
+<header class="nc siteHeader"
+  data-controller="mega-menu mobile-menu header-scroll"
+  data-mobile-menu-open-class="is-menuOpen"
+  data-mobile-menu-drilled-class="is-drilledDown"
+  data-mobile-menu-returning-class="is-returning"
+  data-mobile-menu-keep-active-value=".siteHeaderCountrySelect__dropdown"
+  data-header-scroll-scrolled-class="is-scrolled"
+  data-header-scroll-swapped-class="is-swapped">
+  <div class="u-container">
+    
+<div class="siteHeader__desktopBar">
+  <section class="siteHeader__trustpilot" aria-label="Trustpilot rating">
+    <div class="trustpilot-widget" data-locale="en-GB" data-template-id="53aa8807dec7e10d38f59f32" data-businessunit-id="5f8ec33ccc88c0000133645c" data-style-height="79px" data-style-width="150px" data-token="498e4d96-5cce-4b9f-9afa-781648db61fb" data-text-color="#000000"></div>
+    <noscript>We’re rated highly on Trustpilot.</noscript>
+  </section>
+
+  <a class="siteHeader__logo" aria-label="Newspaper Club — home" href="/">
+    <img alt="Newspaper Club" width="540" height="103" decoding="async" fetchpriority="high" src="//cdn.production.prod.newspaperclub.com/assets/logos/logo-header-d95f29b2730a86793c9c9c2c7d6d1018cea48d5a69fe22f210f5b1e401ec9a16.png" />
+</a>
+  <a class="siteHeader__cta" aria-label="Upload PDF" href="/account/newspapers/new">
+    <p class="siteHeader__ctaText">Upload your <span>PDF</span></p>
+    <span class="siteHeader__ctaGraphic" aria-hidden="true">
+      <img alt="" width="30" height="10" class="siteHeader__ctaArrow u-imgFluid" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/pdf_icon/pdf-arrow-d059569ded645b26b05c8eb1ef60dd940355f8dd8631f03b7d104c1d2a056f53.png" />
+      <img alt="" width="70" height="70" class="siteHeader__ctaBackground u-imgFluid" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/pdf_icon/pdf-background-35fe3cfecfb1f29e68378c8d80a73e726ca4a7bffdcab5b2be5c2c3e67100792.png" />
+      <img alt="" width="29" height="37" class="siteHeader__ctaIcon u-imgFluid" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/pdf_icon/pdf-8248eb7872931ba0b045b92d7c8dbee5819f973444d27a8cc31c368f634fcc30.png" />
+    </span>
+</a></div>
+
+<div class="siteHeader__divider" aria-hidden="true"></div>
+
+
+    <div class="siteHeader__navRow" data-mobile-menu-target="bar">
+      <div class="siteHeader__country">
+        <form class="siteHeader__countryForm" data-controller="country-select" data-country-select-wrapper-class="siteHeaderCountrySelect" data-country-select-dropdown-class="nc siteHeaderCountrySelect__dropdown" data-country-select-dropdown-parent-value="body" action="/session/set_country" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="WeIJTLjfQ8gEW1c3E7Oz4DH6x4XPqK9PZoL-1QbvyQv_K8ZQyqBp5nZ6A4T94VdabzqA52RbnMoNvtaLABGrYw" autocomplete="off" />
+    <input type="hidden" name="return_to" value="https://www.newspaperclub.com/blog" autocomplete="off" />
+
+</form>
+      </div>
+
+      <a class="siteHeader__mark" aria-label="Newspaper Club — home" href="/">
+        <img alt="" width="56" height="40" src="//cdn.production.prod.newspaperclub.com/assets/logos/nc-mark-09dab47502deeb299f75cac5182af1bf676d6588091f954c1e6e8bb7ce348920.svg" />
+</a>
+      <button type="button"
+        class="siteHeader__burger"
+        aria-expanded="false"
+        aria-controls="site-menu"
+        aria-label="Open menu"
+        data-mobile-menu-target="burger"
+        data-action="mobile-menu#toggle">
+        <img alt="" width="20" height="20" class="siteHeader__burgerIcon" src="//cdn.production.prod.newspaperclub.com/assets/icons/burger-8dafe6cfb47aea1969f692f902f6252947adaa37f6e4aed1c7b309f674240efb.svg" />
+        <img alt="" width="20" height="20" class="siteHeader__closeIcon" src="//cdn.production.prod.newspaperclub.com/assets/icons/close-f940f6b5aa56830c69b30e77f58dec2500f41755ded04b91e2d6dccce6bf2a5b.svg" />
+      </button>
+
+      <div class="siteHeader__menu"
+        id="site-menu"
+        data-mobile-menu-target="menu"
+        data-action="click->mobile-menu#closeOnLink">
+        <nav class="siteHeader__nav" aria-label="Primary">
+  <ul class="siteHeader__navList">
+
+        <li class="siteHeader__navItem"
+          data-mega-menu-target="item"
+          data-action="pointerenter->mega-menu#hoverStart pointerleave->mega-menu#hoverEnd focusout->mega-menu#focusOut">
+          <div class="siteHeader__navTrigger">
+            <a class="siteHeader__navLink" href="/choose">Newspapers</a>
+            <button type="button" class="siteHeader__panelToggle" aria-expanded="false" aria-controls="siteHeader-newspapers-panel" data-action="mega-menu#toggle mobile-menu#drillDown">
+              <span class="siteHeader__panelToggleLabel">Newspapers</span>
+              <span class="u-visuallyHidden"> menu</span>
+              <img alt="" width="16" height="16" src="//cdn.production.prod.newspaperclub.com/assets/icons/chevron-down-ba6341c7db064300abb23d4acf0cee0fd5fd5dd4c68b405cc6ff55a709cbdc71.svg" />
+</button>          </div>
+
+          <div class="siteHeader__panel" id="siteHeader-newspapers-panel" hidden>
+            <div class="siteHeader__drillHeader">
+              <button type="button"
+                class="siteHeader__back"
+                data-mobile-menu-target="back"
+                data-action="mobile-menu#back">
+                <img alt="" width="16" height="16" src="//cdn.production.prod.newspaperclub.com/assets/icons/chevron-down-ba6341c7db064300abb23d4acf0cee0fd5fd5dd4c68b405cc6ff55a709cbdc71.svg" />
+                Back<span class="u-visuallyHidden"> to menu</span>
+              </button>
+              <a class="siteHeader__drillTitle" href="/choose">Newspapers</a>
+            </div>
+
+            <div class="u-container">
+              <ul class="siteHeader__cards">
+    <li>
+      <a class="siteHeader__card siteHeader__card--broadsheet" href="/choose/broadsheet">
+        <span class="u-h3 siteHeader__cardHeading">Broadsheet</span>
+        <span class="u-bodySmall siteHeader__cardBody">Go big. Our largest format makes a bold statement.</span>
+        <img alt="" class="siteHeader__cardImage" loading="lazy" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/products/broadsheet-sprite-f19571460039c84b0987261e9f6ea33b115827c8fd7c32eadd1b7934fcbdfbde.png" />
+</a>    </li>
+    <li>
+      <a class="siteHeader__card siteHeader__card--tabloid" href="/choose/tabloid">
+        <span class="u-h3 siteHeader__cardHeading">Tabloid</span>
+        <span class="u-bodySmall siteHeader__cardBody">The classic. Our most popular size, perfect for all kinds of projects.</span>
+        <img alt="" class="siteHeader__cardImage" loading="lazy" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/products/tabloid-sprite-709cea1bc7a5356a5ce62837a23a32c3165ba75097d7eb18838a9ba4aec1136a.png" />
+</a>    </li>
+    <li>
+      <a class="siteHeader__card siteHeader__card--midi" href="/choose/midi">
+        <span class="u-h3 siteHeader__cardHeading">Midi</span>
+        <span class="u-bodySmall siteHeader__cardBody">The joy of newsprint in a neat, magazine-style format.</span>
+        <img alt="" class="siteHeader__cardImage" loading="lazy" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/products/midi-sprite-64e4bd31140bc8249a3a83dbebcb8a812b2a8a1738a1640f197b307e3ee539f5.png" />
+</a>    </li>
+    <li>
+      <a class="siteHeader__card siteHeader__card--mini" href="/choose/mini">
+        <span class="u-h3 siteHeader__cardHeading">Mini</span>
+        <span class="u-bodySmall siteHeader__cardBody">Compact and portable with the spirit of a zine.</span>
+        <img alt="" class="siteHeader__cardImage" loading="lazy" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/products/mini-sprite-53d7ff78147e962e0f5cb794d193b77dabafbe98190edc62aadf7bc99e08e528.png" />
+</a>    </li>
+</ul>
+
+            </div>
+          </div>
+        </li>
+
+        <li class="siteHeader__navItem"><a class="siteHeader__navLink" href="/create/artwork-guidelines/free-newspaper-templates">Templates</a></li>
+
+        <li class="siteHeader__navItem"
+          data-mega-menu-target="item"
+          data-action="pointerenter->mega-menu#hoverStart pointerleave->mega-menu#hoverEnd focusout->mega-menu#focusOut">
+          <div class="siteHeader__navTrigger">
+            <a class="siteHeader__navLink" href="/create/artwork-guidelines">Guides</a>
+            <button type="button" class="siteHeader__panelToggle" aria-expanded="false" aria-controls="siteHeader-guides-panel" data-action="mega-menu#toggle mobile-menu#drillDown">
+              <span class="siteHeader__panelToggleLabel">Guides</span>
+              <span class="u-visuallyHidden"> menu</span>
+              <img alt="" width="16" height="16" src="//cdn.production.prod.newspaperclub.com/assets/icons/chevron-down-ba6341c7db064300abb23d4acf0cee0fd5fd5dd4c68b405cc6ff55a709cbdc71.svg" />
+</button>          </div>
+
+          <div class="siteHeader__panel" id="siteHeader-guides-panel" hidden>
+            <div class="siteHeader__drillHeader">
+              <button type="button"
+                class="siteHeader__back"
+                data-mobile-menu-target="back"
+                data-action="mobile-menu#back">
+                <img alt="" width="16" height="16" src="//cdn.production.prod.newspaperclub.com/assets/icons/chevron-down-ba6341c7db064300abb23d4acf0cee0fd5fd5dd4c68b405cc6ff55a709cbdc71.svg" />
+                Back<span class="u-visuallyHidden"> to menu</span>
+              </button>
+              <a class="siteHeader__drillTitle" href="/create/artwork-guidelines">Guides</a>
+            </div>
+
+            <div class="u-container">
+              <div class="siteHeader__linkColumns">
+  <div class="siteHeader__linkColumnGroup">
+      <div class="siteHeader__linkColumn">
+        <span class="siteHeader__linkColumnHeading" id="siteHeader-guides-panel-column-0">Artwork guidelines</span>
+        <ul class="siteHeader__linkList" aria-labelledby="siteHeader-guides-panel-column-0">
+            <li><a class="siteHeader__panelLink" href="/create/artwork-guidelines/broadsheet">Broadsheet</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/artwork-guidelines/tabloid">Tabloid</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/artwork-guidelines/midi">Midi</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/artwork-guidelines/mini">Mini</a></li>
+        </ul>
+      </div>
+      <div class="siteHeader__linkColumn">
+        <span class="siteHeader__linkColumnHeading" id="siteHeader-guides-panel-column-1">Preparing for print</span>
+        <ul class="siteHeader__linkList" aria-labelledby="siteHeader-guides-panel-column-1">
+            <li><a class="siteHeader__panelLink" href="/create/design-guides/digital-printing">Digital printing</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/design-guides/traditional-printing">Traditional printing</a></li>
+            <li><a class="siteHeader__panelLink" href="/choose/paper-types">Paper types</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/design-guides/pages-spreads-sheets">Pages, spreads and sheets</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/design-guides/image-resolution">Image guidelines</a></li>
+            <li><a class="siteHeader__panelLink" href="/create/artwork-guidelines/export-guide">Export guide</a></li>
+        </ul>
+      </div>
+  </div>
+
+    <a class="siteHeader__promo" href="https://help.newspaperclub.com/">
+      <img alt="" class="siteHeader__promoImage" loading="lazy" decoding="async" src="//cdn.production.prod.newspaperclub.com/assets/header/help-centre-promo-38dc9b4e913e6f8f67244fb053f4c2e15ac657091272e0bbf066b0a310d1a7b6.svg" />
+      <span class="siteHeader__promoHeading">Help Centre</span>
+      <span class="u-body siteHeader__promoBody">Don’t see what you need? Visit our <span class="siteHeader__promoHighlight">Help Centre</span> for more guidance and answers to common questions.</span>
+</a></div>
+
+            </div>
+          </div>
+        </li>
+
+        <li class="siteHeader__navItem"><a class="siteHeader__navLink" aria-current="page" href="/blog">Blog</a></li>
+  </ul>
+</nav>
+
+        <ul class="siteHeader__account ">
+    <li><a class="siteHeader__accountLink siteHeader__accountLink--filled" href="/session/new">Log In</a></li>
+    <li><a class="siteHeader__accountLink siteHeader__accountLink--outlined" href="/account/new">Sign Up</a></li>
+</ul>
+
+        <div class="siteHeader__menuFooter">
+  <div class="siteHeader__menuDivider" aria-hidden="true"></div>
+
+  <div class="siteHeader__footerColumns">
+    <div>
+      <p class="siteHeader__footerHeading">Company</p>
+      <ul class="siteHeader__footerLinks">
+        <li><a class="siteHeader__footerLink" href="/support/about">About Us</a></li>
+        <li><a class="siteHeader__footerLink" href="/support/environment">Environment</a></li>
+        <li><a class="siteHeader__footerLink" href="/support/faqs">FAQs</a></li>
+        <li><a class="siteHeader__footerLink" href="/support/sitemap">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="siteHeader__footerHeading">Support</p>
+      <ul class="siteHeader__footerLinks">
+        <li><a target="_blank" rel="noopener" class="siteHeader__footerLink" href="https://help.newspaperclub.com/">Help Centre</a></li>
+        <li><a class="siteHeader__footerLink" href="/support/contact">Contact Us</a></li>
+        <li><a class="siteHeader__footerLink" href="/choose/orders-and-delivery/price-list">Price List</a></li>
+        <li><a class="siteHeader__footerLink" href="/choose/orders-and-delivery/delivery">Delivery Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id='main-content'></div>
+
+<div class='row blog-container'>
+<div class='blog-header'>
+<div class='cmyk-dots is-hidden-for-small'>
+<div class='cmyk-dots__circle is-cyan'></div>
+<div class='cmyk-dots__circle is-magenta'></div>
+<div class='cmyk-dots__circle is-yellow'></div>
+<div class='cmyk-dots__circle is-key'></div>
+<div class='cmyk-dots__cross'>&plus;</div>
+</div>
+<div class='blog-header__container'>
+<div class='blog-header__title-container'>
+<div class='cmyk-dots is-hidden-for-medium-up mt10'>
+<div class='cmyk-dots__circle is-cyan'></div>
+<div class='cmyk-dots__circle is-magenta'></div>
+<div class='cmyk-dots__circle is-yellow'></div>
+<div class='cmyk-dots__circle is-key'></div>
+<div class='cmyk-dots__cross'>&plus;</div>
+</div>
+<a class="blog-header__title" href="/blog"><span class='is-bold'>Print</span>
+something
+</a></div>
+<nav class='blog-nav'>
+<div class='blog-nav__label'>
+Show me
+</div>
+<div class='blog-nav__dropdown-wrapper'>
+<a class="blog-nav__selector" href="#">Everything
+</a><ul class='blog-nav__dropdown'>
+<a href="/blog/categories/stories"><li class='blog-nav__dropdown-item'>Stories</li>
+</a><a href="/blog/categories/how-to"><li class='blog-nav__dropdown-item'>How To</li>
+</a><a href="/blog/categories/news"><li class='blog-nav__dropdown-item'>News</li>
+</a><a href="/blog/categories/prints-not-dead"><li class='blog-nav__dropdown-item'>Print&#39;s Not Dead</li>
+</a></ul>
+</div>
+</nav>
+</div>
+</div>
+
+<div class='blog-gallery__grid'>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29801-9-newspapers-we-loved-in-2026"><img alt="9 newspapers we loved in 2026" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29801.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29801-9-newspapers-we-loved-in-2026">9 newspapers we loved in 2026</a>
+</h3>
+<p class='post-summary__excerpt'>
+What can you do with a newspaper today? That’s the question we’ve been exploring at Newspaper Club since starting out almost two decades...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/28655-festive-opening-times"><img alt="Russell festive" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/28655.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/28655-festive-opening-times">Festive opening times 2026</a>
+</h3>
+<p class='post-summary__excerpt'>
+Here's a note of our print deadlines and opening times over the festive period. Printing and delivery may take a bit longer at this time...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29756-pro-wrestlers-famous-chairs-and-posters-galore-8-newspaper-we-loved-in-november"><img alt="8 newspapers we loved in November 2026" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29756.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29756-pro-wrestlers-famous-chairs-and-posters-galore-8-newspaper-we-loved-in-november">Famous chairs and posters galore: 8 newspapers we loved in November</a>
+</h3>
+<p class='post-summary__excerpt'>
+Every month, we look through the thousands of newspapers we’ve printed and pick some of the most interesting, well-designed ones to...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29678-trippy-posters-and-steamy-zines-8-newspapers-we-loved-in-october"><img alt="Newspaper Club print roundup October 2026" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29678.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29678-trippy-posters-and-steamy-zines-8-newspapers-we-loved-in-october">Trippy posters and steamy zines: 8 newspapers we loved in October</a>
+</h3>
+<p class='post-summary__excerpt'>
+Every month, we look through the thousands of newspapers we’ve printed and pick some of the most interesting, well-designed ones to...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29655-no-news-is-good-news-at-sunday-club-newsstand"><img alt="Sunday Club newsstand with founder Ira Blossom" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29655.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29655-no-news-is-good-news-at-sunday-club-newsstand">No news is good news at Sunday Club newsstand</a>
+</h3>
+<p class='post-summary__excerpt'>
+Most Sundays you’ll find Ira Blossom at his newsstand on the corner of E 14th St and 3rd Ave, not far from Union Square.  With the...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29627-look-inside-the-printing-press-issue-2"><img alt="NC newsstand" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29627.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29627-look-inside-the-printing-press-issue-2">Look inside The Printing Press Issue 2!</a>
+</h3>
+<p class='post-summary__excerpt'>
+A few weeks ago, we raised a toast to the second issue of our annual newspaper, The Printing Press, with pals and contributors at Secret...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29597-desert-ultramarathons-and-middle-school-etiquette-6-newspapers-we-loved-in-september-2026"><img alt="September 2026 newspaper print roundup" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29597.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29597-desert-ultramarathons-and-middle-school-etiquette-6-newspapers-we-loved-in-september-2026">Desert ultramarathons and lunchtime etiquette: 6 newspapers we loved in September</a>
+</h3>
+<p class='post-summary__excerpt'>
+Welcome to our September roundup! This month we've got newspapers about running in the desert, eating sandwiches in Glasgow and surviving...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29585-hamptons-gossip-and-translated-poetry-6-newspapers-we-loved-in-august"><img alt="The Hamptons Chronicle newspaper cover" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29585.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29585-hamptons-gossip-and-translated-poetry-6-newspapers-we-loved-in-august">Hamptons gossip and translated poetry: 6 newspapers we loved in August</a>
+</h3>
+<p class='post-summary__excerpt'>
+Somehow, it’s our last print roundup of the summer. Where did August go? This batch of newspapers feels like a final snapshot of the...
+</p>
+</div>
+</article>
+<article class='post-summary'>
+<div class='post-summary__image'>
+<a href="/blog/posts/29486-july-2026-roundup"><img alt="A selection of independent newspapers, with a pair of hands opening up to a photographic spread" width="507" height="338" src="//cdn.production.prod.newspaperclub.com/blog/thumbs/29486.jpg" /></a>
+</div>
+<div class='post-summary__details'>
+<h3 class='post-summary__title'>
+<a href="/blog/posts/29486-july-2026-roundup">Printed memes and &quot;impractical&quot; fashion: 8 newspapers we loved in July</a>
+</h3>
+<p class='post-summary__excerpt'>
+July’s picks are happily all over the place, much like our team's trips this summer. In the mix for July: Dishoom's broadsheet dedicated...
+</p>
+</div>
+</article>
+
+</div>
+<nav class='blog-gallery__paginator'>
+<span></span>
+
+<a rel="next" class="btn btn-yellow blog" href="/blog/page/2">Older »</a>
+</nav>
+
+
+<form class="blog-search-bar" action="/blog/posts" accept-charset="UTF-8" method="get"><label class="blog-search-bar__heading" for="search">Can&#39;t find what you&#39;re looking for?</label>
+<input type="text" name="search" id="search" placeholder="Search posts" class="blog-search-bar__input" />
+<button class='blog-search-bar__submit' type='submit'>
+<i class='fas fa-search'></i>
+</button>
+</form>
+
+</div>
+
+<footer class='footer'>
+<div class='row footer__header'>
+<div class='show-for-medium medium-4 columns footer__logo-col'>
+<div class='div footer__great-ideas'>
+<img alt='' src='//cdn.production.prod.newspaperclub.com/assets/great-ideas-6981482463366aedae5cda43d9c1e6744faaa9faf223ebd7ccade8d902b13dac.png'>
+</div>
+</div>
+<div class='medium-8 columns footer__details-col footer__border-left'>
+<div class='footer__form-grid'>
+<h2 class='footer__subscribe-title'>Subscribe for WEEKLY PRINT INSPIRATION</h2>
+<form action="/mailing_list" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="WPyyhwaZrDozUOc1GUWXyoZNmyiW-x9C2aVCsrz6vC-E5mKJFFLAigSNPAXCw1oe4vnr1wRduIxG9eEVpv3N3A" autocomplete="off" /><input type="hidden" name="subscription_source" id="subscription_source" value="footer" autocomplete="off" />
+<div class='footer__form-wrap'>
+<input type="email" name="subscription_email" id="subscription_email" placeholder="Email address" class="email-input" />
+<input type="submit" name="commit" value="Sign Up" class="btn btn-nc btn-nc--dark" data-disable-with="Sign Up" />
+</div>
+<input type="hidden" name="subscription_consent" id="subscription_consent" value="yes" autocomplete="off" />
+</form></div>
+</div>
+</div>
+<div class='footer__link-container'>
+<div class='row'>
+<div class='large-8 columns large-offset-4 footer__details-col'>
+<div class='footer__link-wrapper'>
+<div class='footer__links-left'>
+<div class='footer__links-col'>
+<h3 class='footer__link-list-heading'>Company</h3>
+<ul class='footer__link-list'>
+<li class='footer__link-list-item'>
+<a href="/support/about">About Us</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/environment">Environment</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/faqs">FAQs</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/sitemap">Sitemap</a>
+</li>
+</ul>
+</div>
+<div class='footer__links-col'>
+<h3 class='footer__link-list-heading'>Support</h3>
+<ul class='footer__link-list'>
+<li class='footer__link-list-item'>
+<a target="_blank" rel="noopener" href="https://help.newspaperclub.com/">Help Centre</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/contact">Contact Us</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/choose/orders-and-delivery/price-list">Price List</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/choose/orders-and-delivery/delivery">Delivery Calculator</a>
+</li>
+</ul>
+</div>
+</div>
+<div class='footer__links-right'>
+<div class='footer__social-wrap'>
+<h3 class='footer__link-list-heading'>Follow us</h3>
+<div class='footer__social-grid'>
+<a class='footer__social-link' href='https://www.instagram.com/newspaperclub/' target='_blank'>
+<img alt='Instagram' class='footer__social-icon' height='28' src='//cdn.production.prod.newspaperclub.com/assets/icons/mono/instagram-275e1cf0f18b604a14a472030f917ec8cdbd1d1939b57a340297bffcd8551dbd.png' width='28'>
+</a>
+<a class='footer__social-link' href='https://www.facebook.com/newspaperclub' target='_blank'>
+<img alt='Facebook' class='footer__social-icon' height='28' src='//cdn.production.prod.newspaperclub.com/assets/icons/mono/facebook-4f3781929d52d57c4d1bc0f37e288e1afe98fe37571390c9ab13b77eb00f9cdc.png' width='28'>
+</a>
+<a class='footer__social-link' href='https://uk.linkedin.com/company/newspaper-club' target='_blank'>
+<img alt='X' class='footer__social-icon' height='28' src='//cdn.production.prod.newspaperclub.com/assets/icons/mono/linkedin-6d8e02b3be22a4e06f2ac08088d76b5614d7cff32323ed0b44c8f5c614869056.png' width='28'>
+</a>
+</div>
+</div>
+<div class='footer__support-col'>
+<h3 class='footer__link-list-heading'>PROUD TO SUPPORT</h3>
+<div class='footer__social-grid'>
+<a href='https://treesforlife.org.uk/groves/newspaperclub/' target='_blank'>
+<img alt='trees-for-life' class='footer__trees-for-life' height='25' src='//cdn.production.prod.newspaperclub.com/assets/icons/trees-for-life-8f0b95e68d7fc02d8f2feed803d5c868f781245cf4ce2421aaf17d824c1d613c.png' width='172'>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class='row'>
+<div class='columns footer__bottom-grid'>
+<p>© 2026 Newspaper Club. All rights reserved.</p>
+<ul class='footer__link-list footer__link-list--horizontal'>
+<li class='footer__link-list-item'>
+<a href="/support/legal/terms-and-conditions">Terms</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/legal/privacy-policy">Privacy</a>
+</li>
+<li class='footer__link-list-item'>
+<a href="/support/legal/cookie-policy">Cookie Policy</a>
+</li>
+</ul>
+</div>
+</div>
+</footer>
+
+<script async type="text/javascript" src="https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=TPkZiW"></script>
+</div>
+</div>
+</body>
+</html>

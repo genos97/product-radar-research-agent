@@ -1,0 +1,773 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <!-- Title  -->
+    <title>TextingStory - Chat Story Maker for iPhone, Mac, Android, Windows and Web</title>
+
+    <!-- Favicon  -->
+    <link rel="icon" href="assets/img/favicon.png">
+
+    <!-- ***** All CSS Files ***** -->
+
+    <!-- Style css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+	
+	<!-- social media sharing info, app info for apple banner -->
+	<meta name="apple-itunes-app" content="app-id=1083676922">
+	<meta name="description" content="TextingStory: write a text conversation, turn it into a video and share it. Apps for iPhone, iPad, Mac, Android and Windows with Classic, Modern and realistic chat themes, plus a free web app to try in your browser." />
+	<meta name="keywords" content="Looking for something ? ;o)" />
+	<meta property="fb:app_id" content="769755706487908" />
+	<meta property="og:title" content="TextingStory - Chat Story Maker for iPhone, Mac, Android, Windows and Web"/>
+	<meta property="og:type" content="article"/>
+	<meta property="og:url" content="https://textingstory.com/"/>
+	<meta property="og:site_name" content="TextingStory"/>
+	<meta property="og:image" content="https://textingstory.com/webcardtextingstory.png"/>
+	<meta name="twitter:title" content="TextingStory - Chat Story Maker for iPhone, Mac, Android, Windows and Web"/>
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:image" content="https://textingstory.com/webcardtextingstory.png"/>
+	<meta name="twitter:domain" content="textingstory.com">
+	<meta name="twitter:url" content="https://textingstory.com/">
+	<meta name="twitter:description" content="TextingStory: write a text conversation, turn it into a video and share it. Apps for iPhone, iPad, Mac, Android and Windows with Classic, Modern and realistic chat themes, plus a free web app to try in your browser.">
+</head>
+
+<body>
+    <!--====== Scroll To Top Area Start ======-->
+    <div id="scrollUp" title="Scroll To Top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <!--====== Scroll To Top Area End ======-->
+
+    <div class="main">
+        <!-- ***** Header Start ***** -->
+        <header class="navbar navbar-sticky navbar-expand-lg navbar-dark">
+            <div class="container position-relative">
+                <a class="navbar-brand" href="index.html">
+                    <img class="navbar-brand-regular" src="assets/img/logo/logo-white.png" alt="brand-logo">
+                    <img class="navbar-brand-sticky" src="assets/img/logo/logo.png" alt="sticky brand-logo">
+                </a>
+                <button class="navbar-toggler d-lg-none" type="button" data-toggle="navbarToggler" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-inner">
+                    <!--  Mobile Menu Toggler -->
+                    <button class="navbar-toggler d-lg-none" type="button" data-toggle="navbarToggler" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <nav>
+                        <ul class="navbar-nav" id="navbar-nav">
+                            <li class="nav-item">
+                                <a href="#themes" class="nav-link scroll">Themes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#apps" class="nav-link scroll">Apps</a>
+                            </li>
+                            <li class="nav-item">
+                            	<a href="contact.html" class="nav-link">Support</a>
+                            </li>
+                            <li class="nav-item nav-cta">
+                                <a href="https://textingstory.com/webapp" class="nav-link nav-link-cta"><i class="fas fa-globe mr-1"></i>Try it online</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <!-- ***** Header End ***** -->
+
+        <!-- ***** Welcome Area Start ***** -->
+        <section id="home" class="section welcome-area bg-overlay overflow-hidden d-flex align-items-center">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Welcome Intro Start -->
+                    <div class="col-12 col-md-7 col-lg-6">
+                        <div class="welcome-intro">
+                            <h1 class="text-white">Write any conversation. Watch it come alive.</h1>
+                            <p class="text-white my-4">Imagine chats between any characters, real or invented. Keep them for yourself, swap editable stories with other writers, or export a fast-paced video ready for TikTok, YouTube or Reels.</p>
+                            <!-- Store Buttons -->
+                            <div class="button-group store-buttons d-flex flex-wrap align-items-center">
+                            	<a href="https://itunes.apple.com/app/id1083676922" title="TextingStory on the App Store (iPhone, iPad and Mac)">
+                                    <img src="assets/img/icon/app-store.png" alt="Download on the App Store">
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.realisticchats" title="TextingStory Realistic on Google Play">
+                                    <img src="assets/img/icon/google-play.png" alt="Get it on Google Play">
+                                </a>
+                                <a href="https://apps.microsoft.com/detail/9NZVMLJV36R3" title="TextingStory on the Microsoft Store">
+                                    <img class="ms-badge" src="assets/img/icon/microsoft-store-outline.png" alt="Download from the Microsoft Store">
+                                </a>
+                            </div>
+                            <div class="hero-more-links mt-2">
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.textingstory" class="text-white"><i class="fab fa-android mr-1"></i>TextingStory Classic on Android</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-5 col-lg-6">
+                        <!-- Welcome Thumb -->
+                        <div class="welcome-thumb mx-auto" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+                            <!-- <img src="assets/img/welcome/textingstory.gif" alt=""> -->
+                            <div class="device-bezel" style="background-image:url('assets/img/welcome/iphone14pro.png');">
+<div class="rounded-screen">
+	<video class="welcome-video" autoplay="autoplay" loop="loop" playsinline="true" quality=86 muted="muted">
+  	<source src="assets/img/welcome/textingstory.m4v" type="video/mp4" />
+  	<p>
+    Your browser doesn't support HTML video. Here is a
+    <a href="assets/img/welcome/textingstory.m4v">link to the video</a> instead.
+  	</p>
+</video>
+</div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Shape Bottom -->
+            <div class="shape-bottom">
+                <svg viewBox="0 0 1920 310" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="svg replaced-svg">
+                    <title>sApp Shape</title>
+                    <desc>Created with Sketch</desc>
+                    <defs></defs>
+                    <g id="sApp-Landing-Page" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                        <g id="sApp-v1.0" transform="translate(0.000000, -554.000000)" fill="#FFFFFF">
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </section>
+        <!-- ***** Welcome Area End ***** -->
+
+        <!-- ***** Counter Area Start ***** -->
+        <section class="section counter-area ptb_50">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-5 col-sm-3 single-counter text-center">
+                        <div class="counter-inner p-3 p-md-0">
+                            <!-- Counter Item -->
+                            <div class="counter-item d-inline-block mb-3">
+                                <span class="counter fw-7">4.6</span><span class="fw-7">â­</span>
+                            </div>
+                            <h5>Average</h5>
+                        </div>
+                    </div>
+                    <div class="col-5 col-sm-3 single-counter text-center">
+                        <div class="counter-inner p-3 p-md-0">
+                            <!-- Counter Item -->
+                            <div class="counter-item d-inline-block mb-3">
+                                <span class="counter fw-7">210</span><span class="fw-7">K</span>
+                            </div>
+                            <h5>Ratings</h5>
+                        </div>
+                    </div>
+                	<div class="col-5 col-sm-3 single-counter text-center">
+                        <div class="counter-inner p-3 p-md-0">
+                            <!-- Counter Item -->
+                            <div class="counter-item d-inline-block mb-3">
+                                <span class="counter fw-7">20</span><span class="fw-7">M</span>
+                            </div>
+                            <h5>Downloads</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Counter Area End ***** -->
+
+        <!-- ***** Themes Area Start ***** -->
+        <section id="themes" class="section themes-area overflow-hidden ptb_100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <!-- Section Heading -->
+                        <div class="section-heading text-center">
+                            <span class="d-inline-block rounded-pill shadow-sm fw-5 px-4 py-2 mb-3">
+                                <i class="fas fa-palette text-primary mr-1"></i>
+                                Realistic themes
+                            </span>
+                            <h2>Classic, Modern... and Realistic</h2>
+                            <p class="d-none d-sm-block mt-4">Pick the look that fits your story. Alongside the Classic and Modern themes, TextingStory offers realistic themes that make your conversations look like they were captured on a real phone. Some platforms have even more to choose from.</p>
+                            <p class="d-block d-sm-none mt-4">Alongside the Classic and Modern themes, TextingStory offers realistic themes that look like a real phone, and more on some platforms.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Theme cards. Four shown for now; cropped screenshots for the other themes
+                     (realistic, talk, greenapp, ai) are kept in assets/img/themes/ for later use. -->
+                <div class="row justify-content-center">
+                    <div class="col-6 col-md-3 res-margin">
+                        <div class="theme-card text-center wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="theme-shot">
+                                <img src="assets/img/themes/classic.png" alt="TextingStory Classic theme" loading="lazy">
+                            </div>
+                            <h4 class="mt-4 mb-1">Classic</h4>
+                            <p class="theme-desc">The original TextingStory look, loved by millions.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 res-margin">
+                        <div class="theme-card text-center wow fadeInUp" data-wow-delay="0.2s">
+                            <div class="theme-shot">
+                                <img src="assets/img/themes/modern.png" alt="TextingStory Modern theme" loading="lazy">
+                            </div>
+                            <h4 class="mt-4 mb-1">Modern</h4>
+                            <p class="theme-desc">Dark, rounded and colorful. Also the theme of the web app.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 res-margin">
+                        <div class="theme-card text-center wow fadeInUp" data-wow-delay="0.3s">
+                            <div class="theme-shot">
+                                <img src="assets/img/themes/old.png" alt="TextingStory Blue Bubble theme" loading="lazy">
+                            </div>
+                            <h4 class="mt-4 mb-1">Blue Bubble</h4>
+                            <p class="theme-desc">Grey bubbles and blue replies, just like the phone in your pocket.</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3 res-margin">
+                        <div class="theme-card text-center wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="theme-shot">
+                                <img src="assets/img/themes/chat.png" alt="TextingStory Chat theme" loading="lazy">
+                            </div>
+                            <h4 class="mt-4 mb-1">Chat</h4>
+                            <p class="theme-desc">A stripped-down group chat with color-coded names.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center mt-4">
+                    <div class="col-12 col-md-10 col-lg-8 text-center">
+                        <p class="mb-4">Realistic themes are available on iPhone, iPad and Mac, on Windows and in the <strong>TextingStory Realistic</strong> app for Android, with extra themes on some platforms. The web app lets you try the Modern theme for free, right in your browser, without sound.</p>
+                        <a href="https://textingstory.com/webapp" class="btn btn-bordered"><i class="fas fa-globe mr-2"></i>Try the Modern theme online</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Themes Area End ***** -->
+
+        <!-- ***** Service Area Start ***** -->
+        <section class="section service-area overflow-hidden ptb_100">
+            <div class="container">
+                <div class="row justify-content-between">
+                    <div class="col-12 col-lg-6 order-2 order-lg-1">
+                        <!-- Service Text -->
+                        <div class="service-text pt-4 pt-lg-0">
+                            <h2 class="text-capitalize mb-4">A simple app with endless possibilities</h2>
+                            <!-- Service List -->
+                            <ul class="service-list">
+                                <!-- Single Service -->
+                                <li class="single-service media py-2">
+                                    <div class="service-icon pr-4">
+                                        <span><i class="fas fa-i-cursor"></i></span>
+                                    </div>
+                                    <div class="service-text media-body">
+                                        <p>You can play with corrections, hesitations or misspells as every key stroke is recorded. Or choose to remove them.</p>
+                                    </div>
+                                </li>
+                                <!-- Single Service -->
+                                <li class="single-service media py-2">
+                                    <div class="service-icon pr-4">
+                                        <span><i class="fas fa-comments"></i></span>
+                                    </div>
+                                    <div class="service-text media-body">
+                                        <p>Insert picture, GIF, video or audio messages. Design your characters with the integrated avatar builder.</p>
+                                    </div>
+                                </li>
+                                <!-- Single Service -->
+                                <li class="single-service media py-2">
+                                    <div class="service-icon pr-4">
+                                        <span><i class="fas fa-bookmark"></i></span>
+                                    </div>
+                                    <div class="service-text media-body">
+                                        <p>Add comment lines, video inserts and chapter cards in between messages to enrich your storytelling.</p>
+                                    </div>
+                                </li>
+                                <!-- Single Service -->
+                                <li class="single-service media py-2">
+                                    <div class="service-icon pr-4">
+                                        <span><i class="fas fa-film"></i></span>
+                                    </div>
+                                    <div class="service-text media-body">
+                                        <p>Choose a square or vertical video format. Set the video speed. Display a title at the top of the video.</p>
+                                    </div>
+                                </li>
+                                <!-- Single Service -->
+                                <li class="single-service media py-2">
+                                    <div class="service-icon pr-4">
+                                        <span><i class="fas fa-share"></i></span>
+                                    </div>
+                                    <div class="service-text media-body">
+                                        <p>Export your stories as videos. Exchange editable .story files with other users.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <a href="#apps" class="btn btn-bordered mt-4 scroll">Get it now!</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6 order-1 order-lg-2 d-none d-lg-block">
+                        <!-- Service Thumb -->
+                        <div class="service-thumb service-thumb-pair mx-auto">
+                            <img src="assets/img/features/mockup-voice-video.png" alt="TextingStory conversation with a video message and an audio message">
+                            <img src="assets/img/features/mockup-avatar-builder.png" alt="TextingStory avatar builder">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Service Area End ***** -->
+
+
+        <!-- ***** Apps Area Start ***** -->
+        <section id="apps" class="section apps-area bg-gray overflow-hidden ptb_100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <!-- Section Heading -->
+                        <div class="section-heading text-center">
+                            <span class="d-inline-block rounded-pill shadow-sm fw-5 px-4 py-2 mb-3">
+                                <i class="fas fa-mobile-alt text-primary mr-1"></i>
+                                <span class="text-primary">Every</span>
+                                Platform
+                            </span>
+                            <h2>TextingStory everywhere</h2>
+                            <p class="d-none d-sm-block mt-4">Start in your browser in seconds, then grab the app that fits your device for the full experience.</p>
+                            <p class="d-block d-sm-none mt-4">Start in your browser, then grab the app for your device.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Featured: Web App -->
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-10">
+                        <div class="app-card app-card-featured wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="row align-items-center">
+                                <div class="col-12 col-md-2 text-center text-md-left mb-3 mb-md-0">
+                                    <span class="app-icon app-icon-web"><i class="fas fa-globe"></i></span>
+                                </div>
+                                <div class="col-12 col-md-6 text-center text-md-left">
+                                    <span class="app-tag">Recommended to get started</span>
+                                    <h3 class="text-white mt-2 mb-2">TextingStory Web App</h3>
+                                    <p class="text-white mb-0">Nothing to install. Write your story and export your video right from your browser, on any computer, tablet or phone. Includes most of the free features of the apps, with the Modern theme. Videos are exported without sound: get an app for sound effects and all the themes.</p>
+                                    <ul class="app-perks text-white mt-3 mb-0">
+                                        <li><i class="fas fa-check mr-2"></i>Free</li>
+                                        <li><i class="fas fa-check mr-2"></i>Works on any device</li>
+                                        <li><i class="fas fa-check mr-2"></i>Modern theme</li>
+                                        <li class="limit"><i class="fas fa-volume-mute mr-2"></i>No sound</li>
+                                    </ul>
+                                </div>
+                                <div class="col-12 col-md-4 text-center text-md-right mt-4 mt-md-0">
+                                    <a href="https://textingstory.com/webapp" class="btn btn-webapp btn-lg-webapp">Try it online<i class="fas fa-arrow-right ml-2"></i></a>
+                                    <div class="text-white op-5 mt-2 small">textingstory.com/webapp</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Native apps -->
+                <div class="row justify-content-center mt-4">
+                    <!-- iPhone -->
+                    <div class="col-12 col-sm-6 col-lg-3 res-margin">
+                        <div class="app-card text-center wow fadeInUp" data-wow-delay="0.2s">
+                            <span class="app-icon app-icon-ios"><i class="fab fa-apple"></i></span>
+                            <h4 class="mt-3 mb-1">iPhone, iPad &amp; Mac</h4>
+                            <p class="app-sub">TextingStory Chat Story Maker</p>
+                            <ul class="app-themes">
+                                <li><i class="fas fa-check mr-2"></i>Classic &amp; Modern themes</li>
+                                <li><i class="fas fa-check mr-2"></i>Realistic themes</li>
+                                <li><i class="fas fa-check mr-2"></i>All features, also runs on Mac</li>
+                            </ul>
+                            <div class="store-buttons store-black mt-3">
+                                <a href="https://itunes.apple.com/app/id1083676922" title="TextingStory on the App Store">
+                                    <img src="assets/img/icon/app-store-black.png" alt="Download on the App Store">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Android Classic -->
+                    <div class="col-12 col-sm-6 col-lg-3 res-margin">
+                        <div class="app-card text-center wow fadeInUp" data-wow-delay="0.3s">
+                            <span class="app-icon app-icon-android"><i class="fab fa-android"></i></span>
+                            <h4 class="mt-3 mb-1">Android</h4>
+                            <p class="app-sub">TextingStory Chat Story Maker</p>
+                            <ul class="app-themes">
+                                <li><i class="fas fa-check mr-2"></i>Classic theme</li>
+                                <li class="muted"><i class="fas fa-minus mr-2"></i>Realistic themes: get the Realistic app</li>
+                                <li><i class="fas fa-check mr-2"></i>The historic Android app</li>
+                            </ul>
+                            <div class="store-buttons store-black mt-3">
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.textingstory" title="TextingStory Chat Story Maker on Google Play">
+                                    <img src="assets/img/icon/google-play-black.png" alt="Get it on Google Play">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Android Realistic -->
+                    <div class="col-12 col-sm-6 col-lg-3 res-margin">
+                        <div class="app-card text-center wow fadeInUp" data-wow-delay="0.4s">
+                            <span class="theme-badge">New</span>
+                            <span class="app-icon app-icon-realistic"><i class="fab fa-android"></i></span>
+                            <h4 class="mt-3 mb-1">Android</h4>
+                            <p class="app-sub">TextingStory Realistic</p>
+                            <ul class="app-themes">
+                                <li><i class="fas fa-check mr-2"></i>Realistic themes</li>
+                                <li><i class="fas fa-check mr-2"></i>Typing indicators, avatars</li>
+                                <li><i class="fas fa-check mr-2"></i>Companion to the Classic app</li>
+                            </ul>
+                            <div class="store-buttons store-black mt-3">
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.realisticchats" title="TextingStory Realistic on Google Play">
+                                    <img src="assets/img/icon/google-play-black.png" alt="Get it on Google Play">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Windows -->
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="app-card text-center wow fadeInUp" data-wow-delay="0.5s">
+                            <span class="theme-badge">New</span>
+                            <span class="app-icon app-icon-windows"><i class="fab fa-windows"></i></span>
+                            <h4 class="mt-3 mb-1">Windows</h4>
+                            <p class="app-sub">TextingStory for PC</p>
+                            <ul class="app-themes">
+                                <li><i class="fas fa-check mr-2"></i>Classic &amp; Modern themes</li>
+                                <li><i class="fas fa-check mr-2"></i>Realistic themes</li>
+                                <li><i class="fas fa-check mr-2"></i>Big screen, real keyboard</li>
+                            </ul>
+                            <div class="store-buttons store-black mt-3">
+                                <a href="https://apps.microsoft.com/detail/9NZVMLJV36R3" title="TextingStory on the Microsoft Store">
+                                    <img class="ms-badge ms-badge-official" src="assets/img/icon/microsoft-store.svg" alt="Get it from Microsoft">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Apps Area End ***** -->
+
+        <!-- ***** Review Area Start ***** -->
+        <section id="review" class="review-area ptb_100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <!-- Section Heading -->
+                        <div class="section-heading text-center">
+                            <span class="d-inline-block rounded-pill shadow-sm fw-5 px-4 py-2 mb-3">
+                                <i class="far fa-lightbulb text-primary mr-1"></i>
+                                <span class="text-primary">User</span>
+                                Reviews
+                            </span>
+                            </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 res-margin">
+                        <!-- Single Review -->
+                        <div class="single-review card">
+                            <!-- Card Top -->
+                            <div class="card-top p-4">
+                                <div class="review-icon">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <h4 class="text-primary mt-4 mb-3">A great app</h4>
+                                <!-- Review Text -->
+                                <div class="review-text">
+                                    <p>A great app, perfect for those who like to create stories, especially gacha tubers. It made it a lot easier for me, especially the function of recording within the application itself!</p>
+                                </div>
+                                <!-- Quotation Icon -->
+                                <div class="quot-icon">
+                                    <img class="avatar-md" src="assets/img/icon/quote.png" alt="">
+                                </div>
+                            </div>
+                            <!-- Reviewer -->
+                            <div class="reviewer media bg-gray p-4">
+                                <!-- Reviewer Thumb -->
+                                <div class="reviewer-thumb">
+                                    <img class="avatar-flag radius-10" src="assets/img/avatar/pt.png" alt=""> <!-- Portugal -->
+                                </div>
+                                <!-- Reviewer Media -->
+                                <div class="reviewer-meta media-body align-self-center ml-4">
+                                    <h5 class="reviewer-name color-primary mb-2">Katia</h5>
+            
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 res-margin">
+                        <!-- Single Review -->
+                        <div class="single-review card">
+                            <!-- Card Top -->
+                            <div class="card-top p-4">
+                                <div class="review-icon">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <h4 class="text-primary mt-4 mb-3">Besty</h4>
+                                <!-- Review Text -->
+                                <div class="review-text">
+                                    <p>Omg I love this! Thanks for making it!</p>
+                                </div>
+                                <!-- Quotation Icon -->
+                                <div class="quot-icon">
+                                    <img class="avatar-md" src="assets/img/icon/quote.png" alt="">
+                                </div>
+                            </div>
+                            <!-- Reviewer -->
+                            <div class="reviewer media bg-gray p-4">
+                                <!-- Reviewer Thumb -->
+                                <div class="reviewer-thumb">
+                                    <img class="avatar-flag radius-10" src="assets/img/avatar/us.png" alt="">
+                                </div>
+                                <!-- Reviewer Media -->
+                                <div class="reviewer-meta media-body align-self-center ml-4">
+                                    <h5 class="reviewer-name color-primary mb-2">girlpower515</h5>  <!-- USA -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <!-- Single Review -->
+                        <div class="single-review card">
+                            <!-- Card Top -->
+                            <div class="card-top p-4">
+                                <div class="review-icon">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <h4 class="text-primary mt-4 mb-3">What I think about this masterpiece</h4>
+                                <!-- Review Text -->
+                                <div class="review-text">
+                                    <p>Itâs very fun, easy to use, and I love the record feature. 100% recommended. ð</p>
+                                </div>
+                                <!-- Quotation Icon -->
+                                <div class="quot-icon">
+                                    <img class="avatar-md" src="assets/img/icon/quote.png" alt="">
+                                </div>
+                            </div>
+                            <!-- Reviewer -->
+                            <div class="reviewer media bg-gray p-4">
+                                <!-- Reviewer Thumb -->
+                                <div class="reviewer-thumb">
+                                    <img class="avatar-flag radius-10" src="assets/img/avatar/gb.png" alt="">
+                                </div>
+                                <!-- Reviewer Media -->
+                                <div class="reviewer-meta media-body align-self-center ml-4">
+                                    <h5 class="reviewer-name color-primary mb-2">Honest review âºï¸</h5> <!-- USA -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Review Area End ***** -->
+
+    
+
+
+        <!-- ***** Download Area Start ***** -->
+        <section class="section download-area overlay-dark ptb_100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-9">
+                        <!-- Download Text -->
+                        <div class="download-text text-center">
+                            <h2 class="text-white">Try TextingStory for free</h2>
+                            <p class="text-white my-3 d-none d-sm-block">Join 20 million happy TextingStory users. Start right now in your browser, or get the app for your device.</p>
+                            <p class="text-white my-3 d-block d-sm-none">Join 20 million happy TextingStory users.</p>
+                            <div class="button-group d-flex justify-content-center">
+                                <a href="https://textingstory.com/webapp" class="btn btn-webapp"><i class="fas fa-globe mr-2"></i>Try it online</a>
+                            </div>
+                            <!-- Store Buttons -->
+                            <div class="button-group store-buttons d-flex flex-wrap align-items-center justify-content-center mt-3">
+                            	<a href="https://itunes.apple.com/app/id1083676922" title="TextingStory on the App Store (iPhone, iPad and Mac)">
+                                    <img src="assets/img/icon/app-store.png" alt="Download on the App Store">
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.realisticchats" title="TextingStory Realistic on Google Play">
+                                    <img src="assets/img/icon/google-play.png" alt="Get it on Google Play">
+                                </a>
+                                <a href="https://apps.microsoft.com/detail/9NZVMLJV36R3" title="TextingStory on the Microsoft Store">
+                                    <img class="ms-badge" src="assets/img/icon/microsoft-store-outline.png" alt="Download from the Microsoft Store">
+                                </a>
+                            </div>
+                            <div class="hero-more-links mt-2">
+                                <a href="https://play.google.com/store/apps/details?id=com.textingstory.textingstory" class="text-white"><i class="fab fa-android mr-1"></i>TextingStory Classic on Android</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ***** Download Area End ***** -->
+
+    
+        <!--====== Contact Area Start ======-->
+        <section id="contact" class="contact-area bg-gray ptb_100">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <!-- Section Heading -->
+                        <div class="section-heading text-center">
+                            <h2 class="text-capitalize">Contact</h2>
+                            <p class="d-none d-sm-block mt-4">Feel free to contact us. Your comments, suggestions and bug reports are welcome! We speak English and French.</p>
+                            <p class="d-block d-sm-none mt-4">Feel free to contact us. Your comments, suggestions and bug reports are welcome!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row justify-content-center">
+                        <!-- Contact Us -->
+                        <div class="contact-us">
+                            <ul>
+                                <li class="py-2">
+                                        <div class="social-icon mr-3">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="py-2">
+                                        <div class="social-icon mr-3">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="py-2">
+                                        <div class="social-icon mr-3">
+                                            <i class="fas fa-envelope"></i>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                </div>
+            </div>
+        </section>
+        <!--====== Contact Area End ======-->
+
+        <!--====== Height Emulator Area Start ======-->
+        <div class="height-emulator d-none d-lg-block"></div>
+        <!--====== Height Emulator Area End ======-->
+
+        <!--====== Footer Area Start ======-->
+        <footer class="footer-area footer-fixed">
+            <!-- Footer Top -->
+            <div class="footer-top ptb_100">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <!-- Footer Items -->
+                            <div class="footer-items">
+                                <!-- Logo -->
+                                <a class="navbar-brand" href="index.html">
+                                    <img class="logo" src="assets/img/logo/logo.png" alt="">
+                                </a>
+                                <p class="mt-2 mb-3">Write any conversation. Share it as a story or a video.</p>
+                                <!-- Social Icons -->
+                                <div class="social-icons d-flex">
+                                    <a class="youtube" href="https://www.youtube.com/@TextingStory_Official/videos">
+                                        <i class="fab fa-youtube"></i>
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                    <a class="twitter" href="https://twitter.com/TextingStory">
+                                        <i class="fab fa-twitter"></i>
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a class="facebook" href="https://www.facebook.com/TextingStory">
+                                        <i class="fab fa-facebook-f"></i>
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a class="instagram" href="https://www.instagram.com/textingstoryapp/">
+                                        <i class="fab fa-instagram"></i>
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <!-- Footer Items -->
+                            <div class="footer-items">
+                                <!-- Footer Title -->
+                                <h3 class="footer-title mb-2">Useful Links</h3>
+                                <ul>
+                                    <li class="py-2"><a href="https://yvz.fr/about/">About Yvz Digital Lab</a></li>
+                                    <li class="py-2"><a href="https://yvz.fr/privacy/">Privacy Policy</a></li>
+                                    <li class="py-2"><a href="https://www.iubenda.com/terms-and-conditions/75084159">Terms &amp; Conditions</a></li>
+                                    <li class="py-2"><a href="https://www.textingstory.com/press/textingstory-press-kit.zip">Press Kit</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <!-- Footer Items -->
+                            <div class="footer-items">
+                                <!-- Footer Title -->
+                                <h3 class="footer-title mb-2">Product Help</h3>
+                                <ul>
+                                    <li class="py-2"><a href="https://docs.textingstory.com">iPhone version documentation</a></li>
+                                    <li class="py-2"><a href="https://www.youtube.com/watch?v=q4I3cZw668U">iPhone version tutorial</a></li>
+                                    <li class="py-2"><a href="https://www.youtube.com/watch?v=u5Smv-DoCmE">Android version tutorial</a></li>
+                                    <li class="py-2"><a href="contact.html">Support</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <!-- Footer Items -->
+                            <div class="footer-items">
+                                <!-- Footer Title -->
+                                <h3 class="footer-title mb-2">Download</h3>
+                                <!-- Store Buttons -->
+                                <ul class="footer-apps">
+                                    <li class="py-1"><a href="https://textingstory.com/webapp"><i class="fas fa-globe mr-2"></i>Web app</a></li>
+                                    <li class="py-1"><a href="https://itunes.apple.com/app/id1083676922"><i class="fab fa-apple mr-2"></i>iPhone, iPad &amp; Mac</a></li>
+                                    <li class="py-1"><a href="https://play.google.com/store/apps/details?id=com.textingstory.textingstory"><i class="fab fa-android mr-2"></i>Android (Classic)</a></li>
+                                    <li class="py-1"><a href="https://play.google.com/store/apps/details?id=com.textingstory.realisticchats"><i class="fab fa-android mr-2"></i>Android (Realistic)</a></li>
+                                    <li class="py-1"><a href="https://apps.microsoft.com/detail/9NZVMLJV36R3"><i class="fab fa-windows mr-2"></i>Windows</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <!-- Copyright Area -->
+                            <div class="copyright-area d-flex flex-wrap justify-content-center justify-content-sm-between text-center py-4">
+                                <!-- Copyright Left -->
+                                <!-- Copyright Right -->
+                                <div class="copyright-right">Made with <i class="fas fa-heart"></i> in <a href="#">Versailles</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!--====== Footer Area End ======-->
+    </div>
+
+
+    <!-- ***** All jQuery Plugins ***** -->
+
+    <!-- jQuery(necessary for all JavaScript plugins) -->
+    <script src="assets/js/jquery/jquery.min.js"></script>
+
+    <!-- Bootstrap js -->
+    <script src="assets/js/bootstrap/popper.min.js"></script>
+    <script src="assets/js/bootstrap/bootstrap.min.js"></script>
+
+    <!-- Plugins js -->
+    <script src="assets/js/plugins/plugins.min.js"></script>
+
+    <!-- Active js -->
+    <script src="assets/js/active.js"></script>
+</body>
+
+</html>

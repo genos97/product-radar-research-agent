@@ -1,0 +1,74 @@
+{
+  "description": "Documents matching 'Extension of Compliance Dates Title II'",
+  "count": 10000,
+  "total_pages": 3333,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=Extension+of+Compliance+Dates+Title+II&format=json&page=2&per_page=3",
+  "results": [
+    {
+      "title": "Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities",
+      "type": "Rule",
+      "abstract": "By this Interim Final Rule (\"IFR\"), the Department of Justice (\"Department\") is revising the regulations implementing title II of the Americans with Disabilities Act (\"ADA\") to extend the compliance dates for the requirements for web content and mobile application (\"app\") accessibility that were adopted on April 24, 2024. The compliance date for State and local government entities with a total population of 50,000 or more is extended from April 24, 2026, to April 26, 2027. The compliance date for public entities with a total population of less than 50,000, or any special district government, is extended from April 26, 2027, to April 26, 2028.",
+      "document_number": "2026-07663",
+      "html_url": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/pdf/2026-07663.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-07663.pdf?1776429918",
+      "publication_date": "2026-04-20",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF JUSTICE",
+          "name": "Justice Department",
+          "id": 268,
+          "url": "https://www.federalregister.gov/agencies/justice-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/268",
+          "parent_id": null,
+          "slug": "justice-department"
+        }
+      ],
+      "excerpts": "new deadline. Regardless of the <span class=\"match\">compliance</span> <span class=\"match\">dates</span>, covered entities have an ongoing obligation to ensure that their services, programs, and activities offered using web content and mobile apps are accessible to individuals with disabilities in accordance with their existing obligations under <span class=\"match\">title</span> <span class=\"match\">II</span> of the ADA. \n III. Regulatory Amendments \n This IFR extends by one year the <span class=\"match\">compliance</span> <span class=\"match\">dates</span> included in §§ 35.200(b)(1) and (2) of the Department's regulations implementing <span class=\"match\">title</span> <span class=\"match\">II</span>. As discussed in Sections I and <span class=\"match\">II</span> of this preamble, these regulatory"
+    },
+    {
+      "title": "Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Content and Mobile Applications of Recipients of Departmental Financial Assistance",
+      "type": "Rule",
+      "abstract": "By this interim final rule (\"IFR\"), the Department of Health and Human Services (\"Department\") is revising the Department's regulations implementing section 504 of the Rehabilitation Act (\"section 504\") to extend the compliance dates for the requirements for web content and mobile application (\"app\") accessibility that were adopted on May 9, 2024. The compliance date for recipients with fifteen (15) or more employees is extended from May 11, 2026, to May 11, 2027. The compliance date for recipients with fewer than fifteen (15) employees is extended from May 10, 2027, to May 10, 2028.",
+      "document_number": "2026-09266",
+      "html_url": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-05-11/pdf/2026-09266.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-09266.pdf?1778184911",
+      "publication_date": "2026-05-11",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        }
+      ],
+      "excerpts": "Here, the <span class=\"match\">compliance</span> <span class=\"match\">dates</span> in the 2024 final rule are quickly approaching, including the immediate first <span class=\"match\">compliance</span> date of May 11, 2026; this IFR is limited to extending the <span class=\"match\">compliance</span> <span class=\"match\">dates</span>. As discussed in Sections I and <span class=\"match\">II</span> of this preamble, circumstances outside of the Department's and recipients' control make these regulatory amendments necessary to ensure recipients have sufficient time to achieve <span class=\"match\">compliance</span> with the requirements of § 84.84(b) of the 2024 final rule. This is in light of the Department's belief that the <span class=\"match\">compliance</span> <span class=\"match\">dates</span> are not"
+    },
+    {
+      "title": "Methylene Chloride; Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extension",
+      "type": "Rule",
+      "abstract": "The Environmental Protection Agency (EPA or Agency) is finalizing an extension to the compliance dates applicable to certain entities subject to the regulation of methylene chloride promulgated under the Toxic Substances Control Act (TSCA). Specifically, EPA is finalizing an 18-month extension of the Workplace Chemical Protection Program (WCPP) and associated recordkeeping compliance dates for industrial or commercial laboratories that are not owned or operated by Federal agencies or contractors acting on behalf of the Federal government. Under this final rule, all non-Federal laboratories will share the same compliance dates with Federal and Federally contracted laboratories. EPA is finalizing an extension of the compliance dates for associated laboratory activities detailed in this final rule to avoid disruption of important functions of non-Federal laboratories such as the use of environmental monitoring methods needed for cleanup sites and wastewater treatment, as well as activities associated with university laboratories or law enforcement laboratories.",
+      "document_number": "2025-19881",
+      "html_url": "https://www.federalregister.gov/documents/2025/11/13/2025-19881/methylene-chloride-regulation-under-the-toxic-substances-control-act-tsca-compliance-date-extension",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-11-13/pdf/2025-19881.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-19881.pdf?1762955113",
+      "publication_date": "2025-11-13",
+      "agencies": [
+        {
+          "raw_name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "name": "Environmental Protection Agency",
+          "id": 145,
+          "url": "https://www.federalregister.gov/agencies/environmental-protection-agency",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/145",
+          "parent_id": null,
+          "slug": "environmental-protection-agency"
+        }
+      ],
+      "excerpts": "This amendment aligns the <span class=\"match\">compliance</span> <span class=\"match\">dates</span> for non-Federally owned or operated industrial or commercial laboratories with the <span class=\"match\">compliance</span> <span class=\"match\">dates</span> established in the 2024 risk management rule for Federal agencies and their contractors (Ref. 2). Specifically, this final rule extends three <span class=\"match\">compliance</span> <span class=\"match\">dates</span> for non-Federally owned or operated industrial or commercial laboratories. For initial monitoring, the <span class=\"match\">compliance</span> date is extended from May 5, 2025, to November 9, 2026. For establishing regulated areas and ensuring <span class=\"match\">compliance</span> with the Existing Chemical"
+    }
+  ]
+}
