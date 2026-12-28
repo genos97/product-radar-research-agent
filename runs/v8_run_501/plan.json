@@ -1,0 +1,127 @@
+{
+  "schema_version": "4.0",
+  "seed": 501,
+  "reality_throttled": false,
+  "overdue_ranked_theses": [],
+  "new_investigations_allowed": true,
+  "total_budget_minutes": 180.0,
+  "buyer_budgets": {
+    "business_smb": 63.0,
+    "prosumer_creator": 63.0,
+    "consumer_viral_freemium": 54.0
+  },
+  "allocations": [
+    {
+      "source_id": "remoteok_jobs",
+      "mode": "M3",
+      "buyer_type": "business_smb",
+      "minutes": 9.54,
+      "thompson_sample": 0.766193
+    },
+    {
+      "source_id": "greenhouse_boards",
+      "mode": "M3",
+      "buyer_type": "business_smb",
+      "minutes": 8.71,
+      "thompson_sample": 0.69971
+    },
+    {
+      "source_id": "india_rbi_rss",
+      "mode": "M1",
+      "buyer_type": "business_smb",
+      "minutes": 7.66,
+      "thompson_sample": 0.615047
+    },
+    {
+      "source_id": "sebi_rss",
+      "mode": "M1",
+      "buyer_type": "business_smb",
+      "minutes": 5.92,
+      "thompson_sample": 0.475634
+    },
+    {
+      "source_id": "us_federal_register",
+      "mode": "M1",
+      "buyer_type": "business_smb",
+      "minutes": 5.62,
+      "thompson_sample": 0.451823
+    },
+    {
+      "source_id": "app_store_us_b2b_rss",
+      "mode": "M7",
+      "buyer_type": "business_smb",
+      "minutes": 5.53,
+      "thompson_sample": 0.444363
+    },
+    {
+      "source_id": "google_play_in",
+      "mode": "M7",
+      "buyer_type": "business_smb",
+      "minutes": 5.52,
+      "thompson_sample": 0.443778
+    },
+    {
+      "source_id": "shopify_app_reviews",
+      "mode": "M7",
+      "buyer_type": "business_smb",
+      "minutes": 5.47,
+      "thompson_sample": 0.439586
+    },
+    {
+      "source_id": "ashby_boards",
+      "mode": "M3",
+      "buyer_type": "business_smb",
+      "minutes": 4.76,
+      "thompson_sample": 0.382573
+    },
+    {
+      "source_id": "app_store_in_rss",
+      "mode": "M7",
+      "buyer_type": "business_smb",
+      "minutes": 4.27,
+      "thompson_sample": 0.342935
+    },
+    {
+      "source_id": "npm_registry_search",
+      "mode": "M4",
+      "buyer_type": "prosumer_creator",
+      "minutes": 14.81,
+      "thompson_sample": 0.563311
+    },
+    {
+      "source_id": "stackexchange_questions",
+      "mode": "M4",
+      "buyer_type": "prosumer_creator",
+      "minutes": 12.54,
+      "thompson_sample": 0.476985
+    },
+    {
+      "source_id": "github_repos",
+      "mode": "M4",
+      "buyer_type": "prosumer_creator",
+      "minutes": 12.44,
+      "thompson_sample": 0.473082
+    },
+    {
+      "source_id": "hn_algolia",
+      "mode": "M7",
+      "buyer_type": "prosumer_creator",
+      "minutes": 12.06,
+      "thompson_sample": 0.458565
+    },
+    {
+      "source_id": "hn_last30_viral_tools",
+      "mode": "M8",
+      "buyer_type": "prosumer_creator",
+      "minutes": 11.15,
+      "thompson_sample": 0.423961
+    },
+    {
+      "source_id": "yt_outlier_diy",
+      "mode": "M8",
+      "buyer_type": "consumer_viral_freemium",
+      "minutes": 54.0,
+      "thompson_sample": 0.672398
+    }
+  ]
+}

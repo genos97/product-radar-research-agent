@@ -1,0 +1,44 @@
+{
+  "run_id": "v8_run_501",
+  "order_swap_consistency": 1.0,
+  "tournament_count": 0,
+  "evolved_children": [],
+  "decisions": [
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-001",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL', 'T1_below_10M_venture_ceiling']",
+      "score_100": 25.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-002",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL']",
+      "score_100": 61.41
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-003",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL', 'T1_below_10M_venture_ceiling']",
+      "score_100": 25.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-004",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL']",
+      "score_100": 61.41
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-005",
+      "state": "KILLED",
+      "reason": "Red Team upheld P0 (1)",
+      "score_100": 11.19
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-006",
+      "state": "KILLED",
+      "reason": "Red Team upheld P0 (1)",
+      "score_100": 26.6
+    }
+  ]
+}

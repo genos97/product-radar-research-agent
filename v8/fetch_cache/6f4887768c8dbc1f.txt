@@ -1,0 +1,69 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [
+    {
+      "_highlightResult": {
+        "comment_text": {
+          "fullyHighlighted": false,
+          "matchLevel": "full",
+          "matchedWords": [
+            "i",
+            "wish",
+            "there",
+            "was",
+            "converter",
+            "or",
+            "visualizer"
+          ],
+          "value": "I just installed to test this out and my cost isn't being calculated at all. I took a ekctl yml file and had chatGPT <em>convert</em> it to a terraform file; the terraform file validates; but nothing is discovered by Infracost plugin.  I have it off my &lt;project root&gt;/deploy/terraform/.  <em>I wish there was</em> some more feedback from the plugin why it cannot locate <em>or</em> <em>visualize</em> my cost."
+        },
+        "story_title": {
+          "matchLevel": "none",
+          "matchedWords": [],
+          "value": "Show HN: See the impact on your cloud costs as you code"
+        }
+      },
+      "_tags": [
+        "comment",
+        "author_blorenz",
+        "story_41235038"
+      ],
+      "children": [
+        41246446
+      ],
+      "comment_text": "I just installed to test this out and my cost isn&#x27;t being calculated at all. I took a ekctl yml file and had chatGPT convert it to a terraform file; the terraform file validates; but nothing is discovered by Infracost plugin.  I have it off my &lt;project root&gt;&#x2F;deploy&#x2F;terraform&#x2F;.  I wish there was some more feedback from the plugin why it cannot locate or visualize my cost.",
+      "created_at": "2024-08-14T13:56:53Z",
+      "created_at_i": 1723643813,
+      "objectID": "41246132",
+      "parent_id": 41235038,
+      "story_id": 41235038,
+      "story_title": "Show HN: See the impact on your cloud costs as you code",
+      "updated_at": "2024-09-20T17:38:06Z"
+    }
+  ],
+  "hitsPerPage": 8,
+  "nbHits": 1,
+  "nbPages": 1,
+  "page": 0,
+  "params": "query=%22i+wish+there+was%22+converter+OR+visualizer&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 175,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 3,
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 110,
+      "scanning": 62,
+      "total": 173
+    },
+    "total": 175
+  },
+  "query": "\"i wish there was\" converter OR visualizer",
+  "serverTimeMS": 178
+}

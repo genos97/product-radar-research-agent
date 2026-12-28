@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-28T16:05:28.658898+00:00",
+  "files": {
+    "config/owner_profile.yaml": "8042bf1be6694c8b1cd24c3955d56c8db7d1853577a6ee402cdb55d862a1e756",
+    "config/v8_objective.yaml": "f7e3054e92aa963601b2d15f7613b54503e6648d52bbf3e00c65c35c3898b861",
+    "tools/v8/evaluate.py": "0832bb4b9e8fde775759a06b614784ba6973bbfe9396e73029d34df6ce2d81d8",
+    "tools/v8/orchestrator.py": "d5093b65a1a12efa4aabe4695bc3733437fc7d1a7ec1d93773765eb4d5ed6bcc",
+    "tools/v8/pii_scan.py": "673b375643b195cf0df486ea47b0fd0f88ac911a3ba8f454134f8e3e50bbb395",
+    "tools/v8/relock.py": "80aa13aa34e855713fd71b77b5c57c2ed4dd89ff9dbe8bb59380fa9d1eda36fa",
+    "tools/v8/scrubber.py": "fcff2157093a891420a29d74f3f5fd142de77b1ce2501261a7c16f55e19e95d6",
+    "v8/gold/label_guide_v8.md": "7a5fc316b299b159e05bfe726275b8ea194c772fa4125a8a3b5f318301218eba"
+  }
+}

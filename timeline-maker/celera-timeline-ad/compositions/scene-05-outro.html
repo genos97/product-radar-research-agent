@@ -1,0 +1,146 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .s5-veil {
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 9, 15, 0.92);
+      opacity: 0;
+    }
+    .s5-glow {
+      position: absolute;
+      left: 190px; top: 460px; width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 212, 255, 0.24) 0%, rgba(6, 9, 15, 0) 68%);
+      opacity: 0;
+    }
+    .s5-safe {
+      position: absolute;
+      left: 110px;
+      top: 520px;
+      width: 860px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .s5-logo-ring {
+      width: 168px;
+      height: 168px;
+      border-radius: 42px;
+      background: rgba(11, 17, 28, 0.95);
+      border: 2px solid rgba(0, 212, 255, 0.48);
+      box-shadow: 0 0 70px rgba(0, 212, 255, 0.32);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .s5-logo-ring img {
+      width: 104px;
+      height: 104px;
+    }
+    .s5-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 62px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #F8FAFC;
+      margin-bottom: 28px;
+    }
+    .s5-title em {
+      font-style: normal;
+      color: #00D4FF;
+    }
+    .s5-url {
+      padding: 18px 34px;
+      border-radius: 16px;
+      background: #0B111C;
+      border: 1.5px solid rgba(0, 212, 255, 0.45);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 32px;
+      font-weight: 700;
+      color: #38BDF8;
+      margin-bottom: 30px;
+    }
+    .s5-cta {
+      position: relative;
+      padding: 22px 52px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #00D4FF 0%, #38BDF8 100%);
+      font-family: 'Outfit', sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      color: #06090F;
+      box-shadow: 0 18px 44px rgba(0, 212, 255, 0.38);
+      overflow: hidden;
+    }
+    .s5-cta-sheen {
+      position: absolute;
+      top: 0; left: -140px; width: 110px; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-20deg);
+    }
+  </style>
+  <div id="root" data-composition-id="scene-05-outro">
+    <div class="s5-veil"></div>
+    <div class="s5-glow"></div>
+
+    <div class="s5-safe">
+      <div class="s5-logo-ring">
+        <img src="assets/celera-logo.svg" alt="Celera" />
+      </div>
+      <div class="s5-title">Created by <em>Celera Studio</em></div>
+      <div class="s5-url">account.celera.cc/timeline</div>
+      <div class="s5-cta" data-layout-allow-overlap>
+        <span>Try it free · Link in bio</span>
+        <div class="s5-cta-sheen" data-layout-ignore></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const host = document.currentScript.closest('.scene-host') || document;
+      const root = host.querySelector('#root');
+      const tl = gsap.timeline({ paused: true });
+
+      // Smooth fade from world map into dark branding outro
+      tl.to(root.querySelector('.s5-veil'), { opacity: 1, duration: 0.48, ease: 'power2.out' }, 0);
+      tl.to(root.querySelector('.s5-glow'), { opacity: 1, duration: 0.6, ease: 'power2.out' }, 0.08);
+      tl.to(root.querySelector('.s5-glow'), { scale: 1.12, duration: 2.5, ease: 'sine.inOut' }, 0.65);
+
+      tl.fromTo(root.querySelector('.s5-logo-ring'),
+        { scale: 0.72, opacity: 0 },
+        { scale: 1, opacity: 1, duration: 0.52, ease: 'expo.out' }, 0.12);
+
+      tl.fromTo(root.querySelector('.s5-title'),
+        { y: 20, opacity: 0, filter: 'blur(8px)' },
+        { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.48, ease: 'expo.out' }, 0.25);
+
+      tl.fromTo(root.querySelector('.s5-url'),
+        { y: 18, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.4, ease: 'power3.out' }, 0.38);
+
+      tl.fromTo(root.querySelector('.s5-cta'),
+        { y: 18, scale: 0.94, opacity: 0 },
+        { y: 0, scale: 1, opacity: 1, duration: 0.45, ease: 'expo.out' }, 0.5);
+
+      // Continuous subtle pulse + sheen through 3.2s (29.0s global)
+      tl.to(root.querySelector('.s5-cta'),
+        { scale: 1.04, duration: 1.05, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 1.05);
+      tl.fromTo(root.querySelector('.s5-cta-sheen'),
+        { x: 0 },
+        { x: 660, duration: 0.9, ease: 'power2.inOut' }, 1.35);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines['scene-05-outro'] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,29 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22pays+someone%22+OR+%22hired%22+manual&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 10,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 4,
+      "roundTrip": 13
+    },
+    "fetch": {
+      "query": 6,
+      "scanning": 2,
+      "total": 9
+    },
+    "total": 10
+  },
+  "query": "\"pays someone\" OR \"hired\" manual",
+  "serverTimeMS": 14
+}

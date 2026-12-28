@@ -1,0 +1,182 @@
+{
+  "objects": [
+    {
+      "downloads": {
+        "monthly": 80897,
+        "weekly": 5928
+      },
+      "dependents": "1",
+      "updated": "2026-12-28T06:21:13.902Z",
+      "searchScore": 163.66,
+      "package": {
+        "name": "",
+        "keywords": [],
+        "version": "0.4.0",
+        "description": "Video generation operations — text-to-video, image-to-video (provider delegation), frame extraction, audio extraction (ffmpeg)",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-12-18T03:21:31.053Z",
+        "links": {
+          "homepage": "https://github.com/reaatech/media-pipeline-mcp/tree/main/packages/video-gen#readme",
+          "repository": "https://github.com/reaatech/media-pipeline-mcp.git",
+          "bugs": "https://github.com/reaatech/media-pipeline-mcp/issues",
+          "npm": "https://www.npmjs.com/package/@reaatech/media-pipeline-mcp-video-gen"
+        }
+      },
+      "score": {
+        "final": 163.66,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 20369321,
+        "weekly": 4168491
+      },
+      "dependents": "1018",
+      "updated": "2026-12-28T06:56:45.202Z",
+      "searchScore": 105.57489,
+      "package": {
+        "name": "ffmpeg-static",
+        "keywords": [
+          "ffmpeg",
+          "static",
+          "binary",
+          "binaries",
+          "mac",
+          "linux",
+          "windows"
+        ],
+        "version": "5.3.0",
+        "description": "ffmpeg binaries for macOS, Linux and Windows",
+        "sanitized_name": "ffmpeg-static",
+        "publisher": {},
+        "maintainers": [
+          {},
+          {},
+          {},
+          {}
+        ],
+        "license": "GPL-3.0-or-later",
+        "date": "2025-11-14T20:46:31.886Z",
+        "links": {
+          "homepage": "https://github.com/eugeneware/ffmpeg-static#readme",
+          "repository": "git+https://github.com/eugeneware/ffmpeg-static.git",
+          "bugs": "https://github.com/eugeneware/ffmpeg-static/issues",
+          "npm": "https://www.npmjs.com/package/ffmpeg-static"
+        }
+      },
+      "score": {
+        "final": 105.57489,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 7157850,
+        "weekly": 1509982
+      },
+      "dependents": "529",
+      "updated": "2026-12-28T07:01:06.211Z",
+      "searchScore": 99.48259,
+      "package": {
+        "name": "",
+        "keywords": [
+          "ffmpeg",
+          "binary",
+          "installer",
+          "audio",
+          "sound"
+        ],
+        "version": "1.1.0",
+        "description": "Platform independent binary installer of FFmpeg for node projects",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "LGPL-2.1",
+        "date": "2021-07-15T10:47:55.579Z",
+        "links": {
+          "homepage": "https://github.com/kribblo/node-ffmpeg-installer#readme",
+          "repository": "git+https://github.com/kribblo/node-ffmpeg-installer.git",
+          "bugs": "https://github.com/kribblo/node-ffmpeg-installer/issues",
+          "npm": "https://www.npmjs.com/package/@ffmpeg-installer/ffmpeg"
+        }
+      },
+      "score": {
+        "final": 99.48259,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 6493531,
+        "weekly": 1428325
+      },
+      "dependents": "4",
+      "updated": "2026-12-28T07:00:39.610Z",
+      "searchScore": 94.77287,
+      "package": {
+        "name": "",
+        "keywords": [
+          "ffmpeg",
+          "binary",
+          "linux",
+          "x64"
+        ],
+        "version": "4.1.0",
+        "description": "Linux FFmpeg binary used by ffmpeg-installer",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "GPLv3",
+        "date": "2018-12-17T18:25:00.731Z",
+        "links": {
+          "homepage": "https://www.johnvansickle.com/ffmpeg/",
+          "npm": "https://www.npmjs.com/package/@ffmpeg-installer/linux-x64"
+        }
+      },
+      "score": {
+        "final": 94.77287,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    }
+  ],
+  "total": 13779,
+  "time": "2026-12-28T16:18:16.949Z"
+}

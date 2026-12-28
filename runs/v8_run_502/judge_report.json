@@ -1,0 +1,119 @@
+{
+  "run_id": "v8_run_502",
+  "order_swap_consistency": 1.0,
+  "tournament_count": 8,
+  "evolved_children": [
+    "V8-THESIS-v8_run_502-001-EV-INVERT",
+    "V8-THESIS-v8_run_502-002-EV-INVERT"
+  ],
+  "decisions": [
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-001",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL', 'T1_below_10M_venture_ceiling']",
+      "score_100": 25.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-002",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL']",
+      "score_100": 61.41
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-003",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL', 'T1_below_10M_venture_ceiling']",
+      "score_100": 25.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-004",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL']",
+      "score_100": 61.41
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-005",
+      "state": "PARKED",
+      "reason": "Real-floor missing: sig=3, grp=2, modes=2, max_mw=5.0, audit=fail",
+      "score_100": 11.19
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_501-006",
+      "state": "PARKED",
+      "reason": "Real-floor missing: sig=3, grp=2, modes=2, max_mw=5.0, audit=fail",
+      "score_100": 26.6
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-001",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($43,200,000/yr), T1/T2/T5 clear, 3 modes, core=0.5419",
+      "score_100": 46.06
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-002",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($90,000,000/yr), T1/T2/T5 clear, 3 modes, core=0.5419",
+      "score_100": 46.06
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-005",
+      "state": "STAIR-STEP",
+      "reason": "Real but niche/stair-step (ceiling=lifestyle, core=0.2431, tripped=['T12_crowded_category', 'T1_below_10M_venture_ceiling'])",
+      "score_100": 17.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-006",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($14,400,000/yr), T1/T2/T5 clear, 2 modes, core=0.578",
+      "score_100": 42.39
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-011",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($43,200,000/yr), T1/T2/T5 clear, 2 modes, core=0.3641",
+      "score_100": 30.95
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-012",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($90,000,000/yr), T1/T2/T5 clear, 2 modes, core=0.3641",
+      "score_100": 30.95
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-013",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL', 'T1_below_10M_venture_ceiling']",
+      "score_100": 25.83
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-014",
+      "state": "KILLED",
+      "reason": "Gate failed: ['FREEMIUM_CAPCUT_1TAP_KILL']",
+      "score_100": 61.41
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-015",
+      "state": "KILLED",
+      "reason": "Red Team upheld P0 (1)",
+      "score_100": 28.87
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-016",
+      "state": "KILLED",
+      "reason": "Red Team upheld P0 (1)",
+      "score_100": 28.87
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-017",
+      "state": "STAIR-STEP",
+      "reason": "Real but niche/stair-step (ceiling=lifestyle, core=0.2158, tripped=['T1_below_10M_venture_ceiling'])",
+      "score_100": 18.34
+    },
+    {
+      "thesis_id": "V8-THESIS-v8_run_502-018",
+      "state": "RANKED",
+      "reason": "Why not a niche: ceiling=venture ($14,400,000/yr), T1/T2/T5 clear, 2 modes, core=0.513",
+      "score_100": 43.6
+    }
+  ]
+}

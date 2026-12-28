@@ -1,0 +1,43 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-006-EV-INVERT",
+  "wedge": "Post-Migration Double-Bill & Free-Native Switch Auditor for churning Shopify merchants: detect active legacy installs still charging (Bold/Privy/Loox/Omnisend) and generate a 1-click switch + data-preservation checklist to free/flat alternatives (Shopify Subscriptions $0, Shopify Email 10k free/mo, Judge.me $0/$15/mo). Charge $29 one-time migration check or $49/mo agency multi-store monitor.",
+  "channel": "Targeted outreach to Shopify agencies doing app migrations, 1-star App Store switching threads (Loox/Bold/Omnisend/Privy), and SEO pages ('cancel Bold double charge', 'Loox to Judge.me migration checklist').",
+  "audit_note": "Strongest real-world thesis angle across the entire V8 batch because the [invert] operator focuses strictly on actively churning/overbilled merchants backed by 8 explicit money.basis_quote rows (EUR 362.31, $399.99, $750, double-charged legacy Bold, $15 -> $45+ Privy). Must first strip Federal Register, Justdial, BharatPe, and Printful noise, plus add a v8/audit JSON file (currently missing for EV-INVERT children).",
+  "verified_incumbents": [
+    {
+      "name": "Watchdog: App Spend Audit",
+      "pricing": "Free ($0)",
+      "note": "Identifies spend/duplicates but does not execute migration checklists or refund dispute evidence packs",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "AppTrim (App Spend Tracker)",
+      "pricing": "Free (1 invoice); $9 one-time; $15/mo unlimited; $499 expert audit",
+      "note": "Proof of WTP for invoice audits ($9 to $499) — also caps pure passive-monitoring price",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "Judge.me",
+      "pricing": "$0 forever free (unlimited + video); $15/mo Awesome",
+      "note": "Primary destination alternative for Loox churners",
+      "url": "https://judge.me/pricing"
+    },
+    {
+      "name": "Shopify Subscriptions & Shopify Email (Native)",
+      "pricing": "$0 native subscriptions; 10,000 free emails/mo ($1.00/1k overage)",
+      "note": "Primary free native destinations for Bold/Omnisend/Privy churners",
+      "url": "https://www.shopify.com/email-marketing"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "PARTIAL - Merchants do not post invoices, though 'I saved $350/mo switching apps' summary cards work for agency case studies.",
+    "paywall_trigger": "PASS - Free scan flags active legacy/overage risk; $29 unlock delivers refund-letter packet + migration checklist.",
+    "free_default_survival": "PARTIAL - Watchdog is free for listing duplicates, so survival requires owning the post-migration verification + refund-dispute execution.",
+    "repeat_multi_use": "PARTIAL - Episodic per-store (high churn for single merchant), recurring only when sold to Shopify agencies managing 10 to 50 stores.",
+    "build_effort_le_2w": "PASS - CSV/invoice parser + legacy-app rulebook + dispute-letter generator fits <=2 weeks.",
+    "pass_count": "3/5",
+    "verdict": "BORDERLINE_PASS_AS_PAID_TOOL_NOT_CONSUMER_VIRAL"
+  },
+  "recommended_verdict": "NARROW_AND_TEST",
+  "why_this_could_fail": "Free Watchdog and $9 AppTrim severely compress single-store WTP; one-time migration pain causes rapid churn unless sold to multi-store Shopify agencies; and the underlying thesis still carries Justdial/BharatPe/FDA/stablecoin pollution and overlaps directly with existing V7 candidate V7-CAND-401-03."
+}

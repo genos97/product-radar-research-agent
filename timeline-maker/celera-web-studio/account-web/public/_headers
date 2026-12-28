@@ -1,0 +1,20 @@
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+
+/
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; media-src 'self'; connect-src 'self' https://api.github.com https://qqxylvbwhqftwzfvlblt.supabase.co https://*.supabase.co; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'
+
+/apexbridge
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; media-src 'self'; connect-src 'self' https://api.github.com https://qqxylvbwhqftwzfvlblt.supabase.co https://*.supabase.co; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'
+
+/apexbridge/*
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; media-src 'self'; connect-src 'self' https://api.github.com https://qqxylvbwhqftwzfvlblt.supabase.co https://*.supabase.co; frame-src https://www.youtube-nocookie.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'
+
+/timeline
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://checkout.razorpay.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://server.arcgisonline.com https://*.razorpay.com; media-src 'self' blob:; connect-src 'self' blob: https://server.arcgisonline.com https://api.razorpay.com https://lumberjack.razorpay.com https://qqxylvbwhqftwzfvlblt.supabase.co https://*.supabase.co; frame-src https://api.razorpay.com https://checkout.razorpay.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'
+
+/timeline/*
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://challenges.cloudflare.com https://checkout.razorpay.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://server.arcgisonline.com https://*.razorpay.com; media-src 'self' blob:; connect-src 'self' blob: https://server.arcgisonline.com https://api.razorpay.com https://lumberjack.razorpay.com https://qqxylvbwhqftwzfvlblt.supabase.co https://*.supabase.co; frame-src https://api.razorpay.com https://checkout.razorpay.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'

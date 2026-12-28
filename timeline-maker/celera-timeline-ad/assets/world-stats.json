@@ -1,0 +1,13 @@
+{
+  "total_km": 52983,
+  "trips": 27,
+  "days": 341,
+  "continents": 4,
+  "file_mb": 0.06,
+  "mode_km": {
+    "FLIGHT": 43355,
+    "TRAIN": 4435,
+    "SHIP": 4422,
+    "ROAD": 771
+  }
+}

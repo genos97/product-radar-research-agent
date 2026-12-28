@@ -1,0 +1,267 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8403107002,
+      "updated_at": "2026-12-09T19:07:05-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Account Executive, Corporate",
+      "company_name": "Airtable",
+      "first_published": "2026-03-03T11:25:37-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8403127002,
+      "updated_at": "2026-12-09T19:03:43-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Account Executive, Strategic",
+      "company_name": "Airtable",
+      "first_published": "2026-02-28T09:04:24-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8936208002,
+      "updated_at": "2026-11-20T12:01:25-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Customer Success Manager",
+      "company_name": "Airtable",
+      "first_published": "2026-11-10T16:47:36-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "London-UK"
+      },
+      "metadata": null,
+      "id": 8937075002,
+      "updated_at": "2026-11-20T12:01:07-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Customer Success Manager (London)",
+      "company_name": "Airtable",
+      "first_published": "2026-11-10T17:47:21-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8981359002,
+      "updated_at": "2026-12-16T11:58:04-05:00",
+      "requisition_id": "P-TEQ010158-20240212",
+      "title": "Deal Desk Senior Manager",
+      "company_name": "Airtable",
+      "first_published": "2026-12-16T11:58:04-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Austin, TX"
+      },
+      "metadata": null,
+      "id": 8970447002,
+      "updated_at": "2026-12-03T11:59:05-05:00",
+      "requisition_id": "191",
+      "title": "Junior Sales and Account Manager",
+      "company_name": "Airtable",
+      "first_published": "2026-12-03T11:59:05-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8905022002,
+      "updated_at": "2026-12-12T05:01:13-05:00",
+      "requisition_id": "P-001127-20250707",
+      "title": "Renewals Associate",
+      "company_name": "Airtable",
+      "first_published": "2026-10-28T13:48:52-04:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 0,
+      "location": {
+        "name": "Remote - US"
+      },
+      "metadata": null,
+      "id": 8368711002,
+      "updated_at": "2026-12-09T19:00:51-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Sales Manager, Strategic Accounts",
+      "company_name": "Airtable",
+      "first_published": "2026-01-26T13:58:26-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5436741002,
+      "location": {
+        "name": "London, United Kingdom "
+      },
+      "metadata": null,
+      "id": 8579474002,
+      "updated_at": "2026-11-20T11:59:29-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Senior Account Executive, Strategic Accounts  UK&I + Northern Europe ",
+      "company_name": "Airtable",
+      "first_published": "2026-11-17T14:16:35-05:00",
+      "language": "en",
+      "application_deadline": null
+    },
+    {
+      "absolute_url": "",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": false
+        }
+      ],
+      "internal_job_id": 5981482002,
+      "location": {
+        "name": "London, United Kingdom "
+      },
+      "metadata": null,
+      "id": 8938456002,
+      "updated_at": "2026-11-20T11:55:02-05:00",
+      "requisition_id": "Pipeline",
+      "title": "Senior Solutions Consultant",
+      "company_name": "Airtable",
+      "first_published": "2026-11-11T15:12:12-05:00",
+      "language": "en",
+      "application_deadline": null
+    }
+  ],
+  "meta": {
+    "total": 10
+  }
+}

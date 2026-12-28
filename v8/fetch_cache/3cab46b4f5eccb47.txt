@@ -1,0 +1,114 @@
+{
+  "description": "Documents matching 'merchant payment'",
+  "count": 2751,
+  "total_pages": 688,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=merchant+payment&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "Doyal Kalita: Final Debarment Order",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA) is issuing an order under the Federal Food, Drug, and Cosmetic Act (FD&C Act) debarring Doyal Kalita for a period of 10 years from importing or offering for import any drug into the United States. FDA bases this order on a finding that Mr. Kalita was convicted of two felony counts under Federal law. The factual basis supporting Mr. Kalita's conviction, as described below, is conduct relating to the importation into the United States of a drug or controlled substance. Mr. Kalita was given notice of the proposed debarment and was given an opportunity to request a hearing to show why he should not be debarred. As of June 26, 2025 (30 days after receipt of the notice), Mr. Kalita had not responded. Mr. Kalita's failure to respond and request a hearing constitutes a waiver of his right to a hearing concerning this matter.",
+      "document_number": "2025-15787",
+      "html_url": "https://www.federalregister.gov/documents/2025/08/19/2025-15787/doyal-kalita-final-debarment-order",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-08-19/pdf/2025-15787.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-15787.pdf?1755521161",
+      "publication_date": "2025-08-19",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "excerpts": "substances such as Adderall and hydrocodone, and Schedule IV controlled substances such as zolpidem, phentermine, diazepam, alprazolam, Tramadol, and carisoprodol.\n \n Mr. Kalita concealed the nature of the drug sales by using <span class=\"match\">merchant</span> <span class=\"match\">payment</span> accounts for travel entities and he created fake travel records to convince the <span class=\"match\">merchant</span> account providers. Specifically, Mr. Kalita and/or his conspirators, would create fake travel itineraries for his customers who purchased his unapproved illegally imported drugs. These actions were done to cover up Mr. Kalita's"
+    },
+    {
+      "title": "Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications",
+      "type": "Rule",
+      "abstract": "The Consumer Financial Protection Bureau (CFPB) issues this rule to define larger participants of a market for general-use digital consumer payment applications. Larger participants of this market will be subject to the CFPB's supervisory authority under the Consumer Financial Protection Act (CFPA). A nonbank covered person qualifies as a larger participant if it facilitates an annual covered consumer payment transaction volume of at least 50 million transactions as defined in the rule, and it is not a small business concern.",
+      "document_number": "2024-27836",
+      "html_url": "https://www.federalregister.gov/documents/2024/12/10/2024-27836/defining-larger-participants-of-a-market-for-general-use-digital-consumer-payment-applications",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2024-12-10/pdf/2024-27836.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2024-27836.pdf?1733751918",
+      "publication_date": "2024-12-10",
+      "agencies": [
+        {
+          "raw_name": "Consumer Financial Protection Bureau",
+          "name": "Consumer Financial Protection Bureau",
+          "id": 573,
+          "url": "https://www.federalregister.gov/agencies/consumer-financial-protection-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/573",
+          "parent_id": null,
+          "slug": "consumer-financial-protection-bureau"
+        }
+      ],
+      "excerpts": "digital consumer <span class=\"match\">payment</span> applications. \n \n The Final Rule defines larger participants of a market for general-use digital consumer <span class=\"match\">payment</span> applications. That market encompasses specific activities. The market definition generally includes nonbank covered persons that provide funds transfer or <span class=\"match\">payment</span> wallet functionalities through a digital <span class=\"match\">payment</span> application for consumers' general use in making consumer <span class=\"match\">payments</span> transactions as defined in the Final Rule. The Final Rule defines “consumer <span class=\"match\">payment</span> transactions” to include <span class=\"match\">payments</span> to \n \n other persons"
+    },
+    {
+      "title": "Proposal of Special Measure Regarding MBaer Merchant Bank AG as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "type": "Proposed Rule",
+      "abstract": "FinCEN is issuing a notice of proposed rulemaking, pursuant to section 311 of the USA PATRIOT Act, that finds MBaer Merchant Bank AG (MBaer), a financial institution based in Switzerland, to be of primary money laundering concern, and proposes imposing a special measure to: (1) prohibit U.S. financial institutions from opening or maintaining a correspondent account for, or on behalf of, MBaer; (2) require U.S. financial institutions to take reasonable steps not to process a transaction for the correspondent account in the United States of a foreign banking institution if such a transaction involves MBaer; and (3) require U.S. financial institutions to apply special due diligence to their foreign correspondent accounts that is reasonably designed to guard against their use to process transactions involving MBaer.",
+      "document_number": "2026-04033",
+      "html_url": "https://www.federalregister.gov/documents/2026/03/02/2026-04033/proposal-of-special-measure-regarding-mbaer-merchant-bank-ag-as-a-financial-institution-operating",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-03-02/pdf/2026-04033.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-04033.pdf?1772199914",
+      "publication_date": "2026-03-02",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        },
+        {
+          "raw_name": "Financial Crimes Enforcement Network",
+          "name": "Financial Crimes Enforcement Network",
+          "id": 194,
+          "url": "https://www.federalregister.gov/agencies/financial-crimes-enforcement-network",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/194",
+          "parent_id": 497,
+          "slug": "financial-crimes-enforcement-network"
+        }
+      ],
+      "excerpts": "support Russia's military. For example, based on public and non-public information, MBaer facilitated <span class=\"match\">payments</span> for five companies used to launder the proceeds of a large-scale scheme to sell stolen Ukrainian grain and procure equipment for export to the Russian military.\n 44 \n \n MBaer facilitated almost $40 million in <span class=\"match\">payments</span>, both before and after the scheme came to light. In another example, based on non-public information, MBaer facilitated <span class=\"match\">payments</span> for a company likely engaged in the unlawful procurement of microelectronics and other electronic"
+    },
+    {
+      "title": "GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
+      "type": "Proposed Rule",
+      "abstract": "The Department of the Treasury (Treasury) proposes to issue regulations to implement section 3 of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act regarding the statutory prohibitions and limitations on payment stablecoin issuance, offer, and sale in the United States.",
+      "document_number": "2026-16796",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-18/pdf/2026-16796.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-16796.pdf?1786970721",
+      "publication_date": "2026-08-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        }
+      ],
+      "excerpts": "to offer or sell a <span class=\"match\">payment</span> stablecoin to a person in the United States, unless the <span class=\"match\">payment</span> stablecoin is issued by a permitted <span class=\"match\">payment</span> stablecoin issuer.\n 8 \n \n Second, section 3(b)(2) (12 U.S.C. 5902(b)(2))—which unlike section 3(b)(1) becomes applicable on the effective date of the Act—specifically addresses <span class=\"match\">payment</span> stablecoins issued by foreign <span class=\"match\">payment</span> stablecoin issuers,\n 9 \n \n providing that it shall be unlawful for any digital asset service provider to offer, sell, or otherwise make available in the United States a <span class=\"match\">payment</span> stablecoin issued"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22alternative+to%22+capcut+OR+loom+OR+descript&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 19,
+  "processingTimingsMS": {
+    "_request": {
+      "roundTrip": 16
+    },
+    "fetch": {
+      "query": 17,
+      "total": 18
+    },
+    "total": 19
+  },
+  "query": "\"alternative to\" capcut OR loom OR descript",
+  "serverTimeMS": 19
+}

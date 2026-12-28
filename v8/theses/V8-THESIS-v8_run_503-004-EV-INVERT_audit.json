@@ -1,0 +1,37 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-004-EV-INVERT",
+  "wedge": "Re-evidence around non-enterprise teams priced out of CommonLook (~$500 to $1,443+/yr) and PDFix Enterprise (~EUR 1,000/yr): ship a transparent $19/batch or $29/mo PDF/UA preflight + guided auto-tag cleanup tool (strip GST/VBA/Terraform/Commerce rows).",
+  "channel": "Targeted outreach to small gov-adjacent agencies, university webmasters, and EU/US WordPress/n8n document publishers facing accessibility deadlines.",
+  "audit_note": "Evolved [invert] child of V8-THESIS-v8_run_503-004; currently has no dedicated audit JSON file in v8/audit/ and still inherits all 17 conflated IDs (0 explicit money.basis_quote rows). However, the inversion framing surfaces the only plausible wedge hidden inside the cluster: teams stitching together pdfix-cli, pdf-ua-inspector, pdf-a11y-audit, and n8n-nodes-pdf-accessibility to avoid expensive CommonLook/PDFix Enterprise contracts and Acrobat Pro manual remediation.",
+  "verified_incumbents": [
+    {
+      "name": "CommonLook PDF (Allyant)",
+      "pricing": "Validator free; plugins ~$499 to $900+/user/yr; Suite ~$1,443+/license/yr",
+      "note": "Primary high-ACV incumbent whose price/complexity creates an underserved SMB tier",
+      "url": "https://allyant.com/commonlook/"
+    },
+    {
+      "name": "PDFix Desktop & SDK",
+      "pricing": "Lite $0; Pro ~EUR 350 to $599/yr; Enterprise ~EUR 1,000/yr",
+      "note": "Strong direct competitor covering mid-tier + CLI automation",
+      "url": "https://pdfix.net/"
+    },
+    {
+      "name": "Adobe Acrobat Pro",
+      "pricing": "$19.99/mo individual (annual); Teams $14.99 to $23.99/license/mo",
+      "note": "Built-in autotag exists but users still report heavy manual tag correction",
+      "url": "https://www.adobe.com/acrobat/pricing.html"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - Accessibility compliance reports are internal B2B artifacts, not consumer viral content.",
+    "paywall_trigger": "PASS - Free validator -> paid batch remediation/fixed HTML+PDF output is a clear, defensible upgrade trigger.",
+    "free_default_survival": "PARTIAL - Acrobat Pro autotag requires manual cleanup, leaving automation value; PDFix Lite checks but gates Pro/batch fixes.",
+    "repeat_multi_use": "PASS - Regulated publishers remediate PDF batches continuously.",
+    "build_effort_le_2w": "FAIL - Reliable PDF/UA auto-remediation matching ISO 14289-1 exceeds a 2-week solo build; only preflight diff/wrapper fits <=2 weeks.",
+    "pass_count": "2.5/5",
+    "verdict": "CONDITIONAL_FAIL_AS_FREEMIUM"
+  },
+  "recommended_verdict": "NARROW_AND_TEST",
+  "why_this_could_fail": "Unverified willingness to pay (0 explicit money quotes in cluster), PDFix Pro/Lite already occupies the low-cost developer/CLI tier, and broken automated tagging carries legal accessibility liability if outputs fail real screen-reader audits."
+}

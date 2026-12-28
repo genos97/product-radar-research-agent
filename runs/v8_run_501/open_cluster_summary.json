@@ -1,0 +1,11 @@
+{
+  "run_id": "v8_run_501",
+  "eligible_rows": 56,
+  "clusters_total": 9,
+  "leads_created": 2,
+  "novel_clusters_outside_16": 9,
+  "unmatched_share": 0.0536,
+  "money_attached_share": 0.9677,
+  "total_comm_money": 31,
+  "attached_comm_money": 30
+}

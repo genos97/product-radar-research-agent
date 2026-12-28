@@ -1,0 +1,69 @@
+# Supabase CLI configuration for Celera accounts (ApexBridge)
+# Replace <domain> and <project-ref> during Phase 0 setup (see ACCOUNTS_SETUP.md).
+
+project_id = "apexbridge-accounts"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "https://account.celera.cc"
+additional_redirect_urls = ["https://account.celera.cc/**"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+minimum_password_length = 10
+password_requirements = ""
+
+[auth.email]
+enabled = true
+double_confirm_changes = true
+enable_confirmations = true
+otp_length = 6
+otp_expiry = 600
+max_frequency = "60s"
+
+[functions.app-code-create]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.app-code-redeem]
+verify_jwt = false
+
+[functions.me]
+verify_jwt = false
+
+[functions.device-signout]
+verify_jwt = false
+
+[functions.cleanup-abandoned]
+verify_jwt = false
+
+[functions.billing-checkout]
+verify_jwt = false
+
+[functions.billing-webhook-razorpay]
+verify_jwt = false
+
+[functions.billing-webhook-mor]
+verify_jwt = false
+
+[functions.billing-cancel]
+verify_jwt = false
+
+[functions.billing-resume]
+verify_jwt = false
+
+[functions.billing-redeem]
+verify_jwt = false
+
+[functions.timeline-billing]
+verify_jwt = false

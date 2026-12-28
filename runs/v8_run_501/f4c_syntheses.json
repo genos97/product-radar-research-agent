@@ -1,0 +1,83 @@
+{
+  "syntheses": [
+    {
+      "synthesis_id": "V8-SYN-v8_run_501-operations",
+      "object_noun": "operations",
+      "cited_clusters": [
+        "V8-CL-v8_run_501-001",
+        "V8-CL-v8_run_501-003",
+        "V8-CL-v8_run_501-006",
+        "V8-CL-v8_run_501-007",
+        "V8-CL-v8_run_501-010"
+      ],
+      "n_clusters": 5,
+      "cross_lane": true,
+      "modes": [
+        "M1",
+        "M3",
+        "M4",
+        "M7",
+        "M8"
+      ],
+      "evidence_ids": [
+        "EV-v8_run_501-M1FR1-001",
+        "EV-v8_run_501-M1FR1-002",
+        "EV-v8_run_501-M1FR1-003",
+        "EV-v8_run_501-M1FR1-004",
+        "EV-v8_run_501-M1FR2-002",
+        "EV-v8_run_501-M1FR2-003",
+        "EV-v8_run_501-M1FR2-004",
+        "EV-v8_run_501-M3GH1-001",
+        "EV-v8_run_501-M3GH1-002",
+        "EV-v8_run_501-M3GH1-003",
+        "EV-v8_run_501-M3GH1-004",
+        "EV-v8_run_501-M4SE1-002",
+        "EV-v8_run_501-M4SE1-004",
+        "EV-v8_run_501-M7US1-003",
+        "EV-v8_run_501-M7US2-002",
+        "EV-v8_run_501-M7US2-003",
+        "EV-v8_run_501-M7US2-004",
+        "EV-v8_run_501-M8YT1-001",
+        "EV-v8_run_501-M8YT1-002",
+        "EV-v8_run_501-M8YT1-003",
+        "EV-v8_run_501-M8YT1-004",
+        "EV-v8_run_501-M8YT2-001",
+        "EV-v8_run_501-M8YT2-002",
+        "EV-v8_run_501-M8YT2-003",
+        "EV-v8_run_501-M8YT2-004",
+        "EV-v8_run_501-M3RK1-001",
+        "EV-v8_run_501-M3RK1-002",
+        "EV-v8_run_501-M3RK1-003",
+        "EV-v8_run_501-M4SE1-001",
+        "EV-v8_run_501-M4SE1-003",
+        "EV-v8_run_501-M7SH1-002",
+        "EV-v8_run_501-M7SH1-001",
+        "EV-v8_run_501-M7SH2-004",
+        "EV-v8_run_501-M7SH2-005",
+        "EV-v8_run_501-M7GP1-001",
+        "EV-v8_run_501-M7GP1-003",
+        "EV-v8_run_501-M7GP1-004",
+        "EV-v8_run_501-M7GP1-005"
+      ],
+      "workflow_keys": [
+        "creator_prosumer|automate_sync|video_visuals|GLOBAL",
+        "creator_prosumer|manage_workflow|operations|GLOBAL",
+        "d2c_logistics_ops|manage_workflow|leads_crm|IN",
+        "d2c_logistics_ops|manage_workflow|operations|IN",
+        "d2c_logistics_ops|manage_workflow|shipping_disputes|IN",
+        "ecommerce_merchant|manage_workflow|leads_crm|US_GLOBAL",
+        "ecommerce_merchant|manage_workflow|operations|US_GLOBAL",
+        "ecommerce_merchant|manage_workflow|video_visuals|US_GLOBAL",
+        "finance_ops_smb|comply_file|operations|GLOBAL",
+        "smb_operator|automate_sync|operations|GLOBAL",
+        "smb_operator|manage_workflow|operations|GLOBAL",
+        "smb_operator|manage_workflow|saas_billing|GLOBAL",
+        "smb_operator|monitor_control|operations|GLOBAL",
+        "smb_operator|reconcile|operations|GLOBAL",
+        "software_builder|manage_workflow|auth_api_ops|GLOBAL",
+        "software_builder|manage_workflow|operations|GLOBAL"
+      ],
+      "title": "Cross-Sector Operations Automation & Proof Engine"
+    }
+  ]
+}

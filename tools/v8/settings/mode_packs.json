@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "packs": [
+    {
+      "name": "v8_pack_0_eu_einvoice_payroll_viral_visuals",
+      "m1_fed_reg": ["e-invoicing", "payroll compliance"],
+      "m1_rss": ["india_rbi_rss"],
+      "m3_greenhouse": ["stripe", "figma"],
+      "m3_ashby": ["linear"],
+      "m3_remoteok": ["payroll", "billing"],
+      "m4_github": ["ksef OR xrechnung OR peppol", "gstr2b OR gst-reconcile"],
+      "m4_npm": ["invoice pdf parser", "video caption generator"],
+      "m4_se": ["excel;automation"],
+      "m7_shopify": ["klaviyo-email-marketing", "aftership"],
+      "m7_us_ios": [{"id": "584606479", "slug": "quickbooks"}, {"id": "441880705", "slug": "xero"}],
+      "m7_in_gplay": ["com.indiamart.m", "com.zoho.books"],
+      "m8_yt_diy": ["how I made this animation tutorial 2026", "free tool turns data into visual chart"],
+      "m8_hn30": ["\"per month\" invoice OR bank statement pdf", "\"i built a script\" OR \"ffmpeg\" automate"]
+    },
+    {
+      "name": "v8_pack_1_compliance_accessibility_creator_ops",
+      "m1_fed_reg": ["accessibility", "privacy compliance"],
+      "m1_rss": ["sebi_rss"],
+      "m3_greenhouse": ["datadog", "airtable"],
+      "m3_ashby": ["ramp"],
+      "m3_remoteok": ["compliance", "reconcil"],
+      "m4_github": ["pdf accessibility wcag", "dpdp compliance"],
+      "m4_npm": ["pdf accessibility", "subtitle burn ffmpeg"],
+      "m4_se": ["ffmpeg;automation"],
+      "m7_shopify": ["loox", "loop-returns"],
+      "m7_us_ios": [{"id": "335393788", "slug": "square"}, {"id": "1478804271", "slug": "gusto"}],
+      "m7_in_gplay": ["com.shiprocket.shiprocket", "com.makemytrip"],
+      "m8_yt_diy": ["stop doing this manually capcut excel canva", "free website alternative paid app shorts"],
+      "m8_hn30": ["\"i wish there was\" converter OR visualizer", "\"takes me hours\" pdf OR spreadsheet"]
+    },
+    {
+      "name": "v8_pack_2_b2b_export_ops_agent_commerce",
+      "m1_fed_reg": ["customs tariff", "merchant payment"],
+      "m1_rss": ["india_rbi_rss"],
+      "m3_greenhouse": ["stripe"],
+      "m3_ashby": ["notion", "linear"],
+      "m3_remoteok": ["bookkeep", "invoice"],
+      "m4_github": ["mcp server accounting OR invoice", "bank statement csv parser"],
+      "m4_npm": ["bank statement parser", "shopify functions"],
+      "m4_se": ["python;pdf;extraction"],
+      "m7_shopify": ["bold-subscriptions", "omnisend"],
+      "m7_us_ios": [{"id": "1052884030", "slug": "freshbooks"}, {"id": "1107711722", "slug": "hubspot"}],
+      "m7_in_gplay": ["com.justdial.search", "com.razorpay.payments.app"],
+      "m8_yt_diy": ["viral chart race animation tool free", "automate reels captions workflow no code"],
+      "m8_hn30": ["\"we still do this in excel\"", "\"chargeback\" OR \"payout frozen\""]
+    },
+    {
+      "name": "v8_pack_3_india_smb_msme_viral_utilities",
+      "m1_fed_reg": ["automated billing", "ai disclosure"],
+      "m1_rss": ["sebi_rss"],
+      "m3_greenhouse": ["figma"],
+      "m3_ashby": ["ramp"],
+      "m3_remoteok": ["accounts", "shopify"],
+      "m4_github": ["epfo OR uan OR pf claim", "courier tracking webhook"],
+      "m4_npm": ["gst invoice india", "screen recorder editor"],
+      "m4_se": ["excel;vba;invoice"],
+      "m7_shopify": ["printful", "privy"],
+      "m7_us_ios": [{"id": "366794783", "slug": "mailchimp"}, {"id": "1451094657", "slug": "calendly"}],
+      "m7_in_gplay": ["com.bharatpe.app", "com.goibibo"],
+      "m8_yt_diy": ["trending shorts editing tool free website", "export data turn into video wrapped"],
+      "m8_hn30": ["\"pays someone\" OR \"hired\" manual", "\"alternative to\" capcut OR loom OR descript"]
+    }
+  ]
+}

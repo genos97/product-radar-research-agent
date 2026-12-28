@@ -1,0 +1,90 @@
+{
+  "description": "Documents matching 'privacy compliance'",
+  "count": 10000,
+  "total_pages": 2500,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=privacy+compliance&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "Privacy Act of 1974; System of Records",
+      "type": "Notice",
+      "abstract": "Pursuant to the provisions of the Privacy Act of 1974, as amended, the Department of Housing and Urban Development (HUD), Office of the Chief Human Capital Officer (OCHCO) is issuing a public notice of its intent to establish a new Privacy Act System of Records Notice (SORN) titled, \"Human Resources Service Delivery (HRSD)\". The system aims to streamline the federal hiring process and enhance data accuracy by automating information exchange between HUD's integrated core platforms and USA Staffing's integrated Data Application Programing Interfaces (API) like, New Hire Interconnection (NHI), and Request Processing Interconnection (RPI). These interfaces enhance HRSD's integration and data utilization across HUD systems and helps streamlines onboarding, transferring new hire data seamlessly, and helps to manage of the entire hiring process from requisition to onboarding, with bi-directional data exchange. The information maintained within Human Resources Service Delivery is sourced through the Office of Personnel Management's (OPM), USA Staffing.",
+      "document_number": "2026-15421",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/30/2026-15421/privacy-act-of-1974-system-of-records",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-30/pdf/2026-15421.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-15421.pdf?1785329122",
+      "publication_date": "2026-07-30",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HOUSING AND URBAN DEVELPMENT"
+        }
+      ],
+      "excerpts": "or by one of the following methods: \n \n Federal e-Rulemaking Portal: \n \n http://www.regulations.gov. \n Follow the instructions provided on that site to submit comments electronically.\n \n \n Fax: \n \n \n Email: \n \n <span class=\"match\">privacy</span>@hud.gov. \n \n \n Mail: \n \n \n Instructions: \n All submissions received must include the agency name and docket number for this rulemaking. All comments received"
+    },
+    {
+      "title": "Privacy Act of 1974; System of Records",
+      "type": "Notice",
+      "abstract": "In accordance with the Privacy Act of 1974, the Office of Personnel Management (OPM) proposes to modify and republish in full a system of records previously titled \"OPM/Central-21, Federal Employee Viewpoint Survey\" which will be renamed \"OPM/Central-21, Annual Employee Survey.\" The modification is necessary to reflect the replacement of OPM's centrally administered Federal Employee Viewpoint Survey (FEVS) with the Annual Employee Survey (AES). Under the revised model, executive agencies administer the AES to their own employees and provide OPM and the Office of Management and Budget (OMB) only de- identified data for governmentwide analysis and reporting. OPM/Central- 21 will cover identifiable records OPM maintains when administering the AES to OPM employees and retained records from prior FEVS administrations. It will not cover identifiable AES records maintained by other agencies.",
+      "document_number": "2026-22837",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22837/privacy-act-of-1974-system-of-records",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/pdf/2026-22837.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-22837.pdf?1793972719",
+      "publication_date": "2026-11-09",
+      "agencies": [
+        {
+          "raw_name": "OFFICE OF PERSONNEL MANAGEMENT",
+          "name": "Personnel Management Office",
+          "id": 406,
+          "url": "https://www.federalregister.gov/agencies/personnel-management-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/406",
+          "parent_id": null,
+          "slug": "personnel-management-office"
+        }
+      ],
+      "excerpts": "de-identified if OPM can still link them to an individual. \n OPM will provide its employees with a <span class=\"match\">Privacy</span> Act Statement with the AES invitation and survey instrument, identifying the authority, purposes, and routine uses of the collection; that participation is voluntary, and the effect of not responding. Agencies administering their own AES will provide an appropriate notice for their collections and separately assess applicable <span class=\"match\">Privacy</span> Act notice, <span class=\"match\">privacy</span> <span class=\"match\">compliance</span> documentation, and vendor requirements. \n CATEGORIES OF INDIVIDUALS COVERED BY THE SYSTEM:"
+    },
+    {
+      "title": "FLSA Claims and Compliance",
+      "type": "Rule",
+      "abstract": "The Office of Personnel Management (OPM) is issuing this direct final rule to update the provisions concerning Fair Labor Standards Act (FLSA) claims submissions to OPM.",
+      "document_number": "2026-15597",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/31/2026-15597/flsa-claims-and-compliance",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/pdf/2026-15597.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-15597.pdf?1785415525",
+      "publication_date": "2026-07-31",
+      "agencies": [
+        {
+          "raw_name": "OFFICE OF PERSONNEL MANAGEMENT",
+          "name": "Personnel Management Office",
+          "id": 406,
+          "url": "https://www.federalregister.gov/agencies/personnel-management-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/406",
+          "parent_id": null,
+          "slug": "personnel-management-office"
+        }
+      ],
+      "excerpts": "or administrative review. \n • To individuals or organizations participating in fact finding or decision making, including witnesses, subject matter experts, consultants, or others assisting in resolving the matter. \n • To oversight or <span class=\"match\">compliance</span> bodies responsible for reviewing program integrity, <span class=\"match\">privacy</span> <span class=\"match\">compliance</span>, or adherence to applicable laws, rules, or policies. \n • To entities responsible for addressing potential violations of law, where the information indicates a possible breach of civil or criminal statutes. \n • To courts or adjudicative"
+    },
+    {
+      "title": "Privacy Act of 1974; System of Records",
+      "type": "Notice",
+      "abstract": "NSF proposes to establish Privacy Act systems of records to track and manage matters pertaining to the agency's awardee compliance program, reasonable accommodation program, and sexual assault and harassment prevention and response program. These systems support the agency's efforts to ensure that complaints and inquiries received or handled by these programs are timely and appropriately acknowledged, processed, and documented.",
+      "document_number": "2026-22540",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22540/privacy-act-of-1974-system-of-records",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-05/pdf/2026-22540.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-22540.pdf?1793799910",
+      "publication_date": "2026-11-05",
+      "agencies": [
+        {
+          "raw_name": "NATIONAL SCIENCE FOUNDATION",
+          "name": "National Science Foundation",
+          "id": 366,
+          "url": "https://www.federalregister.gov/agencies/national-science-foundation",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/366",
+          "parent_id": null,
+          "slug": "national-science-foundation"
+        }
+      ],
+      "excerpts": "of records under the <span class=\"match\">Privacy</span> Act. In accordance with subsection (r) the <span class=\"match\">Privacy</span> Act, at 5 U.S.C. 552a(r), and Office of Management and Budget (OMB) Circular No. A-108, NSF, in addition to publication of this notice in the \n Federal Register \n , is also submitting notice of the establishment of these system of records to OMB and to the appropriate Congressional committees. All NSF SORNs, including these SORNs, once made final, may be viewed at \n www.nsf.gov/ \n <span class=\"match\">privacy</span>.\n \n \n NSF-84 \n SYSTEM NAME AND NUMBER: \n Awardee <span class=\"match\">Compliance</span> Case Management System"
+    }
+  ]
+}

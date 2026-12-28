@@ -1,0 +1,24 @@
+{
+  "exhaustive": {
+    "nbHits": true,
+    "typo": true
+  },
+  "exhaustiveNbHits": true,
+  "exhaustiveTypo": true,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22chargeback%22+OR+%22payout+frozen%22&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 1,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 12,
+      "roundTrip": 16
+    },
+    "total": 0
+  },
+  "query": "\"chargeback\" OR \"payout frozen\"",
+  "serverTimeMS": 13
+}

@@ -1,0 +1,110 @@
+{
+  "V8-THESIS-v8_run_502-001": {
+    "thesis_id": "V8-THESIS-v8_run_502-001",
+    "checked": 10,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-002": {
+    "thesis_id": "V8-THESIS-v8_run_502-002",
+    "checked": 10,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-005": {
+    "thesis_id": "V8-THESIS-v8_run_502-005",
+    "checked": 27,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-006": {
+    "thesis_id": "V8-THESIS-v8_run_502-006",
+    "checked": 27,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-011": {
+    "thesis_id": "V8-THESIS-v8_run_502-011",
+    "checked": 7,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-012": {
+    "thesis_id": "V8-THESIS-v8_run_502-012",
+    "checked": 7,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-013": {
+    "thesis_id": "V8-THESIS-v8_run_502-013",
+    "checked": 32,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-014": {
+    "thesis_id": "V8-THESIS-v8_run_502-014",
+    "checked": 32,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-015": {
+    "thesis_id": "V8-THESIS-v8_run_502-015",
+    "checked": 4,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-016": {
+    "thesis_id": "V8-THESIS-v8_run_502-016",
+    "checked": 4,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-017": {
+    "thesis_id": "V8-THESIS-v8_run_502-017",
+    "checked": 9,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  },
+  "V8-THESIS-v8_run_502-018": {
+    "thesis_id": "V8-THESIS-v8_run_502-018",
+    "checked": 9,
+    "quote_in_snapshot_rate": 1.0,
+    "canonical_url_ok": true,
+    "sizing_cited": true,
+    "failed_evidence": [],
+    "verdict": "pass"
+  }
+}

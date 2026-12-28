@@ -1,0 +1,49 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_501-005",
+  "wedge": "Do not build as $8.1M/yr venture play; only test as a tiny browser-WASM local batch intro/outro/watermark stitcher ($9 to $19 one-time) for non-technical creators who refuse FFmpeg CLI — drop the unrelated Loox bug.",
+  "channel": "YouTube Shorts / Reels silent 10-second demo comparing manual CapCut timeline dragging vs drag-and-drop 50-video batch intro stitching; Reddit/creator Discord seeding.",
+  "audit_note": "Pipeline showed PARKED in v8_run_503 (previously Red-Team P0 KILLED in 501, then flipped to PARKED via stale audit='fail' default even though v8/audit/V8-THESIS-v8_run_501-005.json passed 3/3 quotes). Evidence base is far too thin: only 3 rows, 0 explicit money.basis_quote strings — 2 low-score StackOverflow batch-video/CLI questions (score=2, score=1) + 1 Loox customer video upload bug. Live search does confirm one real product gap: CapCut, Clipchamp, Canva, and Adobe Express do NOT offer free automated batch video intro-stitching (only FFmpeg CLI does it free).",
+  "verified_incumbents": [
+    {
+      "name": "FFmpeg",
+      "pricing": "$0 free open-source CLI",
+      "note": "Lossless -c copy batch intro/outro loop in ~5 shell lines — kills technical-user WTP",
+      "url": "https://ffmpeg.org/"
+    },
+    {
+      "name": "CapCut Desktop / Mobile",
+      "pricing": "$0 free tier (timeline editor)",
+      "note": "No true automated batch intro stitching for free; manual timeline assembly required per video",
+      "url": "https://www.capcut.com/"
+    },
+    {
+      "name": "Clipchamp",
+      "pricing": "$0 free Windows built-in timeline editor",
+      "note": "No free automated batch video concatenation",
+      "url": "https://clipchamp.com/"
+    },
+    {
+      "name": "Canva / Adobe Express",
+      "pricing": "$0 freemium",
+      "note": "Canva Bulk Create targets text/image assets, not batch video clip stitching",
+      "url": "https://www.canva.com/"
+    },
+    {
+      "name": "Judge.me",
+      "pricing": "$0 forever free (includes video review uploads); $15/mo Awesome",
+      "note": "Completely undermines the Loox video-upload bug angle inside this cluster",
+      "url": "https://judge.me/pricing"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "PARTIAL - Silent batch-speed demos hook Shorts viewers, though creators remove tool watermarks on branded intros.",
+    "paywall_trigger": "FAIL - Technical users take free FFmpeg CLI; casual users balk at recurring SaaS for occasional stitching.",
+    "free_default_survival": "WEAK - FFmpeg CLI is $0 lossless; CapCut/Canva own non-batch editing; Judge.me ($0) solves the Loox video-review angle.",
+    "repeat_multi_use": "PASS - Regular YouTube/TikTok/course creators repeatedly attach intros/outros.",
+    "build_effort_le_2w": "PASS - Client-side ffmpeg.wasm batch intro/outro stitcher with zero server compute ships in <=2 weeks.",
+    "pass_count": "2.5/5",
+    "verdict": "BORDERLINE_MICRO_TOOL_ONLY"
+  },
+  "recommended_verdict": "PARK",
+  "why_this_could_fail": "Only 3 weak evidence rows and 0 explicit money quotes; FFmpeg CLI is $0 lossless and free AI coding tools can write the 5-line script for creators in seconds; ceiling is likely a small $9 to $19 one-time micro-utility, nowhere near the hardcoded $8.1M/yr prosumer estimate."
+}

@@ -1,0 +1,132 @@
+{
+  "description": "Documents matching 'automated billing'",
+  "count": 10000,
+  "total_pages": 2500,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=automated+billing&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "Elimination of Debit Voucher Interest Accruing Before the Issuance of a Bill",
+      "type": "Rule",
+      "abstract": "This document amends the U.S. Customs and Border Protection (CBP) regulations to reflect the elimination of CBP's collection of interest specific to debit vouchers in order to enable CBP to efficiently include debit voucher bills in CBP's automated billing process in the Automated Commercial Environment. As a result of this change, CBP will automatically issue debit voucher bills, inclusive of all applicable interest accruing on such bills and dishonored payment fees. Interest on the debited amount will accrue from the date of the issuance of a debit voucher bill, and no longer from the date of the debit voucher.",
+      "document_number": "2023-23305",
+      "html_url": "https://www.federalregister.gov/documents/2023/10/23/2023-23305/elimination-of-debit-voucher-interest-accruing-before-the-issuance-of-a-bill",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2023-10-23/pdf/2023-23305.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2023-23305.pdf?1697805963",
+      "publication_date": "2023-10-23",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HOMELAND SECURITY",
+          "name": "Homeland Security Department",
+          "id": 227,
+          "url": "https://www.federalregister.gov/agencies/homeland-security-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/227",
+          "parent_id": null,
+          "slug": "homeland-security-department"
+        },
+        {
+          "raw_name": "U.S. Customs and Border Protection",
+          "name": "U.S. Customs and Border Protection",
+          "id": 501,
+          "url": "https://www.federalregister.gov/agencies/u-s-customs-and-border-protection",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/501",
+          "parent_id": 227,
+          "slug": "u-s-customs-and-border-protection"
+        },
+        {
+          "raw_name": "DEPARTMENT OF THE TREASURY",
+          "name": "Treasury Department",
+          "id": 497,
+          "url": "https://www.federalregister.gov/agencies/treasury-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/497",
+          "parent_id": null,
+          "slug": "treasury-department"
+        }
+      ],
+      "excerpts": "\n 19 CFR 24.1-24.36. CBP collects and manages numerous types of <span class=\"match\">bills</span> and uses several systems and processes to manage them. CBP separates the <span class=\"match\">bills</span> it collects into broad categories, which include accrual <span class=\"match\">bills</span>, supplemental <span class=\"match\">bills</span>, reimbursable <span class=\"match\">bills</span>, non-reimbursable/miscellaneous <span class=\"match\">bills</span>, debit vouchers, and fines, penalties, and forfeiture <span class=\"match\">bills</span>. \n See generally \n § 24.3a. Supplemental <span class=\"match\">bills</span> constitute the majority of <span class=\"match\">bills</span> that CBP generates for collection purposes. These <span class=\"match\">bills</span> arise from liquidation or reliquidation processes and are generated"
+    },
+    {
+      "title": "Automated Search Pilot Program",
+      "type": "Notice",
+      "abstract": "The United States Patent and Trademark Office (USPTO) is implementing the Automated Search Pilot Program to evaluate the impact of sharing the results of an automated search prior to examination of an original, noncontinuing, nonprovisional utility patent application. Conducting an automated search and sending an Automated Search Results Notice (ASRN) to the applicant will provide the applicant with an earlier communication regarding potential prior art issues in their application. To participate in this new pilot procedure, the applicant must file a petition accompanied by a petition fee. With this pilot program, the USPTO aims to ascertain the impact of sharing a pre- examination search report on prosecution by applicants, evaluate the scalability of generating ASRNs, and collect data to inform next steps. This notice is to inform applicants of the pilot program and to provide them with important details regarding the program, including how to participate.",
+      "document_number": "2025-19493",
+      "html_url": "https://www.federalregister.gov/documents/2025/10/08/2025-19493/automated-search-pilot-program",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-10-08/pdf/2025-19493.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-19493.pdf?1759841106",
+      "publication_date": "2025-10-08",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "Patent and Trademark Office",
+          "name": "Patent and Trademark Office",
+          "id": 402,
+          "url": "https://www.federalregister.gov/agencies/patent-and-trademark-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/402",
+          "parent_id": 54,
+          "slug": "patent-and-trademark-office"
+        }
+      ],
+      "excerpts": "ACTION: \n Notice. \n \n \n SUMMARY: \n The United States Patent and Trademark Office (USPTO) is implementing the <span class=\"match\">Automated</span> Search Pilot Program to evaluate the impact of sharing the results of an <span class=\"match\">automated</span> search prior to examination of an original, noncontinuing, nonprovisional utility patent application. Conducting an <span class=\"match\">automated</span> search and sending an <span class=\"match\">Automated</span> Search Results Notice (ASRN) to the applicant will provide the applicant with an earlier communication regarding potential prior art issues in their application. To participate in this new pilot"
+    },
+    {
+      "title": "Updating and Expanding Guidance on Safe Development and Deployment of Automated Driving Systems",
+      "type": "Notice",
+      "abstract": "NHTSA intends to issue comprehensive, updated guidance supporting the safe development and deployment of automated driving systems. The last agency guidance was published in 2017, titled Automated Driving Systems 2.0: A Vision for Safety (ADS 2.0). For this initiative, NHTSA will draw on its internal expertise and public feedback gathered through ongoing stakeholder engagement. NHTSA intends to release draft guidance documents on individual topics (or chapters) as they are available. The public is invited to comment on each chapter through this open docket. After reviewing public comments, the agency plans to consolidate all chapters into a final updated guidance document. The public comment period is open for one year and may be extended as necessary.",
+      "document_number": "2026-15484",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/31/2026-15484/updating-and-expanding-guidance-on-safe-development-and-deployment-of-automated-driving-systems",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/pdf/2026-15484.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-15484.pdf?1785415513",
+      "publication_date": "2026-07-31",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF TRANSPORTATION",
+          "name": "Transportation Department",
+          "id": 492,
+          "url": "https://www.federalregister.gov/agencies/transportation-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/492",
+          "parent_id": null,
+          "slug": "transportation-department"
+        },
+        {
+          "raw_name": "National Highway Traffic Safety Administration",
+          "name": "National Highway Traffic Safety Administration",
+          "id": 345,
+          "url": "https://www.federalregister.gov/agencies/national-highway-traffic-safety-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/345",
+          "parent_id": 492,
+          "slug": "national-highway-traffic-safety-administration"
+        }
+      ],
+      "excerpts": "II. Updating Guidance \n III. Request for Comment \n \n I. Background \n \n In September 2016, NHTSA issued guidance titled, \n Federal <span class=\"match\">Automated</span> Vehicles Policy \n (FAVP), which offered best practices to guide manufacturers and other entities in the safe design, development, testing, and deployment of highly <span class=\"match\">automated</span> vehicles (HAVs). The FAVP was structured in four sections: Vehicle Performance Guidance for Highly <span class=\"match\">Automated</span> Vehicles, Model State Policy, NHTSA's Current Regulatory Tools, and Modern Regulatory Tools. The guidance was developed after considerable"
+    },
+    {
+      "title": "Protecting Consumers From Unauthorized Carrier Changes and Related Unauthorized Charges: Truth-in-Billing and Billing Format",
+      "type": "Proposed Rule",
+      "abstract": "In this Notice of Proposed Rulemaking (NPRM), the Commission seeks comment on whether the current slamming and truth-in-billing rules remain necessary today to protect consumers. The Commission proposes changes to modernize and simplify these rules to reflect the evolution of the telecommunications marketplace, retain core consumer protections against unauthorized carriers switches and charges, and reduce regulatory burdens. The Commission seeks comment on whether the slamming rules remain necessary, and if such rules are necessary, the document proposes to modernize and streamline the current rules consistent with the statutory requirements of section 258 of the Communications Act of 1934, as amended (the Act). The Commission seeks comment on whether the truth-in-billing rules remain necessary and if such rules are necessary, the Commission seeks comment on streamlining them.",
+      "document_number": "2025-16089",
+      "html_url": "https://www.federalregister.gov/documents/2025/08/22/2025-16089/protecting-consumers-from-unauthorized-carrier-changes-and-related-unauthorized-charges",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-08-22/pdf/2025-16089.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-16089.pdf?1755780349",
+      "publication_date": "2025-08-22",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "excerpts": "consumers? \n \n 12. \n Truth-in-<span class=\"match\">Billing</span>. \n The Commission stated that if the <span class=\"match\">billing</span> rules remain necessary, the rules should be modernized and simplified. The Commission designed the rules to help consumers understand their <span class=\"match\">bills</span> and to deter slamming and cramming. These consumer harms appear to no longer be a significant consumer issue, yet the rules' complexity may inhibit innovative <span class=\"match\">billing</span> structures and impose unnecessary regulatory burdens.\n \n 13. The Commission proposes to eliminate the requirements that <span class=\"match\">bills</span> contain a separate section for"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "eval_version": "5.0",
+  "n_evidence": 240,
+  "n_clusters": 20,
+  "n_leads": 7,
+  "n_theses": 20,
+  "ranked": 6,
+  "stair_step": 4,
+  "parked": 2,
+  "killed": 8,
+  "novelty_mean": 0.9269,
+  "multi_mode_lead_rate": 0.35,
+  "archive_cells": 10,
+  "unmatched_share": 0.5792,
+  "ceiling_mix": {
+    "lifestyle": 6,
+    "venture": 14
+  },
+  "owner_agreement": null
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /app-login
+Disallow: /checkout-done
+
+Sitemap: https://account.celera.cc/sitemap.xml

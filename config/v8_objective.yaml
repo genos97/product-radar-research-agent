@@ -1,0 +1,46 @@
+owner_goal: "Find unique, commercially viable products that could become popular, where a 1-3 person team can ship a first version in 8 weeks, backed by verified multi-mode evidence."
+
+anti_regression_mandate:
+  why_v1_to_v7_fell_short: "v1-v3 invented generic AI wrappers; v4-v7 fixed evidence integrity & commercial-spend gating, but v7 still fixed 16 vertical labels in advance, left 65% of commercial money quotes in an unmatched pool, judged by counts instead of market reality, and lacked viral DIY/freemium & shift-based discovery."
+  v8_mandate: "Open SVD semantic clustering (retire 16 fixed verticals), 8 discovery modes (M1 Shifts, M3 Labour, M4 Workarounds, M5 Demand Priors, M7 Complaints, M8 Viral DIY Freemium), weighted money evidence, cross-cluster synthesis (F4c), T1-T12 niche-vs-beachhead + 5-Gate Freemium Critic, multiplicative scoring, answer-free Harness2, and working 14-day reality throttle."
+
+anti_anchoring_banned_seeds:
+  - "google maps timeline"
+  - "timeline.json"
+  - "map reel"
+  - "location history map"
+
+first_version_hard_limits:
+  max_team: 3
+  first_version_weeks: 8
+  no_regulated_licence_for_first_version: true
+
+buyer_budget_shares:
+  business_smb: 0.35
+  prosumer_creator: 0.35
+  consumer_viral_freemium: 0.30
+
+system_rules:
+  no_personal_data_storage: true
+
+harness2:
+  mode: "sequential"
+  k: 2
+  selection_mode: "answer_free"
+
+cadence:
+  cycles_per_week: 3
+  cycle_time_budget_minutes: 180
+  weekly_loop_budget_minutes: 380
+
+validation:
+  human_test_hours_per_week: 4
+  reality_throttle_days: 14
+  weekly_taste_session_theses: 10
+  test_types:
+    direct_paid_offer: { north_star: true, min: ">=3 of 20 qualified prospects pay target price within 14 days" }
+    paid_pilot: { north_star: true, min: ">=2 paying pilots from >=20 approached businesses" }
+    paid_preorder: { north_star: true, min: ">=3 preorders from >=50 targeted visitors" }
+    deposit: { north_star: true, min: ">=3 deposits from >=30 approached buyers" }
+    signed_loi: { north_star: true, min: ">=2 signed LOIs with stated price from >=20 approached businesses" }
+    fake_demo_reel_waitlist: { north_star: false, min: ">=5% link CTR or >=5 paid pre-unlocks" }

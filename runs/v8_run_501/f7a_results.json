@@ -1,0 +1,224 @@
+{
+  "V8-THESIS-v8_run_501-001": {
+    "thesis_id": "V8-THESIS-v8_run_501-001",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-001.md",
+    "upheld_p0": 0,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": false,
+        "tier": "minor"
+      }
+    ]
+  },
+  "V8-THESIS-v8_run_501-002": {
+    "thesis_id": "V8-THESIS-v8_run_501-002",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-002.md",
+    "upheld_p0": 0,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": false,
+        "tier": "minor"
+      }
+    ]
+  },
+  "V8-THESIS-v8_run_501-003": {
+    "thesis_id": "V8-THESIS-v8_run_501-003",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-003.md",
+    "upheld_p0": 0,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": false,
+        "tier": "minor"
+      }
+    ]
+  },
+  "V8-THESIS-v8_run_501-004": {
+    "thesis_id": "V8-THESIS-v8_run_501-004",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-004.md",
+    "upheld_p0": 0,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": false,
+        "tier": "minor"
+      }
+    ]
+  },
+  "V8-THESIS-v8_run_501-005": {
+    "thesis_id": "V8-THESIS-v8_run_501-005",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-005.md",
+    "upheld_p0": 1,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": false,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": true,
+        "tier": "minor"
+      }
+    ]
+  },
+  "V8-THESIS-v8_run_501-006": {
+    "thesis_id": "V8-THESIS-v8_run_501-006",
+    "rt_path": "c:\\Users\\vk7mm\\Grind\\startup-research\\v8\\redteam\\V8-THESIS-v8_run_501-006.md",
+    "upheld_p0": 1,
+    "assumptions": [
+      {
+        "name": "pain_recurs",
+        "ok": false,
+        "tier": "fundamental"
+      },
+      {
+        "name": "buyer_has_budget_and_authority",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "spend_or_workaround_exists",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "wedge_buildable_in_8_weeks",
+        "ok": true,
+        "tier": "fundamental"
+      },
+      {
+        "name": "2_week_channel_exists",
+        "ok": true,
+        "tier": "minor"
+      },
+      {
+        "name": "incumbent_wont_ship_free_6mo",
+        "ok": true,
+        "tier": "minor"
+      }
+    ]
+  }
+}

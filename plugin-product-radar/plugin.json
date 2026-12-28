@@ -1,14 +1,14 @@
 {
   "name": "product-radar",
-  "displayName": "Product Radar v7",
-  "version": "7.0.0",
-  "description": "Multi-ecosystem commercial-spend startup opportunity discovery (v7) with 6 code-enforced V6 leak fixes, Google Harness² sequential k=2, F0b auto-reaudit, F10b MVP specs, and Phase 7 20-Point Validation Playbooks.",
+  "displayName": "Product Radar v8",
+  "version": "8.0.0",
+  "description": "Multi-mode open-discovery startup opportunity research (v8) with M1/M3/M4/M7/M8 + M5 priors, open SVD clustering, anti-anchoring, T1-T12 Market-Reality + 5-Gate Freemium Critic, MAP-Elites, multiplicative scoring, and Harness² ANSWER_FREE_SELECT.",
   "author": {
     "name": "Local"
   },
   "suggestedPrompts": [
-    "Run a full Product Radar v7 discovery cycle (tools/v7/orchestrator.py)",
-    "Run the v7 weekly slow loop (tools/v7/weekly.py) and inspect v7_phase7_validation_master_report.md",
-    "Verify v4/v5/v6/v7 hash-locks, PII scan, and customizations"
+    "Run a full Product Radar v8 discovery cycle (tools/v8/orchestrator.py)",
+    "Rebuild the V8 thesis inventory (tools/v8/inventory.py) and inspect v8_progress_benchmark.md",
+    "Verify v4/v5/v6/v7/v8 hash-locks, PII scan, and customizations"
   ]
 }

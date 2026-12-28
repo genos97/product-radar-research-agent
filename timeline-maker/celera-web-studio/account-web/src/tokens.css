@@ -1,0 +1,146 @@
+/* Hallmark · world: hardware obsidian · anchor: cyan #00d4ff · shape: asymmetric bento + schematic · theme: apexbridge */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, cut eyebrows, middle-dots, and equal 3-tile grids for bento hierarchy and an orthogonal signal diagram */
+/* Hallmark · answered F3 · text-wrap: balance applied to display headings across home, product, and portal surfaces */
+
+:root {
+  color-scheme: dark;
+
+  /* Core OLED Obsidian Ramp */
+  --bg-canvas: #09090b;
+  --bg-canvas-deep: #050507;
+  --bg-canvas-well: #0a0a0b;
+  --bg-shell: #0e0e11;
+  --bg-nav-scrolled: rgba(14, 14, 17, 0.94);
+  --bg-card: #141418;
+  --bg-elevated: #1c1c22;
+  --bg-elevated-hover: #26262e;
+  --bg-input: #0b0b0e;
+  --bg-sheet: rgba(10, 13, 19, 0.96);
+  --bg-non-win: rgba(19, 25, 36, 0.9);
+  --bg-ms-badge: rgba(16, 21, 31, 0.85);
+  --bg-demo-overlay: rgba(10, 13, 19, 0.45);
+  --bg-demo-btn: rgba(19, 25, 36, 0.85);
+  --bg-scrim-top: rgba(12, 12, 15, 0.78);
+  --bg-scrim-mid: rgba(12, 12, 15, 0.92);
+
+  /* Borders & Specular Surfaces */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-hover: rgba(244, 244, 246, 0.24);
+  --border-divider: rgba(148, 163, 184, 0.16);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  --specular-btn: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  --specular-gold: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  /* Shadows */
+  --shadow-stage: 0 24px 60px rgba(4, 6, 10, 0.68);
+  --shadow-card: 0 20px 50px rgba(4, 6, 10, 0.65);
+  --shadow-inset: 0 12px 30px rgba(4, 6, 10, 0.65);
+  --shadow-pill: 0 14px 36px rgba(4, 6, 10, 0.62);
+
+  /* Text Hierarchy (WCAG AA >= 4.5:1) */
+  --text-primary: #f4f4f6;
+  --text-primary-hover: #f7fcfe;
+  --text-secondary: #a1a1aa;
+  --text-muted: #82828c;
+
+  /* Hardware Signal Accents */
+  --accent-cyan: #00d4ff;
+  --accent-cyan-bg: rgba(0, 212, 255, 0.1);
+  --border-cyan-soft: rgba(0, 212, 255, 0.26);
+  --border-cyan-mid: rgba(0, 212, 255, 0.4);
+  --border-cyan-strong: rgba(0, 212, 255, 0.56);
+  --selection-bg: rgba(0, 212, 255, 0.22);
+  --focus-ring-soft: 0 0 0 3px rgba(0, 212, 255, 0.14);
+
+  --accent-green: #22c55e;
+  --accent-green-bg: rgba(34, 197, 94, 0.12);
+  --alert-green-ink: #cffae7;
+
+  --accent-amber: #f59e0b;
+  --accent-amber-bg: rgba(245, 158, 11, 0.12);
+  --border-amber-soft: rgba(245, 158, 11, 0.42);
+  --alert-amber-ink: #ffe8c2;
+
+  --accent-orange: #f59e0b;
+  --accent-orange-bg: rgba(245, 158, 11, 0.12);
+
+  --accent-red: #ef4444;
+  --accent-red-strong: #c81e24;
+  --accent-red-bg: rgba(239, 68, 68, 0.12);
+  --border-red-soft: rgba(239, 68, 68, 0.36);
+  --alert-red-ink: #ffd5da;
+
+  /* Pro Gold Tier */
+  --premium-gold: #e5b84b;
+  --premium-gold-hi: #f3d27a;
+  --premium-gold-bg: rgba(229, 184, 75, 0.1);
+  --premium-gold-ink: #09090b;
+  --border-gold-subtle: rgba(229, 184, 75, 0.26);
+  --border-gold-soft: rgba(229, 184, 75, 0.38);
+  --border-gold-mid: rgba(229, 184, 75, 0.45);
+  --border-gold-strong: rgba(229, 184, 75, 0.62);
+
+  /* Milled Keycap Signature Controls */
+  --keycap-bg: #232328;
+  --keycap-border: rgba(237, 237, 237, 0.16);
+  --keycap-specular: rgba(255, 255, 255, 0.12);
+  --keycap-shadow: #0a0a0b;
+  --joystick-bg: rgba(15, 15, 18, 0.68);
+  --joystick-border: rgba(0, 212, 255, 0.4);
+
+  /* Typography */
+  --font-heading: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* 4px Spatial Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-11: 44px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-18: 72px;
+  --space-20: 80px;
+  --space-24: 96px;
+}
+
+/* Impeccable Browser Surface Craft */
+::selection {
+  background: var(--selection-bg);
+  color: var(--text-primary);
+}
+
+:root {
+  scrollbar-color: var(--border-strong) var(--bg-canvas);
+  scrollbar-width: thin;
+  accent-color: var(--accent-cyan);
+  caret-color: var(--accent-cyan);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}

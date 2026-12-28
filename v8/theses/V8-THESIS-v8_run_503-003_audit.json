@@ -1,0 +1,43 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-003",
+  "wedge": "Drop the viral freemium framing; split PDF/UA remediation from GST invoicing before any pilot.",
+  "channel": "B2B accessibility compliance agencies and developer automation forums (not Shorts/Reels watermark virality).",
+  "audit_note": "Exact evidence duplicate of V8-THESIS-v8_run_503-004 (same 17 evidence IDs, 0 explicit money.basis_quote rows). Only differs in hardcoded buyer_type lookup (prosumer_creator: 450,000 * $18 = $8.1M/yr, triggering T1_below_10M_venture_ceiling -> STAIR-STEP). Pipeline marked not_capcut_1tap_killed=true and shareable_useful_output=true, but compliance documents are private and lack natural watermark-endcard sharing.",
+  "verified_incumbents": [
+    {
+      "name": "Zoho Invoice",
+      "pricing": "$0 forever free",
+      "note": "Eliminates prosumer freemium GST invoicing demand",
+      "url": "https://www.zoho.com/invoice/"
+    },
+    {
+      "name": "PDFix Desktop & Lite",
+      "pricing": "Lite $0; Pro ~EUR 350 to $599/yr; Enterprise ~EUR 1,000/yr",
+      "note": "Free validation + paid batch remediation already exists",
+      "url": "https://pdfix.net/"
+    },
+    {
+      "name": "CommonLook PDF (Allyant)",
+      "pricing": "Validator free; plugins ~$499 to $900+/yr; Suite ~$1,443+/yr",
+      "note": "Enterprise compliance incumbent",
+      "url": "https://allyant.com/commonlook/"
+    },
+    {
+      "name": "Adobe Acrobat Pro",
+      "pricing": "$19.99/mo annual individual",
+      "note": "Built-in Autotag Document default",
+      "url": "https://www.adobe.com/acrobat/pricing.html"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - Nobody posts watermarked tax invoices or Section 508 PDF triage files on social media for viral reach.",
+    "paywall_trigger": "WEAK - Free Zoho Invoice and PDFix Lite satisfy entry-level users.",
+    "free_default_survival": "FAIL - Free tier incumbents dominate both underlying niches.",
+    "repeat_multi_use": "PASS - Recurring filing and document publishing cadence.",
+    "build_effort_le_2w": "PARTIAL - Thin preflight checker fits <=2 weeks; full remediation does not.",
+    "pass_count": "1.5/5",
+    "verdict": "FAIL"
+  },
+  "recommended_verdict": "KILL",
+  "why_this_could_fail": "Duplicate cluster of 503-004 with worse buyer/model fit: viral_freemium watermark loops fail on confidential invoices and accessibility compliance PDFs, 0 explicit money quotes back demand, and Zoho Invoice ($0 forever) destroys impulse pricing."
+}

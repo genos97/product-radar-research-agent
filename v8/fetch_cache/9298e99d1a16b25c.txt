@@ -1,0 +1,226 @@
+{
+  "objects": [
+    {
+      "downloads": {
+        "monthly": 436,
+        "weekly": 107
+      },
+      "dependents": 0,
+      "updated": "2026-12-25T05:36:12.230Z",
+      "searchScore": 219.44182,
+      "package": {
+        "name": "n8n-nodes-pdf-accessibility",
+        "keywords": [
+          "n8n-community-node-package",
+          "pdf",
+          "accessibility",
+          "wcag",
+          "ai-powered",
+          "automation",
+          "compliance",
+          "remediation",
+          "audit-reporting",
+          "document-processing",
+          "alt-text",
+          "heading-structure",
+          "table-accessibility",
+          "assistive-technology",
+          "inclusive-design"
+        ],
+        "version": "3.0.0",
+        "description": "AI-powered PDF accessibility automation for N8N - comprehensive WCAG compliance analysis, intelligent remediation, and professional audit reporting with 5 integrated accessibility tools",
+        "sanitized_name": "n8n-nodes-pdf-accessibility",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2025-06-12T22:58:19.463Z",
+        "links": {
+          "homepage": "https://github.com/joselhurtado/n8n-nodes-pdf-accessibility",
+          "repository": "git+https://github.com/joselhurtado/n8n-nodes-pdf-accessibility.git",
+          "bugs": "https://github.com/joselhurtado/n8n-nodes-pdf-accessibility/issues",
+          "npm": "https://www.npmjs.com/package/n8n-nodes-pdf-accessibility"
+        }
+      },
+      "score": {
+        "final": 219.44182,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 506,
+        "weekly": 231
+      },
+      "dependents": 0,
+      "updated": "2026-12-24T17:06:10.245Z",
+      "searchScore": 179.04108,
+      "package": {
+        "name": "pdfix-cli",
+        "keywords": [
+          "pdfix",
+          "pdfix-sdk",
+          "pdfix-cli",
+          "pdf",
+          "cli",
+          "pdf-cli",
+          "pdf-sdk",
+          "pdf-automation",
+          "pdf-accessibility",
+          "pdf-remediation",
+          "pdf-ua",
+          "wcag",
+          "section-508",
+          "accessible-pdf",
+          "pdf-processing",
+          "pdf-extraction",
+          "pdf-conversion",
+          "pdf-to-json",
+          "pdf-to-html",
+          "pdf-rendering",
+          "pdf-tags",
+          "pdf-forms"
+        ],
+        "version": "10.1.0",
+        "description": "PDFix SDK command-line tools for PDF accessibility, remediation, extraction, conversion, rendering, and automation.",
+        "sanitized_name": "pdfix-cli",
+        "publisher": {
+          "trustedPublisher": {
+            "oidcConfigId": "83cb7c61-e8f4-4ed0-bf33-3c3ecba79d9e",
+            "id": "github"
+          }
+        },
+        "maintainers": [
+          {}
+        ],
+        "license": "LicenseRef-PDFix",
+        "date": "2026-12-17T17:03:24.538Z",
+        "links": {
+          "homepage": "https://pdfix.net",
+          "repository": "git+https://github.com/pdfix/pdfix_sdk_builds.git",
+          "bugs": "https://github.com/pdfix/pdfix_sdk_builds/issues",
+          "npm": "https://www.npmjs.com/package/pdfix-cli"
+        }
+      },
+      "score": {
+        "final": 179.04108,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 461,
+        "weekly": 17
+      },
+      "dependents": 0,
+      "updated": "2026-12-26T19:56:07.212Z",
+      "searchScore": 142.72285,
+      "package": {
+        "name": "pdf-ua-inspector",
+        "keywords": [
+          "pdf-ua",
+          "iso-14289",
+          "iso-32000",
+          "section-508",
+          "matterhorn-protocol",
+          "accessibility",
+          "wcag",
+          "pdf"
+        ],
+        "version": "1.0.0",
+        "description": "Zero-dependency ISO 32000-1, ISO 14289-1 (PDF/UA-1), Matterhorn Protocol, and US Section 508 PDF accessibility byte-stream inspector.",
+        "sanitized_name": "pdf-ua-inspector",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-11-28T19:39:43.029Z",
+        "links": {
+          "homepage": "https://utilvo.com/pdf-tools",
+          "repository": "git+https://github.com/utilvo/pdf-ua-inspector.git",
+          "bugs": "https://github.com/utilvo/pdf-ua-inspector/issues",
+          "npm": "https://www.npmjs.com/package/pdf-ua-inspector"
+        }
+      },
+      "score": {
+        "final": 142.72285,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 417,
+        "weekly": 113
+      },
+      "dependents": 0,
+      "updated": "2026-12-28T04:56:10.556Z",
+      "searchScore": 141.93341,
+      "package": {
+        "name": "pdf-a11y-audit",
+        "keywords": [
+          "pdf",
+          "accessibility",
+          "a11y",
+          "pdf-ua",
+          "wcag",
+          "section-508",
+          "ada",
+          "mcp",
+          "model-context-protocol",
+          "audit"
+        ],
+        "version": "0.2.0",
+        "description": "Local-first PDF accessibility triage with an MCP server, CLI, SARIF output and a self-contained HTML report. Triage, not a PDF/UA validator.",
+        "sanitized_name": "pdf-a11y-audit",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-11-16T04:29:05.439Z",
+        "links": {
+          "homepage": "https://remediatepdf.com/open/pdf-a11y-audit",
+          "repository": "git+https://github.com/Veduis/pdf-a11y-audit.git",
+          "bugs": "https://github.com/Veduis/pdf-a11y-audit/issues",
+          "npm": "https://www.npmjs.com/package/pdf-a11y-audit"
+        }
+      },
+      "score": {
+        "final": 141.93341,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    }
+  ],
+  "total": 60831,
+  "time": "2026-12-28T16:18:14.690Z"
+}

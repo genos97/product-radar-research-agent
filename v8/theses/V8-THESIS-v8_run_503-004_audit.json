@@ -1,0 +1,61 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-004",
+  "wedge": "Split out before building: drop GST invoicing and unrelated noise; test a narrow B2B batch PDF/UA preflight and auto-remediation CLI/API ($29 to $99/mo or $19/doc pack) for accessibility compliance teams instead of a $12/yr consumer SaaS.",
+  "channel": "Direct outreach to accessibility agencies, n8n/PDF automation builders, and public-sector compliance leads; secondary SEO landing pages for PDF/UA & Section 508 preflight checks.",
+  "audit_note": "Pipeline labelled this RANKED ($14.4M/yr venture ceiling, core=0.7225, 0 tripped tests), but raw evidence check reveals severe structural flaws: (1) 0 of 17 cited evidence rows contain an explicit money.basis_quote — max_money_weight=5.0 and payer_count=15 came entirely from synthetic M4 workaround weights; (2) the cluster conflates 3 unrelated domains: PDF accessibility (n8n-nodes-pdf-accessibility, pdfix-cli, pdf-ua-inspector, pdf-a11y-audit, Python PDF extraction Qs), Indian GST/HSN invoicing (gst-invoice-india, hsn-code-package, 4 legacy Excel VBA Qs), and unrelated noise (1 Terraform cost HN post, 1 US Dept. of Commerce AI Exports Federal Register notice, ffmpeg-static); (3) buyer_count_cited (1,200,000) and ACV ($12) are hardcoded buyer_type lookup defaults, not bottom-up market sizing.",
+  "verified_incumbents": [
+    {
+      "name": "Zoho Invoice",
+      "pricing": "$0 forever free (GST-compliant invoicing, multi-currency, reminders)",
+      "note": "Kills generic standalone GST invoicing monetization in India",
+      "url": "https://www.zoho.com/invoice/"
+    },
+    {
+      "name": "Vyapar",
+      "pricing": "Free Android app (branded); paid desktop/combo approx. INR 3,999 to INR 4,799/yr (excl. GST)",
+      "note": "Mobile-first GST billing, e-way bills, WhatsApp reminders, Tally export",
+      "url": "https://vyaparapp.in/"
+    },
+    {
+      "name": "myBillBook (FloBiz)",
+      "pricing": "Limited free mobile app; Plus approx. INR 3,490/yr, Pro approx. INR 3,990/yr",
+      "note": "Desktop + inventory + GST ledger bundle",
+      "url": "https://mybillbook.in/"
+    },
+    {
+      "name": "TallyPrime",
+      "pricing": "Silver INR 22,500 perpetual (+ INR 4,500/yr TSS) or INR 750/mo rental; Gold INR 67,500 (+ INR 13,500/yr TSS)",
+      "note": "Entrenched CA/SMB accounting backbone",
+      "url": "https://tallysolutions.com/"
+    },
+    {
+      "name": "Adobe Acrobat Pro",
+      "pricing": "$19.99/mo individual (annual) or $29.99/mo monthly; Teams $14.99 to $23.99/license/mo",
+      "note": "Built-in Autotag Document feature, though manual WCAG/PDF-UA cleanup still needed",
+      "url": "https://www.adobe.com/acrobat/pricing.html"
+    },
+    {
+      "name": "CommonLook PDF (Allyant)",
+      "pricing": "Validator plugin free; enterprise plugins ~$499 to $900+/user/yr; Suite ~$1,443+/license/yr",
+      "note": "High-price incumbent for Section 508 / WCAG / HHS PDF compliance",
+      "url": "https://allyant.com/commonlook/"
+    },
+    {
+      "name": "PDFix Desktop & SDK",
+      "pricing": "Lite $0 (reading + PDF/UA validation); Pro ~EUR 350 to $599/yr; Enterprise ~EUR 1,000/yr; SDK quote-based",
+      "note": "Already offers free validator + CLI/SDK automation templates",
+      "url": "https://pdfix.net/"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - GST tax invoices and PDF/UA remediation reports are private compliance artifacts, rarely shared publicly to drive referral loops.",
+    "paywall_trigger": "WEAK - Zoho Invoice ($0 forever) and PDFix Lite / CommonLook Validator ($0) cover basic creation and checking.",
+    "free_default_survival": "FAIL - Generic GST billing cannot beat Zoho Invoice free; basic PDF checks cannot beat PDFix Lite free or Acrobat Pro built-in autotag.",
+    "repeat_multi_use": "PASS - Invoices and PDF accessibility audits recur monthly/per document batch.",
+    "build_effort_le_2w": "PARTIAL - Only a thin HSN/GST validator or PDF/UA preflight wrapper ships in <=2 weeks; reliable automated PDF remediation exceeds 2 weeks.",
+    "pass_count": "1.5/5",
+    "verdict": "FAIL"
+  },
+  "recommended_verdict": "PARK",
+  "why_this_could_fail": "Zero explicit paid-customer money quotes across all 17 evidence rows; severe domain conflation between GST invoicing and PDF/UA remediation; Zoho Invoice ($0 forever) erases standalone GST invoice WTP; CommonLook Validator and PDFix Lite already offer free PDF/UA validation while full auto-remediation is technically hard and accuracy-sensitive for legal compliance."
+}

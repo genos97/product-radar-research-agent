@@ -1,0 +1,257 @@
+{
+  "objects": [
+    {
+      "downloads": {
+        "monthly": 624597,
+        "weekly": 47423
+      },
+      "dependents": "47",
+      "updated": "2026-12-28T06:55:48.576Z",
+      "searchScore": 141.47,
+      "package": {
+        "name": "puppeteer-screen-recorder",
+        "keywords": [
+          "puppeteer",
+          "screen",
+          "screen recorder",
+          "video capture",
+          "video recorder",
+          "test case capture",
+          "test case video recorder",
+          "puppeteer plugin",
+          "puppeteer library",
+          "video",
+          "record",
+          "cast",
+          "shot",
+          "video",
+          "record",
+          "puppeteer",
+          "pptr",
+          "pptr.dev",
+          "automatic",
+          "automation",
+          "screen cast",
+          "devtool",
+          "devtool protocol",
+          "screen frame",
+          "screeencast",
+          "screeencasts",
+          "screeenCasts",
+          "screeenCast",
+          "headless",
+          "headfull",
+          "FFMPEG"
+        ],
+        "version": "3.0.6",
+        "description": "A puppeteer Plugin that uses the native chrome devtool protocol for capturing video frame by frame. Also supports an option to follow pages that are opened by the current page object",
+        "sanitized_name": "puppeteer-screen-recorder",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2024-10-27T18:44:48.917Z",
+        "links": {
+          "homepage": "https://prasanaworld.github.io/puppeteer-screen-recorder/",
+          "repository": "git+https://github.com/prasanaworld/puppeteer-screen-recorder.git",
+          "bugs": "https://github.com/prasanaworld/puppeteer-screen-recorder/issues",
+          "npm": "https://www.npmjs.com/package/puppeteer-screen-recorder"
+        }
+      },
+      "score": {
+        "final": 141.47,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 161920,
+        "weekly": 10884
+      },
+      "dependents": 0,
+      "updated": "2026-12-28T13:16:02.453Z",
+      "searchScore": 123.79071,
+      "package": {
+        "name": "react-native-nitro-screen-recorder",
+        "keywords": [
+          "react-native",
+          "ios",
+          "android",
+          "react-native-nitro-screen-recorder",
+          "nitro-screen-recorder",
+          "nitro",
+          "screen-recording",
+          "screen-recorder",
+          "video-recording",
+          "screen-capture",
+          "screen-sharing",
+          "recording",
+          "video-capture",
+          "camera-overlay",
+          "microphone",
+          "audio-recording",
+          "global-recording",
+          "in-app-recording",
+          "broadcast-extension",
+          "media-projection",
+          "nitro-modules",
+          "replaykit",
+          "expo-plugin",
+          "permissions",
+          "mobile-recording",
+          "video",
+          "camera",
+          "audio",
+          "multimedia",
+          "native-module",
+          "typescript"
+        ],
+        "version": "0.8.1",
+        "description": "A library to capture screen recordings with react-native powered by NitroModules.",
+        "sanitized_name": "react-native-nitro-screen-recorder",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-12-28T13:15:30.836Z",
+        "links": {
+          "homepage": "https://github.com/ChristopherGabba/react-native-nitro-screen-recorder#readme",
+          "repository": "git+https://github.com/ChristopherGabba/react-native-nitro-screen-recorder.git",
+          "bugs": "https://github.com/ChristopherGabba/react-native-nitro-screen-recorder/issues",
+          "npm": "https://www.npmjs.com/package/react-native-nitro-screen-recorder"
+        }
+      },
+      "score": {
+        "final": 123.79071,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 115155,
+        "weekly": 16451
+      },
+      "dependents": 0,
+      "updated": "2026-12-28T06:51:36.497Z",
+      "searchScore": 112.91078,
+      "package": {
+        "name": "",
+        "keywords": [
+          "capacitor",
+          "plugin",
+          "native",
+          "screen-recorder",
+          "screen-recording",
+          "video",
+          "recording",
+          "capture",
+          "screen-capture",
+          "ios",
+          "android"
+        ],
+        "version": "9.3.1",
+        "description": "Record device's screen",
+        "sanitized_name": "",
+        "publisher": {
+          "actor": {
+            "name": "riderx",
+            "type": "user"
+          },
+          "approver": {
+            "name": "torichancapgo"
+          }
+        },
+        "maintainers": [
+          {},
+          {}
+        ],
+        "license": "MPL-2.0",
+        "date": "2026-12-07T10:38:20.277Z",
+        "links": {
+          "homepage": "https://capgo.app/docs/plugins/screen-recorder/",
+          "repository": "git+https://github.com/Cap-go/capacitor-screen-recorder.git",
+          "bugs": "https://github.com/Cap-go/capacitor-screen-recorder/issues",
+          "npm": "https://www.npmjs.com/package/@capgo/capacitor-screen-recorder"
+        }
+      },
+      "score": {
+        "final": 112.91078,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 2121079,
+        "weekly": 193896
+      },
+      "dependents": "2",
+      "updated": "2026-12-28T07:01:48.169Z",
+      "searchScore": 105.13409,
+      "package": {
+        "name": "",
+        "keywords": [
+          "recording",
+          "record",
+          "screencapture",
+          "screen-recording"
+        ],
+        "version": "0.3.0",
+        "description": "Tools for screen recording.",
+        "sanitized_name": "",
+        "publisher": {
+          "trustedPublisher": {
+            "oidcConfigId": "b3c49340-b3a8-400d-b19a-dcada7f233de",
+            "id": "github"
+          }
+        },
+        "maintainers": [
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-10-10T16:43:34.997Z",
+        "links": {
+          "homepage": "https://github.com/guidepup/record",
+          "repository": "git+https://github.com/guidepup/record.git",
+          "bugs": "https://github.com/guidepup/record/issues",
+          "npm": "https://www.npmjs.com/package/@guidepup/record"
+        }
+      },
+      "score": {
+        "final": 105.13409,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    }
+  ],
+  "total": 351377,
+  "time": "2026-12-28T16:19:52.200Z"
+}

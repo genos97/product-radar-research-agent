@@ -1,0 +1,106 @@
+{
+  "updated_at": "2026-12-28T16:20:33.657333+00:00",
+  "cells_filled": 14,
+  "total_theses": 22,
+  "merged_duplicates": 16,
+  "cells": {
+    "prosumer_creator|operations|viral_freemium": {
+      "cell": "prosumer_creator|operations|viral_freemium",
+      "thesis_id": "V8-THESIS-v8_run_501-001",
+      "title": "Cross-Sector Operations Automation & Proof Engine (viral freemium)",
+      "state": "KILLED",
+      "quality_proxy": 88
+    },
+    "consumer_viral_freemium|operations|saas": {
+      "cell": "consumer_viral_freemium|operations|saas",
+      "thesis_id": "V8-THESIS-v8_run_501-002",
+      "title": "Cross-Sector Operations Automation & Proof Engine (saas)",
+      "state": "KILLED",
+      "quality_proxy": 88
+    },
+    "prosumer_creator|video_visuals|viral_freemium": {
+      "cell": "prosumer_creator|video_visuals|viral_freemium",
+      "thesis_id": "V8-THESIS-v8_run_501-005",
+      "title": "Creator Prosumer: Video Visuals (manual, engineering, workaround) — Viral Freemium",
+      "state": "PARKED",
+      "quality_proxy": 23
+    },
+    "consumer_viral_freemium|video_visuals|saas": {
+      "cell": "consumer_viral_freemium|video_visuals|saas",
+      "thesis_id": "V8-THESIS-v8_run_501-006",
+      "title": "Creator Prosumer: Video Visuals (manual, engineering, workaround) — Saas",
+      "state": "PARKED",
+      "quality_proxy": 23
+    },
+    "business_smb|auth_api_ops|service_as_software": {
+      "cell": "business_smb|auth_api_ops|service_as_software",
+      "thesis_id": "V8-THESIS-v8_run_502-001",
+      "title": "Cross-Sector Auth Api Ops Automation & Proof Engine (service as software)",
+      "state": "RANKED",
+      "quality_proxy": 42
+    },
+    "business_smb|auth_api_ops|saas": {
+      "cell": "business_smb|auth_api_ops|saas",
+      "thesis_id": "V8-THESIS-v8_run_502-002",
+      "title": "Cross-Sector Auth Api Ops Automation & Proof Engine (saas)",
+      "state": "RANKED",
+      "quality_proxy": 42
+    },
+    "prosumer_creator|refunds_payouts|viral_freemium": {
+      "cell": "prosumer_creator|refunds_payouts|viral_freemium",
+      "thesis_id": "V8-THESIS-v8_run_502-005",
+      "title": "Cross-Sector Refunds Payouts Automation & Proof Engine (viral freemium)",
+      "state": "STAIR-STEP",
+      "quality_proxy": 47
+    },
+    "consumer_viral_freemium|refunds_payouts|saas": {
+      "cell": "consumer_viral_freemium|refunds_payouts|saas",
+      "thesis_id": "V8-THESIS-v8_run_502-006",
+      "title": "Cross-Sector Refunds Payouts Automation & Proof Engine (saas)",
+      "state": "RANKED",
+      "quality_proxy": 47
+    },
+    "business_smb|ledger_payroll|service_as_software": {
+      "cell": "business_smb|ledger_payroll|service_as_software",
+      "thesis_id": "V8-THESIS-v8_run_502-015",
+      "title": "Software Builder: Ledger Payroll (bank, payroll, self) — Service As Software",
+      "state": "KILLED",
+      "quality_proxy": 24
+    },
+    "business_smb|ledger_payroll|saas": {
+      "cell": "business_smb|ledger_payroll|saas",
+      "thesis_id": "V8-THESIS-v8_run_502-016",
+      "title": "Software Builder: Ledger Payroll (bank, payroll, self) — Saas",
+      "state": "KILLED",
+      "quality_proxy": 24
+    },
+    "prosumer_creator|invoices_tax|viral_freemium": {
+      "cell": "prosumer_creator|invoices_tax|viral_freemium",
+      "thesis_id": "V8-THESIS-v8_run_503-003",
+      "title": "Cross-Sector Invoices Tax Automation & Proof Engine (viral freemium)",
+      "state": "DRAFT",
+      "quality_proxy": 47
+    },
+    "consumer_viral_freemium|invoices_tax|saas": {
+      "cell": "consumer_viral_freemium|invoices_tax|saas",
+      "thesis_id": "V8-THESIS-v8_run_503-004",
+      "title": "Cross-Sector Invoices Tax Automation & Proof Engine (saas)",
+      "state": "DRAFT",
+      "quality_proxy": 47
+    },
+    "prosumer_creator|leads_crm|viral_freemium": {
+      "cell": "prosumer_creator|leads_crm|viral_freemium",
+      "thesis_id": "V8-THESIS-v8_run_503-005",
+      "title": "Cross-Sector Leads Crm Automation & Proof Engine (viral freemium)",
+      "state": "DRAFT",
+      "quality_proxy": 48
+    },
+    "consumer_viral_freemium|leads_crm|saas": {
+      "cell": "consumer_viral_freemium|leads_crm|saas",
+      "thesis_id": "V8-THESIS-v8_run_503-006",
+      "title": "Cross-Sector Leads Crm Automation & Proof Engine (saas)",
+      "state": "DRAFT",
+      "quality_proxy": 48
+    }
+  }
+}

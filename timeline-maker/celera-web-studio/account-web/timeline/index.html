@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Timeline Reel: Google Maps Timeline to 9:16 Video | Celera</title>
+  <meta name="description" content="Convert your Google Maps Timeline.json into a 1080×1920 animated travel reel inside your browser. Sign in for 1 free export, then unlimited with Celera Pro." />
+  <link rel="canonical" href="https://account.celera.cc/timeline" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Timeline Reel: Google Maps Timeline to 9:16 Video | Celera" />
+  <meta property="og:description" content="Turn your Timeline.json into a 1080×1920 travel reel in browser memory. 1 free export with a Celera account, or unlimited with Celera Pro." />
+  <meta property="og:url" content="https://account.celera.cc/timeline" />
+  <meta property="og:image" content="https://account.celera.cc/media/timeline/sample-reel-poster.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/celera-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/" aria-label="Celera home">
+        <span class="nav-brand-badge">
+          <img src="/celera-logo.svg" alt="Celera" width="22" height="22" />
+        </span>
+        <span class="nav-brand-text">Celera</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#products">Products</a>
+        <a href="/apexbridge">ApexBridge</a>
+        <a href="/timeline" aria-current="page">Timeline Reel</a>
+        <a href="/pricing?from=timeline">Pricing</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-account-slot" id="nav-account-slot">
+          <div class="nav-account-placeholder" aria-hidden="true"></div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#studio">Open Studio</a>
+        <button class="nav-hamburger" id="nav-hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sheet">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobile-sheet" hidden role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-sheet-head">
+      <span class="nav-brand-text">Celera</span>
+      <button class="btn btn-secondary btn-sm" id="mobile-sheet-close" type="button">Close</button>
+    </div>
+    <div class="mobile-sheet-links">
+      <a href="/">Celera Home</a>
+      <a href="/apexbridge">ApexBridge</a>
+      <a href="/timeline">Timeline Reel</a>
+      <a href="#studio">Open Studio</a>
+      <a href="/pricing?from=timeline">Pricing</a>
+      <a href="/login?next=%2Ftimeline%23studio">Sign in</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="tl-hero">
+      <div class="container tl-hero-grid">
+        <div class="tl-hero-copy">
+          <h1>Turn Timeline.json into a 9:16 travel reel</h1>
+          <p class="tl-hero-sub">
+            Drop your Timeline.json to export a 1080×1920 MP4 directly in your browser.
+          </p>
+          <div class="hero-cta-row tl-hero-cta">
+            <a id="tl-hero-cta" class="btn btn-primary" href="/login?next=%2Ftimeline%23studio">Sign in to create</a>
+            <a class="btn btn-secondary" href="#how-to-export">How to export JSON</a>
+          </div>
+          <ul class="tl-hero-facts" aria-label="Timeline Reel specifications">
+            <li>1080×1920 MP4</li>
+            <li>Browser memory only</li>
+            <li>First video free</li>
+          </ul>
+        </div>
+
+        <div class="tl-hero-visual">
+          <div class="tl-reel-frame">
+            <div class="tl-reel-viewport">
+              <video id="tl-hero-video" autoplay loop muted playsinline poster="/media/timeline/sample-reel-poster.webp">
+                <source src="/media/timeline/sample-reel.webm" type="video/webm" />
+                <source src="/media/timeline/sample-reel.mp4" type="video/mp4" />
+              </video>
+              <div class="tl-video-controls">
+                <button id="tl-hero-play-btn" class="tl-media-btn" type="button" aria-label="Pause sample video">Pause</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="section-header">
+          <h2>Timeline Studio</h2>
+          <p>Sign in with your Celera account, preview your route, and export a 1080×1920 MP4.</p>
+        </div>
+
+        <div class="tl-workbench">
+          <div id="tl-auth-gate" class="tl-auth-gate">
+            <div class="tl-controls-col">
+              <div class="tl-gate-copy">
+                <h3>Sign in to open Timeline Studio</h3>
+                <p>
+                  A Celera account is required before loading Timeline.json or rendering video. Your first 1080×1920 export is free, and Celera Pro includes unlimited generations.
+                </p>
+                <div class="tl-gate-actions">
+                  <a class="btn btn-primary" href="/login?next=%2Ftimeline%23studio">Sign in to Celera</a>
+                  <a class="btn btn-secondary" href="/signup?next=%2Ftimeline%23studio">Create free account</a>
+                </div>
+                <button type="button" class="tl-inline-help" id="tl-gate-help-btn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  <span>Don’t have Timeline.json yet? See 30-second export guide</span>
+                </button>
+              </div>
+              <ul class="tl-gate-list">
+                <li>
+                  <svg class="tl-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>First 1080×1920 MP4 export included free</span>
+                </li>
+                <li>
+                  <svg class="tl-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Unlimited generations with Celera Pro</span>
+                </li>
+                <li>
+                  <svg class="tl-check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Zero server storage; browser memory clears after download</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tl-stage-col">
+              <div class="tl-preview-stage">
+                <img src="/media/timeline/sample-reel-poster.webp" alt="Preview of rendered Timeline Reel route" width="540" height="960" />
+                <div class="tl-locked-overlay">
+                  <span class="tl-locked-label">Sign in to load your route</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tl-studio-workspace" class="tl-studio-workspace" hidden>
+            <div class="tl-controls-col">
+              <div class="tl-band tl-quota-strip">
+                <div>
+                  <div class="tl-quota-status" id="tl-quota-pill">First video free</div>
+                  <div class="tl-quota-sub" id="tl-quota-sub">
+                    Your first 1080×1920 export is free. Additional videos require Celera Pro.
+                  </div>
+                </div>
+                <a class="btn btn-secondary btn-sm" href="/pricing?from=timeline">Celera Pro</a>
+              </div>
+
+              <div id="tl-alert" class="tl-alert" hidden role="status"></div>
+
+              <div class="tl-band">
+                <input type="file" id="tl-file-input" accept=".json,application/json" hidden />
+                <div class="tl-dropzone" id="tl-dropzone" tabindex="0" role="button" aria-label="Select Timeline.json file">
+                  <div class="tl-drop-title">Drop your <code>Timeline.json</code> here or click to browse</div>
+                  <div class="tl-drop-sub">Accepts <code>Timeline.json</code> (Android), <code>location-history.json</code> (iPhone), or Google Takeout</div>
+                  <div class="tl-drop-actions">
+                    <button type="button" class="btn btn-secondary btn-sm" id="tl-choose-file-btn">Choose Timeline.json</button>
+                    <button type="button" class="tl-help-chip" id="tl-drop-help-btn">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                      <span>How to get file?</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tl-file-card" id="tl-file-card" hidden>
+                  <div class="tl-file-info">
+                    <span class="tl-file-check" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <div class="tl-file-meta">
+                      <div class="tl-file-headline">
+                        <span id="tl-loaded-name" class="tl-loaded-name"></span>
+                        <span id="tl-loaded-size" class="tl-loaded-size"></span>
+                      </div>
+                      <div id="tl-data-summary" class="tl-data-summary"></div>
+                    </div>
+                  </div>
+                  <div class="tl-file-actions">
+                    <button type="button" class="btn btn-secondary btn-sm" id="tl-replace-file-btn">Replace</button>
+                    <button type="button" class="tl-remove-btn" id="tl-file-clear-btn" aria-label="Remove uploaded file" title="Remove file">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-band tl-form-grid">
+                <div class="tl-field full">
+                  <label for="tl-title-input">Reel headline</label>
+                  <input id="tl-title-input" type="text" value="My 2026 in motion" maxlength="28" />
+                </div>
+                <div class="tl-field">
+                  <label for="tl-start-date">Start date</label>
+                  <input id="tl-start-date" type="date" />
+                </div>
+                <div class="tl-field">
+                  <label for="tl-end-date">End date</label>
+                  <input id="tl-end-date" type="date" />
+                </div>
+                <div class="tl-field full">
+                  <span class="tl-group-label" id="tl-dur-label">Duration</span>
+                  <div class="tl-seg-group" id="tl-duration-group" role="radiogroup" aria-labelledby="tl-dur-label">
+                    <button type="button" class="tl-seg-btn" role="radio" aria-checked="false" data-duration="15">15s</button>
+                    <button type="button" class="tl-seg-btn is-active" role="radio" aria-checked="true" data-duration="24">24s</button>
+                    <button type="button" class="tl-seg-btn" role="radio" aria-checked="false" data-duration="32">32s</button>
+                    <button type="button" class="tl-seg-btn" role="radio" aria-checked="false" data-duration="45">45s</button>
+                  </div>
+                </div>
+                <div class="tl-field full">
+                  <span class="tl-group-label" id="tl-theme-label">Map style</span>
+                  <div class="tl-seg-group is-three" id="tl-theme-group" role="radiogroup" aria-labelledby="tl-theme-label">
+                    <button type="button" class="tl-seg-btn is-active" role="radio" aria-checked="true" data-theme="dark-satellite">Dark Satellite</button>
+                    <button type="button" class="tl-seg-btn" role="radio" aria-checked="false" data-theme="dark-atlas">Dark Atlas</button>
+                    <button type="button" class="tl-seg-btn" role="radio" aria-checked="false" data-theme="vivid-satellite">Vivid</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-band">
+                <label class="tl-toggle-row" for="tl-privacy-cap">
+                  <div>
+                    <div class="tl-toggle-title">Privacy zoom cap</div>
+                    <div class="tl-toggle-desc">Keeps camera at city and regional scale so home streets never appear.</div>
+                  </div>
+                  <input id="tl-privacy-cap" type="checkbox" checked />
+                </label>
+              </div>
+
+              <div class="tl-band">
+                <button id="tl-export-btn" type="button" class="btn btn-primary tl-export-btn" disabled>
+                  Upload Timeline.json to export
+                </button>
+                <p class="tl-ram-note">Rendered in browser RAM only. Cleared automatically after download.</p>
+              </div>
+            </div>
+
+            <div class="tl-stage-col">
+              <div class="tl-preview-stage">
+                <div id="tl-empty-stage" class="tl-empty-stage">
+                  <svg class="tl-empty-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <div class="tl-empty-title">Ready for your route</div>
+                  <p>Upload <code>Timeline.json</code> or <code>location-history.json</code> to preview your 9:16 reel.</p>
+                  <button type="button" class="tl-inline-help" id="tl-empty-help-btn">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>How do I export my file?</span>
+                  </button>
+                </div>
+                <canvas id="tl-preview-canvas" width="540" height="960" aria-label="Timeline Reel live canvas preview" hidden></canvas>
+                <video id="tl-output-video" controls muted playsinline loop hidden poster="/media/timeline/sample-reel-poster.webp"></video>
+                <div id="tl-render-overlay" class="tl-render-overlay" hidden role="status" aria-live="polite">
+                  <video id="tl-render-bg-video" class="tl-render-bg-video" muted loop playsinline preload="none" poster="/media/timeline/sample-reel-poster.webp" aria-hidden="true">
+                    <source src="/media/timeline/sample-reel.webm" type="video/webm" />
+                    <source src="/media/timeline/sample-reel.mp4" type="video/mp4" />
+                  </video>
+                  <div class="tl-render-scrim" aria-hidden="true"></div>
+                  <div class="tl-render-content">
+                    <div class="tl-ring-wrap">
+                      <svg class="tl-ring-svg" width="104" height="104" viewBox="0 0 104 104" aria-hidden="true">
+                        <circle class="tl-ring-track" cx="52" cy="52" r="44" />
+                        <circle class="tl-ring-spinner" cx="52" cy="52" r="44" />
+                        <circle id="tl-ring-progress" class="tl-ring-progress" cx="52" cy="52" r="44" stroke-dasharray="276.46" stroke-dashoffset="276.46" />
+                      </svg>
+                      <span id="tl-ring-pct" class="tl-ring-pct">0%</span>
+                    </div>
+                    <div class="tl-render-title">Exporting your reel</div>
+                    <div id="tl-render-phase" class="tl-render-phase">Preparing map tiles</div>
+                    <p class="tl-render-hint">Preview opens automatically when ready.</p>
+                    <button id="tl-cancel-export-btn" type="button" class="btn btn-secondary btn-sm tl-render-cancel">Cancel export</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tl-scrub-row" id="tl-scrub-row">
+                <button id="tl-play-btn" type="button" class="btn btn-secondary btn-sm" disabled>Play</button>
+                <input id="tl-scrub" type="range" min="0" max="719" value="0" aria-label="Timeline frame scrubber" disabled />
+                <span id="tl-time-code" class="tl-time-code">0.0s</span>
+              </div>
+
+              <div id="tl-output-actions" class="tl-output-actions" hidden>
+                <div id="tl-output-meta" class="tl-output-meta"></div>
+                <div class="tl-output-btns">
+                  <button id="tl-download-btn" type="button" class="btn btn-primary">Download MP4</button>
+                  <button id="tl-discard-btn" type="button" class="btn btn-secondary">Discard cache</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-export">
+      <div class="container">
+        <div class="section-header">
+          <h2>How to export your <code>Timeline.json</code></h2>
+          <p>Google stores Timeline on your device. Export the file in under 30 seconds.</p>
+        </div>
+
+        <div class="tl-guide-tabs" role="tablist" aria-label="Device guide">
+          <button id="tl-tab-android" type="button" class="tl-guide-tab is-active" role="tab" aria-selected="true" aria-controls="tl-guide-android" data-guide-tab="android">Android</button>
+          <button id="tl-tab-iphone" type="button" class="tl-guide-tab" role="tab" aria-selected="false" aria-controls="tl-guide-iphone" data-guide-tab="iphone">iPhone (iOS)</button>
+          <button id="tl-tab-takeout" type="button" class="tl-guide-tab" role="tab" aria-selected="false" aria-controls="tl-guide-takeout" data-guide-tab="takeout">Old Takeout</button>
+        </div>
+
+        <div id="tl-guide-android" class="tl-guide-panel" role="tabpanel" aria-labelledby="tl-tab-android" data-guide-panel="android">
+          <div class="tl-help-callout">Open your phone’s System Settings: this option is not inside the Google Maps app.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Open Settings, then <kbd class="tl-path-chip">Location</kbd> <kbd class="tl-path-chip">Location services</kbd> <kbd class="tl-path-chip">Timeline</kbd> (or search "Timeline" in Settings).</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Tap <strong>Export Timeline data</strong>, then tap <strong>Continue</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>Save <code>Timeline.json</code> to <strong>Downloads</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">4</span>
+              <span>Drop <code>Timeline.json</code> into Timeline Studio.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://support.google.com/maps/answer/14169818?co=GENIE.Platform%3DAndroid&hl=en" target="_blank" rel="noopener noreferrer">Official Android instructions</a>
+        </div>
+
+        <div id="tl-guide-iphone" class="tl-guide-panel" role="tabpanel" aria-labelledby="tl-tab-iphone" data-guide-panel="iphone" hidden>
+          <div class="tl-help-callout">On iPhone and iPad, export starts inside the Google Maps app and saves <code>location-history.json</code>.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Open <strong>Google Maps</strong> and tap your profile picture in the top-right corner.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Open <kbd class="tl-path-chip">Settings</kbd>, then <kbd class="tl-path-chip">Location &amp; Privacy</kbd> (called <kbd class="tl-path-chip">Personal content</kbd> on older versions).</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>Scroll down and tap <strong>Export Timeline data</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">4</span>
+              <span>Tap <strong>Save to Files</strong>, then select <code>location-history.json</code> in Timeline Studio.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DiOS&hl=en" target="_blank" rel="noopener noreferrer">Official iPhone instructions</a>
+        </div>
+
+        <div id="tl-guide-takeout" class="tl-guide-panel" role="tabpanel" aria-labelledby="tl-tab-takeout" data-guide-panel="takeout" hidden>
+          <div class="tl-help-callout">Google moved Timeline on-device, so Google Takeout only contains older cloud backups.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Unzip your Google Takeout archive and open <code>Location History (Timeline)</code>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Upload <code>Records.json</code>, <code>Timeline.json</code>, <code>location-history.json</code>, or a monthly JSON from <code>Semantic Location History</code>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>If your Takeout folder is empty, use the Android or iPhone tab to export directly from your phone.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://takeout.google.com/settings/takeout/custom/location_history" target="_blank" rel="noopener noreferrer">Open Google Takeout</a>
+        </div>
+
+        <p class="tl-help-transfer">On a computer? Export on your phone first, then transfer the JSON file via Quick Share, AirDrop, Google Drive, or USB.</p>
+      </div>
+    </section>
+
+    <section class="section" id="timeline-pricing">
+      <div class="container">
+        <div class="tl-pricing-head">
+          <div class="section-header">
+            <h2>Simple pricing</h2>
+            <p>Your first export is free. Celera Pro gives you unlimited video generations with no per-video charges.</p>
+          </div>
+        </div>
+
+        <div class="tl-plans-grid">
+          <div class="tl-plan-card">
+            <div class="tl-plan-label">Free account</div>
+            <div class="tl-plan-price" id="tl-free-price">₹0 <span>for first video</span></div>
+            <p>Create a free Celera account to export your first 1080×1920 HD reel.</p>
+            <ul class="tl-plan-points">
+              <li>1 full 1080×1920 MP4 export</li>
+              <li>Privacy zoom cap enabled</li>
+              <li>Browser RAM processing only</li>
+            </ul>
+            <a class="btn btn-secondary" href="#studio" id="tl-free-cta">Start free video</a>
+          </div>
+
+          <div class="tl-plan-card is-pro">
+            <div class="tl-plan-label">Celera Pro</div>
+            <div class="tl-plan-price" id="tl-pro-price">₹49 <span>/ month or ₹499 / year</span></div>
+            <p>Unlimited Timeline Reel exports with zero per-video fees, plus full ApexBridge Pro across your Windows PCs.</p>
+            <ul class="tl-plan-points">
+              <li>Unlimited 1080×1920 Timeline Reel exports</li>
+              <li>All map styles and durations included</li>
+              <li>Full ApexBridge Windows and Android suite</li>
+            </ul>
+            <a class="btn btn-primary" href="/pricing?from=timeline">Get Celera Pro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="tl-export-help-modal" class="tl-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tl-help-title">
+    <div class="tl-modal tl-help-modal">
+      <div class="tl-modal-head">
+        <h3 id="tl-help-title">How to get your Timeline.json</h3>
+        <button id="tl-help-close-btn" type="button" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <p class="tl-modal-copy">Google stores Timeline on your device. Export takes about 30 seconds and stays local in your browser.</p>
+
+      <div class="tl-guide-tabs tl-help-tabs" role="tablist" aria-label="Choose your device">
+        <button id="tl-help-tab-android" type="button" class="tl-guide-tab is-active" role="tab" aria-selected="true" aria-controls="tl-help-panel-android" data-help-tab="android">Android</button>
+        <button id="tl-help-tab-iphone" type="button" class="tl-guide-tab" role="tab" aria-selected="false" aria-controls="tl-help-panel-iphone" data-help-tab="iphone">iPhone (iOS)</button>
+        <button id="tl-help-tab-takeout" type="button" class="tl-guide-tab" role="tab" aria-selected="false" aria-controls="tl-help-panel-takeout" data-help-tab="takeout">Old Takeout</button>
+      </div>
+
+      <div class="tl-help-body">
+        <div id="tl-help-panel-android" role="tabpanel" aria-labelledby="tl-help-tab-android" data-help-panel="android">
+          <div class="tl-help-callout">Open your phone’s System Settings: this option is not inside the Google Maps app.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Open Settings, then <kbd class="tl-path-chip">Location</kbd> <kbd class="tl-path-chip">Location services</kbd> <kbd class="tl-path-chip">Timeline</kbd> (or search "Timeline" in Settings).</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Tap <strong>Export Timeline data</strong>, then tap <strong>Continue</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>Save <code>Timeline.json</code> to <strong>Downloads</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">4</span>
+              <span>Return here and choose <code>Timeline.json</code>.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://support.google.com/maps/answer/14169818?co=GENIE.Platform%3DAndroid&hl=en" target="_blank" rel="noopener noreferrer">Official Android instructions</a>
+        </div>
+
+        <div id="tl-help-panel-iphone" role="tabpanel" aria-labelledby="tl-help-tab-iphone" data-help-panel="iphone" hidden>
+          <div class="tl-help-callout">On iPhone and iPad, export starts inside the Google Maps app and saves <code>location-history.json</code>.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Open <strong>Google Maps</strong> and tap your profile picture in the top-right corner.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Open <kbd class="tl-path-chip">Settings</kbd>, then <kbd class="tl-path-chip">Location &amp; Privacy</kbd> (called <kbd class="tl-path-chip">Personal content</kbd> on older versions).</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>Scroll down and tap <strong>Export Timeline data</strong>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">4</span>
+              <span>Tap <strong>Save to Files</strong>, then select <code>location-history.json</code> here.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DiOS&hl=en" target="_blank" rel="noopener noreferrer">Official iPhone instructions</a>
+        </div>
+
+        <div id="tl-help-panel-takeout" role="tabpanel" aria-labelledby="tl-help-tab-takeout" data-help-panel="takeout" hidden>
+          <div class="tl-help-callout">Google moved Timeline on-device, so Google Takeout only contains older cloud backups.</div>
+          <ol class="tl-step-list">
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">1</span>
+              <span>Unzip your Google Takeout archive and open <code>Location History (Timeline)</code>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">2</span>
+              <span>Upload <code>Records.json</code>, <code>Timeline.json</code>, <code>location-history.json</code>, or a monthly JSON from <code>Semantic Location History</code>.</span>
+            </li>
+            <li class="tl-step-item">
+              <span class="tl-step-num" aria-hidden="true">3</span>
+              <span>If your Takeout folder is empty, use the Android or iPhone tab to export directly from your phone.</span>
+            </li>
+          </ol>
+          <a class="tl-help-ext-link" href="https://takeout.google.com/settings/takeout/custom/location_history" target="_blank" rel="noopener noreferrer">Open Google Takeout</a>
+        </div>
+
+        <p class="tl-help-transfer">On a computer? Export on your phone first, then transfer the JSON via Quick Share, AirDrop, Google Drive, or USB.</p>
+      </div>
+
+      <div class="tl-help-footer">
+        <button id="tl-help-choose-btn" type="button" class="btn btn-primary">Choose Timeline.json</button>
+        <button id="tl-help-done-btn" type="button" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tl-trial-modal" class="tl-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tl-trial-title">
+    <div class="tl-modal">
+      <div class="tl-modal-head">
+        <h3 id="tl-trial-title">Your first video is free</h3>
+        <button id="tl-trial-close-btn" type="button" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <p class="tl-modal-copy">
+        Your Celera account includes one free 1080×1920 Timeline Reel export. Creating additional videos after your first requires Celera Pro, which gives you unlimited generations. Videos render only in browser memory and clear after you download.
+      </p>
+      <div class="tl-modal-actions">
+        <button id="tl-trial-ok-btn" type="button" class="btn btn-primary">Continue to Studio</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tl-premium-modal" class="tl-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tl-premium-title">
+    <div class="tl-modal">
+      <div class="tl-modal-head">
+        <h3 id="tl-premium-title">Free video used</h3>
+        <button id="tl-premium-close-btn" type="button" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <p class="tl-modal-copy">
+        You have already exported your free Timeline Reel. Upgrade to Celera Pro for unlimited 1080×1920 video generations with no per-video charges, plus full ApexBridge Pro.
+      </p>
+      <p class="tl-modal-price-note" id="tl-premium-price-note">₹49 / month or ₹499 / year</p>
+      <div class="tl-modal-actions">
+        <a class="btn btn-primary" href="/pricing?from=timeline">Get Celera Pro</a>
+        <button id="tl-premium-cancel-btn" type="button" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Celera</a>
+          <a href="/apexbridge">ApexBridge</a>
+          <a href="/timeline">Timeline Reel</a>
+          <a href="/pricing">Pricing</a>
+          <a href="/account">Account</a>
+          <a href="/terms">Terms</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/refunds">Refunds</a>
+        </nav>
+        <span>Map tiles by Esri, Maxar, Earthstar Geographics · © Celera</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/timeline/main.ts"></script>
+</body>
+</html>

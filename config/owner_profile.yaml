@@ -1,0 +1,14 @@
+owner_name: "local_founder"
+reachable_channels:
+  - "YouTube Shorts"
+  - "Instagram Reels (@Celera)"
+  - "GitHub"
+  - "Reddit & Hacker News communities"
+  - "Direct B2B founder outreach"
+languages:
+  - "en"
+  - "hi"
+  - "hinglish"
+weekly_hours: 4
+capital_limit_inr: 25000
+skills_optional_never_a_gate: true

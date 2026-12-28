@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #hook-box {
+      position: absolute;
+      left: 64px;
+      top: 1365px;
+      width: 830px;
+      padding: 24px 28px;
+      background: rgba(10, 15, 24, 0.82);
+      border: 1px solid rgba(248, 250, 252, 0.16);
+      border-radius: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    #hook-kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+      color: var(--flight-color, #38bdf8);
+      margin-bottom: 8px;
+    }
+    #hook-title {
+      font-family: "Archivo Black", "Inter", sans-serif;
+      font-weight: 900;
+      font-size: 56px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: #f8fafc;
+      margin-bottom: 10px;
+    }
+    #hook-sub {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 28px;
+      color: var(--accent-color, #ff2e7e);
+    }
+  </style>
+  <div id="root" data-composition-id="scene-01-hook" data-width="1080" data-height="1920">
+    <div id="hook-box">
+      <div id="hook-kicker">GOOGLE MAPS TIMELINE</div>
+      <div id="hook-title">MY 2026 IN MOTION</div>
+      <div id="hook-sub">FEB – DEC 2026 · 316 DAYS</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 is immediately visible and sharp; gentle micro-settle then crisp blur-out at end
+    tl.fromTo(
+      "#hook-box",
+      { opacity: 1, scale: 1.015, filter: "blur(0px)" },
+      { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "power4.out" },
+      0
+    );
+    tl.fromTo(
+      "#hook-box",
+      { opacity: 1, y: 0, filter: "blur(0px)" },
+      { opacity: 0, y: 14, filter: "blur(10px)", duration: 0.32, ease: "power3.in", immediateRender: false },
+      1.55
+    );
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-01-hook"] = tl;
+  </script>
+</template>

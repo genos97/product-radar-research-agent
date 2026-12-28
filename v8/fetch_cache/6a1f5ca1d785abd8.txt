@@ -1,0 +1,96 @@
+{
+  "description": "Documents matching 'accessibility'",
+  "count": 10000,
+  "total_pages": 2500,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=accessibility&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "Eliminating Accessibility Barriers",
+      "type": "Proposed Rule",
+      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes to modernize its communications accessibility rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate accessibility. The Commission also seeks comment on any marketplace barriers that impede accessibility, opportunities for improving communications accessibility and usability, and specific barriers to accessibility that have been identified in other Commission proceedings.",
+      "document_number": "2026-25281",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25281.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-25281.pdf?1796910325",
+      "publication_date": "2026-12-11",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "excerpts": "Commission) proposes to modernize its communications <span class=\"match\">accessibility</span> rules. The Commission seeks comment on proposals for ensuring that the rules are technology-neutral and forward-looking, reflect the current marketplace, and provide flexibility for developers to innovate and incorporate <span class=\"match\">accessibility</span>. The Commission also seeks comment on any marketplace barriers that impede <span class=\"match\">accessibility</span>, opportunities for improving communications <span class=\"match\">accessibility</span> and usability, and specific barriers to <span class=\"match\">accessibility</span> that have been identified in other Commission proceedings"
+    },
+    {
+      "title": "Accessibility Standards for Universal Changing Stations",
+      "type": "Proposed Rule",
+      "abstract": "The Architectural and Transportation Barriers Compliance Board (Access Board) is issuing this Advance Notice of Proposed Rulemaking (ANPRM) to begin the process of establishing accessible design standards for universal changing tables and standards on the privacy, accessibility, and sanitation equipment of the room in which a universal changing table is located, pursuant to the FAA Reauthorization Act of 2024. The Access Board seeks public comment on its proposed approach to accessibility standards for these facilities to inform a future rulemaking establishing such standards.",
+      "document_number": "2026-03199",
+      "html_url": "https://www.federalregister.gov/documents/2026/02/18/2026-03199/accessibility-standards-for-universal-changing-stations",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-02-18/pdf/2026-03199.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-03199.pdf?1771335926",
+      "publication_date": "2026-02-18",
+      "agencies": [
+        {
+          "raw_name": "ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD",
+          "name": "Architectural and Transportation Barriers Compliance Board",
+          "id": 28,
+          "url": "https://www.federalregister.gov/agencies/architectural-and-transportation-barriers-compliance-board",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/28",
+          "parent_id": null,
+          "slug": "architectural-and-transportation-barriers-compliance-board"
+        }
+      ],
+      "excerpts": "between their wheelchairs and the floor. This scenario risks injury to both individuals with disabilities and caregivers. \n III. Relevant Existing <span class=\"match\">Accessibility</span> Standards \n A. Federal <span class=\"match\">Accessibility</span> Standards \n \n The Access Board issues and maintains <span class=\"match\">accessibility</span> guidelines for the built environment under the Americans with Disabilities Act and the Architectural Barriers Act (ADA and ABA <span class=\"match\">Accessibility</span> Guidelines), which provide the technical basis for enforceable standards issued under the ADA by the Department of Justice and the Department of Transportation"
+    },
+    {
+      "title": "Consumer Protection and Accessibility Advisory Committee; Announcement of Meeting",
+      "type": "Notice",
+      "abstract": "In this document, the Commission announces the next meeting of its Consumer Protection and Accessibility Advisory Committee (CPAAC or Committee).",
+      "document_number": "2026-16273",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/11/2026-16273/consumer-protection-and-accessibility-advisory-committee-announcement-of-meeting",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-11/pdf/2026-16273.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-16273.pdf?1786365908",
+      "publication_date": "2026-08-11",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "excerpts": "period.\n \n \n Requests for reasonable accommodations or <span class=\"match\">accessible</span> materials for people with disabilities should be submitted via email to \n \n \n Proposed Agenda: \n The Committee members are expected to (i) receive updates or reports from the Advancements in <span class=\"match\">Accessible</span> Communications Technologies Working Group (AACTWG) and"
+    },
+    {
+      "title": "Renewal of the Consumer Protection and Accessibility Advisory Committee",
+      "type": "Notice",
+      "abstract": "The Federal Communications Commission (FCC or Commission) is publishing this notice to announce the renewal of the Consumer Protection and Accessibility Advisory Committee (CPAAC). The Commission has determined that the renewal of the CPAAC is necessary and in the public's interest.",
+      "document_number": "2026-20005",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/30/2026-20005/renewal-of-the-consumer-protection-and-accessibility-advisory-committee",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/pdf/2026-20005.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-20005.pdf?1790685917",
+      "publication_date": "2026-09-30",
+      "agencies": [
+        {
+          "raw_name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "name": "Federal Communications Commission",
+          "id": 161,
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/161",
+          "parent_id": null,
+          "slug": "federal-communications-commission"
+        }
+      ],
+      "excerpts": "ACTION: \n Notice of renewal. \n \n \n SUMMARY: \n The Federal Communications Commission (FCC or Commission) is publishing this notice to announce the renewal of the Consumer Protection and <span class=\"match\">Accessibility</span> Advisory Committee (CPAAC). The Commission has determined that the renewal of the CPAAC is necessary and in the public's interest. \n \n \n FOR FURTHER INFORMATION CONTACT: \n \n David M. Pérez or Joshua Mendelsohn, Designated Federal Officers, Federal Communications Commission, via email at \n \n \n \n \n SUPPLEMENTARY INFORMATION: \n In accordance"
+    }
+  ]
+}

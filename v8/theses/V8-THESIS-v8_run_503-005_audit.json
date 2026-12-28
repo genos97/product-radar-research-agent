@@ -1,0 +1,37 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-005",
+  "wedge": "Do not launch as prosumer viral freemium; collapse into narrowed B2B Shopify billing-audit experiment under 503-006-EV-INVERT.",
+  "channel": "Shopify App Store + agency partner communities (viral Reels/Shorts watermark channel does not fit private billing data).",
+  "audit_note": "Exact evidence duplicate of V8-THESIS-v8_run_503-006 (same 28 IDs, 8 explicit money.basis_quote rows) paired with hardcoded prosumer_creator lookup (450,000 * $18 = $8.1M/yr, tripping T1_below_10M_venture_ceiling and T12_crowded_category -> STAIR-STEP). Mislabelled as leads_crm and viral_freemium.",
+  "verified_incumbents": [
+    {
+      "name": "Watchdog: App Spend Audit",
+      "pricing": "Free ($0)",
+      "note": "Free direct incumbent on Shopify App Store",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "AppTrim (App Spend Tracker)",
+      "pricing": "Free (1 invoice); $9 one-time; $15/mo unlimited; $499 expert audit",
+      "note": "Direct low-price incumbent",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "Judge.me",
+      "pricing": "$0 forever free; $15/mo flat",
+      "note": "Replaces Loox order-tier billing shock",
+      "url": "https://judge.me/pricing"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - Billing leak sheets are private merchant finance docs with zero public shareability.",
+    "paywall_trigger": "WEAK - Free Watchdog and $9 AppTrim anchor price near zero.",
+    "free_default_survival": "FAIL - Direct free competitor already live in the Shopify App Store.",
+    "repeat_multi_use": "PARTIAL - One-time audit risk unless monitoring monthly usage pacing.",
+    "build_effort_le_2w": "PASS - Invoice CSV / Admin API diff fits <=2 weeks.",
+    "pass_count": "1.5/5",
+    "verdict": "FAIL"
+  },
+  "recommended_verdict": "KILL",
+  "why_this_could_fail": "Duplicate of 503-006 with inferior business-model fit (watermark viral loop cannot work on private billing invoices), direct $0 incumbent Watchdog already listed on Shopify App Store, and category mislabelling."
+}

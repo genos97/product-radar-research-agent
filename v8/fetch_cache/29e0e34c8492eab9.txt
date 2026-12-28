@@ -1,0 +1,123 @@
+{
+  "description": "Documents matching 'customs tariff'",
+  "count": 10000,
+  "total_pages": 2500,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=customs+tariff&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "Recommended Modifications in the Harmonized Tariff Schedule",
+      "type": "Notice",
+      "abstract": "The U.S. International Trade Commission (Commission) has instituted investigation No. 1205-14, Recommended Modifications in the Harmonized Tariff Schedule, pursuant to section 1205 of the Omnibus Trade and Competitiveness Act of 1988, in order to recommend to the President certain modifications to the Harmonized Tariff Schedule of the United States (HTS) recommended by the World Customs Organization (WCO).",
+      "document_number": "2025-15511",
+      "html_url": "https://www.federalregister.gov/documents/2025/08/15/2025-15511/recommended-modifications-in-the-harmonized-tariff-schedule",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-08-15/pdf/2025-15511.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-15511.pdf?1755175509",
+      "publication_date": "2025-08-15",
+      "agencies": [
+        {
+          "raw_name": "INTERNATIONAL TRADE COMMISSION",
+          "name": "International Trade Commission",
+          "id": 262,
+          "url": "https://www.federalregister.gov/agencies/international-trade-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/262",
+          "parent_id": null,
+          "slug": "international-trade-commission"
+        }
+      ],
+      "excerpts": "SUMMARY: \n The U.S. International Trade Commission (Commission) has instituted investigation No. 1205-14, Recommended Modifications in the Harmonized <span class=\"match\">Tariff</span> Schedule, pursuant to section 1205 of the Omnibus Trade and Competitiveness Act of 1988, in order to recommend to the President certain modifications to the Harmonized <span class=\"match\">Tariff</span> Schedule of the United States (HTS) recommended by the World <span class=\"match\">Customs</span> Organization (WCO). \n \n \n DATES: \n \n January 2026: Posting of the WCO's Recommendation, on the Commission's website. \n February 2026: Posting of the Commission's"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Foreign-Trade Zone Applications",
+      "type": "Notice",
+      "abstract": null,
+      "document_number": "2025-10830",
+      "html_url": "https://www.federalregister.gov/documents/2025/06/13/2025-10830/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-06-13/pdf/2025-10830.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-10830.pdf?1749732322",
+      "publication_date": "2025-06-13",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "International Trade Administration",
+          "name": "International Trade Administration",
+          "id": 261,
+          "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+          "parent_id": 54,
+          "slug": "international-trade-administration"
+        }
+      ],
+      "excerpts": "facilities, financing, operational plans, proposed production operations, need and economic impact. Production activity in zones or subzones can involve issues related to domestic industry and trade policy impact. Such applications must include specific information on the <span class=\"match\">customs</span> <span class=\"match\">tariff</span>-related savings that result from zone procedures and the economic consequences of permitting such savings. The FTZ Board needs complete and accurate information on the proposed operation and its economic effects because the Act and Regulations authorize the Board to restrict"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Foreign-Trade Zones Applications",
+      "type": "Notice",
+      "abstract": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+      "document_number": "2025-05462",
+      "html_url": "https://www.federalregister.gov/documents/2025/03/31/2025-05462/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2025-03-31/pdf/2025-05462.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2025-05462.pdf?1743165914",
+      "publication_date": "2025-03-31",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "International Trade Administration",
+          "name": "International Trade Administration",
+          "id": 261,
+          "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+          "parent_id": 54,
+          "slug": "international-trade-administration"
+        }
+      ],
+      "excerpts": "authority requires specific information on the foreign status components and finished products involved. Applications for production activity can involve issues related to domestic industry and trade policy impact. Such applications must include specific information on the <span class=\"match\">customs</span>-<span class=\"match\">tariff</span>-related savings that result from zone procedures and the economic consequences of permitting such savings. The FTZ Board needs complete and accurate information on the proposed operation and its economic effects because the Act and Regulations authorize the FTZ Board"
+    },
+    {
+      "title": "Guidance to U.S. Customs and Border Protection Regarding the Assessment of “U.S. Content” for Purposes of Implementing Tariffs Pursuant to Clause (2)(D) of Proclamation 11032 of June 1, 2026",
+      "type": "Notice",
+      "abstract": "This notice provides guidance to U.S. Customs and Border Protection regarding the assessment of \"U.S. content\" for products of Canada and Mexico that qualify for preferential tariff treatment under the United States-Mexico-Canada Agreement, for purposes of implementing tariffs pursuant to Proclamation 11032 of June 1, 2026.",
+      "document_number": "2026-20938",
+      "html_url": "https://www.federalregister.gov/documents/2026/10/14/2026-20938/guidance-to-us-customs-and-border-protection-regarding-the-assessment-of-us-content-for-purposes-of",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-14/pdf/2026-20938.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-20938.pdf?1791549922",
+      "publication_date": "2026-10-14",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "Bureau of Industry and Security",
+          "name": "Industry and Security Bureau",
+          "id": 241,
+          "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/241",
+          "parent_id": 54,
+          "slug": "industry-and-security-bureau"
+        }
+      ],
+      "excerpts": "11032 entitled “Further Adjusting the <span class=\"match\">Tariff</span> Regimes for Imports of Aluminum, Steel, and Copper into the United States” (91 FR 34085) (Proclamation). The Proclamation modifies the <span class=\"match\">tariff</span> regimes for metal products imposed in Presidential Proclamation 9704, as amended, Proclamation 9705, as amended, and Proclamation 10962, as amended, and directs the Secretary of Commerce (Secretary) to issue guidance to U.S. <span class=\"match\">Customs</span> and Border Protection regarding the assessment of “U.S. content” for purposes of implementing <span class=\"match\">tariffs</span> pursuant to clause (2)(d) of the Proclamation"
+    }
+  ]
+}

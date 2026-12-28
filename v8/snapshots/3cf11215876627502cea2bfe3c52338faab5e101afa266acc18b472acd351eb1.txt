@@ -1,0 +1,1 @@
+Self-built npm workaround script 'pdf-a11y-audit': Local-first PDF accessibility triage with an MCP server, CLI, SARIF output and a self-contained HTML report. Triage, not a PDF/UA validator.

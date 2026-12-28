@@ -1,0 +1,28 @@
+{
+  "exhaustive": {
+    "nbHits": false,
+    "typo": false
+  },
+  "exhaustiveNbHits": false,
+  "exhaustiveTypo": false,
+  "hits": [],
+  "hitsPerPage": 8,
+  "nbHits": 0,
+  "nbPages": 0,
+  "page": 0,
+  "params": "query=%22takes+me+hours%22+pdf+OR+spreadsheet&tags=comment&hitsPerPage=8&advancedSyntax=true&analyticsTags=backend",
+  "processingTimeMS": 27,
+  "processingTimingsMS": {
+    "_request": {
+      "queue": 45,
+      "roundTrip": 20
+    },
+    "fetch": {
+      "query": 25,
+      "total": 26
+    },
+    "total": 27
+  },
+  "query": "\"takes me hours\" pdf OR spreadsheet",
+  "serverTimeMS": 72
+}

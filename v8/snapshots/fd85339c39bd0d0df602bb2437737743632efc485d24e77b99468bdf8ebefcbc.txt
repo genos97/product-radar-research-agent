@@ -1,0 +1,1 @@
+I just installed to test this out and my cost isn't being calculated at all. I took a ekctl yml file and had chatGPT convert it to a terraform file; the terraform file validates; but nothing is discovered by Infracost plugin. I have it off my /deploy/terraform/. I wish there was some more feedback from the plugin why it cannot locate or visualize my cost.

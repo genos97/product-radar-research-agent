@@ -1,0 +1,207 @@
+{
+  "objects": [
+    {
+      "downloads": {
+        "monthly": 209809,
+        "weekly": 42813
+      },
+      "dependents": "1",
+      "updated": "2026-12-28T06:53:47.937Z",
+      "searchScore": 374.18338,
+      "package": {
+        "name": "",
+        "keywords": [],
+        "version": "1.1.1",
+        "description": "A JavaScript library for testing Shopify Functions WASM modules, with complete test-app examples",
+        "sanitized_name": "",
+        "publisher": {
+          "trustedPublisher": {
+            "oidcConfigId": "e5df8a57-6d45-4fa6-ad72-90b86471a69d",
+            "id": "github"
+          }
+        },
+        "maintainers": [
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "license": "MIT",
+        "date": "2026-11-02T19:01:13.846Z",
+        "links": {
+          "homepage": "https://github.com/Shopify/shopify-function-test-helpers#readme",
+          "repository": "git+https://github.com/Shopify/shopify-function-test-helpers.git",
+          "bugs": "https://github.com/Shopify/shopify-function-test-helpers/issues",
+          "npm": "https://www.npmjs.com/package/@shopify/shopify-function-test-helpers"
+        }
+      },
+      "score": {
+        "final": 374.18338,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 255,
+        "weekly": 255
+      },
+      "dependents": "1",
+      "updated": "2026-12-27T09:41:13.667Z",
+      "searchScore": 162.08676,
+      "package": {
+        "name": "",
+        "keywords": [
+          "shopify-scripts",
+          "shopify-functions",
+          "ruby-to-typescript",
+          "shopify-plus",
+          "migration-tool",
+          "product-discounts",
+          "mcp-server",
+          "wasm-budget",
+          "collet",
+          "mcp",
+          "cli"
+        ],
+        "version": "1.0.0",
+        "description": "Migrate legacy Ruby Shopify Scripts to TypeScript Shopify Functions with tests.",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "SEE LICENSE IN LICENSE",
+        "date": "2026-12-20T09:38:08.713Z",
+        "links": {
+          "homepage": "https://getcollet.xyz/products/shopfunc-migrator",
+          "bugs": "https://getcollet.xyz/contact",
+          "npm": "https://www.npmjs.com/package/@getcollet/shopfunc-migrator"
+        }
+      },
+      "score": {
+        "final": 162.08676,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 77,
+        "weekly": 17
+      },
+      "dependents": 0,
+      "updated": "2026-12-24T03:16:12.033Z",
+      "searchScore": 160.4,
+      "package": {
+        "name": "",
+        "keywords": [],
+        "version": "5.1.4-beta.0",
+        "description": "Run Shopify Functions",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "license": "Apache-2.0",
+        "date": "2026-10-21T05:56:13.379Z",
+        "links": {
+          "homepage": "https://github.com/ohos-ports/ohos-ports#readme",
+          "repository": "git+https://github.com/ohos-ports/ohos-ports.git",
+          "bugs": "https://github.com/ohos-ports/ohos-ports/issues",
+          "npm": "https://www.npmjs.com/package/@ohos-ports/shopify-function-runner"
+        }
+      },
+      "score": {
+        "final": 160.4,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    },
+    {
+      "downloads": {
+        "monthly": 294,
+        "weekly": 294
+      },
+      "dependents": "1",
+      "updated": "2026-12-27T09:41:13.307Z",
+      "searchScore": 158.07283,
+      "package": {
+        "name": "",
+        "keywords": [
+          "shopify-functions",
+          "checkout-validation",
+          "mixed-cart",
+          "b2b-shopify",
+          "minimum-order",
+          "shopify-plus",
+          "mcp-server",
+          "cart-rules",
+          "collet",
+          "mcp",
+          "cli"
+        ],
+        "version": "1.0.0",
+        "description": "Enforce min-order & lead-time rules on special SKUs and scaffold Shopify Functions.",
+        "sanitized_name": "",
+        "publisher": {},
+        "maintainers": [
+          {}
+        ],
+        "license": "SEE LICENSE IN LICENSE",
+        "date": "2026-12-20T09:35:37.596Z",
+        "links": {
+          "homepage": "https://getcollet.xyz/products/mixed-cart-guard",
+          "bugs": "https://getcollet.xyz/contact",
+          "npm": "https://www.npmjs.com/package/@getcollet/mixed-cart-guard"
+        }
+      },
+      "score": {
+        "final": 158.07283,
+        "detail": {
+          "popularity": 1,
+          "quality": 1,
+          "maintenance": 1
+        }
+      },
+      "flags": {
+        "insecure": 0
+      }
+    }
+  ],
+  "total": 144470,
+  "time": "2026-12-28T16:19:02.922Z"
+}

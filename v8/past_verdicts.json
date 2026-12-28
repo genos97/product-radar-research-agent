@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "priors": [
+    {
+      "key": "india_upi_mandate_watchdog",
+      "prior_state": "KILLED",
+      "source": "owner_dec1_review_and_v7_audit",
+      "reason": "Native PhonePe/GPay/Paytm mandate controls + consumer B2C zero-WTP ceiling.",
+      "revive_if": "Reframe as merchant-side UPI AutoPay failure recovery for subscription SMBs with >=3 paying merchant pilots"
+    },
+    {
+      "key": "wp_agency_plugin_renewal_trap",
+      "prior_state": "KILLED",
+      "source": "v7_run_401_redteam_P0_BUG_TRACKER_ONLY",
+      "reason": "Single source wp_1star_reviews with 0 non-wp.org agency spend proof.",
+      "revive_if": ">=2 non-wp.org agency spend sources + >=3 verified renewal losses"
+    },
+    {
+      "key": "shopify_billing_tier_shock",
+      "prior_state": "PRIOR_WARN",
+      "source": "v8_step0_market_reality",
+      "reason": "Trips T5/T6/T10: overlaps native Shopify Billing dashboard + Klaviyo auto-suppression + Zylo/Spendflo.",
+      "revive_if": "Demonstrate cross-platform (non-Shopify) billing-leak wedge or >=2 paying pilots"
+    },
+    {
+      "key": "india_d2c_cod_rto",
+      "prior_state": "PRIOR_WARN",
+      "source": "v8_step0_market_reality",
+      "reason": "Trips T12: GoKwik, Shiprocket (Weight Freeze), ClickPost, NimbusPost crowd generic COD/RTO.",
+      "revive_if": "Narrow strictly to cross-courier packing-video + AWB weight-dispute audit proof"
+    },
+    {
+      "key": "ota_dgca_contingency_agency",
+      "prior_state": "PRIOR_WARN",
+      "source": "v8_step0_dgca_bci_verification",
+      "reason": "DGCA CAR gives 0 cash compensation for flight delays; BCI Rules 20-21 ban advocate contingency fees; domestic claims go passenger-direct via AirSewa.",
+      "revive_if": "Fixed-fee self-serve AirSewa/Consumer-Forum documentation for cancellations, denied boarding, & overdue refunds"
+    }
+  ]
+}

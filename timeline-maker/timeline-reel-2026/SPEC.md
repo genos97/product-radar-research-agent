@@ -1,0 +1,30 @@
+# Visual & Motion Spec — `timeline-reel-2026`
+
+- **GOAL**: Turn `Timeline.json` (Feb–Dec 2026, 26,675 km across India) into a crisp, privacy-safe, viral-ready 9:16 vertical map animation reel with live telemetry and a 2026 Wrapped finale.
+- **OUTPUT**: HyperFrames, `1080 × 1920`, `30 fps`, H.264 `yuv420p`, `timeline-reel-2026.mp4`
+- **TIME**: `32.0s × 30 fps = 960 frames`
+  - `0.0s – 2.5s` (`f 0..75`): Instant Hook over live map motion
+  - `2.4s – 25.0s` (`f 72..750`): Chronological 2026 journey with live HUD + month scrubber
+  - `25.0s – 27.6s` (`f 750..828`): Full-India zoom-out reveal
+  - `27.4s – 32.0s` (`f 822..960`): `2026 TIMELINE WRAPPED` count-up & 2.4s dead-still hold
+- **LOOK**:
+  - Real dark cartography: Esri `World_Imagery` (dark-graded) + `World_Dark_Gray_Reference` (`tileSize: 256`), ocean/ground `#0A0F18`
+  - Card surface: `rgba(10, 15, 24, 0.86)`, border `1px solid rgba(248, 250, 252, 0.14)`
+  - Ink: `#F8FAFC`, muted `#94A3B8`
+  - Mode accents: Motorcycle/Road `#FF2E7E`, Train `#FB923C`, Flight `#38BDF8`, Ferry `#FACC15`
+  - Bundled fonts: `Archivo Black` (hero totals), `Inter` (400/700/900 UI & titles), `JetBrains Mono` (700 odometer, dates, telemetry, `tabular-nums`)
+  - Safe zone (`vertical.md`): All readable text/cards inside `x: 120..888` above `y=840`, `x: 120..780` below `y=840`, `y: 288..1248`
+  - Privacy cap: Max map zoom `<= 8.2`, city/region names only (zero street addresses)
+- **OBJECTS**:
+  - Glowing mode-coded route trails + white-core pulsing beacon + 12 curated milestone city pins
+  - Top frosted telemetry pill (date, cumulative km odometer, active city, inline SVG transport badge)
+  - Milestone arrival toast + bottom Feb–Dec progress scrubber
+  - Finale `2026 TIMELINE WRAPPED` card with 2×2 mode breakdown (`9,989 km TRAIN`, `7,075 km MOTORCYCLE`, `5,110 km 6 FLIGHTS`, `17 TRIPS · 316 DAYS`)
+- **MOTION**:
+  - Map camera: 25 km regional dead-zone + Gaussian-smoothed (`sigma=22`) gimbal follow, `easeInOutCubic` zoom-out to India (`[76.35, 19.15]`, `zoom 4.92`)
+  - HUD/Titles: `power4.out` arrivals, `power3.in` exits, dead-still landed titles, `0.9s` `power3.out` count-up on finale total
+- **BANNED**:
+  - Black/empty Frame 0; zoom > 8.2; street-level labels; emojis as icons; floating particles/lens flares; `fetch()` calls; `from()` tweens; `visibility`/`display` tweens on `.clip`; unattributed map tiles.
+- **QA**:
+  - Bake frames: `f000`, `f180`, `f480`, `f710`, `f810`
+  - HyperFrames review sheets + snapshots at `0, 1.2, 4.0, 6.0, 8.5, 16.0, 19.0, 23.5, 26.2, 28.8, 31.2`

@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+    }
+    .s1-scrim-top {
+      position: absolute;
+      left: 0; top: 0; right: 0; height: 540px;
+      background: linear-gradient(180deg, rgba(6, 9, 15, 0.88) 0%, rgba(6, 9, 15, 0.48) 65%, rgba(6, 9, 15, 0) 100%);
+    }
+    .s1-safe-top {
+      position: absolute;
+      left: 110px;
+      top: 290px;
+      width: 860px;
+      text-align: center;
+    }
+    .s1-headline-wrap {
+      position: relative;
+      height: 180px;
+    }
+    .s1-headline {
+      position: absolute;
+      left: 0; top: 0; width: 860px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 68px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #F8FAFC;
+      text-shadow: 0 8px 32px rgba(0, 0, 0, 0.82);
+    }
+    .s1-headline em {
+      font-style: normal;
+      color: #00D4FF;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-01-hook">
+    <div class="s1-scrim-top"></div>
+
+    <div class="s1-safe-top">
+      <div class="s1-headline-wrap">
+        <div class="s1-headline s1-cap-a">Your entire year on <em>Google Maps</em></div>
+        <div class="s1-headline s1-cap-b" style="opacity:0">Turn it into a reel in <em>30 seconds</em></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const host = document.currentScript.closest('.scene-host') || document;
+      const root = host.querySelector('#root');
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo(root.querySelector('.s1-cap-a'),
+        { y: 24, opacity: 0, filter: 'blur(8px)' },
+        { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.55, ease: 'expo.out' }, 0.12);
+
+      // Subtle continuous drift so headline never feels frozen
+      tl.to(root.querySelector('.s1-cap-a'),
+        { y: -6, duration: 2.1, ease: 'none' }, 0.68);
+
+      // Coordinated cross-transition at 3.0s
+      tl.to(root.querySelector('.s1-cap-a'),
+        { y: -22, opacity: 0, duration: 0.3, ease: 'power2.in' }, 2.8);
+
+      tl.fromTo(root.querySelector('.s1-cap-b'),
+        { y: 24, opacity: 0, filter: 'blur(8px)' },
+        { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.55, ease: 'expo.out' }, 3.0);
+
+      tl.to(root.querySelector('.s1-cap-b'),
+        { y: -6, duration: 2.2, ease: 'none' }, 3.55);
+
+      // Exit smoothly upward into Scene 2
+      tl.to(root.querySelector('.s1-cap-b'),
+        { y: -24, opacity: 0, duration: 0.3, ease: 'power2.in' }, 5.85);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines['scene-01-hook'] = tl;
+    })();
+  </script>
+</template>

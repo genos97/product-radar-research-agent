@@ -1,0 +1,74 @@
+{
+  "pairs": [
+    {
+      "pair": 1,
+      "A": "V8-THESIS-v8_run_503-004",
+      "B": "V7-CAND-404-12",
+      "A_version": "V8",
+      "B_version": "V7"
+    },
+    {
+      "pair": 2,
+      "A": "V7-CAND-401-03",
+      "B": "V8-THESIS-v8_run_503-006",
+      "A_version": "V7",
+      "B_version": "V8"
+    },
+    {
+      "pair": 3,
+      "A": "V7-CAND-402-02",
+      "B": "V8-THESIS-v8_run_503-006-EV-INVERT",
+      "A_version": "V7",
+      "B_version": "V8"
+    },
+    {
+      "pair": 4,
+      "A": "V8-THESIS-v8_run_503-003",
+      "B": "V7-CAND-404-08",
+      "A_version": "V8",
+      "B_version": "V7"
+    },
+    {
+      "pair": 5,
+      "A": "V7-CAND-401-05",
+      "B": "V8-THESIS-v8_run_502-005",
+      "A_version": "V7",
+      "B_version": "V8"
+    },
+    {
+      "pair": 6,
+      "A": "V7-CAND-403-13",
+      "B": "V8-THESIS-v8_run_502-001",
+      "A_version": "V7",
+      "B_version": "V8"
+    },
+    {
+      "pair": 7,
+      "A": "V7-CAND-401-04",
+      "B": "V8-THESIS-v8_run_501-005",
+      "A_version": "V7",
+      "B_version": "V8"
+    },
+    {
+      "pair": 8,
+      "A": "V8-THESIS-v8_run_503-004-EV-INVERT",
+      "B": "V7-CAND-402-08",
+      "A_version": "V8",
+      "B_version": "V7"
+    },
+    {
+      "pair": 9,
+      "A": "V8-THESIS-v8_run_503-005",
+      "B": "V7-CAND-401-03_alt_match",
+      "A_version": "V8",
+      "B_version": "V7"
+    },
+    {
+      "pair": 10,
+      "A": "V8-THESIS-v8_run_502-017",
+      "B": "V7-CAND-402-08_alt_match",
+      "A_version": "V8",
+      "B_version": "V7"
+    }
+  ]
+}

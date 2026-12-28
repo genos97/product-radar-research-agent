@@ -1,0 +1,43 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_502-001",
+  "wedge": "Do not build; cluster is polluted with unrelated GitLab job posts and federal HR filings, and external SaaS cannot overturn KYC/trust-and-safety account suspensions.",
+  "channel": "N/A - recommended KILL.",
+  "audit_note": "Why pipeline showed PARKED in v8_run_503 (after being RANKED in 502 at $43.2M/yr hardcoded): stale f8_audits.json lookup defaulted audit='fail' even though v8/audit/V8-THESIS-v8_run_502-001.json actually passed (10 checked, quote_in_snapshot_rate=1.0). Beneath the bug, evidence integrity fails: 3 of 10 rows are GitLab RemoteOK job postings (Revenue Analytics, Eng Manager, AE DACH — generic 'hiring' tag, unrelated to auth/API suspensions!), 1 is a US HUD HRSD federal Privacy Act notice, 1 is a Justdial unauthorized ECS auto-debit (Rs 1,652 x 3), 1 is a Razorpay QR code onboarding question, 1 is an Omnisend instant suspension, 1 is a Loop support delay, and 2 are Justdial complaints. Only 1 real direct-loss INR quote exists.",
+  "verified_incumbents": [
+    {
+      "name": "Mailgenius",
+      "pricing": "Free basic check; Beginner $29/mo ($23 annual); Genius $49/mo ($39 annual); Auto/Domain Monitor $97/mo ($79 annual)",
+      "note": "Covers pre-send SPF/DKIM/DMARC & blacklist checks for email deliverability",
+      "url": "https://www.mailgenius.com/"
+    },
+    {
+      "name": "GlockApps",
+      "pricing": "Free (2 test credits); Essential $59/mo annual (~$85 monthly); Growth $99/mo annual (~$142 monthly); Enterprise $129/mo annual",
+      "note": "Seed-list inbox placement + DMARC monitoring",
+      "url": "https://glockapps.com/pricing/"
+    },
+    {
+      "name": "Warmy.io",
+      "pricing": "Starter ~$49/mo/mailbox; Business ~$129/mo/mailbox (higher tiers $189 to $429+/mo)",
+      "note": "Automated email warm-up to reduce suspension risk",
+      "url": "https://www.warmy.io/pricing"
+    },
+    {
+      "name": "Indian Bank Apps & UPI Apps (HDFC/ICICI/SBI/PhonePe/GPay)",
+      "pricing": "$0 free built-in",
+      "note": "Already list, pause, and revoke active ECS/e-mandates and UPI AutoPay mandates for free",
+      "url": "https://www.npci.org.in/"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - Account bans, KYC errors, and bank ECS revocations are private incidents.",
+    "paywall_trigger": "WEAK - Free Mailgenius/GlockApps checks and $0 bank/UPI mandate controls handle entry needs.",
+    "free_default_survival": "FAIL - Native bank/UPI apps already revoke e-mandates free; external tools cannot override Razorpay or Omnisend trust-and-safety bans.",
+    "repeat_multi_use": "PASS - Email deliverability monitoring is recurring (though distinct from KYC/ECS).",
+    "build_effort_le_2w": "PARTIAL - Pre-send DNS/SPF/DMARC checker fits <=2 weeks; multi-platform suspension prevention is not feasible.",
+    "pass_count": "1/5",
+    "verdict": "FAIL"
+  },
+  "recommended_verdict": "KILL",
+  "why_this_could_fail": "Fabricated TAM ($43.2M/yr hardcoded lookup), 40% irrelevant noise rows (GitLab jobs + HUD HR notice), only 1 direct customer-loss quote (Rs 1,652 Justdial ECS), bank/UPI apps already revoke mandates free, and third-party software cannot reverse opaque Razorpay KYC or Omnisend anti-abuse account suspensions."
+}

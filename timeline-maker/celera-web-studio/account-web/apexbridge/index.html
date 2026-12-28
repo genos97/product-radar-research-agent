@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <title>ApexBridge: Your Android phone on your PC | Celera</title>
+  <meta name="description" content="ApexBridge mirrors your real Android phone to Windows in real time and adds keyboard, mouse, and controller controls. No root required. Free to start." />
+  <link rel="canonical" href="https://account.celera.cc/apexbridge" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ApexBridge: Your Android phone on your PC | Celera" />
+  <meta property="og:description" content="Mirror your Android phone to Windows in real time with keyboard, mouse, and controller controls. Your real apps, accounts, and progress on the big screen." />
+  <meta property="og:url" content="https://account.celera.cc/apexbridge" />
+  <meta property="og:image" content="https://account.celera.cc/media/apexbridge/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ApexBridge: Your Android phone on your PC | Celera" />
+  <meta name="twitter:description" content="Mirror your Android phone to Windows in real time with keyboard, mouse, and controller controls." />
+  <meta name="twitter:image" content="https://account.celera.cc/media/apexbridge/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/celera-logo.png" />
+  <link rel="preload" as="image" type="image/avif" href="/media/apexbridge/hero-ui-poster.avif" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif" href="/media/apexbridge/hero-ai-poster.avif" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" /></noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ApexBridge",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "2.1.6",
+    "downloadUrl": "https://github.com/genos97/apexbridge-releases/releases/latest",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Celera"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need root?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. ApexBridge uses Android’s built-in USB debugging (ADB) and the open-source scrcpy engine."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which phones work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Any Android phone running Android 5.0 or newer. Phone audio on PC requires Android 11 or newer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work over Wi-Fi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can pair over Wi-Fi with a QR code or IP address. A USB cable gives the lowest delay."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Core mirroring, aim lock, fire mode, 1 custom config, and apps/files are free forever. Pro adds macros, audio, recording, screen-off, and fine-tuning and renews automatically (UPI AutoPay or card); cancel any time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can games ban me for using it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some games’ rules don’t allow third-party input tools. Check the rules of each game you play. ApexBridge doesn’t modify games or your phone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does Windows show 'Windows protected your PC'?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "While the installer isn’t code-signed yet, SmartScreen may appear on first launch. Click More info and then Run anyway to continue."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What data is stored and where?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your phone’s video and audio never leave your PC and phone pair. Your Celera account stores only your email, username, subscription plan, and linked device tokens."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- 1. Sticky Nav -->
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/" aria-label="Celera home">
+        <span class="nav-brand-badge">
+          <img src="/celera-logo.svg" alt="Celera" width="20" height="20" />
+        </span>
+        <span class="nav-brand-text">Celera ApexBridge</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">Setup</a>
+        <a href="#pro">Pricing</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-account-slot" id="nav-account-slot">
+          <div class="nav-account-placeholder" aria-hidden="true"></div>
+        </div>
+        <a class="btn btn-primary btn-sm" href="https://github.com/genos97/apexbridge-releases/releases/latest" data-download-nav>Download</a>
+        <button class="nav-hamburger" id="nav-hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-sheet">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobile-sheet" hidden role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-sheet-head">
+      <span class="nav-brand-text">Celera ApexBridge</span>
+      <button class="btn btn-secondary btn-sm" id="mobile-sheet-close" type="button">Close</button>
+    </div>
+    <div class="mobile-sheet-links">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">Setup</a>
+      <a href="#pro">Pricing</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="/timeline">Timeline Reel</a>
+      <a href="/login?next=/apexbridge">Sign in</a>
+      <a href="/signup?next=/apexbridge">Create account</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <video muted loop playsinline preload="none" poster="/media/apexbridge/hero-ai-poster.avif" data-video-stem="/media/apexbridge/hero-ai" data-hero-bg="true"></video>
+      </div>
+
+      <div class="container hero-grid">
+        <div>
+          <h1>Your phone controlled from Windows</h1>
+          <p class="hero-subhead">
+            Mirror Android to Windows over USB or Wi-Fi with full desktop controls.
+          </p>
+
+          <div data-windows-only>
+            <div class="hero-cta-row">
+              <div class="download-stack download-stack-primary">
+                <a class="ms-store-cta" href="https://apps.microsoft.com/detail/9N670V6K3D3K" target="_blank" rel="noopener noreferrer" data-ms-store aria-label="Download from Microsoft Store">
+                  <img src="/ms-store-icon.svg" alt="" width="34" height="34" aria-hidden="true" />
+                  <span class="ms-store-cta-text">
+                    <span class="ms-store-cta-top">
+                      <span class="ms-store-kicker">Recommended</span>
+                      <span class="ms-store-sub">Official Microsoft Store</span>
+                    </span>
+                    <span class="ms-store-title">Download from Microsoft Store</span>
+                  </span>
+                  <svg class="ms-store-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <span class="release-meta mono ms-rec-note">Store-signed installer, automatic updates, zero SmartScreen warnings</span>
+              </div>
+
+              <div class="download-stack download-stack-secondary">
+                <a class="btn btn-secondary btn-compact" href="https://github.com/genos97/apexbridge-releases/releases/latest" data-download-primary>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Direct installer (.exe)
+                </a>
+                <span class="release-meta mono" data-release-meta>v2.1.6, 11 MB, Windows 10/11 64-bit</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="non-win-box" data-non-windows-box hidden>
+            <strong>ApexBridge is for Windows PCs</strong>
+            <p class="non-win-note">Save the installer link for your Windows 10/11 64-bit PC:</p>
+            <div class="non-win-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-copy-link>Copy download link</button>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/genos97/apexbridge-releases/releases/latest" data-email-link>Email me the link</a>
+            </div>
+          </div>
+
+          <a class="watch-demo-link" href="#demo">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Watch walkthrough</span>
+          </a>
+        </div>
+
+        <div class="hero-stage" id="hero-stage">
+          <div class="monitor-frame">
+            <div class="monitor-screen">
+              <picture>
+                <source srcset="/media/apexbridge/hero-ui-poster.avif" type="image/avif" />
+                <img src="/media/apexbridge/hero-ui-poster.webp" alt="ApexBridge window showing real-time Android mirroring and Keymap Studio HUD" width="1280" height="720" fetchpriority="high" decoding="async" />
+              </picture>
+              <video muted loop playsinline preload="none" poster="/media/apexbridge/hero-ui-poster.avif" data-video-stem="/media/apexbridge/hero-ui" aria-label="ApexBridge demo-mode capture showing Keymap Studio HUD"></video>
+            </div>
+            <div class="monitor-chin"><span class="monitor-led"></span></div>
+          </div>
+          <div class="phone-silhouette" aria-hidden="true">
+            <div class="phone-silhouette-screen">
+              <img src="/apexbridge-logo.svg" alt="" width="34" height="34" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Proof strip -->
+    <section class="proof-strip" aria-label="Key facts">
+      <div class="container">
+        <ul class="proof-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            No root
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            USB or Wi-Fi
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            Android 5.0+ (audio: Android 11+)
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            Windows 10/11 64-bit
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Free to start
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. How it works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Three steps from pocket to desktop.</h2>
+          <p>No emulators, no second account, and no root access. Connect your real phone and start in under a minute.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="glass-card" data-reveal>
+            <div class="step-head">
+              <div class="step-num">1</div>
+              <h3>Enable USB debugging</h3>
+            </div>
+            <p>Pick your phone brand below for exact Developer options steps. <a href="#usb-guide">Select phone brand</a></p>
+            <div class="step-media">
+              <picture>
+                <source srcset="/media/apexbridge/onboarding-1.avif" type="image/avif" />
+                <img src="/media/apexbridge/onboarding-1.webp" alt="ApexBridge onboarding step 1: USB debugging setup" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </article>
+
+          <article class="glass-card" data-reveal>
+            <div class="step-head">
+              <div class="step-num">2</div>
+              <h3>Plug in your phone</h3>
+            </div>
+            <p>Connect with a USB cable for the lowest delay, or pair over Wi-Fi with a QR code.</p>
+            <div class="step-media">
+              <picture>
+                <source srcset="/media/apexbridge/onboarding-2.avif" type="image/avif" />
+                <img src="/media/apexbridge/onboarding-2.webp" alt="ApexBridge onboarding step 2: USB or Wi-Fi QR pairing" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </article>
+
+          <article class="glass-card" data-reveal>
+            <div class="step-head">
+              <div class="step-num">3</div>
+              <h3>Play</h3>
+            </div>
+            <p>Your phone screen appears on Windows with Keymap Studio ready for your mobile games and apps.</p>
+            <div class="step-media">
+              <picture>
+                <source srcset="/media/apexbridge/onboarding-3.avif" type="image/avif" />
+                <img src="/media/apexbridge/onboarding-3.webp" alt="ApexBridge onboarding step 3: live mirroring and controls" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </article>
+        </div>
+
+        <div class="glass-card usb-guide-card" id="usb-guide" data-reveal>
+          <div class="usb-guide-head">
+            <div>
+              <h3 class="usb-guide-title">Select your phone brand for exact USB debugging steps</h3>
+              <p class="usb-active-meta" id="usb-active-meta"></p>
+            </div>
+            <div class="usb-guide-controls">
+              <input id="usb-brand-search" type="search" class="usb-search-input" placeholder="Search brand or model (e.g. Redmi, OnePlus, Pixel)..." aria-label="Search phone brand or model" />
+              <select id="usb-brand-select" class="usb-select" aria-label="Phone brand and model"></select>
+            </div>
+          </div>
+          <div class="usb-quick-pills" id="usb-quick-pills" aria-label="Popular phone brands"></div>
+          <ol class="usb-steps-grid" id="usb-brand-steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Feature story -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Built for real-phone speed and control.</h2>
+          <p>Core mirroring, Keymap Studio, aim lock, and apps are free forever. Pro adds macros, PC audio, recording, screen-off, and fine-tuning.</p>
+        </div>
+
+        <div class="feature-story-grid">
+          <div class="feature-cards-col">
+            <article class="feature-card is-active" data-feature-id="mirror">
+              <div class="feature-card-head"><h3>Smooth, low-latency mirroring</h3></div>
+              <p>See your real Android screen on Windows with GPU decoding and 60, 90, or 120 fps options.</p>
+              <ul class="feature-bullets"><li>USB or same-network Wi-Fi mirroring</li><li>60 / 90 / 120 fps preset options</li><li>Hardware-accelerated GPU video decoding</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/mirror-poster.avif" alt="Phone plugged into PC with ApexBridge mirroring live" loading="lazy" /><div class="feature-pair-inset"><img src="/media/apexbridge/hero-ui-poster.avif" alt="Real ApexBridge Keymap Studio UI" loading="lazy" /></div></div>
+            </article>
+
+            <article class="feature-card" data-feature-id="keymap">
+              <div class="feature-card-head"><h3>Keymap Studio</h3></div>
+              <p>Drag touch controls onto your screen and bind any key or mouse button. Free includes 1 custom config plus presets; Pro adds unlimited configs.</p>
+              <ul class="feature-bullets"><li>Visual drag-and-drop control palette</li><li>Free: 1 custom config plus shipped presets</li><li>Pro: unlimited custom configs</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/keymap-studio-poster.avif" alt="ApexBridge Keymap Studio overlay and control palette" loading="lazy" /></div>
+            </article>
+
+            <article class="feature-card" data-feature-id="aim">
+              <div class="feature-card-head"><h3>Aim lock and fire modes</h3></div>
+              <p>Lock your mouse for smooth camera look and bind left-click to fire, with instant cursor toggle.</p>
+              <ul class="feature-bullets"><li>Dedicated Aim Lock / Cursor toggle</li><li>Left-click fire binding while aimed</li><li>Clean HUD indicator for active mode</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/aim-fire-poster.avif" alt="Mouse and keyboard aim-lock control close-up" loading="lazy" /><div class="feature-pair-inset"><img src="/media/apexbridge/hero-ui-poster.avif" alt="Real ApexBridge Aim and Fire HUD controls" loading="lazy" /></div></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="scripts">
+              <div class="feature-card-head">
+                <h3>Scripts (macros)</h3>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Build multi-step tap and wait sequences with the Guided Script editor and bind them to a single key.</p>
+              <ul class="feature-bullets"><li>Guided Script editor with tap and wait steps</li><li>Reorderable macro steps and delays</li><li>Trigger reliably from one keybind</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/scripts-poster.avif" alt="ApexBridge Guided Script macro editor" loading="lazy" /></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="creator">
+              <div class="feature-card-head">
+                <h3>Record and stream</h3>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Capture MP4 + AAC gameplay directly inside ApexBridge or open a clean feed window for OBS with Streamer mode.</p>
+              <ul class="feature-bullets"><li>In-app hardware MP4 / AAC recording</li><li>Clean OBS feed window without HUD clutter</li><li>Streamer mode hides overlays on capture</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/creator-poster.avif" alt="Creator desk setup" loading="lazy" /><div class="feature-pair-inset"><img src="/media/apexbridge/creator-ui-poster.avif" alt="Real ApexBridge recording and clean-feed window" loading="lazy" /></div></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="audio">
+              <div class="feature-card-head">
+                <h3>Phone sound on your PC</h3>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Route your Android phone’s audio directly to your PC headphones or speakers with low-latency WASAPI playback.</p>
+              <ul class="feature-bullets"><li>Listen on PC headphones while playing</li><li>Low-latency WASAPI audio output</li><li>Requires Android 11 or newer</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/audio-poster.avif" alt="Phone audio routed to PC headphones" loading="lazy" /><div class="feature-pair-inset"><img src="/media/apexbridge/pro-locks.avif" alt="Real ApexBridge Phone Audio Forwarding Pro switch" loading="lazy" /></div></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="screenoff">
+              <div class="feature-card-head">
+                <h3>Phone screen off while you play</h3>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Keep your phone display completely dark to save battery and reduce heat while your PC monitor keeps mirroring.</p>
+              <ul class="feature-bullets"><li>Turns off physical phone screen</li><li>Reduces phone battery drain and heat</li><li>PC monitor continues mirroring normally</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/screenoff-poster.avif" alt="Phone screen off while PC keeps mirroring" loading="lazy" /><div class="feature-pair-inset"><img src="/media/apexbridge/pro-locks.avif" alt="Real ApexBridge Screen Off Pro switch" loading="lazy" /></div></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="gamepad">
+              <div class="feature-card-head">
+                <h3>Controller support</h3>
+                <div class="feature-card-badges">
+                  <span class="beta-pill">Beta</span>
+                  <span class="pro-pill">Pro</span>
+                </div>
+              </div>
+              <p>Map XInput controllers to touch controls or pass controller input straight through with UHID.</p>
+              <ul class="feature-bullets"><li>XInput controller-to-touch mapping</li><li>Visual controller mapping screen</li><li>Early beta, improving every release</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/gamepad-poster.avif" alt="ApexBridge controller mapping drawer" loading="lazy" /></div>
+            </article>
+
+            <article class="feature-card" data-feature-id="apps">
+              <div class="feature-card-head"><h3>Apps and Files</h3></div>
+              <p>Launch any installed Android app from the PC drawer or drag and drop files straight onto your phone.</p>
+              <ul class="feature-bullets"><li>App drawer launches phone apps from PC</li><li>Drag-and-drop file transfer onto the window</li><li>Desktop typing support built in</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/apps-files-poster.avif" alt="ApexBridge Apps drawer and drag-and-drop file transfer" loading="lazy" /></div>
+            </article>
+
+            <article class="feature-card is-pro" data-feature-id="tuning">
+              <div class="feature-card-head">
+                <h3>Fine-tuning</h3>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Dial in manual FPS, bitrate, resolution, low-delay video modes, and advanced keymap physics sliders.</p>
+              <ul class="feature-bullets"><li>Manual FPS, Mbps bitrate, and max size</li><li>Fast / Low Delay / VSync &amp; codec selection</li><li>Accel cap, power, walk radius &amp; delay sliders</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/tuning-poster.avif" alt="ApexBridge stream tuning and advanced video controls" loading="lazy" /></div>
+            </article>
+
+            <article class="feature-card" data-feature-id="account">
+              <div class="feature-card-head"><h3>Celera account</h3></div>
+              <p>Sign in once from the desktop app to link your PC, manage connected devices on the web, and activate Pro.</p>
+              <ul class="feature-bullets"><li>Free features never require an account</li><li>Sign in once with browser hand-off</li><li>Manage or revoke connected PCs online</li></ul>
+              <div class="feature-inline-media"><img src="/media/apexbridge/pro-locks.avif" alt="Celera account and ApexBridge device status" loading="lazy" /></div>
+            </article>
+          </div>
+
+          <div class="feature-sticky-col">
+            <div class="feature-stage">
+              <div class="feature-stage-layer" id="feature-stage-layer">
+                <video muted loop playsinline preload="none" poster="/media/apexbridge/mirror-poster.avif" data-video-stem="/media/apexbridge/mirror" aria-label="Phone plugged into PC with ApexBridge mirroring live"></video>
+                <div class="feature-pair-inset">
+                  <video muted loop playsinline preload="none" poster="/media/apexbridge/hero-ui-poster.avif" data-video-stem="/media/apexbridge/hero-ui" aria-label="Real ApexBridge UI capture"></video>
+                </div>
+              </div>
+            </div>
+            <div class="feature-stage-caption" id="feature-stage-caption">Smooth, low-latency mirroring</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Interactive playground -->
+    <section class="section" id="try-it">
+      <div class="container playground-wrap">
+        <div data-reveal>
+          <h2>Feel the keymap HUD before you install.</h2>
+          <p>Click inside the frame or tap the keys on touch screens. Press <kbd class="mono">W A S D</kbd> to steer the joystick, <kbd class="mono">Space</kbd>, <kbd class="mono">R</kbd>, <kbd class="mono">M</kbd>, click to fire, or press <kbd class="mono">`</kbd> to toggle <strong>Aim Lock / Cursor</strong>.</p>
+          <p class="muted">Pointer and keyboard events stay scoped to the frame so the page still scrolls normally.</p>
+        </div>
+
+        <div class="playground-phone" id="playground-frame" tabindex="0" role="application" aria-label="Interactive ApexBridge keymap playground. Focus and press W, A, S, D, Space, R, M, or backtick.">
+          <div class="playground-screen">
+            <picture>
+              <source srcset="/media/apexbridge/playground-bg.avif" type="image/avif" />
+              <img src="/media/apexbridge/playground-bg.webp" alt="Abstract dark cyan backdrop inside interactive keymap frame" loading="lazy" decoding="async" />
+            </picture>
+
+            <div class="playground-toast" id="playground-toast" aria-live="polite">Aim Lock</div>
+
+            <div class="playground-joystick" aria-hidden="true">
+              <div class="playground-dot" id="playground-dot"></div>
+            </div>
+
+            <button type="button" class="keycap" data-key="w" style="left:16.5%;bottom:43%;">W</button>
+            <button type="button" class="keycap" data-key="a" style="left:6.5%;bottom:25%;">A</button>
+            <button type="button" class="keycap" data-key="s" style="left:16.5%;bottom:8%;">S</button>
+            <button type="button" class="keycap" data-key="d" style="left:26.5%;bottom:25%;">D</button>
+
+            <button type="button" class="keycap" data-key="lmb" style="right:10%;bottom:24%;">LMB Fire</button>
+            <button type="button" class="keycap" data-key="space" style="right:28%;bottom:14%;">Space</button>
+            <button type="button" class="keycap" data-key="r" style="right:14%;top:22%;">R</button>
+            <button type="button" class="keycap" data-key="m" style="left:45%;top:14%;">M</button>
+            <button type="button" class="keycap" data-key="backquote" style="left:6%;top:14%;">` Aim Lock</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Free vs Pro -->
+    <section class="section" id="pro">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Start free. Upgrade only for Pro tools.</h2>
+          <p>Core mirroring and keymapping never require a subscription or an account.</p>
+        </div>
+
+        <div class="pricing-controls">
+          <div class="pill-switch" role="group" aria-label="Billing cycle">
+            <button id="cmp-cyc-monthly" type="button">Monthly</button>
+            <button id="cmp-cyc-yearly" type="button" class="active">Yearly (Save ~15%)</button>
+          </div>
+        </div>
+
+        <div class="compare-grid">
+          <div class="plan-col">
+            <h3 class="plan-name-title">Free</h3>
+            <div class="plan-price-big">&#8377;0 <span>forever</span></div>
+            <p class="muted">No account needed for core mirroring and keymapping.</p>
+            <ul class="compare-list" id="free-rows"></ul>
+            <a class="btn btn-secondary" href="#download" style="margin-top:auto;">Download Free</a>
+          </div>
+
+          <div class="plan-col pro-col">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+              <h3 class="plan-name-title">Celera Pro</h3>
+              <span class="pro-pill">Pro</span>
+            </div>
+            <div class="plan-price-big" id="pro-price-display">&#8377;499 <span>/ year</span></div>
+            <p class="muted" id="pro-tax-note">INR, tax-inclusive (GST). Includes ApexBridge Pro plus unlimited Timeline Reel exports.</p>
+            <ul class="compare-list" id="free-vs-pro-rows"></ul>
+            <a class="btn btn-gold" href="/pricing" style="margin-top:auto;">See Pro pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Hardware Signal Architecture & Real Phone vs Emulator -->
+    <section class="section" id="why-real-phone">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Play on your phone, not inside a virtual Android box.</h2>
+          <p>Direct C++ hardware bridging avoids virtual machine bloat and keeps every app native on your device.</p>
+        </div>
+
+        <div class="diagram-shell" data-reveal>
+          <div class="diagram-scroll">
+            <svg id="bridge-arch-svg" viewBox="0 0 880 264" role="img" aria-labelledby="bridge-arch-title bridge-arch-desc">
+              <title id="bridge-arch-title">ApexBridge Direct Hardware Signal Architecture</title>
+              <desc id="bridge-arch-desc">Orthogonal schematic showing keyboard and mouse inputs flowing through ApexBridge C++ Core over USB-C ADB to a real Android phone while D3D11 video and WASAPI audio stream back to Windows without an Android emulator VM.</desc>
+              <defs>
+                <marker id="arch-arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#00d4ff" />
+                </marker>
+                <marker id="arch-arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#22c55e" />
+                </marker>
+                <marker id="arch-arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#82828c" />
+                </marker>
+              </defs>
+
+              <!-- Arrows drawn before nodes -->
+              <line x1="196" y1="72" x2="264" y2="72" stroke="#00d4ff" stroke-width="1.5" marker-end="url(#arch-arrow-cyan)" />
+              <line x1="460" y1="72" x2="536" y2="72" stroke="#00d4ff" stroke-width="1.5" marker-end="url(#arch-arrow-cyan)" />
+              <path d="M 588 112 L 588 194 Q 588 202 580 202 L 460 202" fill="none" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arch-arrow-green)" />
+              <line x1="676" y1="112" x2="676" y2="168" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arch-arrow-green)" />
+              <line x1="264" y1="202" x2="196" y2="202" stroke="#82828c" stroke-width="1.5" marker-end="url(#arch-arrow-muted)" />
+
+              <!-- Label opaque masks placed strictly with 8px+ gap from strokes -->
+              <rect x="200" y="48" width="60" height="16" rx="2" fill="#0e0e11" />
+              <text x="230" y="59" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="10">0.013 MS</text>
+
+              <rect x="464" y="48" width="68" height="16" rx="2" fill="#0e0e11" />
+              <text x="498" y="59" text-anchor="middle" fill="#00d4ff" font-family="JetBrains Mono, monospace" font-size="10">USB-C ADB</text>
+
+              <rect x="598" y="138" width="64" height="16" rx="2" fill="#0e0e11" />
+              <text x="630" y="149" text-anchor="middle" fill="#22c55e" font-family="JetBrains Mono, monospace" font-size="10">120 FPS</text>
+
+              <rect x="688" y="132" width="76" height="16" rx="2" fill="#0e0e11" />
+              <text x="726" y="143" text-anchor="middle" fill="#22c55e" font-family="JetBrains Mono, monospace" font-size="10">WASAPI PC</text>
+
+              <rect x="204" y="178" width="52" height="16" rx="2" fill="#0e0e11" />
+              <text x="230" y="189" text-anchor="middle" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="10">42 MB</text>
+
+              <!-- Node 1: Desktop Peripherals -->
+              <rect x="24" y="36" width="172" height="72" rx="6" fill="#09090b" />
+              <rect x="24" y="36" width="172" height="72" rx="6" fill="#141418" stroke="#34343e" stroke-width="1" />
+              <text x="40" y="64" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Keyboard and mouse</text>
+              <text x="40" y="86" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="11">Raw Windows HID</text>
+
+              <!-- Node 2 (Focal 1): ApexBridge C++ Core -->
+              <rect x="264" y="32" width="196" height="80" rx="6" fill="#09090b" />
+              <rect x="264" y="32" width="196" height="80" rx="6" fill="#1c1c22" stroke="#00d4ff" stroke-width="1.5" />
+              <text x="280" y="62" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">ApexBridge core</text>
+              <text x="280" y="86" fill="#00d4ff" font-family="JetBrains Mono, monospace" font-size="11">Touch + aim synth</text>
+
+              <!-- Node 3 (Focal 2): Real Android Phone -->
+              <rect x="536" y="32" width="188" height="80" rx="6" fill="#09090b" />
+              <rect x="536" y="32" width="188" height="80" rx="6" fill="#1c1c22" stroke="#00d4ff" stroke-width="1.5" />
+              <text x="552" y="62" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Real Android phone</text>
+              <text x="552" y="86" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="11">Native mobile app</text>
+
+              <!-- Node 4: D3D11 Display Engine -->
+              <rect x="264" y="168" width="196" height="68" rx="6" fill="#09090b" />
+              <rect x="264" y="168" width="196" height="68" rx="6" fill="#141418" stroke="#22c55e" stroke-width="1" />
+              <text x="280" y="196" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">D3D11 viewport</text>
+              <text x="280" y="218" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="11">GPU NV12 + HUD</text>
+
+              <!-- Node 5: Audio & OBS Capture -->
+              <rect x="536" y="168" width="188" height="68" rx="6" fill="#09090b" />
+              <rect x="536" y="168" width="188" height="68" rx="6" fill="#141418" stroke="#34343e" stroke-width="1" />
+              <text x="552" y="196" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Headset and OBS</text>
+              <text x="552" y="218" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="11">Android 11+ audio</text>
+
+              <!-- Node 6: Footprint Result -->
+              <rect x="24" y="168" width="172" height="68" rx="6" fill="#09090b" />
+              <rect x="24" y="168" width="172" height="68" rx="6" fill="#141418" stroke="#34343e" stroke-width="1" />
+              <text x="40" y="196" fill="#f4f4f6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Zero Android VM</text>
+              <text x="40" y="218" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="11">No virtual box</text>
+            </svg>
+          </div>
+          <div class="diagram-legend" aria-label="Diagram key">
+            <span class="legend-item"><span class="legend-swatch is-cyan" aria-hidden="true"></span>Focal bridge path</span>
+            <span class="legend-item"><span class="legend-swatch is-green" aria-hidden="true"></span>Direct media return</span>
+            <span class="legend-item"><span class="legend-swatch" aria-hidden="true"></span>Windows host endpoint</span>
+          </div>
+        </div>
+
+        <div class="pillars-bento">
+          <article class="glass-card pillar-lead" data-reveal>
+            <h3>Your real phone</h3>
+            <p>Your own apps, accounts, and mobile game progress are already there. Nothing to reinstall or re-verify.</p>
+          </article>
+          <article class="glass-card" data-reveal>
+            <h3>Lighter on your PC</h3>
+            <p>No virtual Android OS running on Windows. Your phone runs the app while Windows handles display and input.</p>
+          </article>
+          <article class="glass-card" data-reveal>
+            <h3>Your data stays local</h3>
+            <p>Screen video and audio stream directly over your own USB cable or Wi-Fi. Accounts store only email, handle, plan, and device tokens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8b. Demo video -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>See ApexBridge in action.</h2>
+          <p>A short walkthrough covering USB setup, Keymap Studio, Aim Lock, and Pro tools.</p>
+        </div>
+
+        <div class="demo-frame" id="demo-player-stage">
+          <picture>
+            <source srcset="/media/apexbridge/demo-poster.avif" type="image/avif" />
+            <img src="/media/apexbridge/demo-poster.webp" alt="ApexBridge demo walkthrough preview" loading="lazy" decoding="async" />
+          </picture>
+          <div class="demo-placeholder-overlay">
+            <button type="button" class="demo-play-btn" aria-disabled="true" aria-label="Demo video coming soon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            </button>
+            <span class="beta-pill">Demo video coming soon</span>
+          </div>
+        </div>
+
+        <div class="demo-chapters" id="demo-chapters" aria-label="Demo chapters"></div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Honest answers.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" id="faq-usb-debugging">
+            <summary>Do I need root? How do I turn on USB debugging for my phone?</summary>
+            <p>No root is required. ApexBridge uses Android’s built-in USB debugging (ADB) and the open-source scrcpy core. Use the <a href="#usb-guide">Interactive Phone Brand Guide above</a> to see the exact menu path and any brand-specific security toggles for your phone.</p>
+          </details>
+          <details class="faq-item" id="faq-phones">
+            <summary>Which phones work?</summary>
+            <p>Any Android phone running Android 5.0 or newer. Routing phone audio to your PC requires Android 11 or newer.</p>
+          </details>
+          <details class="faq-item" id="faq-wifi">
+            <summary>Does it work over Wi-Fi?</summary>
+            <p>Yes. You can pair over Wi-Fi with a QR code or IP address on the same network. A USB cable gives the lowest delay.</p>
+          </details>
+          <details class="faq-item" id="faq-free">
+            <summary>Is it free?</summary>
+            <p>Yes. Core mirroring, aim lock, fire mode, 1 custom config, and apps/files are free forever. <a href="#pro">Pro includes extra tools</a> and renews automatically (UPI AutoPay or card); you can cancel any time from your account.</p>
+          </details>
+          <details class="faq-item" id="faq-bans">
+            <summary>Can games ban me for using it?</summary>
+            <p>Some games’ rules don’t allow third-party input tools. Check the rules of each game you play. ApexBridge doesn’t modify games or your phone.</p>
+          </details>
+          <details class="faq-item" id="faq-smartscreen">
+            <summary>Why does Windows show “Windows protected your PC”?</summary>
+            <p>Only while the installer isn’t code-signed yet: click <strong>More info</strong> then <strong>Run anyway</strong> to continue installation.</p>
+          </details>
+          <details class="faq-item" id="faq-privacy">
+            <summary>What data is stored and where?</summary>
+            <p>Screen video and audio never leave your PC and phone pair. Your Celera account stores only your email, username, subscription plan, and linked device tokens.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Download -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-box" data-reveal>
+          <h2>Get ApexBridge for Windows.</h2>
+          <p>Windows 10/11 64-bit, Android 5.0+ phone with USB debugging (phone audio: Android 11+), USB cable or same Wi-Fi network.</p>
+
+          <div data-windows-only>
+            <div class="hero-cta-row">
+              <div class="download-stack download-stack-primary">
+                <a class="ms-store-cta" href="https://apps.microsoft.com/detail/9N670V6K3D3K" target="_blank" rel="noopener noreferrer" data-ms-store aria-label="Download from Microsoft Store">
+                  <img src="/ms-store-icon.svg" alt="" width="34" height="34" aria-hidden="true" />
+                  <span class="ms-store-cta-text">
+                    <span class="ms-store-cta-top">
+                      <span class="ms-store-kicker">Recommended</span>
+                      <span class="ms-store-sub">Official Microsoft Store</span>
+                    </span>
+                    <span class="ms-store-title">Download from Microsoft Store</span>
+                  </span>
+                  <svg class="ms-store-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <span class="release-meta mono ms-rec-note">Store-signed installer, automatic updates, zero SmartScreen warnings</span>
+              </div>
+              <div class="download-stack download-stack-secondary">
+                <a class="btn btn-secondary btn-compact" href="https://github.com/genos97/apexbridge-releases/releases/latest" data-download-primary>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Direct installer (.exe)
+                </a>
+                <span class="release-meta mono" data-release-meta>v2.1.6, 11 MB, Windows 10/11 64-bit</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="non-win-box" data-non-windows-box hidden>
+            <strong>ApexBridge is for Windows PCs</strong>
+            <div class="non-win-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-copy-link>Copy download link</button>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/genos97/apexbridge-releases/releases/latest" data-email-link>Email me the link</a>
+            </div>
+          </div>
+
+          <div class="verify-links-row">
+            <a href="https://github.com/genos97/apexbridge-releases/releases/latest" data-checksum-link>Verify file: SHA-256 (SHA256SUMS.txt)</a>
+            <a href="https://github.com/genos97/apexbridge-releases/releases/latest" data-changelog-link>Release notes &amp; changelog</a>
+          </div>
+
+          <div class="started-panel" id="download-started-panel" hidden role="region" aria-label="Download started instructions">
+            <div class="started-panel-head">
+              <h3>Your download has started</h3>
+              <button type="button" class="btn btn-secondary btn-sm" id="download-started-close">Close</button>
+            </div>
+            <ol class="started-list">
+              <li>Open <code class="mono">ApexBridge-Setup.exe</code> from your downloads.</li>
+              <li data-smartscreen-step>If Windows shows <strong>“Windows protected your PC”</strong>, click <strong>More info</strong> then <strong>Run anyway</strong>.</li>
+              <li>Open ApexBridge and connect your phone (<a href="#how-it-works">How it works</a>).</li>
+            </ol>
+            <div class="started-links">
+              <span>Didn’t start? <a id="download-started-retry" href="https://github.com/genos97/apexbridge-releases/releases/latest">Try again</a></span>
+              <a href="https://github.com/genos97/apexbridge-releases/releases/latest" data-checksum-link>Verify file: SHA-256</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2>Questions or feedback?</h2>
+          <p id="ct-direct-email" hidden></p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="ct-name">Name</label>
+            <input id="ct-name" type="text" maxlength="100" required />
+            <div class="field-err" data-ct-err="name"></div>
+          </div>
+          <div class="field">
+            <label for="ct-email">Email</label>
+            <input id="ct-email" type="email" maxlength="254" required />
+            <div class="field-err" data-ct-err="email"></div>
+          </div>
+          <div class="field">
+            <label for="ct-topic">Topic</label>
+            <select id="ct-topic" required>
+              <option value="Support">Support</option>
+              <option value="Billing">Billing</option>
+              <option value="Partnership">Partnership</option>
+              <option value="Press">Press</option>
+              <option value="Other">Other</option>
+            </select>
+            <div class="field-err" data-ct-err="topic"></div>
+          </div>
+          <div class="field">
+            <label for="ct-message">Message</label>
+            <textarea id="ct-message" rows="4" maxlength="2000" required></textarea>
+            <div class="field-meta-row">
+              <div class="field-err" data-ct-err="message"></div>
+              <span id="ct-count" class="mono">0 / 2000</span>
+            </div>
+          </div>
+          <label class="consent-row">
+            <input id="ct-consent" type="checkbox" required />
+            <span>I agree to the <a href="/privacy">Privacy Policy</a> so Celera can reply to my message.</span>
+          </label>
+          <div class="field-err" data-ct-err="consent"></div>
+
+          <div class="submit-row">
+            <button id="ct-submit" type="submit" class="btn btn-primary">Send message</button>
+            <span id="ct-status" class="status-note" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/">Celera</a>
+          <a href="#hero">ApexBridge</a>
+          <a href="/timeline">Timeline Reel</a>
+          <a href="/pricing">Pricing</a>
+          <a href="#download">Download</a>
+          <a href="/account">Account</a>
+          <a href="#contact">Contact</a>
+          <a href="/terms">Terms</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/refunds">Refunds</a>
+        </nav>
+        <span>© Celera</span>
+      </div>
+      <div>Lifestyle scenes are AI-generated. App screens show the real ApexBridge.</div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/product/main.ts"></script>
+</body>
+</html>

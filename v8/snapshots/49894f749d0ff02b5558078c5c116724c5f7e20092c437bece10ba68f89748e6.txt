@@ -1,0 +1,1 @@
+Self-built npm workaround script 'gst-invoice-india': Indian GST invoice maths with zero dependencies: CGST/SGST/IGST split, GSTIN check digit, financial year numbering, amount in words (lakh/crore), UPI pay links and QR codes as SVG, and GST e-invoice (IRP schema 1.1) JSON. TypeScript types included.

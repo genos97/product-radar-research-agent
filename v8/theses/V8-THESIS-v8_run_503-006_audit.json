@@ -1,0 +1,55 @@
+{
+  "thesis_id": "V8-THESIS-v8_run_503-006",
+  "wedge": "Relabel and reprice away from generic 'leads_crm consumer $12/yr': build a B2B Shopify Renewal & Usage-Overage Guard ($49 to $99/mo for stores spending $500+/mo on apps) sending 72h pre-cycle spike alerts + dispute evidence packets for Loox/Omnisend/Bold/Privy.",
+  "channel": "Shopify App Store SEO (targeting billing shock / overage alerts), Shopify merchant communities & agencies managing 5+ stores; NOT consumer Shorts virality.",
+  "audit_note": "Strongest explicit commercial-spend thesis in V8: 8 of 28 evidence rows carry explicit money.basis_quote strings (Loox EUR 362.31, $399.99, $49.99/mo; Loop chargeback; Bold double-charged; Omnisend $750; Privy $15 -> $45+). However, pipeline labelling is deeply flawed: (1) misclassified as 'leads_crm' and 'consumer_viral_freemium' at hardcoded $12/yr * 1.2M buyers ($14.4M/yr); (2) polluted by 4 unrelated US Federal Register notices (FDA debarment, CFPB, MBaer bank, GENIUS Act stablecoin) plus Justdial ECS and BharatPe support complaints; (3) directly overlaps with free Watchdog App Spend Audit on Shopify App Store and low-cost AppTrim.",
+  "verified_incumbents": [
+    {
+      "name": "Watchdog: App Spend Audit",
+      "pricing": "Free ($0)",
+      "note": "Direct free Shopify App Store incumbent mapping duplicate apps, hidden charges, and invoice-confirmed spend",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "AppTrim (App Spend Tracker)",
+      "pricing": "Free (1 invoice); $9 one-time/invoice; $15/mo unlimited; $499 expert audit",
+      "note": "Direct incumbent spotting duplicate apps and uninstalled apps still billing via PDF/CSV upload",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "Shopify Subscriptions (Native)",
+      "pricing": "$0 free (no subscriber caps, standard payment fees only)",
+      "note": "Free native replacement eroding Bold Subscriptions legacy pricing",
+      "url": "https://apps.shopify.com/"
+    },
+    {
+      "name": "Shopify Email (Native)",
+      "pricing": "10,000 free emails/mo; $1.00/1k (10k to 300k); abandoned checkout free",
+      "note": "Send-volume pricing undercuts contact-tier billing shock (Omnisend/Klaviyo)",
+      "url": "https://www.shopify.com/email-marketing"
+    },
+    {
+      "name": "Judge.me",
+      "pricing": "Forever Free ($0 unlimited reviews + video uploads); Awesome $15/mo flat",
+      "note": "Directly undercuts Loox ($49.99/mo + $50 per extra 300 orders; $299.99 Unlimited)",
+      "url": "https://judge.me/pricing"
+    },
+    {
+      "name": "TeleCRM / Kylas (India SMB CRM)",
+      "pricing": "TeleCRM ~INR 799/user/mo annual (min 3 users); Kylas ~INR 12,999/mo flat unlimited users",
+      "note": "Relevant only to the conflated Justdial India SMB subset — crowded Indian CRM market",
+      "url": "https://kylas.io/pricing"
+    }
+  ],
+  "freemium_5gate_verdict": {
+    "output_viral_hook": "FAIL - Confidential Shopify billing invoices and vendor charge disputes are never shared publicly.",
+    "paywall_trigger": "WEAK - Watchdog is free and AppTrim starts at $9 one-time / $15/mo, compressing generic invoice-audit pricing.",
+    "free_default_survival": "FAIL - Free Watchdog + free native Shopify Subscriptions/Email undercut a basic duplicate-app checklist.",
+    "repeat_multi_use": "PARTIAL - High fix-once churn after cancelling duplicate apps unless live mid-cycle usage-tier pacing recurs monthly.",
+    "build_effort_le_2w": "PASS - Read-only Shopify Billing API / invoice CSV parser + duplicate/overage anomaly diff builds within <=2 weeks.",
+    "pass_count": "1.5/5",
+    "verdict": "FAIL"
+  },
+  "recommended_verdict": "NARROW_AND_TEST",
+  "why_this_could_fail": "Watchdog: App Spend Audit is already $0 free on the Shopify App Store and AppTrim is $9/$15/mo, squeezing SaaS margin; merchants may churn after fixing a single double-billing bug (fix-once churn); and Shopify could expose usage-cap alerts natively inside Admin billing settings."
+}

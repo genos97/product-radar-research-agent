@@ -1,0 +1,2110 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "updated": {
+          "label": "2026-11-26T12:36:12-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.22"
+        },
+        "id": {
+          "label": "14838199741"
+        },
+        "title": {
+          "label": "How can an app designed for marketing be this bad"
+        },
+        "content": {
+          "label": "Bug ridden, limited features. Can’t even update a recipient list. It very much causes uncertainty and anxiety over whether a mailing (its core function) will be delivered properly or to the right audience. If you can’t build an app, don’t offer it. Terrible in this day and age of AI best to look somewhere else.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-11-08T21:45:24-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.21"
+        },
+        "id": {
+          "label": "14768500210"
+        },
+        "title": {
+          "label": "Cant sign-in"
+        },
+        "content": {
+          "label": "If you have google sign in vis the website, then you cannot access the app. Terrible flaw!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-10-09T14:05:10-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.19"
+        },
+        "id": {
+          "label": "14647295266"
+        },
+        "title": {
+          "label": "Google Login"
+        },
+        "content": {
+          "label": "Why can’t I log in with Google? It’s incredibly poor design to punish users for signing up with Google.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-09-09T16:30:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.17"
+        },
+        "id": {
+          "label": "14531011649"
+        },
+        "title": {
+          "label": "Love Mailchimp!!"
+        },
+        "content": {
+          "label": "I’ve been using this email marketing platform for over eight years and love it. They are continuously making small upgrades and improvements but they guide you through the process so it never feels overwhelming or difficult. I also love all of the analytics they provide which helps us understand who we need to reach in our campaigns. Highly recommend this marketing platform!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-08-26T13:43:49-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.17"
+        },
+        "id": {
+          "label": "14475631994"
+        },
+        "title": {
+          "label": "Doesn’t scroll. Pointless app"
+        },
+        "content": {
+          "label": "Doesn’t work at all on mobile. Won’t scroll at all gets\nStuck. Terrible.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-30T16:39:10-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "2026.14"
+        },
+        "id": {
+          "label": "14368389673"
+        },
+        "title": {
+          "label": "Handy for a quick change, but…"
+        },
+        "content": {
+          "label": "I use this phone app only occasionally. It’s nice for a quick change when I’m not near a computer. But I schedule my emails and it won’t schedule. You’ll get 5 stars when you add that feature to the app",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-15T05:25:38-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "2026.13"
+        },
+        "id": {
+          "label": "14305951981"
+        },
+        "title": {
+          "label": "Disappointing"
+        },
+        "content": {
+          "label": "So many features are either not available on the mobile app or extremely difficult to use. The UI should not be so limiting in this day and age. Can’t even schedule a post to send later on the mobile app. And that’s just the half of it. \nDevelopers - please rebuild with all the features.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-07-02T12:06:37-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2026.12"
+        },
+        "id": {
+          "label": "14254937143"
+        },
+        "title": {
+          "label": "Can’t resend to select audience members"
+        },
+        "content": {
+          "label": "Trying to resend an existing campaign to specific audience members gives an “empty audience” error, even after confirming the audience selections.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-06-29T09:20:47-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.12"
+        },
+        "id": {
+          "label": "14241556643"
+        },
+        "title": {
+          "label": "Love it"
+        },
+        "content": {
+          "label": "I really do love this newsletter format, its perfect.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-05-24T06:11:09-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2026.9"
+        },
+        "id": {
+          "label": "14100536501"
+        },
+        "title": {
+          "label": "No Google Login???"
+        },
+        "content": {
+          "label": "Can’t log in because I created my account on desktop with Google login, which does not exist on this app. Can’t add a password on desktop so I can log in on the app. Catch 22 makes this app pointless, for me at least. \n\nI’m sure it works great for someone out there that can actually log in.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-04-06T05:44:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.6.2"
+        },
+        "id": {
+          "label": "13928561574"
+        },
+        "title": {
+          "label": "Completely useless app"
+        },
+        "content": {
+          "label": "This app does absolutely nothing you want to. You’re better off assuming it isn’t gonna work then relying on it to work and then running into the circumstance like I do where nothing will work.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-30T14:43:03-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.6"
+        },
+        "id": {
+          "label": "13904819047"
+        },
+        "title": {
+          "label": "Never works"
+        },
+        "content": {
+          "label": "Can't get a page with a log-in field. It keeps saying Whoops! Try again. I have tried again vountless times and no option works. Finally deleted it.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-30T00:31:26-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.5"
+        },
+        "id": {
+          "label": "13902567330"
+        },
+        "title": {
+          "label": "Easy to use"
+        },
+        "content": {
+          "label": "I love how easy it is to use and add emails",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-22T11:19:57-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.5"
+        },
+        "id": {
+          "label": "13875974413"
+        },
+        "title": {
+          "label": "App usage"
+        },
+        "content": {
+          "label": "This app is easy to use",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-11T17:20:05-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13838563963"
+        },
+        "title": {
+          "label": "Used to be decent, no longer works on iOS and support is horrendous"
+        },
+        "content": {
+          "label": "The mobile app worked fine for years, but suddenly stopped working on all my iOS devices.  Takes a week to get any response from support and they keep sending out the same canned “turn your device off and turn it on again” messages over and over again.  There is literally no support and this is not an inexpensive platform.  I am actively looking to replace them and will never recommend Mailchimp to anyone again.\n\nUPDATE:  got a reply from Mailchimp apologizing (due to my review) for the repeat “copy and paste” support replies and asked me to email them to escalate. I did what they asked and they responded with another exact copy and paste list of instructions which they have already sent and I had already tried several times and don’t work. It’s a joke at this point, beyond frustrating. They really don’t seem to care about their customers at all. To add insult to injury, the sent an email telling me that the monthly fee is going up again.  After being a Mailchimp customer for about 10 years, it’s time to find a replacement.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-11T07:55:42-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13837099923"
+        },
+        "title": {
+          "label": "No access to Google Login"
+        },
+        "content": {
+          "label": "I signed up via Google Login, and the app has no access to login via Google so cannot use it. Love mailchimp otherwise, but the app becomes useless without this feature.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-09T16:22:56-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13831720649"
+        },
+        "title": {
+          "label": "Overpriced and outdated"
+        },
+        "content": {
+          "label": "I’ve been using MailChimp since 2014 and their prices keep increasing to the point they haven’t introduced any new additions or features to an already stale platform. Their prices are too unreasonable to keep using them anymore.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-08T10:09:42-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13827428109"
+        },
+        "title": {
+          "label": "App doesn't work"
+        },
+        "content": {
+          "label": "The app no longer works! I can't login with my username and password anymore. I receive an error and have for months. I'm not able to contact support because that requires me to log into my account. The error code is \"Kimp.KimpError error code 10\". I keep the app updated but it doesn't even matter. Why am I paying for mailchimp??",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-06T23:54:53-07:00"
+        },
+        "im:rating": {
+          "label": "4"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13822357541"
+        },
+        "title": {
+          "label": "Almost Perfect"
+        },
+        "content": {
+          "label": "Really great app. My only issue is that my logo will not show up on the landing pages I generate, it only shows a blank space that reads “Logo” …yes I did toggle it on.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-03T13:04:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.4"
+        },
+        "id": {
+          "label": "13810642841"
+        },
+        "title": {
+          "label": "Can’t log in with Google"
+        },
+        "content": {
+          "label": "Why offer this option if it doesn’t work everywhere??",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-03-02T02:28:41-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.3"
+        },
+        "id": {
+          "label": "13805421338"
+        },
+        "title": {
+          "label": "The App for MailChimp is amazing!"
+        },
+        "content": {
+          "label": "I am on the go from time to time. Some of those trip I can’t bring my laptop. With the new App, I am able to do everything seamlessly. I really enjoy the app. I use it for my nonprofit projects. Would highly recommend.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-20T09:54:11-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.3"
+        },
+        "id": {
+          "label": "13770430859"
+        },
+        "title": {
+          "label": "Mailchimp on the go!"
+        },
+        "content": {
+          "label": "I love having the ability to easily check how my campaigns are doing and add contacts.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-20T09:53:07-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "2026.3"
+        },
+        "id": {
+          "label": "13770427950"
+        },
+        "title": {
+          "label": "Nice"
+        },
+        "content": {
+          "label": "Sick",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-11T09:07:06-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "2026.2"
+        },
+        "id": {
+          "label": "13738249669"
+        },
+        "title": {
+          "label": "Login sucks"
+        },
+        "content": {
+          "label": "If you signed up via google email you will no be able to login on the mobile app. Ridiculous that I pay for this and can’t even access without a computer.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-10T20:12:29-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "2026.2"
+        },
+        "id": {
+          "label": "13736338618"
+        },
+        "title": {
+          "label": "Can’t login with Google account"
+        },
+        "content": {
+          "label": "Did you create you account so that you could log in with Google!  Great!  You get the advantage of using SSO!  Unless you want to use this iPhone app. Then you have no way to login at all.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-05T10:54:16-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "2026.2"
+        },
+        "id": {
+          "label": "13716610544"
+        },
+        "title": {
+          "label": "Can’t edit campaign!"
+        },
+        "content": {
+          "label": "Please fix this bug! Can’t use app if this isn’t working! What’s the point of using the app if you can’t even edit your campaign. Like others said the edit/delete does not appear when you click on a text box or any other input.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-05T07:16:46-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2026.2"
+        },
+        "id": {
+          "label": "13715949520"
+        },
+        "title": {
+          "label": "Features missing"
+        },
+        "content": {
+          "label": "Cant delete assets. Features missing since latest update.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-02-02T15:45:20-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "2026.2"
+        },
+        "id": {
+          "label": "13706381797"
+        },
+        "title": {
+          "label": "Can’t delete or move sections"
+        },
+        "content": {
+          "label": "I like this app, it has been good for sending out a simple email. I don’t like lack of giving back bug feedback. \n\nCurrently the app won’t bring up the tab which allows you to move a section up or down, or delete it. You are just stuck. (Please fix this)",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-21T23:04:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.89"
+        },
+        "id": {
+          "label": "13661766544"
+        },
+        "title": {
+          "label": "Junk"
+        },
+        "content": {
+          "label": "Wasted 2 hours of my time attempting to getting it setup. Then when you get upset and decide it’s not for you. They make sure they attempt to confuse you on how to cancel the subscription. So that will frustrate you. Then You find it and they give you a block that asks for your account manager password and a second box it that you would think is the username, but instead they want you to type delete”, but that’s not good enough it has to be capitalized. So good job mailchimp creating the most frustrating platform I’ve ever attempted to use. Just ridiculous.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-21T21:31:00-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.89"
+        },
+        "id": {
+          "label": "13661582136"
+        },
+        "title": {
+          "label": "Free account and no desktop? Don’t bother."
+        },
+        "content": {
+          "label": "I have a free account because I have a very small list. I also run my business entirely from my ipad, which is generally not a problem… except for Mailchimp. The browser-based campaign builder doesn’t function properly (can’t drag content blocks into the layout), and the app version doesn’t offer those content blocks at all and has an extremely limited interface. Even that doesn’t work half the time. As a free account I’m not allowed to contact support at all. At this point, instead of staying with Mailchimp to grow my business to a point where I need a paid account, it makes a lot more sense to go get a paid account elsewhere. I get it, you’re not profiting off me, but if you’re not going to offer a functional product or any help whatsoever to free accounts, just don’t offer free accounts.\n\nAs for Mailchimp’s invitation for me to contact them… why? Did you create a functional iPad app in the last week? Did you reconsider your entire pricing structure? Has anything relevant to my review changed? Odds are, no, nothing whatsoever has changed and you have nothing to offer me. You just want to be seen publicly looking like you want to help. But it’s a crock. Unless you can tell me specifically what you can offer me if I were to contact you- tell me here, publicly- there’s no point in wasting yet more of my time.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-21T17:14:01-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.89"
+        },
+        "id": {
+          "label": "13660992531"
+        },
+        "title": {
+          "label": "App upgrade fail"
+        },
+        "content": {
+          "label": "Time to find a new software. \n\nWe’ve been a paid Mailchimp customer for several years and use the app at live events on multiple company-owned iPads to collect attendees and manage follow-ups.\n\nThe latest app update now requires iOS 17, which instantly made all of our older but fully functional iPads unusable. The bigger issue is that the app forces an update loop. It will not allow the previous version to run, so we’re stuck in an “Update Now” screen with no workaround.\nThis completely breaks a workflow that previously worked well:\n• Re-sending campaigns to unopened emails\n• Sending campaigns to newly added subscribers\n• Using Mailchimp live at events for data capture\n\nThese iPads still serve their purpose perfectly for events. Forcing hardware upgrades or removing access to prior app versions is not realistic for many businesses.\nMailchimp is excellent software. That’s why this is frustrating.\nAll we’re asking for:\n• Backward compatibility for older iOS versions\n• Or web-based access parity for core campaign features\n• Or the ability to continue using the last supported app version\nRight now, the app is unusable for us, which may force us to evaluate other platforms solely due to compatibility—not features.\n\nI hope someone at Mailchimp sees this and addresses it. Loyal customers shouldn’t lose working tools overnight.\niPad 4 (iPad 5th Gen) 16.7.12 os",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-11T05:39:40-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.54"
+        },
+        "id": {
+          "label": "13621109149"
+        },
+        "title": {
+          "label": "Update requires iOS 17.0 or later, not able to use"
+        },
+        "content": {
+          "label": "I own an iPad Air 2, which I realize is dated, but is still functional. I use it for much of my early morning work, and remotely in coffee shops. Previous versions of Mailchimp allowed me to easily re-send campaigns to un-opened emails OR new subscribers. This Mailchimp app upgrade requires iOS 17.0 or later, which doesn’t work for my situation. The app doesn’t even allow me to run the previous version of Mailchimp, keeping me in an “Update Now” and the app can’t update cycle. The app is now worthless to me.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "2"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "2"
+        }
+      },
+      {
+        "updated": {
+          "label": "2026-01-08T09:13:38-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.89"
+        },
+        "id": {
+          "label": "13609955184"
+        },
+        "title": {
+          "label": "Loving it!!!"
+        },
+        "content": {
+          "label": "Amazing tool for church events!!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-23T14:17:56-07:00"
+        },
+        "im:rating": {
+          "label": "3"
+        },
+        "im:version": {
+          "label": "6.66"
+        },
+        "id": {
+          "label": "13433316791"
+        },
+        "title": {
+          "label": "Limited functionality"
+        },
+        "content": {
+          "label": "Only allows you to use the app if you have the most recent iOS. Sounds reasonable on the surface but when iOS has flaws that impact functioning aside from this app and one needs to temporarily use previous iOS this a limitation. As one who has developed apps it is absolutely possible to have a broader range of flexibility on app functioning.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "2"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "3"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-11-08T15:51:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.86"
+        },
+        "id": {
+          "label": "13374125693"
+        },
+        "title": {
+          "label": "Great for managing campaigns on the go"
+        },
+        "content": {
+          "label": "Your helpful mailchimp gadget for sending campaigns on the go. Don’t use it for creating campaigns though, it won’t be much fun.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-27T05:25:53-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.84"
+        },
+        "id": {
+          "label": "13320700479"
+        },
+        "title": {
+          "label": "I normally don’t do this"
+        },
+        "content": {
+          "label": "The mailchimp app doesn’t work on the free account at least I thought o would start free to get a better understanding of how to use the app then upgrade later. Based upon the app continuously loading just to send an email. There was alot of reviews so I thought this was my best choice but I’ve come to the conclusion my best choice is a platform that works.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-14T19:04:14-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.84"
+        },
+        "id": {
+          "label": "13267734167"
+        },
+        "title": {
+          "label": "The app does not work"
+        },
+        "content": {
+          "label": "Once I go to select an email template, the page spins and never loads. I got a whole new phone now, same problem.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-10-09T19:33:02-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.83"
+        },
+        "id": {
+          "label": "13246535646"
+        },
+        "title": {
+          "label": "Perfect"
+        },
+        "content": {
+          "label": "So great to have such a great free product to send our missionary letters with. I’ve never found problems with mail chimp!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-26T02:39:43-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.82"
+        },
+        "id": {
+          "label": "13186519747"
+        },
+        "title": {
+          "label": "Shouldn’t require phone updates in order to use app"
+        },
+        "content": {
+          "label": "I recently tried to update this app and found that I was held hostage and wouldn’t be allowed to use the app/update the app  until I’ve updated my iOS. Very annoyed.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-19T12:36:44-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.63.1"
+        },
+        "id": {
+          "label": "13158270651"
+        },
+        "title": {
+          "label": "Can’t open anymore"
+        },
+        "content": {
+          "label": "The app tells me I need and update and opens the App Store. The App Store just says open app. I’m stuck in an endless loop.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-11T08:00:02-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.81"
+        },
+        "id": {
+          "label": "13125015310"
+        },
+        "title": {
+          "label": "DO NOT SIGN UP"
+        },
+        "content": {
+          "label": "SOMEBODY CONTACT ME!!!!! Im appalled with how you mistreat your clients.\n\nYou shut my account down and are forcing me to pay more and won’t let me downgrade!!!!\n\nThis is NOT legal what you are doing.\n\nI contacted sales and filled out your form and still NO ONE IS FIXING my account!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-09-04T16:47:29-07:00"
+        },
+        "im:rating": {
+          "label": "5"
+        },
+        "im:version": {
+          "label": "6.81"
+        },
+        "id": {
+          "label": "13099616001"
+        },
+        "title": {
+          "label": "Super Easy to Download"
+        },
+        "content": {
+          "label": "Just started using this application and it is very easy to use. Thank you, Mailchimp!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-08-23T21:16:03-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.80"
+        },
+        "id": {
+          "label": "13053435729"
+        },
+        "title": {
+          "label": "What happened?"
+        },
+        "content": {
+          "label": "I’ve been happily using this for 7 years but over the last few months…. Very UNHAPPY. Today I couldn’t even get “help”. I’ll have to move to another platform.😟",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-08-23T18:14:06-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.80"
+        },
+        "id": {
+          "label": "13053010764"
+        },
+        "title": {
+          "label": "MPP reporting is wrong!"
+        },
+        "content": {
+          "label": "the app keeps showing numbers that are comoletly different from the web browser version.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-30T12:22:39-07:00"
+        },
+        "im:rating": {
+          "label": "2"
+        },
+        "im:version": {
+          "label": "6.78"
+        },
+        "id": {
+          "label": "12955918589"
+        },
+        "title": {
+          "label": "Biusiness card scanning"
+        },
+        "content": {
+          "label": "Doesnt work. Disappointed. Ios 15pro max",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-27T10:43:46-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.77"
+        },
+        "id": {
+          "label": "12943461520"
+        },
+        "title": {
+          "label": "App Constantly has issues"
+        },
+        "content": {
+          "label": "If you want to throw your phone against a wall, download this app. Extremely frustrating, glitches and terrible when you need to send customer emails. The worst! I just upgraded too and it still has horrible issues! Never again!!!",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-26T20:21:04-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.54"
+        },
+        "id": {
+          "label": "12941028218"
+        },
+        "title": {
+          "label": "You end supporting my phone!!"
+        },
+        "content": {
+          "label": "Why are you helping the phone companies to force people to upgrade their phones by stopping your support on older phones??",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-25T18:30:51-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.77"
+        },
+        "id": {
+          "label": "12936862993"
+        },
+        "title": {
+          "label": "Terrible service"
+        },
+        "content": {
+          "label": "If you are in Real Estate or are a broker do not waste your time or money on this app. I went out and email with a perfectly legal flyer regarding services we offer as a private lender. They flagged it as being non compliant. They didn’t give me a chance to know what they found was inappropriate in order to fix it. My account was blocked immediately. I contacted support and the team that handles this and they were not helpful at all. I didn’t get my refund and they didn’t even try to help. I’m very disappointed. I then went to another place called Active Campaign. They were great the same flyer was sent out in minutes to all of my business contacts.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "1"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "1"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-23T21:11:09-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.77"
+        },
+        "id": {
+          "label": "12929247825"
+        },
+        "title": {
+          "label": "No Google OAuth Connection?"
+        },
+        "content": {
+          "label": "We have the ability to create an account and login on the website with Google suite, yet no way for the OAuth to work on the app? What sense does that make?",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      },
+      {
+        "updated": {
+          "label": "2025-07-18T07:59:37-07:00"
+        },
+        "im:rating": {
+          "label": "1"
+        },
+        "im:version": {
+          "label": "6.77"
+        },
+        "id": {
+          "label": "12906984824"
+        },
+        "title": {
+          "label": "Mailchimp was great until…"
+        },
+        "content": {
+          "label": "Our small NFP organization used  Mailchimp for many years as a way to communicate via email to close to 1,800 members.   \n\nWhen we started using it (many years ago). Mailchimp promised “free forever” for an audience (contact list of 2000 and less).\n\nThen in the beginning of 2025 I archived/deleted the list of contacts and then attempted to import approximately 1.400 contacts find the “forever free tier of 2000 or less contacts” was changed to 500.   Mailchimp is useless to us now and we cannot afford the $$$$ Mailchimp wants on a monthly and yearly basis… so you lied and we quit Mailchimp.",
+          "attributes": {
+            "type": "text"
+          }
+        },
+        "link": {
+          "attributes": {
+            "rel": "related",
+            "href": "https://itunes.apple.com/us/review?id=366794783&type=Purple%20Software"
+          }
+        },
+        "im:voteSum": {
+          "label": "0"
+        },
+        "im:contentType": {
+          "attributes": {
+            "term": "Application",
+            "label": "Application"
+          }
+        },
+        "im:voteCount": {
+          "label": "0"
+        }
+      }
+    ],
+    "updated": {
+      "label": "2026-12-28T08:20:01-07:00"
+    },
+    "rights": {
+      "label": "Copyright 2008 Apple Inc."
+    },
+    "title": {
+      "label": "iTunes Store: Customer Reviews"
+    },
+    "icon": {
+      "label": "http://itunes.apple.com/favicon.ico"
+    },
+    "link": [
+      {
+        "attributes": {
+          "rel": "alternate",
+          "type": "text/html",
+          "href": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewGrouping?cc=us&id=1"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "self",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/id=366794783/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "first",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=366794783/sortby=mostrecent/xml?urlDesc=/customerreviews/id=366794783/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "last",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=10/id=366794783/sortby=mostrecent/xml?urlDesc=/customerreviews/id=366794783/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "previous",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=366794783/sortby=mostrecent/xml?urlDesc=/customerreviews/id=366794783/sortBy=mostRecent/json"
+        }
+      },
+      {
+        "attributes": {
+          "rel": "next",
+          "href": "https://itunes.apple.com/us/rss/customerreviews/page=2/id=366794783/sortby=mostrecent/xml?urlDesc=/customerreviews/id=366794783/sortBy=mostRecent/json"
+        }
+      }
+    ],
+    "id": {
+      "label": "https://itunes.apple.com/us/rss/customerreviews/id=366794783/sortBy=mostRecent/json"
+    }
+  }
+}

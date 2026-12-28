@@ -1,0 +1,125 @@
+{
+  "items": [
+    {
+      "tags": [
+        "python",
+        "image",
+        "pdf",
+        "extract",
+        "pypdf"
+      ],
+      "owner": {
+        "account_id": 8113,
+        "reputation": 18384,
+        "user_type": "registered",
+        "accept_rate": 72,
+        "profile_image": "https://i.sstatic.net/kvOjs.jpg?s=256",
+        "display_name": "matt wilkie",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 217928,
+      "closed_date": 1728318719,
+      "answer_count": 23,
+      "score": 122,
+      "last_activity_date": 1744769820,
+      "creation_date": 1271964374,
+      "last_edit_date": 1687085281,
+      "question_id": 2693820,
+      "link": "https://stackoverflow.com/questions/2693820/extract-images-from-pdf-without-resampling-in-python",
+      "closed_reason": "Not suitable for this site",
+      "title": "Extract images from PDF without resampling, in python?"
+    },
+    {
+      "tags": [
+        "python",
+        "pdf",
+        "extract",
+        "pypdf"
+      ],
+      "owner": {
+        "account_id": 12549657,
+        "reputation": 721,
+        "user_type": "registered",
+        "profile_image": "https://www.gravatar.com/avatar/a4f28151f91f44057cd87e8a7d56e815?s=256&d=identicon&r=PG&f=y&so-version=2",
+        "display_name": "SSS",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 40102,
+      "accepted_answer_id": 51885963,
+      "answer_count": 5,
+      "score": 18,
+      "last_activity_date": 1763528244,
+      "creation_date": 1532748358,
+      "last_edit_date": 1651411937,
+      "question_id": 51567750,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/51567750/extract-specific-pages-of-pdf-and-save-it-with-python",
+      "title": "Extract specific pages of PDF and save it with Python"
+    },
+    {
+      "tags": [
+        "python",
+        "pdf",
+        "text",
+        "extract",
+        "google-docs"
+      ],
+      "owner": {
+        "account_id": 36808,
+        "reputation": 29742,
+        "user_type": "registered",
+        "accept_rate": 94,
+        "profile_image": "https://www.gravatar.com/avatar/8bfa13364ceeaecff2253459cc3a6f8a?s=256&d=identicon&r=PG",
+        "display_name": "hoju",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 30782,
+      "closed_date": 1754960895,
+      "accepted_answer_id": 2196933,
+      "answer_count": 7,
+      "score": 17,
+      "last_activity_date": 1754948891,
+      "creation_date": 1265244508,
+      "last_edit_date": 1322999537,
+      "question_id": 2196621,
+      "link": "https://stackoverflow.com/questions/2196621/how-to-extract-formatted-text-content-from-pdf",
+      "closed_reason": "Not suitable for this site",
+      "title": "how to extract formatted text content from PDF"
+    },
+    {
+      "tags": [
+        "python",
+        "pdf",
+        "encryption",
+        "extract",
+        "pikepdf"
+      ],
+      "owner": {
+        "account_id": 5391704,
+        "reputation": 320,
+        "user_type": "registered",
+        "profile_image": "https://i.sstatic.net/dqC7A.png?s=256",
+        "display_name": "Beginner",
+        "link": ""
+      },
+      "is_answered": true,
+      "view_count": 21787,
+      "accepted_answer_id": 58295892,
+      "answer_count": 3,
+      "score": 17,
+      "last_activity_date": 1730456191,
+      "creation_date": 1570135004,
+      "last_edit_date": 1730456191,
+      "question_id": 58226546,
+      "content_license": "CC BY-SA 4.0",
+      "link": "https://stackoverflow.com/questions/58226546/python-data-extraction-from-an-encrypted-pdf",
+      "title": "Python Data Extraction from an Encrypted PDF"
+    }
+  ],
+  "has_more": true,
+  "quota_max": 300,
+  "quota_remaining": 257
+}

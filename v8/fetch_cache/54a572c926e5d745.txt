@@ -1,0 +1,123 @@
+{
+  "description": "Documents matching 'ai disclosure'",
+  "count": 1223,
+  "total_pages": 306,
+  "next_page_url": "https://www.federalregister.gov/api/v1/documents?conditions%5Bterm%5D=ai+disclosure&format=json&page=2&per_page=4",
+  "results": [
+    {
+      "title": "American AI Exports Program; Call for Proposals for Pre-Set Consortia",
+      "type": "Notice",
+      "abstract": "The Department of Commerce (the Department), through the International Trade Administration (ITA), invites proposals for full- stack American AI export packages from industry-led `pre-set' consortia for designation under the American Artificial Intelligence (AI) Exports Program (the Program) established pursuant to Executive Order 14320, \"Promoting the Export of the American AI Technology Stack.\" A designated package will be presented by U.S. Government representatives as a standing, full-stack American AI export package and may receive priority government advocacy, export licensing review and processing, interagency coordination, and financing referrals, subject to applicable law. Designation does not guarantee any particular form of federal assistance, financing, license approval, advocacy outcomes, or a contract award.",
+      "document_number": "2026-06952",
+      "html_url": "https://www.federalregister.gov/documents/2026/04/10/2026-06952/american-ai-exports-program-call-for-proposals-for-pre-set-consortia",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/pdf/2026-06952.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-06952.pdf?1775738713",
+      "publication_date": "2026-04-10",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF COMMERCE",
+          "name": "Commerce Department",
+          "id": 54,
+          "url": "https://www.federalregister.gov/agencies/commerce-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/54",
+          "parent_id": null,
+          "slug": "commerce-department"
+        },
+        {
+          "raw_name": "International Trade Administration",
+          "name": "International Trade Administration",
+          "id": 261,
+          "url": "https://www.federalregister.gov/agencies/international-trade-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/261",
+          "parent_id": 54,
+          "slug": "international-trade-administration"
+        }
+      ],
+      "excerpts": "Full-Stack <span class=\"match\">AI</span> Technology Package \n For purposes of this notice, a full-stack <span class=\"match\">AI</span> technology package is an integrated offering that provides products or services for the functions described in each layer of the <span class=\"match\">AI</span> stack for one or more target foreign markets. The five layers required are: \n 1. <span class=\"match\">AI</span>-optimized hardware and related infrastructure, including chips, servers, accelerators, data center storage, cloud services, networking; \n 2. Data pipelines and labeling systems; \n \n 3. <span class=\"match\">AI</span> models and systems;\n \n \n 4. Security and cybersecurity measures for <span class=\"match\">AI</span> models"
+    },
+    {
+      "title": "AI-Enabled Optimization of Early-Phase Clinical Trials Pilot Program; Request for Information",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is issuing this request for information to solicit input on a proposed pilot program to assess how artificial intelligence (AI)-enabled technologies can improve efficiency, speed, and quality of decision- making in early phase clinical trials. Early-phase clinical trials represent a critical bottleneck in drug development, often characterized by high uncertainty, limited patient populations, and inefficient decision- making processes. This pilot program aims to explore how advances in AI and data science can improve trial efficiency, enhance safety monitoring, facilitate dose selection decisions, and enable more informed early go/no-go decisions (e.g., a regulatory decision as to whether a Phase 1 study may proceed) while maintaining FDA's rigorous scientific and regulatory standards and promoting trustworthy AI systems. The pilot program will be guided by principles aligned with the National Institute of Standards and Technology (NIST) AI Risk Management Framework (AI RMF).",
+      "document_number": "2026-08281",
+      "html_url": "https://www.federalregister.gov/documents/2026/04/29/2026-08281/ai-enabled-optimization-of-early-phase-clinical-trials-pilot-program-request-for-information",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08281.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-08281.pdf?1777389315",
+      "publication_date": "2026-04-29",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "excerpts": "or action. \n \n <span class=\"match\">AI</span> may: \n • Improve patient recruitment. \n • Optimize dose escalation. \n • Enhance safety monitoring. \n • Enable adaptive designs. \n • Support earlier Phase 1 to 2 decisions. \n • Improve biomarker assessment. \n • Improve biomarker-based patient selection/stratification. \n • Validate endpoints. \n C. Trustworthy <span class=\"match\">AI</span> \n \n • FDA supports <span class=\"match\">AI</span> use by external sponsors/investigators aligned with NIST <span class=\"match\">AI</span> RMF \n 2 \n \n principles: valid, safe, secure, accountable, explainable, privacy-protective, and fair.\n \n \n \n 2 \n  The NIST <span class=\"match\">AI</span> RMF is available"
+    },
+    {
+      "title": "AI-Enabled Optimization of Early-Phase Clinical Trials Pilot Program; Request for Information; Extension of Comment Period",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice entitled \"AI-Enabled Optimization of Early-Phase Clinical Trials Pilot Program; Request for Information\" that appeared in the Federal Register of April 29, 2026. In the notice, FDA requested comments to solicit input on a proposed pilot program to assess how artificial intelligence (AI)-enabled technologies can improve efficiency, speed, and quality of decision- making in early phase clinical trials. The Agency is taking this action in response to a request for an extension to allow interested persons additional time to submit comments.",
+      "document_number": "2026-10602",
+      "html_url": "https://www.federalregister.gov/documents/2026/05/28/2026-10602/ai-enabled-optimization-of-early-phase-clinical-trials-pilot-program-request-for-information",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-05-28/pdf/2026-10602.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-10602.pdf?1779885915",
+      "publication_date": "2026-05-28",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "name": "Health and Human Services Department",
+          "id": 221,
+          "url": "https://www.federalregister.gov/agencies/health-and-human-services-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/221",
+          "parent_id": null,
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "raw_name": "Food and Drug Administration",
+          "name": "Food and Drug Administration",
+          "id": 199,
+          "url": "https://www.federalregister.gov/agencies/food-and-drug-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/199",
+          "parent_id": 221,
+          "slug": "food-and-drug-administration"
+        }
+      ],
+      "excerpts": "period. \n \n \n SUMMARY: \n \n The Food and Drug Administration (FDA or the Agency) is extending the comment period for the notice entitled “<span class=\"match\">AI</span>-Enabled Optimization of Early-Phase Clinical Trials Pilot Program; Request for Information” that appeared in the \n Federal Register \n of April 29, 2026. In the notice, FDA requested comments to solicit input on a proposed pilot program to assess how artificial intelligence (<span class=\"match\">AI</span>)-enabled technologies can improve efficiency, speed, and quality of decision-making in early phase clinical trials. The Agency is taking"
+    },
+    {
+      "title": "Executive Compensation Disclosure Reform",
+      "type": "Proposed Rule",
+      "abstract": "The Securities and Exchange Commission (\"Commission\") is proposing amendments to its executive and director compensation disclosure rules to make the requirements more principles-based and to reduce compliance burdens for registrants, while maintaining the disclosure of material information to investors. The proposed amendments would focus the disclosures on the principal executive officer (\"PEO\") and principal financial officer (\"PFO\"), streamline the tabular disclosure requirements, and simplify and rationalize various other aspects of the compensation disclosure rules, including the Compensation Discussion and Analysis (\"CD&A\"), pay ratio, pay- versus-performance, and perquisites disclosure requirements.",
+      "document_number": "2026-23555",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23555/executive-compensation-disclosure-reform",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23555.pdf",
+      "public_inspection_pdf_url": "https://public-inspection.federalregister.gov/2026-23555.pdf?1795009512",
+      "publication_date": "2026-11-19",
+      "agencies": [
+        {
+          "raw_name": "SECURITIES AND EXCHANGE COMMISSION",
+          "name": "Securities and Exchange Commission",
+          "id": 466,
+          "url": "https://www.federalregister.gov/agencies/securities-and-exchange-commission",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/466",
+          "parent_id": null,
+          "slug": "securities-and-exchange-commission"
+        }
+      ],
+      "excerpts": "amendments to its executive and director compensation <span class=\"match\">disclosure</span> rules to make the requirements more principles-based and to reduce compliance burdens for registrants, while maintaining the <span class=\"match\">disclosure</span> of material information to investors. The proposed amendments would focus the <span class=\"match\">disclosures</span> on the principal executive officer (“PEO”) and principal financial officer (“PFO”), streamline the tabular <span class=\"match\">disclosure</span> requirements, and simplify and rationalize various other aspects of the compensation <span class=\"match\">disclosure</span> rules, including the Compensation Discussion and Analysis"
+    }
+  ]
+}

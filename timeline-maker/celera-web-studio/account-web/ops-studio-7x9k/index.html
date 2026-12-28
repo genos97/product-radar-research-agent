@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Celera Studio Tracker (Private)</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <main class="ops-shell">
+    <header class="ops-header">
+      <div>
+        <div class="ops-brand-row">
+          <img src="/celera-logo.svg" alt="Celera" width="22" height="22" />
+          <h1>Timeline Live Tracker</h1>
+        </div>
+        <p class="ops-subtitle" id="ops-status-line">Private owner analytics for Real vs Test activity.</p>
+      </div>
+      <div class="ops-header-actions" id="ops-toolbar" hidden>
+        <button type="button" class="ops-btn ops-btn-ghost" id="ops-live-toggle" aria-pressed="true">Live: On (10s)</button>
+        <button type="button" class="ops-btn ops-btn-ghost" id="ops-refresh-btn">Refresh</button>
+      </div>
+    </header>
+
+    <section id="ops-gate" class="ops-gate">
+      <h2 id="ops-gate-title">Owner access required</h2>
+      <p id="ops-gate-copy">Sign in with your authorized Celera owner account to view live analytics.</p>
+      <div class="ops-gate-actions">
+        <a class="ops-btn ops-btn-primary" id="ops-gate-signin" href="/login?next=%2Fops-studio-7x9k">Sign in</a>
+        <a class="ops-btn ops-btn-ghost" href="/timeline">Back to Timeline</a>
+      </div>
+    </section>
+
+    <div id="ops-dashboard" hidden>
+      <section class="ops-controls">
+        <div class="ops-range-group" role="radiogroup" aria-label="Time range">
+          <button type="button" class="ops-range-btn" data-range="24h" aria-checked="false">24h</button>
+          <button type="button" class="ops-range-btn is-active" data-range="7d" aria-checked="true">7 days</button>
+          <button type="button" class="ops-range-btn" data-range="30d" aria-checked="false">30 days</button>
+          <button type="button" class="ops-range-btn" data-range="all" aria-checked="false">All time</button>
+        </div>
+
+        <label class="ops-test-toggle" for="ops-mark-test">
+          <input type="checkbox" id="ops-mark-test" />
+          <span>Mark this browser as Test traffic</span>
+        </label>
+      </section>
+
+      <div id="ops-alert" class="ops-alert" hidden role="status"></div>
+
+      <section class="ops-kpi-grid" aria-label="Key metrics">
+        <article class="ops-kpi ops-kpi-accent">
+          <div class="ops-kpi-label">Real Reels Generated</div>
+          <div class="ops-kpi-value" id="kpi-real-reels">0</div>
+          <div class="ops-kpi-sub">Test reels: <strong id="kpi-test-reels">0</strong></div>
+        </article>
+
+        <article class="ops-kpi">
+          <div class="ops-kpi-label">Unique Real Visitors</div>
+          <div class="ops-kpi-value" id="kpi-real-visitors">0</div>
+          <div class="ops-kpi-sub">Active 24h: <strong id="kpi-active-24h">0</strong> · Test: <span id="kpi-test-visitors">0</span></div>
+        </article>
+
+        <article class="ops-kpi">
+          <div class="ops-kpi-label">Upload Timeline Clicks</div>
+          <div class="ops-kpi-value" id="kpi-real-uploads">0</div>
+          <div class="ops-kpi-sub">Test: <strong id="kpi-test-uploads">0</strong></div>
+        </article>
+
+        <article class="ops-kpi">
+          <div class="ops-kpi-label">JSON Extracts Done</div>
+          <div class="ops-kpi-value" id="kpi-real-extracts">0</div>
+          <div class="ops-kpi-sub">Failed: <strong id="kpi-real-failed">0</strong> · Test: <span id="kpi-test-extracts">0</span></div>
+        </article>
+
+        <article class="ops-kpi">
+          <div class="ops-kpi-label">Downloads Done</div>
+          <div class="ops-kpi-value" id="kpi-real-downloads">0</div>
+          <div class="ops-kpi-sub">Test: <strong id="kpi-test-downloads">0</strong></div>
+        </article>
+
+        <article class="ops-kpi">
+          <div class="ops-kpi-label">Total Clicks</div>
+          <div class="ops-kpi-value" id="kpi-real-clicks">0</div>
+          <div class="ops-kpi-sub">Page views: <strong id="kpi-real-views">0</strong> · Test clicks: <span id="kpi-test-clicks">0</span></div>
+        </article>
+      </section>
+
+      <section class="ops-split">
+        <article class="ops-panel">
+          <div class="ops-panel-head">
+            <h2>Real Conversion Funnel</h2>
+            <span class="ops-meta" id="ops-db-totals">0 accounts · 0 DB exports</span>
+          </div>
+          <div class="ops-funnel" id="ops-funnel"></div>
+        </article>
+
+        <article class="ops-panel">
+          <div class="ops-panel-head">
+            <h2>Click Breakdown</h2>
+            <span class="ops-meta">Real vs Test</span>
+          </div>
+          <div class="ops-table-wrap">
+            <table class="ops-table">
+              <thead>
+                <tr>
+                  <th>Target</th>
+                  <th class="num">Real</th>
+                  <th class="num">Test</th>
+                </tr>
+              </thead>
+              <tbody id="ops-clicks-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <article class="ops-panel">
+        <div class="ops-panel-head">
+          <h2>Daily Activity (Last 14 Days)</h2>
+          <span class="ops-meta">UTC dates</span>
+        </div>
+        <div class="ops-table-wrap">
+          <table class="ops-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th class="num">Visitors</th>
+                <th class="num">Uploads</th>
+                <th class="num">Extracts</th>
+                <th class="num">Real Reels</th>
+                <th class="num">Downloads</th>
+                <th class="num">Test Reels</th>
+              </tr>
+            </thead>
+            <tbody id="ops-daily-body"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="ops-panel">
+        <div class="ops-panel-head">
+          <h2>Recent Live Events</h2>
+          <span class="ops-meta" id="ops-updated-at">Updated: —</span>
+        </div>
+        <div class="ops-table-wrap">
+          <table class="ops-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Event</th>
+                <th>Type</th>
+                <th>Label</th>
+                <th>Meta</th>
+                <th>Referrer</th>
+              </tr>
+            </thead>
+            <tbody id="ops-recent-body"></tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script type="module" src="/src/ops/main.ts"></script>
+</body>
+</html>

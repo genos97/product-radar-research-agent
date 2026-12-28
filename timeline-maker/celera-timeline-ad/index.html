@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+  <title>Celera Timeline Studio — 29s Ad Reel</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #06090F;
+      font-family: 'Inter', sans-serif;
+      color: #F8FAFC;
+    }
+    #scene {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #06090F;
+    }
+    .track {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .track-video { z-index: 1; }
+    .track-graphics { z-index: 10; }
+    .clip {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    video.clip {
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+      display: block;
+    }
+    .scene-host {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@600;700&family=Outfit:wght@700;800&display=swap" />
+</head>
+<body>
+  <div id="scene" data-scene data-composition-id="root" data-width="1080" data-height="1920" data-fps="30">
+    <!-- Track 0: Continuous Uncut 29s World-Traveler Map -->
+    <div class="track track-video">
+      <video id="clip-master-map" class="clip" src="assets/video/ad-master-map.mp4" data-start="0" data-duration="29.0" muted playsinline></video>
+    </div>
+
+    <!-- Track 1: 5 Connected Graphic Scenes -->
+    <div class="track track-graphics">
+      <div id="scene-01-hook" class="clip scene-host" data-start="0" data-duration="6.2" data-composition-id="scene-01-hook" data-composition-src="compositions/scene-01-hook.html"></div>
+      <div id="scene-02-studio-flow" class="clip scene-host" data-start="6.2" data-duration="7.6" data-composition-id="scene-02-studio-flow" data-composition-src="compositions/scene-02-studio-flow.html"></div>
+      <div id="scene-03-render-download" class="clip scene-host" data-start="13.8" data-duration="7.6" data-composition-id="scene-03-render-download" data-composition-src="compositions/scene-03-render-download.html"></div>
+      <div id="scene-04-free-payoff" class="clip scene-host" data-start="21.4" data-duration="4.4" data-composition-id="scene-04-free-payoff" data-composition-src="compositions/scene-04-free-payoff.html"></div>
+      <div id="scene-05-outro" class="clip scene-host" data-start="25.8" data-duration="3.2" data-composition-id="scene-05-outro" data-composition-src="compositions/scene-05-outro.html"></div>
+    </div>
+
+    <!-- Track 2: Clean 29s Starships Soundtrack -->
+    <audio id="music-starships" src="assets/audio/starships-clean-29s.mp3" data-start="0" data-duration="29.0" data-volume="0.90"></audio>
+
+    <!-- Track 3: Non-overlapping UI & Transition SFX -->
+    <audio id="sfx-whoosh-1" src="assets/audio/sfx/whoosh-short.mp3" data-start="3.0" data-duration="0.5" data-volume="0.36"></audio>
+    <audio id="sfx-impact-1" src="assets/audio/sfx/impact-bass-1.mp3" data-start="6.2" data-duration="0.8" data-volume="0.42"></audio>
+    <audio id="sfx-click-1" src="assets/audio/sfx/click-soft.mp3" data-start="8.6" data-duration="0.3" data-volume="0.45"></audio>
+    <audio id="sfx-pop-drop" src="assets/audio/sfx/pop.mp3" data-start="11.2" data-duration="0.4" data-volume="0.45"></audio>
+    <audio id="sfx-ping-parsed" src="assets/audio/sfx/ping.mp3" data-start="12.3" data-duration="0.5" data-volume="0.40"></audio>
+    <audio id="sfx-click-2" src="assets/audio/sfx/click-soft.mp3" data-start="14.8" data-duration="0.3" data-volume="0.45"></audio>
+    <audio id="sfx-ping-saved" src="assets/audio/sfx/ping.mp3" data-start="18.4" data-duration="0.6" data-volume="0.44"></audio>
+    <audio id="sfx-impact-2" src="assets/audio/sfx/impact-bass-1.mp3" data-start="21.4" data-duration="0.9" data-volume="0.46"></audio>
+    <audio id="sfx-sparkle-cta" src="assets/audio/sfx/sparkle.mp3" data-start="26.0" data-duration="1.2" data-volume="0.36"></audio>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines['root'] = gsap.timeline({ paused: true });
+  </script>
+</body>
+</html>
